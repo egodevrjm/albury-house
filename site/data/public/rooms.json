@@ -2075,70 +2075,79 @@
       "id": "top-floor",
       "name": "Alex's Apartment",
       "short": "Top Floor",
-      "plan": "images/albury/floor-plans/top-floor.svg",
+      "plan": "images/albury/floor-plans/top-floor-layout-study-2026-11-26.png",
       "rooms": [
         {
-          "path": "images/albury/top-floor/01-private-vestibule-current.webp",
-          "title": "Private Vestibule",
-          "description": "A secure, informal arrival with trainers, coat and weekend bag makes the private apartment feel actively used.",
+          "path": "images/albury/managed/1a0b35d0b1eb18d31a7174ed9cc14ba15306bb16ef162276f6e439c8b2406bcb.webp",
+          "title": "Top Stair and Private Vestibule — Alex’s Apartment",
+          "description": "The final enclosed flight reaches a level landing shared with the passenger lift. From there, Alex’s door opens into the skylit private vestibule and the gallery beyond.",
           "roomName": "Private Vestibule",
-          "roomId": "private-vestibule"
+          "roomId": "private-vestibule",
+          "viewSlug": "01-private-vestibule-current",
+          "roomDescription": "A secure, informal arrival with trainers, coat and weekend bag makes the private apartment feel actively used.",
+          "legacySlugs": [
+            "01-private-vestibule-current-additional-view"
+          ]
         },
         {
-          "path": "images/albury/top-floor/new-views/01-private-vestibule-current.webp",
-          "title": "Private Vestibule — Additional View",
-          "description": "Alternative view. A secure, informal arrival with trainers, coat and weekend bag makes the private apartment feel actively used.",
-          "roomName": "Private Vestibule",
-          "roomId": "private-vestibule"
-        },
-        {
-          "path": "images/albury/top-floor/02-bedroom-current.webp",
-          "title": "Alex’s Bedroom",
-          "description": "Music, vinyl, games and current fashion give the bedroom the character of its twenty-two-year-old owner.",
+          "path": "images/albury/managed/fabc9231813eb147e2bccc4cd6d00be005e0eb616fc8bb1d1c4e5fa378dfbd29.webp",
+          "title": "Alex’s Bedroom — From the Suite Lobby",
+          "description": "From the private suite lobby, the bed is on the right and the fireplace and record shelves are ahead. The listening chair sits beside the shelves, angled towards the recessed television. The fireplace is unlit.",
           "roomName": "Alex’s Bedroom",
-          "roomId": "alexs-bedroom"
+          "roomId": "alexs-bedroom",
+          "viewSlug": "02-bedroom-current",
+          "roomDescription": "Music, vinyl, games and current fashion give the bedroom the character of its twenty-two-year-old owner.",
+          "legacySlugs": [
+            "02-bedroom-current-additional-view",
+            "12-bedroom-bath-dressing-sequence",
+            "alexs-bedroom-closer-perspective"
+          ]
         },
         {
-          "path": "images/albury/top-floor/new-views/02-bedroom-current.webp",
-          "title": "Alex’s Bedroom — Additional View",
-          "description": "Alternative view. Music, vinyl, games and current fashion give the bedroom the character of its twenty-two-year-old owner.",
+          "roomId": "alexs-bedroom",
           "roomName": "Alex’s Bedroom",
-          "roomId": "alexs-bedroom"
+          "path": "images/albury/top-floor/2026-11-26/suite-lobby.webp",
+          "title": "Private Suite Lobby",
+          "description": "The short private lobby links separate doors to Alex’s bedroom, bathroom and current-season dressing room. This view establishes the shared approach to the three rooms.",
+          "viewSlug": "private-suite-lobby"
         },
         {
-          "path": "images/albury/top-floor/03-principal-bathroom.webp",
-          "title": "Principal Bathroom",
-          "description": "One complete light-and-dark bathing suite replaces the previous duplicate bathrooms.",
+          "roomId": "principal-bathroom",
           "roomName": "Principal Bathroom",
-          "roomId": "principal-bathroom"
+          "path": "images/albury/top-floor/2026-11-26/bathroom-from-suite-lobby.webp",
+          "title": "Principal Bathroom — From the Suite Lobby",
+          "description": "The white bath sits beneath the roof windows, opposite the double vanity. The dark stone steam shower has a glass enclosure and is switched off.",
+          "viewSlug": "03-principal-bathroom",
+          "legacySlugs": [
+            "03-principal-bathroom-additional-view",
+            "principal-bathroom-closer-perspective"
+          ],
+          "roomDescription": "A limestone and dark-stone bathroom reached from the private suite lobby, with a bath under the roof windows, double vanity and enclosed steam shower."
         },
         {
-          "path": "images/albury/top-floor/new-views/03-principal-bathroom.webp",
-          "title": "Principal Bathroom — Additional View",
-          "description": "Alternative view. One complete light-and-dark bathing suite replaces the previous duplicate bathrooms.",
-          "roomName": "Principal Bathroom",
-          "roomId": "principal-bathroom"
-        },
-        {
-          "path": "images/albury/top-floor/04-current-season-dressing.webp",
-          "title": "Current-Season Dressing",
-          "description": "The bright working wardrobe holds the clothes Alex actually wears now, with packing and accessory space.",
+          "path": "images/albury/managed/bf459e564069c6432638142b4abe024a260c98a828198205d9a14bfdf3bb642a.webp",
+          "title": "Current-Season Dressing — Fitting Room",
+          "description": "Frankie Doran and the wardrobe team use this room for fittings and current-season dressing. Full-height fitted cupboards continue along the walls outside this view and hold Alex’s everyday clothes, shoes and accessories. Three rolling rails hold looks in progress, with an upright steamer beside the worktop and a low bench for trying on shoes. The floor in front of the full-length mirror is kept clear for fittings.",
           "roomName": "Current-Season Dressing",
-          "roomId": "current-season-dressing"
+          "roomId": "current-season-dressing",
+          "viewSlug": "04-current-season-dressing",
+          "roomDescription": "The bright working wardrobe holds the clothes Alex actually wears now, with packing and accessory space."
         },
         {
-          "path": "images/albury/top-floor/new-views/04-current-season-dressing.webp",
-          "title": "Current-Season Dressing — Additional View",
-          "description": "Alternative view. The bright working wardrobe holds the clothes Alex actually wears now, with packing and accessory space.",
+          "path": "images/albury/managed/46ac3c0044750cd56300a0a3025f342918f48f0f92b93307c2b1322b9218bbd5.webp",
+          "title": "Current-Season Dressing — Towards the Suite Lobby",
+          "description": "Seen from the fitting mirror, the full-height fitted cupboards continue on either side of the private suite door. Alex’s everyday clothes run along this wall. The leather bench is used for trying on shoes, with the worktop and steamer alongside it.",
           "roomName": "Current-Season Dressing",
-          "roomId": "current-season-dressing"
+          "roomId": "current-season-dressing",
+          "viewSlug": "04-current-season-dressing-additional-view"
         },
         {
-          "path": "images/albury/top-floor/12-bedroom-bath-dressing-sequence.webp",
-          "title": "Bedroom, Bathroom & Dressing Sequence",
-          "description": "Dark bedroom, single light-and-dark bathroom and current-season dressing room form one continuous daily suite without implying a duplicate bath or a second everyday wardrobe.",
-          "roomName": "Alex’s Bedroom",
-          "roomId": "alexs-bedroom"
+          "title": "Current-Season Dressing — Across the Fitting Floor",
+          "description": "From beside the worktop, three rolling rails hold the looks Frankie Doran and the wardrobe team are preparing. The door beside the rails leads to the gallery-side passage. The floor between the rails and the full-length mirror stays clear for fittings.",
+          "path": "images/albury/managed/c3d241c8a83dae91e50eefadc7cd1ef0a4cd03ead87a5672b6096dd4511bd17e.webp",
+          "roomName": "Current-Season Dressing",
+          "roomId": "current-season-dressing",
+          "viewSlug": "current-season-dressing-closer-perspective"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-main.webp",
@@ -2183,6 +2192,19 @@
           "roomId": "fashion-archive"
         },
         {
+          "roomId": "private-lounge",
+          "roomName": "Private Lounge",
+          "path": "images/albury/top-floor/2026-11-26/gallery-to-lounge.webp",
+          "title": "Private Gallery — Towards the Lounge",
+          "description": "The private gallery opens widely into the lounge. Smoked-oak shelves of books and records finish the end wall. The bedroom suite opens off the opposite side of the gallery.",
+          "viewSlug": "gallery-towards-the-lounge",
+          "roomDescription": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
+          "legacySlugs": [
+            "06-private-lounge-current-additional-view",
+            "private-lounge-closer-perspective"
+          ]
+        },
+        {
           "path": "images/albury/top-floor/06-private-lounge-current.webp",
           "title": "Private Lounge",
           "description": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
@@ -2190,51 +2212,51 @@
           "roomId": "private-lounge"
         },
         {
-          "path": "images/albury/top-floor/new-views/06-private-lounge-current.webp",
-          "title": "Private Lounge — Additional View",
-          "description": "Alternative view. A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
-          "roomName": "Private Lounge",
-          "roomId": "private-lounge"
-        },
-        {
-          "path": "images/albury/top-floor/07-writing-room.webp",
-          "title": "Study & Writing Room",
-          "description": "An open laptop, nearfields, compact interface and desktop microphone sit beside Alex’s lightly worn Yamaha CP4 Stage: the same full-size weighted keyboard he acquired second-hand at fifteen, used at old Albury for When I Was Yours, took to Marylebone for the other three released songs, and brought back.",
+          "roomId": "study-writing-room",
           "roomName": "Study & Writing Room",
-          "roomId": "study-writing-room"
+          "path": "images/albury/top-floor/2026-11-26/writing-room-set-back-desk.webp",
+          "title": "Study & Writing Room — From the Gallery",
+          "description": "Wide sliding doors open onto a clear strip of floor inside the study. The smaller dark-oak desk sits farther back, across the room, with Alex’s chair on the window side. The Yamaha CP4 Stage, interface and microphone remain ready for writing and private demos.",
+          "viewSlug": "writing-room-from-gallery",
+          "roomDescription": "An open laptop, nearfields, compact interface and desktop microphone sit beside Alex’s lightly worn Yamaha CP4 Stage: the same full-size weighted keyboard he acquired second-hand at fifteen, used at old Albury for When I Was Yours, took to Marylebone for the other three released songs, and brought back.",
+          "legacySlugs": [
+            "07-writing-room",
+            "07-writing-room-additional-view",
+            "study-writing-room-closer-perspective"
+          ]
         },
         {
-          "path": "images/albury/top-floor/new-views/07-writing-room.webp",
-          "title": "Study & Writing Room — Additional View",
-          "description": "Alternative view. An open laptop, nearfields, compact interface and desktop microphone sit beside Alex’s lightly worn Yamaha CP4 Stage: the same full-size weighted keyboard he acquired second-hand at fifteen, used at old Albury for When I Was Yours, took to Marylebone for the other three released songs, and brought back.",
-          "roomName": "Study & Writing Room",
-          "roomId": "study-writing-room"
-        },
-        {
-          "path": "images/albury/top-floor/14-rough-demo-0213.webp",
+          "path": "images/albury/top-floor/2026-11-29/writing-room-late-demo.webp",
           "title": "Rough Demo, 2:13 A.M.",
-          "description": "Alex works alone at the original stage piano with one microphone, laptop and compact interface, preserving the modest private-demo scale that distinguishes this room from Music Nobile.",
+          "description": "Late at night, the lamp lights the desk and the demo is still open on the laptop. The Yamaha CP4 Stage, small interface, desktop microphone and manuscript pages are ready for another take.",
           "roomName": "Study & Writing Room",
-          "roomId": "study-writing-room"
-        },
-        {
-          "path": "images/albury/top-floor/11-writing-desk-detail.webp",
-          "title": "Writing Desk — Rough Demo Setup",
-          "description": "The close working view makes the modest two-input interface, desktop microphone, laptop waveform, headphones, lyric sheets and score pages explicit while remaining far smaller than Music Nobile.",
-          "roomName": "Study & Writing Room",
-          "roomId": "study-writing-room"
+          "roomId": "study-writing-room",
+          "viewSlug": "14-rough-demo-0213",
+          "legacySlugs": [
+            "11-writing-desk-detail"
+          ]
         },
         {
           "path": "images/albury/top-floor/08-library-awards-secure-collection-library-first.webp",
           "title": "Library, Awards & Secure Collection",
           "description": "A working private library dominated by books and music scores in dark timber shelving, with the Supporting Actor Oscar for Quietus, the two Emmys and selected principal awards integrated among the volumes and photographs. Open books, a reading table and upholstered chairs keep reading central; the protected inner store remains discreet.",
           "roomName": "Library, Awards & Secure Collection",
-          "roomId": "library-awards-secure-collection"
+          "roomId": "library-awards-secure-collection",
+          "legacySlugs": [
+            "library-awards-secure-collection-closer-perspective-library-first"
+          ]
         },
         {
           "path": "images/albury/top-floor/new-views/08-library-awards-secure-collection-library-first.webp",
           "title": "Library, Awards & Secure Collection — Additional View",
           "description": "A working private library dominated by books and music scores in dark timber shelving, with the Supporting Actor Oscar for Quietus, the two Emmys and selected principal awards integrated among the volumes and photographs. Open books, a reading table and upholstered chairs keep reading central; the protected inner store remains discreet.",
+          "roomName": "Library, Awards & Secure Collection",
+          "roomId": "library-awards-secure-collection"
+        },
+        {
+          "path": "images/albury/top-floor/library-protected-inner-store.webp",
+          "title": "Library — Protected Inner Store",
+          "description": "View through the library’s open dark-timber security door into its protected inner collection store, with fitted conservation storage, suede-lined trays for rare watches and jewellery, and archival boxes and closed cases for documents and private-order pieces. This is contained storage within the established library, not its entrance or a separate safe room. Everyday watch and jewellery storage remains in Current-Season Dressing; the principal awards remain among the library books.",
           "roomName": "Library, Awards & Secure Collection",
           "roomId": "library-awards-secure-collection"
         },
@@ -2253,67 +2275,15 @@
           "roomId": "private-service-landing"
         },
         {
-          "path": "images/albury/top-floor/10-roof-terrace.webp",
-          "title": "Roof Terrace",
-          "description": "A screened summer terrace overlooks only Kensington roofs, chimneys and mature treetops.",
+          "roomId": "roof-terrace",
           "roomName": "Roof Terrace",
-          "roomId": "roof-terrace"
-        },
-        {
-          "path": "images/albury/top-floor/new-views/10-roof-terrace.webp",
-          "title": "Roof Terrace — Additional View",
-          "description": "Alternative view. A screened summer terrace overlooks only Kensington roofs, chimneys and mature treetops.",
-          "roomName": "Roof Terrace",
-          "roomId": "roof-terrace"
-        },
-        {
-          "title": "Alex’s Bedroom — Closer Perspective",
-          "description": "Music, vinyl, games and current fashion give the bedroom the character of its twenty-two-year-old owner. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/alexs-bedroom-closer-perspective.webp",
-          "roomName": "Alex’s Bedroom",
-          "roomId": "alexs-bedroom"
-        },
-        {
-          "title": "Principal Bathroom — Closer Perspective",
-          "description": "One complete light-and-dark bathing suite replaces the previous duplicate bathrooms. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/principal-bathroom-closer-perspective.webp",
-          "roomName": "Principal Bathroom",
-          "roomId": "principal-bathroom"
-        },
-        {
-          "title": "Current-Season Dressing — Closer Perspective",
-          "description": "The bright working wardrobe holds the clothes Alex actually wears now, with packing and accessory space. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/current-season-dressing-closer-perspective.webp",
-          "roomName": "Current-Season Dressing",
-          "roomId": "current-season-dressing"
-        },
-        {
-          "title": "Private Lounge — Closer Perspective",
-          "description": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/private-lounge-closer-perspective.webp",
-          "roomName": "Private Lounge",
-          "roomId": "private-lounge"
-        },
-        {
-          "title": "Study & Writing Room — Closer Perspective",
-          "description": "An open laptop, nearfields, compact interface and desktop microphone sit beside Alex’s lightly worn Yamaha CP4 Stage: the same full-size weighted keyboard he acquired second-hand at fifteen, used at old Albury for When I Was Yours, took to Marylebone for the other three released songs, and brought back. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/study-writing-room-closer-perspective.webp",
-          "roomName": "Study & Writing Room",
-          "roomId": "study-writing-room"
-        },
-        {
-          "title": "Library, Awards & Secure Collection — Closer Perspective",
-          "description": "A working private library dominated by books and music scores in dark timber shelving, with the Supporting Actor Oscar for Quietus, the two Emmys and selected principal awards integrated among the volumes and photographs. Open books, a reading table and upholstered chairs keep reading central; the protected inner store remains discreet.",
-          "path": "images/albury/guide-expansion/library-awards-secure-collection-closer-perspective-library-first.webp",
-          "roomName": "Library, Awards & Secure Collection",
-          "roomId": "library-awards-secure-collection"
-        },
-        {
-          "path": "images/albury/top-floor/library-protected-inner-store.webp",
-          "title": "Library — Protected Inner Store",
-          "description": "View through the library’s open dark-timber security door into its protected inner collection store, with fitted conservation storage, suede-lined trays for rare watches and jewellery, and archival boxes and closed cases for documents and private-order pieces. This is contained storage within the established library, not its entrance or a separate safe room. Everyday watch and jewellery storage remains in Current-Season Dressing; the principal awards remain among the library books.",
-          "roomName": "Library, Awards & Secure Collection",
-          "roomId": "library-awards-secure-collection"
+          "path": "images/albury/top-floor/2026-11-26/terrace-from-gallery.webp",
+          "title": "Roof Terrace — From the Gallery Doors",
+          "description": "The long planted roof terrace is reached directly from the private gallery. Seating and shaded dining run along the apartment frontage, overlooking Kensington roofs and treetops.",
+          "viewSlug": "10-roof-terrace",
+          "legacySlugs": [
+            "10-roof-terrace-additional-view"
+          ]
         }
       ],
       "level": "Top Floor",

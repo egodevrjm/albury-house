@@ -872,11 +872,6 @@
       "format": "webp"
     },
     {
-      "id": "images.albury.guide.expansion.library.awards.secure.collection.closer.perspective",
-      "path": "images/albury/guide-expansion/library-awards-secure-collection-closer-perspective-library-first.webp",
-      "format": "webp"
-    },
-    {
       "id": "images.albury.guide.expansion.main.stair.in.use",
       "path": "images/albury/guide-expansion/main-stair-in-use.webp",
       "format": "webp"
@@ -1638,17 +1633,12 @@
     },
     {
       "id": "images.albury.top.floor.01.private.vestibule.current",
-      "path": "images/albury/top-floor/01-private-vestibule-current.webp",
+      "path": "images/albury/managed/1a0b35d0b1eb18d31a7174ed9cc14ba15306bb16ef162276f6e439c8b2406bcb.webp",
       "format": "webp"
     },
     {
       "id": "images.albury.top.floor.06.private.lounge.current",
       "path": "images/albury/top-floor/06-private-lounge-current.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.top.floor.07.writing.room",
-      "path": "images/albury/top-floor/07-writing-room.webp",
       "format": "webp"
     },
     {
@@ -1662,18 +1652,8 @@
       "format": "webp"
     },
     {
-      "id": "images.albury.top.floor.11.writing.desk.detail",
-      "path": "images/albury/top-floor/11-writing-desk-detail.webp",
-      "format": "webp"
-    },
-    {
       "id": "images.albury.top.floor.14.rough.demo.0213",
-      "path": "images/albury/top-floor/14-rough-demo-0213.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.top.floor.new.views.01.private.vestibule.current",
-      "path": "images/albury/top-floor/new-views/01-private-vestibule-current.webp",
+      "path": "images/albury/top-floor/2026-11-29/writing-room-late-demo.webp",
       "format": "webp"
     },
     {
@@ -2569,6 +2549,26 @@
     {
       "id": "images.albury.top-floor.writing-room-set-back-desk",
       "path": "images/albury/top-floor/2026-11-26/writing-room-set-back-desk.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.02-bedroom-current",
+      "path": "images/albury/managed/fabc9231813eb147e2bccc4cd6d00be005e0eb616fc8bb1d1c4e5fa378dfbd29.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.04-current-season-dressing",
+      "path": "images/albury/managed/bf459e564069c6432638142b4abe024a260c98a828198205d9a14bfdf3bb642a.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.04-current-season-dressing-additional-view",
+      "path": "images/albury/managed/46ac3c0044750cd56300a0a3025f342918f48f0f92b93307c2b1322b9218bbd5.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.current-season-dressing-closer-perspective",
+      "path": "images/albury/managed/c3d241c8a83dae91e50eefadc7cd1ef0a4cd03ead87a5672b6096dd4511bd17e.webp",
       "format": "webp"
     }
   ]
