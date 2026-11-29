@@ -1643,7 +1643,7 @@
     },
     {
       "id": "images.albury.top.floor.08.library.awards.secure.collection",
-      "path": "images/albury/top-floor/08-library-awards-secure-collection-library-first.webp",
+      "path": "images/albury/top-floor/2026-11-29/library-main.webp",
       "format": "webp"
     },
     {
@@ -1658,7 +1658,7 @@
     },
     {
       "id": "images.albury.top.floor.new.views.08.library.awards.secure.collection",
-      "path": "images/albury/top-floor/new-views/08-library-awards-secure-collection-library-first.webp",
+      "path": "images/albury/top-floor/2026-11-29/library-reading-table.webp",
       "format": "webp"
     },
     {
@@ -2569,6 +2569,26 @@
     {
       "id": "images.albury.top-floor.current-season-dressing-closer-perspective",
       "path": "images/albury/managed/c3d241c8a83dae91e50eefadc7cd1ef0a4cd03ead87a5672b6096dd4511bd17e.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.vestibule-towards-gallery",
+      "path": "images/albury/top-floor/2026-11-29/vestibule-towards-gallery.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.vestibule-towards-landing",
+      "path": "images/albury/top-floor/2026-11-29/vestibule-towards-landing.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.roof-terrace-from-dining",
+      "path": "images/albury/top-floor/2026-11-29/roof-terrace-from-dining.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.top-floor.roof-terrace-over-the-rooftops",
+      "path": "images/albury/top-floor/2026-11-29/roof-terrace-over-the-rooftops.webp",
       "format": "webp"
     }
   ]

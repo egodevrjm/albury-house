@@ -2090,6 +2090,22 @@
           ]
         },
         {
+          "path": "images/albury/top-floor/2026-11-29/vestibule-towards-gallery.webp",
+          "title": "Private Vestibule — Towards the Gallery",
+          "description": "From inside the skylit vestibule, the opening beside the arcade photograph leads into the private gallery. The bench, coat hooks and weekend bag sit beside the rug.",
+          "roomName": "Private Vestibule",
+          "roomId": "private-vestibule",
+          "viewSlug": "vestibule-towards-gallery"
+        },
+        {
+          "path": "images/albury/top-floor/2026-11-29/vestibule-towards-landing.webp",
+          "title": "Private Vestibule — Back Towards the Landing",
+          "description": "From inside the apartment, the private entrance opens onto the shared landing with the bronze passenger lift and the enclosed stair.",
+          "roomName": "Private Vestibule",
+          "roomId": "private-vestibule",
+          "viewSlug": "vestibule-towards-landing"
+        },
+        {
           "path": "images/albury/managed/fabc9231813eb147e2bccc4cd6d00be005e0eb616fc8bb1d1c4e5fa378dfbd29.webp",
           "title": "Alex’s Bedroom — From the Suite Lobby",
           "description": "From the private suite lobby, the bed is on the right and the fireplace and record shelves are ahead. The listening chair sits beside the shelves, angled towards the recessed television. The fireplace is unlit.",
@@ -2237,27 +2253,33 @@
           ]
         },
         {
-          "path": "images/albury/top-floor/08-library-awards-secure-collection-library-first.webp",
-          "title": "Library, Awards & Secure Collection",
-          "description": "A working private library dominated by books and music scores in dark timber shelving, with the Supporting Actor Oscar for Quietus, the two Emmys and selected principal awards integrated among the volumes and photographs. Open books, a reading table and upholstered chairs keep reading central; the protected inner store remains discreet.",
-          "roomName": "Library, Awards & Secure Collection",
+          "path": "images/albury/top-floor/2026-11-29/library-main.webp",
+          "title": "Library & Secure Collection",
+          "description": "A private working library with dark timber shelves of books, music scores and photographs. Two upholstered chairs sit at the reading table, and the dark timber door leads to a protected inner store.",
+          "roomName": "Library & Secure Collection",
           "roomId": "library-awards-secure-collection",
+          "viewSlug": "library-main",
           "legacySlugs": [
+            "08-library-awards-secure-collection-library-first",
             "library-awards-secure-collection-closer-perspective-library-first"
           ]
         },
         {
-          "path": "images/albury/top-floor/new-views/08-library-awards-secure-collection-library-first.webp",
-          "title": "Library, Awards & Secure Collection — Additional View",
-          "description": "A working private library dominated by books and music scores in dark timber shelving, with the Supporting Actor Oscar for Quietus, the two Emmys and selected principal awards integrated among the volumes and photographs. Open books, a reading table and upholstered chairs keep reading central; the protected inner store remains discreet.",
-          "roomName": "Library, Awards & Secure Collection",
-          "roomId": "library-awards-secure-collection"
+          "path": "images/albury/top-floor/2026-11-29/library-reading-table.webp",
+          "title": "Library — Reading Table",
+          "description": "Open books and music scores on the reading table, with daylight from the roof windows and dark shelves along the walls.",
+          "roomName": "Library & Secure Collection",
+          "roomId": "library-awards-secure-collection",
+          "viewSlug": "library-reading-table",
+          "legacySlugs": [
+            "08-library-awards-secure-collection-library-first-additional-view"
+          ]
         },
         {
           "path": "images/albury/top-floor/library-protected-inner-store.webp",
           "title": "Library — Protected Inner Store",
-          "description": "View through the library’s open dark-timber security door into its protected inner collection store, with fitted conservation storage, suede-lined trays for rare watches and jewellery, and archival boxes and closed cases for documents and private-order pieces. This is contained storage within the established library, not its entrance or a separate safe room. Everyday watch and jewellery storage remains in Current-Season Dressing; the principal awards remain among the library books.",
-          "roomName": "Library, Awards & Secure Collection",
+          "description": "Behind the library’s dark timber door, fitted conservation drawers, suede-lined trays and archival boxes hold rare watches, jewellery and private papers. Everyday pieces are kept in Current-Season Dressing.",
+          "roomName": "Library & Secure Collection",
           "roomId": "library-awards-secure-collection"
         },
         {
@@ -2284,6 +2306,22 @@
           "legacySlugs": [
             "10-roof-terrace-additional-view"
           ]
+        },
+        {
+          "path": "images/albury/top-floor/2026-11-29/roof-terrace-from-dining.webp",
+          "title": "Roof Terrace — From the Dining End",
+          "description": "From beneath the canvas sail, the planted terrace runs past the seating and loungers to the gallery doors.",
+          "roomName": "Roof Terrace",
+          "roomId": "roof-terrace",
+          "viewSlug": "roof-terrace-from-dining"
+        },
+        {
+          "path": "images/albury/top-floor/2026-11-29/roof-terrace-over-the-rooftops.webp",
+          "title": "Roof Terrace — Over the Kensington Rooftops",
+          "description": "From the seating area, the planted edge frames mature treetops, slate roofs and Kensington chimneys.",
+          "roomName": "Roof Terrace",
+          "roomId": "roof-terrace",
+          "viewSlug": "roof-terrace-over-the-rooftops"
         }
       ],
       "level": "Top Floor",
