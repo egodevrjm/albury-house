@@ -16,18 +16,21 @@
     {
       "source": "/images/albury/managed/:id([a-f0-9]{64}).webp",
       "destination": "/api/room-media?id=:id"
+    },
+    {
+      "source": "/images/albury/top-floor/08-library-awards-secure-collection-library-first.webp",
+      "destination": "/images/albury/top-floor/2026-11-29/library-main.webp"
+    },
+    {
+      "source": "/images/albury/top-floor/new-views/08-library-awards-secure-collection-library-first.webp",
+      "destination": "/images/albury/top-floor/2026-11-29/library-reading-table.webp"
+    },
+    {
+      "source": "/images/albury/guide-expansion/library-awards-secure-collection-closer-perspective-library-first.webp",
+      "destination": "/images/albury/top-floor/2026-11-29/library-main.webp"
     }
   ],
   "headers": [
-    {
-      "source": "/images/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
     {
       "source": "/site/data/(.*)",
       "headers": [

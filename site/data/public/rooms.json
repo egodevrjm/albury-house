@@ -2095,7 +2095,8 @@
           "description": "From inside the skylit vestibule, the opening beside the arcade photograph leads into the private gallery. The bench, coat hooks and weekend bag sit beside the rug.",
           "roomName": "Private Vestibule",
           "roomId": "private-vestibule",
-          "viewSlug": "vestibule-towards-gallery"
+          "viewSlug": "vestibule-towards-gallery",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/vestibule-towards-landing.webp",
@@ -2103,7 +2104,8 @@
           "description": "From inside the apartment, the private entrance opens onto the shared landing with the bronze passenger lift and the enclosed stair.",
           "roomName": "Private Vestibule",
           "roomId": "private-vestibule",
-          "viewSlug": "vestibule-towards-landing"
+          "viewSlug": "vestibule-towards-landing",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/managed/fabc9231813eb147e2bccc4cd6d00be005e0eb616fc8bb1d1c4e5fa378dfbd29.webp",
@@ -2125,7 +2127,8 @@
           "path": "images/albury/top-floor/2026-11-26/suite-lobby.webp",
           "title": "Private Suite Lobby",
           "description": "The short private lobby links separate doors to Alex’s bedroom, bathroom and current-season dressing room. This view establishes the shared approach to the three rooms.",
-          "viewSlug": "private-suite-lobby"
+          "viewSlug": "private-suite-lobby",
+          "imageVersion": "20261129-apartment"
         },
         {
           "roomId": "principal-bathroom",
@@ -2138,7 +2141,8 @@
             "03-principal-bathroom-additional-view",
             "principal-bathroom-closer-perspective"
           ],
-          "roomDescription": "A limestone and dark-stone bathroom reached from the private suite lobby, with a bath under the roof windows, double vanity and enclosed steam shower."
+          "roomDescription": "A limestone and dark-stone bathroom reached from the private suite lobby, with a bath under the roof windows, double vanity and enclosed steam shower.",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/managed/bf459e564069c6432638142b4abe024a260c98a828198205d9a14bfdf3bb642a.webp",
@@ -2170,42 +2174,48 @@
           "title": "Fashion Archive",
           "description": "Alex’s private conservation archive combines historic menswear he collects with selected favourite pieces and documentary material from his fourteen-year fashion career, ages eight to twenty-two. Varied protected garments, childhood pieces, photographs, look books and boxed storage make both collection and personal history visible.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-collection-detail.webp",
           "title": "Fashion Archive — Historic Collection",
           "description": "A closer view of the pink-lined black frock coat, floral-embroidered military tailoring and midnight-blue velvet with ivory satin. These illustrate the registered historic collection within its protected museum-grade cases.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-childhood.webp",
           "title": "Fashion Archive — Childhood Work",
           "description": "Small childhood tailoring and shoes on archival supports, with photographs and an album recalling professional fashion work from age eight. They sit within the same collection room alongside later career documentation.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-teenage-runway.webp",
           "title": "Fashion Archive — Teenage Years and First Runway",
           "description": "Selected teenage-scale tailoring, stored knitwear, contact sheets and backstage photographs show Alex’s progression into runway work. The illustration does not assign a newly named show look, booking or garment credit.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-adult-favourites.webp",
           "title": "Fashion Archive — Adult Favourites",
           "description": "Collected printed silk and structured adult eveningwear, with contact sheets and selected favourite looks from campaigns, runway and formal appearances. Historic collection objects and personal career pieces share this one conservation archive.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-working-pull.webp",
           "title": "Fashion Archive — Conservation Working Pull",
           "description": "A selected rail, supported garments, tissue, an open archive drawer and contact-sheet folios show an orderly collection pull and provenance check, with childhood-to-adult career documentation. This is collection care rather than daily dressing.",
           "roomName": "Fashion Archive",
-          "roomId": "fashion-archive"
+          "roomId": "fashion-archive",
+          "imageVersion": "20261129-apartment"
         },
         {
           "roomId": "private-lounge",
@@ -2218,14 +2228,16 @@
           "legacySlugs": [
             "06-private-lounge-current-additional-view",
             "private-lounge-closer-perspective"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/06-private-lounge-current.webp",
           "title": "Private Lounge",
           "description": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
           "roomName": "Private Lounge",
-          "roomId": "private-lounge"
+          "roomId": "private-lounge",
+          "imageVersion": "20261129-apartment"
         },
         {
           "roomId": "study-writing-room",
@@ -2239,7 +2251,8 @@
             "07-writing-room",
             "07-writing-room-additional-view",
             "study-writing-room-closer-perspective"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/writing-room-late-demo.webp",
@@ -2250,7 +2263,8 @@
           "viewSlug": "14-rough-demo-0213",
           "legacySlugs": [
             "11-writing-desk-detail"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/library-main.webp",
@@ -2262,7 +2276,8 @@
           "legacySlugs": [
             "08-library-awards-secure-collection-library-first",
             "library-awards-secure-collection-closer-perspective-library-first"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/library-reading-table.webp",
@@ -2273,28 +2288,32 @@
           "viewSlug": "library-reading-table",
           "legacySlugs": [
             "08-library-awards-secure-collection-library-first-additional-view"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/library-protected-inner-store.webp",
           "title": "Library — Protected Inner Store",
           "description": "Behind the library’s dark timber door, fitted conservation drawers, suede-lined trays and archival boxes hold rare watches, jewellery and private papers. Everyday pieces are kept in Current-Season Dressing.",
           "roomName": "Library & Secure Collection",
-          "roomId": "library-awards-secure-collection"
+          "roomId": "library-awards-secure-collection",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/09-private-service-landing.webp",
           "title": "Private Service Landing",
           "description": "The household lift, rear stair, linen cupboards and garment rail support the apartment quietly.",
           "roomName": "Private Service Landing",
-          "roomId": "private-service-landing"
+          "roomId": "private-service-landing",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/new-views/09-private-service-landing.webp",
           "title": "Private Service Landing — Additional View",
           "description": "Alternative view. The household lift, rear stair, linen cupboards and garment rail support the apartment quietly.",
           "roomName": "Private Service Landing",
-          "roomId": "private-service-landing"
+          "roomId": "private-service-landing",
+          "imageVersion": "20261129-apartment"
         },
         {
           "roomId": "roof-terrace",
@@ -2305,7 +2324,8 @@
           "viewSlug": "10-roof-terrace",
           "legacySlugs": [
             "10-roof-terrace-additional-view"
-          ]
+          ],
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/roof-terrace-from-dining.webp",
@@ -2313,7 +2333,8 @@
           "description": "From beneath the canvas sail, the planted terrace runs past the seating and loungers to the gallery doors.",
           "roomName": "Roof Terrace",
           "roomId": "roof-terrace",
-          "viewSlug": "roof-terrace-from-dining"
+          "viewSlug": "roof-terrace-from-dining",
+          "imageVersion": "20261129-apartment"
         },
         {
           "path": "images/albury/top-floor/2026-11-29/roof-terrace-over-the-rooftops.webp",
@@ -2321,7 +2342,8 @@
           "description": "From the seating area, the planted edge frames mature treetops, slate roofs and Kensington chimneys.",
           "roomName": "Roof Terrace",
           "roomId": "roof-terrace",
-          "viewSlug": "roof-terrace-over-the-rooftops"
+          "viewSlug": "roof-terrace-over-the-rooftops",
+          "imageVersion": "20261129-apartment"
         }
       ],
       "level": "Top Floor",

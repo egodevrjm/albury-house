@@ -1,6 +1,7 @@
 (async () => {
  await window.ALBURY_ROOMS_READY;
  const floors=window.ALBURY_CONTENT.rooms.tour,groups=[];
+ const imageUrl=window.ALBURY_ROOM_IMAGE_URL;
  const roomArt=new Map();
  for(const item of ALBURY_HOUSE_CATALOGUE.collections.find(collection=>collection.id==='art')?.rooms||[]){
    const key=item.location.sectionId+'/'+item.location.roomId;
@@ -23,7 +24,7 @@
  search.value=new URLSearchParams(location.search).get('q')||'';
  document.querySelector('#room-floors').innerHTML='<a href="#/all">Whole house &amp; grounds</a>'+floors.map(f=>`<a href="#/${f.id}" title="${esc(f.level||'Outdoor area')}">${esc(f.name)}</a>`).join('');
  function renderGrid(){const q=search.value.toLocaleLowerCase().trim(),key=browseFloor+'|'+q;if(key===gridKey)return;gridKey=key;visible=groups.filter(g=>(browseFloor==='all'||g.floor.id===browseFloor)&&[g.name,g.floor.name,g.floor.level,...(g.floor.aliases||[]),...g.views.map(v=>v.title+' '+v.description)].join(' ').toLocaleLowerCase().includes(q));
- grid.innerHTML=visible.length?visible.map(g=>`<a class="room-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(g.views[0].path)}" alt="${esc(g.name)}" width="1536" height="1024" loading="lazy"><span class="view-badge">${g.views.length} ${g.views.length===1?'view':'views'}</span></div><h2>${esc(g.name)}</h2><p>${esc(g.floor.name)}${g.floor.level&&g.floor.name!==g.floor.level?' · '+esc(g.floor.level):''}</p></a>`).join(''):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
+ grid.innerHTML=visible.length?visible.map(g=>`<a class="room-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(g.views[0]))}" alt="${esc(g.name)}" width="1536" height="1024" loading="lazy"><span class="view-badge">${g.views.length} ${g.views.length===1?'view':'views'}</span></div><h2>${esc(g.name)}</h2><p>${esc(g.floor.name)}${g.floor.level&&g.floor.name!==g.floor.level?' · '+esc(g.floor.level):''}</p></a>`).join(''):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
  document.querySelector('#room-count').textContent=`${visible.length} rooms & spaces · ${visible.reduce((n,g)=>n+g.views.length,0)} views`;
  document.querySelectorAll('#room-floors a').forEach(a=>a.setAttribute('aria-current',a.hash==='#/'+browseFloor?'page':'false'));
  document.querySelector('#room-clear')?.addEventListener('click',()=>{search.value='';const u=new URL(location.href);u.searchParams.delete('q');history.replaceState(null,'',u);navigate('#/all')});
@@ -35,7 +36,8 @@
  renderGrid();const g=selected,v=g.views[viewIndex];lastGroup=g;
  document.querySelector('#room-position').textContent=g.floor.name+(g.floor.level&&g.floor.name!==g.floor.level?' · '+g.floor.level:'')+' · '+g.views.length+(g.views.length===1?' view':' views');document.querySelector('#room-title').textContent=g.name;
  document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=v.description;document.querySelector('#view-position').textContent=(viewIndex+1)+' / '+g.views.length;
- const img=document.querySelector('#room-image');document.querySelector('#image-error').hidden=true;img.onload=()=>{document.querySelector('#image-error').hidden=true};img.onerror=()=>{document.querySelector('#image-error').hidden=false};img.src=v.path;img.alt=v.title+', '+g.floor.name+', Albury';document.querySelector('#room-image-link').href=v.path;document.querySelector('#room-download').href=v.path;
+ const photoUrl=imageUrl(v);
+ const img=document.querySelector('#room-image');document.querySelector('#image-error').hidden=true;img.onload=()=>{document.querySelector('#image-error').hidden=true};img.onerror=()=>{document.querySelector('#image-error').hidden=false};img.src=photoUrl;img.alt=v.title+', '+g.floor.name+', Albury';document.querySelector('#room-image-link').href=photoUrl;document.querySelector('#room-download').href=photoUrl;
  document.querySelector('#view-previous').disabled=viewIndex===0;document.querySelector('#view-next').disabled=viewIndex===g.views.length-1;
  const configurations=(g.views[0].configurations||[]).filter(c=>g.views.some(view=>view.path===c.path)),configurationPanel=document.querySelector('#room-configurations');
  configurationPanel.hidden=!configurations.length;
@@ -47,7 +49,7 @@
  document.querySelector('#room-art').hidden=!art.length;
  document.querySelector('#room-art-list').innerHTML=art.map(item=>`<li><a href="ALBURY_HOUSE_COLLECTIONS.html#art/${encodeURIComponent(item.id)}">${esc(item.title)}</a>${item.artist ? ' · '+esc(item.artist) : ''}${item.location.placement ? ' · '+esc(item.location.placement) : ''}</li>`).join('');
  const existing=document.querySelector('#room-views').dataset.room;
- if(existing!==g.floor.id+'/'+g.id){document.querySelector('.room-notes').open=false;document.querySelector('#room-views').innerHTML=g.views.map((v,i)=>`<button class="room-thumb" type="button" data-view="${i}" aria-label="View ${i+1}: ${esc(v.title)}"><img src="${esc(v.path)}" alt="" width="1536" height="1024" loading="lazy"><span>${esc(v.title.includes(' — ')?v.title.split(' — ').slice(1).join(' — '):v.title)}</span></button>`).join('');document.querySelector('#room-views').dataset.room=g.floor.id+'/'+g.id;document.querySelector('#room-views').scrollTop=0;document.querySelector('#room-views').scrollLeft=0;}
+ if(existing!==g.floor.id+'/'+g.id){document.querySelector('.room-notes').open=false;document.querySelector('#room-views').innerHTML=g.views.map((v,i)=>`<button class="room-thumb" type="button" data-view="${i}" aria-label="View ${i+1}: ${esc(v.title)}"><img src="${esc(imageUrl(v))}" alt="" width="1536" height="1024" loading="lazy"><span>${esc(v.title.includes(' — ')?v.title.split(' — ').slice(1).join(' — '):v.title)}</span></button>`).join('');document.querySelector('#room-views').dataset.room=g.floor.id+'/'+g.id;document.querySelector('#room-views').scrollTop=0;document.querySelector('#room-views').scrollLeft=0;}
  document.querySelectorAll('[data-view]').forEach(b=>{b.setAttribute('aria-pressed',String(+b.dataset.view===viewIndex));b.onclick=()=>navigate(url(g,g.views[+b.dataset.view]),true)});
  const pane=document.querySelector('#room-views'),active=pane.querySelector('[aria-pressed=true]');if(active){const a=active.getBoundingClientRect(),r=pane.getBoundingClientRect();if(a.bottom>r.bottom)pane.scrollTop+=a.bottom-r.bottom;if(a.top<r.top)pane.scrollTop-=r.top-a.top;if(a.right>r.right)pane.scrollLeft+=a.right-r.right;if(a.left<r.left)pane.scrollLeft-=r.left-a.left;}
  const idx=visible.indexOf(g);document.querySelector('#room-previous').disabled=idx<=0;document.querySelector('#room-next').disabled=idx<0||idx===visible.length-1;

@@ -2,6 +2,9 @@
   const draftId = new URLSearchParams(location.search).get('draft');
   const signal = AbortSignal.timeout(4500);
 
+  window.ALBURY_ROOM_IMAGE_URL = ({ path, imageVersion }) =>
+    imageVersion ? path + '?v=' + encodeURIComponent(imageVersion) : path;
+
   function apply(updates, preview = false) {
     for (const { sectionId, roomId, views } of updates) {
       const section = window.ALBURY_CONTENT.rooms.tour.find(item => item.id === sectionId);
