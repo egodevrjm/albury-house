@@ -262,19 +262,22 @@
               "id": "normal",
               "name": "Speakeasy (default)",
               "path": "images/albury/upper-basement/club-alex-2026-11-24/evening-speakeasy.jpg",
-              "description": "The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. In speakeasy mode guests use the Wurlitzer’s original selector buttons to play 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The Welmar stands at floor level to the east of the fixed stage."
+              "description": "The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. In speakeasy mode guests use the Wurlitzer’s original selector buttons to play 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The Welmar stands at floor level to the east of the fixed stage.",
+              "imageVersion": "20261129-tour-media"
             },
             {
               "id": "live-music",
               "name": "Live music",
               "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
-              "description": "The fixed 36 by 16 ft stage is lit for a band, with live sound through the custom-built Albury Acoustics system. The Welmar stays at floor level beside the stage and the route to backstage is kept clear."
+              "description": "The fixed 36 by 16 ft stage is lit for a band, with live sound through the custom-built Albury Acoustics system. The Welmar stays at floor level beside the stage and the route to backstage is kept clear.",
+              "imageVersion": "20261129-tour-media"
             },
             {
               "id": "nightclub",
               "name": "Nightclub",
               "description": "For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A retractable projection screen is centred behind the booth. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth.",
-              "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg"
+              "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg",
+              "imageVersion": "20261129-tour-media"
             }
           ],
           "dimensions": {
@@ -296,7 +299,8 @@
             "barStools": 6,
             "banquetteLengthFt": 13,
             "banquetteSeatsApprox": 5
-          }
+          },
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
@@ -317,7 +321,8 @@
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
             "seatedBasis": "Approximate everyday seating, including about five on the banquette"
-          }
+          },
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
@@ -338,7 +343,8 @@
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
             "seatedBasis": "Approximate everyday seating, including about five on the banquette"
-          }
+          },
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg",
@@ -362,7 +368,8 @@
           },
           "legacySlugs": [
             "08-nightclub-mode"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub-dj-and-dance-floor.webp",
@@ -414,7 +421,8 @@
           "roomId": "backstage-store-preparation-room",
           "legacySlugs": [
             "01-backstage-room"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
@@ -1370,7 +1378,8 @@
             "studio-albury-live-room",
             "14-session-in-progress",
             "15-full-band-take"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-grand-piano.jpg",
@@ -1395,7 +1404,8 @@
             "seatedLayout": "concert, approximate",
             "standing": 200,
             "standingLayout": "cleared live room"
-          }
+          },
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/live-show-setup.jpg",
@@ -1420,7 +1430,8 @@
             "seatedLayout": "concert, approximate",
             "standing": 200,
             "standingLayout": "cleared live room"
-          }
+          },
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
@@ -1433,7 +1444,8 @@
             "02-control-room",
             "02-control-room-additional-view",
             "control-room-closer-perspective"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-voice-booth.jpg",
@@ -1449,7 +1461,8 @@
           "legacySlugs": [
             "03-vocal-booth",
             "03-vocal-booth-additional-view"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-string-booth.jpg",
@@ -1465,7 +1478,8 @@
           "legacySlugs": [
             "04-instrument-isolation-booth",
             "04-instrument-isolation-booth-additional-view"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/music-nobile/05-machine-room.webp",
@@ -2442,7 +2456,8 @@
           "legacySlugs": [
             "02-rear-terrace-current",
             "rear-terrace-closer-perspective"
-          ]
+          ],
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/garden/03-looking-back-to-house-current.webp",

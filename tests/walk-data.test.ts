@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import test from 'node:test';
+import vm from 'node:vm';
+import { baseTourSections } from '../lib/albury-data.js';
+import type { TourSection } from '../lib/room-views.js';
 
 type Shape = {id: string | null; parentId?: string; x:number;y:number;width:number;height:number;children?:Shape[]};
 type Section = {id:string;arrival:string;viewBox:number[];rooms:Shape[];references?:string[]};
@@ -56,7 +59,16 @@ test('room keys retain floor identity and every linked photograph exists in the 
   assert.equal(new Set(keys).size,keys.length);
   assert.ok(keys.includes('raised-ground/rear-service-landing'));
   assert.ok(keys.includes('second-floor/rear-service-landing'));
-  for(const section of catalogue)for(const room of section.rooms){
-    assert.ok(existsSync(new URL(`../${room.path}`,import.meta.url)),room.path);
+  const window = {} as { ALBURY_CONTENT: { rooms: { tour: TourSection[] } } };
+  const context = vm.createContext({ window });
+  for (const script of ['content-data', 'powder-suite-2026-11-25', 'upper-basement-views-2026-11-25', 'room-views-2026-11-25']) {
+    vm.runInContext(readFileSync(new URL(`../site/${script}.js`, import.meta.url), 'utf8'), context);
+  }
+  for (const section of [...window.ALBURY_CONTENT.rooms.tour, ...baseTourSections]) {
+    for (const view of section.rooms) {
+      // Content-addressed editor uploads are served by the room-media endpoint.
+      if (/^images\/albury\/managed\/[a-f0-9]{64}\.webp$/.test(view.path)) continue;
+      assert.ok(existsSync(new URL(`../${view.path}`, import.meta.url)), view.path);
+    }
   }
 });

@@ -5,6 +5,7 @@
     "anchor": "images/albury/ground-floor/07-dining-room.webp",
     "view": {
       "path": "images/albury/ground-floor/2026-11-25/dining-room-summer-daylight.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Dining Room — Summer Daylight",
       "legacySlugs": [
         "07-dining-room"
@@ -13,6 +14,7 @@
     "asset": {
       "id": "images.albury.raised-ground.dining-room-summer-daylight",
       "path": "images/albury/ground-floor/2026-11-25/dining-room-summer-daylight.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     },
     "replace": true
@@ -22,12 +24,14 @@
     "anchor": "images/albury/garden/2026-11-24/rear-terrace-bronze-canopy.jpg",
     "view": {
       "path": "images/albury/garden/2026-11-25/rear-terrace-lounge-blue-hour.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Rear Terrace — Lounge at Blue Hour",
       "description": "View along the terrace at blue hour."
     },
     "asset": {
       "id": "images.albury.exterior.rear-terrace-lounge-blue-hour",
       "path": "images/albury/garden/2026-11-25/rear-terrace-lounge-blue-hour.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   },
@@ -36,12 +40,14 @@
     "anchor": "images/albury/garden/2026-11-25/rear-terrace-lounge-blue-hour.webp",
     "view": {
       "path": "images/albury/garden/2026-11-25/rear-terrace-from-the-table.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Rear Terrace — From the Dining Table",
       "description": "The view from the dining table."
     },
     "asset": {
       "id": "images.albury.exterior.rear-terrace-from-the-table",
       "path": "images/albury/garden/2026-11-25/rear-terrace-from-the-table.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   },
@@ -50,12 +56,14 @@
     "anchor": "images/albury/ground-floor/06-kitchen-breakfast-room.webp",
     "view": {
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-from-the-breakfast-table.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Principal Kitchen — From the Breakfast Table",
       "description": "The kitchen from the breakfast table."
     },
     "asset": {
       "id": "images.albury.raised-ground.principal-kitchen-from-the-breakfast-table",
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-from-the-breakfast-table.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   },
@@ -64,12 +72,14 @@
     "anchor": "images/albury/ground-floor/2026-11-25/principal-kitchen-from-the-breakfast-table.webp",
     "view": {
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-at-work.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Principal Kitchen — At Work",
       "description": "A view during prep."
     },
     "asset": {
       "id": "images.albury.raised-ground.principal-kitchen-at-work",
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-at-work.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   },
@@ -78,12 +88,14 @@
     "anchor": "images/albury/ground-floor/2026-11-25/principal-kitchen-at-work.webp",
     "view": {
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-stocked-pantry.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Principal Kitchen — Inside the Pantry",
       "description": "The shelves and prep fridge."
     },
     "asset": {
       "id": "images.albury.raised-ground.principal-kitchen-stocked-pantry",
       "path": "images/albury/ground-floor/2026-11-25/principal-kitchen-stocked-pantry.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   },
@@ -92,12 +104,14 @@
     "anchor": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
     "view": {
       "path": "images/albury/upper-basement/club-alex-2026-11-25/empty-stage-welmar.webp",
+      "imageVersion": "20261129-tour-media",
       "title": "Bar & Games Room — Empty Stage",
       "description": "The stage between setups."
     },
     "asset": {
       "id": "images.albury.upper-basement.empty-stage-welmar",
       "path": "images/albury/upper-basement/club-alex-2026-11-25/empty-stage-welmar.webp",
+      "imageVersion": "20261129-tour-media",
       "format": "webp"
     }
   }

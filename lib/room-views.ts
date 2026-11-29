@@ -93,7 +93,12 @@ function editRoom(existing: RoomView[], edits: RoomViewEdit[]): RoomView[] {
       const original = views[targetIndex];
       view = { ...original, path, viewSlug: edit.viewId, title: edit.title, description: edit.caption };
       delete view.imageVersion;
-      configurations = configurations?.map(config => config.path === original.path ? { ...config, path } : config);
+      configurations = configurations?.map(config => {
+        if (config.path !== original.path) return config;
+        const replacement: Fields = { ...config, path };
+        delete replacement.imageVersion;
+        return replacement;
+      });
       views.splice(targetIndex, 1);
     } else {
       if (targetIndex >= 0 || views.some(view => view.legacySlugs?.includes(edit.viewId))) {

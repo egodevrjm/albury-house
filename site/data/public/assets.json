@@ -549,7 +549,8 @@
     {
       "id": "images.albury.garden.02.rear.terrace.current",
       "path": "images/albury/garden/2026-11-24/rear-terrace-bronze-canopy.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.garden.03.looking.back.to.house.current",
@@ -1074,22 +1075,26 @@
     {
       "id": "images.albury.music.nobile.01.live.tracking.room",
       "path": "images/albury/music-nobile/studio-refresh/studio-albury-live-room.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.music.nobile.02.control.room",
       "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.music.nobile.03.vocal.booth",
       "path": "images/albury/music-nobile/studio-refresh/from-the-voice-booth.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.music.nobile.04.instrument.isolation.booth",
       "path": "images/albury/music-nobile/studio-refresh/from-the-string-booth.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.music.nobile.05.machine.room",
@@ -2444,7 +2449,8 @@
     {
       "id": "images.albury.upper.basement.bar.games.room.coherent.01.southwest.overview",
       "path": "images/albury/upper-basement/club-alex-2026-11-24/evening-speakeasy.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.floor.plans.upper.basement",
@@ -2459,7 +2465,8 @@
     {
       "id": "images.albury.upper.basement.backstage.store.preparation.room.01.backstage.room",
       "path": "images/albury/upper-basement/club-alex-2026-11-24/backstage-prep.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.floor.plans.upper.basement.2026.11.24",
@@ -2484,12 +2491,14 @@
     {
       "id": "images.albury.upper.basement.club.alex.from.the.stage",
       "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.upper.basement.club.alex.live.music",
       "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.upper.basement.club.alex.games.end",
@@ -2499,12 +2508,14 @@
     {
       "id": "images.albury.music.nobile.studio.from.the.grand.piano",
       "path": "images/albury/music-nobile/studio-refresh/from-the-grand-piano.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.music.nobile.studio.live.show.setup",
       "path": "images/albury/music-nobile/studio-refresh/live-show-setup.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.floor.plans.studio.albury.music.nobile.2026.11.24",
@@ -2514,7 +2525,8 @@
     {
       "id": "images.albury.upper.basement.club.alex.nightclub",
       "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "imageVersion": "20261129-tour-media"
     },
     {
       "id": "images.albury.upper.basement.club.alex.nightclub.dj.and.dance.floor",

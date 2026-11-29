@@ -12,12 +12,14 @@
         "roomId": "powder-room",
         "legacySlugs": [
           "04-powder-room"
-        ]
+        ],
+        "imageVersion": "20261129-tour-media"
       },
       "asset": {
         "id": "images.albury.upper.basement.04.powder.room",
         "path": "images/albury/upper-basement/powder-suite-2026-11-25/powder-suite-from-corridor.jpg",
-        "format": "jpg"
+        "format": "jpg",
+        "imageVersion": "20261129-tour-media"
       }
     },
     {
@@ -30,12 +32,14 @@
         "roomId": "powder-room",
         "legacySlugs": [
           "04-powder-room-additional-view"
-        ]
+        ],
+        "imageVersion": "20261129-tour-media"
       },
       "asset": {
         "id": "images.albury.upper.basement.new.views.04.powder.room",
         "path": "images/albury/upper-basement/powder-suite-2026-11-25/powder-suite-mirror-height.jpg",
-        "format": "jpg"
+        "format": "jpg",
+        "imageVersion": "20261129-tour-media"
       }
     }
   ]

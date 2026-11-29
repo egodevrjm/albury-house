@@ -25,7 +25,9 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   for (const config of room.configurations.filter((config: { path?: string }) => config.path)) {
     assert.ok(room.views.some((view: { configurationId: string; path: string }) => view.configurationId === config.id && view.path === config.path));
     assert.ok(fs.existsSync(config.path));
-    assert.equal(config.imageUrl, `https://albury-house.vercel.app/${config.path}`);
+    const expected = new URL(config.path, 'https://albury-house.vercel.app/');
+    if (config.imageVersion) expected.searchParams.set('v', config.imageVersion);
+    assert.equal(config.imageUrl, expected.href);
   }
   const stage = room.views[0];
   assert.match(stage.description, /permanent raised stage at the north end is 36 by 16 ft/);
