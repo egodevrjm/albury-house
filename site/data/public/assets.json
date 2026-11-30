@@ -549,7 +549,7 @@
     },
     {
       "id": "images.albury.ground.floor.01.entrance.hall",
-      "path": "images/albury/ground-floor/01-entrance-hall.webp",
+      "path": "images/albury/stair-circulation/2026-11-30/reception-approved.webp",
       "format": "webp"
     },
     {
@@ -629,8 +629,8 @@
     },
     {
       "id": "images.albury.ground.floor.17.passenger.lift.threshold",
-      "path": "images/albury/ground-floor/17-passenger-lift-threshold.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/passenger-lift-stair-hall.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.ground.floor.18.kitchen.breakfast.in.use",
@@ -684,8 +684,8 @@
     },
     {
       "id": "images.albury.ground.floor.new.views.01.entrance.hall",
-      "path": "images/albury/ground-floor/new-views/01-entrance-hall.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/reception-from-gallery.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.ground.floor.new.views.02.main.stair.hall",
@@ -754,8 +754,8 @@
     },
     {
       "id": "images.albury.ground.floor.new.views.17.passenger.lift.threshold",
-      "path": "images/albury/ground-floor/new-views/17-passenger-lift-threshold.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/passenger-lift-cabin.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.guide.expansion.25.metre.lap.pool.closer.perspective",
@@ -774,8 +774,8 @@
     },
     {
       "id": "images.albury.guide.expansion.entrance.reception.hall.closer.perspective",
-      "path": "images/albury/guide-expansion/entrance-reception-hall-closer-perspective.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/reception-stair-reveal.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.guide.expansion.event.kitchen.pantry.closer.perspective",
@@ -850,11 +850,6 @@
     {
       "id": "images.albury.guide.expansion.music.room.closer.perspective",
       "path": "images/albury/guide-expansion/music-room-closer-perspective.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.guide.expansion.passenger.lift.in.use",
-      "path": "images/albury/guide-expansion/passenger-lift-in-use.webp",
       "format": "webp"
     },
     {
@@ -1148,8 +1143,8 @@
     },
     {
       "id": "images.albury.second.floor.01.landing.current",
-      "path": "images/albury/second-floor/01-landing-current.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/second-floor-landing.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.second.floor.02.principal.guest.bedroom.current",
@@ -1214,11 +1209,6 @@
     {
       "id": "images.albury.second.floor.14.guest.arrival.turn.down",
       "path": "images/albury/second-floor/14-guest-arrival-turn-down.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.second.floor.new.views.01.landing.current",
-      "path": "images/albury/second-floor/new-views/01-landing-current.webp",
       "format": "webp"
     },
     {
@@ -1468,8 +1458,8 @@
     },
     {
       "id": "images.albury.third.floor.01.landing",
-      "path": "images/albury/third-floor/01-landing.webp",
-      "format": "webp"
+      "path": "images/albury/stair-circulation/2026-11-30/friends-floor-landing.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.third.floor.02.guest.room.4",
@@ -1539,11 +1529,6 @@
     {
       "id": "images.albury.third.floor.15.friends.floor.at.midnight",
       "path": "images/albury/third-floor/15-friends-floor-at-midnight.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.third.floor.new.views.01.landing",
-      "path": "images/albury/third-floor/new-views/01-landing.webp",
       "format": "webp"
     },
     {

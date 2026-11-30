@@ -775,9 +775,9 @@
       "plan": "images/albury/floor-plans/raised-ground.svg",
       "rooms": [
         {
-          "path": "images/albury/ground-floor/01-entrance-hall.webp",
-          "title": "Entrance / Reception Hall",
-          "description": "A broad, style-forward double-villa arrival with sculptural contemporary light, art and seating, plus enough clear space for flowers, greetings and major party circulation.",
+          "path": "images/albury/stair-circulation/2026-11-30/reception-approved.webp",
+          "title": "Entrance / Reception Hall — The Stair Reveal",
+          "description": "From inside the front door, the Nara and olive bench are on the left. A broad reception hall stretches ahead before the main stair opens on the right, with the route to the gallery continuing ahead.",
           "roomName": "Entrance / Reception Hall",
           "roomId": "entrance-reception-hall",
           "dimensions": {
@@ -787,12 +787,14 @@
           "eventCapacity": {
             "standing": 45,
             "scope": "Combined entrance hall and main stair hall"
-          }
+          },
+          "roomDescription": "A broad, style-forward double-villa arrival with sculptural contemporary light, art and seating, plus enough clear space for flowers, greetings and major party circulation.",
+          "viewSlug": "01-entrance-hall"
         },
         {
-          "path": "images/albury/ground-floor/new-views/01-entrance-hall.webp",
-          "title": "Entrance / Reception Hall — Additional View",
-          "description": "Alternative view. A broad, style-forward double-villa arrival with sculptural contemporary light, art and seating, plus enough clear space for flowers, greetings and major party circulation.",
+          "path": "images/albury/stair-circulation/2026-11-30/reception-from-gallery.jpg",
+          "title": "Entrance / Reception Hall — From the Gallery",
+          "description": "Looking back towards the entrance, the olive bench and Nara portrait sit on the same wall as the narrow console and brass vase.",
           "roomName": "Entrance / Reception Hall",
           "roomId": "entrance-reception-hall",
           "dimensions": {
@@ -802,7 +804,11 @@
           "eventCapacity": {
             "standing": 45,
             "scope": "Combined entrance hall and main stair hall"
-          }
+          },
+          "viewSlug": "reception-from-gallery",
+          "legacySlugs": [
+            "01-entrance-hall-additional-view"
+          ]
         },
         {
           "path": "images/albury/ground-floor/16-raised-ground-circulation-view.webp",
@@ -841,18 +847,25 @@
           "roomId": "new-main-stair-hall"
         },
         {
-          "path": "images/albury/ground-floor/17-passenger-lift-threshold.webp",
-          "title": "Passenger Lift Threshold",
-          "description": "A dark-walnut and bronze passenger cabin opens directly beside the principal stair, serving every level without resembling the separate working goods lift.",
+          "path": "images/albury/stair-circulation/2026-11-30/passenger-lift-stair-hall.jpg",
+          "title": "Passenger Lift — From the Stair Hall",
+          "description": "The bronze passenger lift opens in the right wall of the main stair hall, on the same level as the sculptural bench and the foot of the oak stair.",
           "roomName": "Passenger Lift Threshold",
-          "roomId": "passenger-lift-threshold"
+          "roomId": "passenger-lift-threshold",
+          "roomDescription": "A dark-walnut and bronze passenger cabin opens directly beside the principal stair, serving every level without resembling the separate working goods lift.",
+          "viewSlug": "17-passenger-lift-threshold"
         },
         {
-          "path": "images/albury/ground-floor/new-views/17-passenger-lift-threshold.webp",
-          "title": "Passenger Lift Threshold — Additional View",
-          "description": "Alternative view. A dark-walnut and bronze passenger cabin opens directly beside the principal stair, serving every level without resembling the separate working goods lift.",
+          "path": "images/albury/stair-circulation/2026-11-30/passenger-lift-cabin.jpg",
+          "title": "Passenger Lift — At the Open Cabin",
+          "description": "A level approach beside the curved stairwell guardrail leads to the open bronze doors. The cabin has dark walnut walls, a slim bronze rail and a pale stone floor.",
           "roomName": "Passenger Lift Threshold",
-          "roomId": "passenger-lift-threshold"
+          "roomId": "passenger-lift-threshold",
+          "viewSlug": "passenger-lift-cabin",
+          "legacySlugs": [
+            "17-passenger-lift-threshold-additional-view",
+            "passenger-lift-in-use"
+          ]
         },
         {
           "path": "images/albury/ground-floor/09-formal-drawing-room.webp",
@@ -1196,9 +1209,9 @@
           "roomId": "butlers-pantry-dining-service-lobby"
         },
         {
-          "title": "Entrance / Reception Hall — Closer Perspective",
-          "description": "A broad, style-forward double-villa arrival with sculptural contemporary light, art and seating, plus enough clear space for flowers, greetings and major party circulation. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/entrance-reception-hall-closer-perspective.webp",
+          "title": "Entrance / Reception Hall — Approaching the Stair",
+          "description": "The gallery passage continues ahead on the left. On the right the broad stair opening frames the Kiefer, the carved oak newel, the pendant cluster and the bronze bench beside the void.",
+          "path": "images/albury/stair-circulation/2026-11-30/reception-stair-reveal.jpg",
           "roomName": "Entrance / Reception Hall",
           "roomId": "entrance-reception-hall",
           "dimensions": {
@@ -1208,7 +1221,8 @@
           "eventCapacity": {
             "standing": 45,
             "scope": "Combined entrance hall and main stair hall"
-          }
+          },
+          "viewSlug": "entrance-reception-hall-closer-perspective"
         },
         {
           "title": "Formal Drawing Room — Closer Perspective",
@@ -1297,13 +1311,6 @@
           "path": "images/albury/guide-expansion/main-stair-in-use.webp",
           "roomName": "New Main Stair Hall",
           "roomId": "new-main-stair-hall"
-        },
-        {
-          "title": "Arriving at the Passenger Lift",
-          "description": "A dark-walnut and bronze passenger cabin opens directly beside the principal stair, serving every level without resembling the separate working goods lift. An illustrative scene of the route in everyday use; the people shown are unnamed.",
-          "path": "images/albury/guide-expansion/passenger-lift-in-use.webp",
-          "roomName": "Passenger Lift Threshold",
-          "roomId": "passenger-lift-threshold"
         },
         {
           "title": "Linen on the Service Route",
@@ -1594,18 +1601,16 @@
       "plan": "images/albury/floor-plans/second-floor-2026-11-24.svg",
       "rooms": [
         {
-          "path": "images/albury/second-floor/01-landing-current.webp",
-          "title": "Second-Floor Landing",
-          "description": "A broad cross-gallery with daylight on both sides makes the joined double-house footprint unmistakable.",
+          "path": "images/albury/stair-circulation/2026-11-30/second-floor-landing.jpg",
+          "title": "Second-Floor Landing — Cross-Gallery and Stairwell",
+          "description": "The guest-suite cross-gallery meets the oak handrail of the open main stairwell. The friends’ landing is visible above, with the amber and smoked glass pendants continuing through the shared void.",
           "roomName": "Second-Floor Landing",
-          "roomId": "second-floor-landing"
-        },
-        {
-          "path": "images/albury/second-floor/new-views/01-landing-current.webp",
-          "title": "Second-Floor Landing — Additional View",
-          "description": "Alternative view. A broad cross-gallery with daylight on both sides makes the joined double-house footprint unmistakable.",
-          "roomName": "Second-Floor Landing",
-          "roomId": "second-floor-landing"
+          "roomId": "second-floor-landing",
+          "roomDescription": "A broad cross-gallery with daylight on both sides makes the joined double-house footprint unmistakable.",
+          "viewSlug": "01-landing-current",
+          "legacySlugs": [
+            "01-landing-current-additional-view"
+          ]
         },
         {
           "path": "images/albury/second-floor/02-principal-guest-bedroom-current.webp",
@@ -1811,18 +1816,16 @@
       "plan": "images/albury/floor-plans/third-floor.svg",
       "rooms": [
         {
-          "path": "images/albury/third-floor/01-landing.webp",
-          "title": "Friends’ Floor Landing",
-          "description": "A broad, relaxed landing connects five compact ensuites, the shared salon and the rear working hub.",
+          "path": "images/albury/stair-circulation/2026-11-30/friends-floor-landing.jpg",
+          "title": "Friends’ Floor Landing — The Highest Open Landing",
+          "description": "The highest open landing looks down the pendant-lit well. The guest corridor runs past the terracotta bench towards the shared salon. The final flight to Alex’s apartment continues separately in an enclosed stair.",
           "roomName": "Friends’ Floor Landing",
-          "roomId": "friends-floor-landing"
-        },
-        {
-          "path": "images/albury/third-floor/new-views/01-landing.webp",
-          "title": "Friends’ Floor Landing — Additional View",
-          "description": "Alternative view. A broad, relaxed landing connects five compact ensuites, the shared salon and the rear working hub.",
-          "roomName": "Friends’ Floor Landing",
-          "roomId": "friends-floor-landing"
+          "roomId": "friends-floor-landing",
+          "roomDescription": "A broad, relaxed landing connects five compact ensuites, the shared salon and the rear working hub.",
+          "viewSlug": "01-landing",
+          "legacySlugs": [
+            "01-landing-additional-view"
+          ]
         },
         {
           "path": "images/albury/third-floor/02-guest-room-4.webp",
