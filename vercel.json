@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run restore:media && npm run check:media",
+  "buildCommand": "npm run restore:media && env -u ALBURY_EDITOR_DATABASE_URL npm run check",
   "outputDirectory": ".",
   "rewrites": [
     {
