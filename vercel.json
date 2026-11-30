@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run restore:media && npm run check",
+  "buildCommand": "npm run restore:media && npm run check:media",
   "outputDirectory": ".",
   "rewrites": [
     {
