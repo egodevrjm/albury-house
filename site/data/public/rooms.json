@@ -276,7 +276,7 @@
               "id": "nightclub",
               "name": "Nightclub",
               "description": "For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. The counter-width motorised screen drops behind the booth and doubles as the screen for the ceiling projector. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth.",
-              "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg",
+              "path": "images/albury/upper-basement/club-alex-2026-11-30/nightclub.jpg",
               "imageVersion": "20261129-tour-media"
             }
           ],
@@ -347,9 +347,9 @@
           "imageVersion": "20261129-tour-media"
         },
         {
-          "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub.jpg",
+          "path": "images/albury/upper-basement/club-alex-2026-11-30/nightclub.jpg",
           "title": "Bar & Games Room — Nightclub Mode",
-          "description": "Club Alex set for a DJ with two world-class professional decks. The booth and retractable projection screen share the stage centreline, flanked by the Albury Acoustics PA. Blue and violet ceiling light ripples across the cleared floor, a warm spot lights the decks and table lamps glow at the perimeter. The Welmar stays at floor level beside the east wing.",
+          "description": "Club Alex set for a DJ with two professional decks. The screen behind the booth is as wide as the limestone bar counter. The Albury Acoustics PA flanks the stage, concealed ceiling fixtures wash the cleared floor in blue and violet, and the Welmar stays at floor level beside the east wing.",
           "roomName": "Bar & Games Room",
           "roomId": "bar-games-room",
           "configurationId": "nightclub",
@@ -367,30 +367,9 @@
             "seatedBasis": "Approximate everyday seating, including about five on the banquette"
           },
           "legacySlugs": [
-            "08-nightclub-mode"
-          ],
-          "imageVersion": "20261129-tour-media"
-        },
-        {
-          "path": "images/albury/upper-basement/club-alex-2026-11-24/nightclub-dj-and-dance-floor.webp",
-          "title": "Bar & Games Room — DJ and Dance Floor",
-          "description": "Club Alex in full nightclub mode, with a DJ behind the decks and guests dancing under the blue and violet wash. The Welmar remains beside the stage.",
-          "roomName": "Bar & Games Room",
-          "roomId": "bar-games-room",
-          "configurationId": "nightclub",
-          "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
-          },
-          "eventCapacity": {
-            "seated": 29,
-            "standing": 250,
-            "packedStandingApprox": 350,
-            "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
-          }
+            "08-nightclub-mode",
+            "nightclub-dj-and-dance-floor"
+          ]
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/games-end.jpg",
@@ -2416,9 +2395,9 @@
           "roomId": "duchess-of-bedford-walk-mews"
         },
         {
-          "path": "images/albury/garden/01-overview-from-house-current.webp",
+          "path": "images/albury/garden/2026-11-30/garden-overview-bronze-canopy.jpg",
           "title": "Garden Overview",
-          "description": "From the unified elevation, the 100-by-131-foot rear garden resolves into a 30-foot terrace, 68-by-65-foot open lawn, sixteen-foot side gardens and a deep planted far room. The 68-by-65-foot lawn holds about 300 standing in good weather or 100 in the seated marquee layout.",
+          "description": "From beneath the permanent bronze canopy, the 100-by-131-foot rear garden opens onto a 68-by-65-foot lawn, sixteen-foot side gardens and a deep planted far room. The terrace is 30 feet deep. The lawn holds about 300 standing in good weather or 100 for a seated marquee dinner.",
           "roomName": "Garden & Lawn",
           "roomId": "garden-lawn",
           "dimensions": {
@@ -2432,7 +2411,12 @@
             "seatedLayout": "marquee dinner",
             "standing": 300,
             "standingLayout": "good weather"
-          }
+          },
+          "viewSlug": "01-overview-from-house-current",
+          "legacySlugs": [
+            "03-looking-back-to-house-current",
+            "07-blue-hour-current"
+          ]
         },
         {
           "path": "images/albury/garden/2026-11-24/rear-terrace-bronze-canopy.jpg",
@@ -2460,25 +2444,6 @@
           "imageVersion": "20261129-tour-media"
         },
         {
-          "path": "images/albury/garden/03-looking-back-to-house-current.webp",
-          "title": "Looking Back to the House",
-          "description": "From the far-lawn threshold, the 65-foot lawn and broad unified elevation read at their full scale; the fixed Hepworth remains halfway down the west border. The 68-by-65-foot lawn holds about 300 standing in good weather or 100 in the seated marquee layout.",
-          "roomName": "Garden & Lawn",
-          "roomId": "garden-lawn",
-          "dimensions": {
-            "widthFt": 68,
-            "depthFt": 65,
-            "areaSqFt": 4420,
-            "basis": "Approximate working dimensions"
-          },
-          "eventCapacity": {
-            "seated": 100,
-            "seatedLayout": "marquee dinner",
-            "standing": 300,
-            "standingLayout": "good weather"
-          }
-        },
-        {
           "path": "images/albury/garden/05-far-garden-salon-current.webp",
           "title": "Far-Garden Salon",
           "description": "The fixed ten-seat north-west salon sits beneath retained canopy and looks south across the full lawn; no sculpture occupies this room.",
@@ -2496,26 +2461,7 @@
           "roomId": "former-no-34-boundary-existing-condition"
         },
         {
-          "path": "images/albury/garden/07-blue-hour-current.webp",
-          "title": "Garden at Blue Hour",
-          "description": "Residential step wash, shielded border lights, restrained tree uplight and one sculpture light preserve the same fixed geometry after sunset. The 68-by-65-foot lawn holds about 300 standing in good weather or 100 in the seated marquee layout.",
-          "roomName": "Garden & Lawn",
-          "roomId": "garden-lawn",
-          "dimensions": {
-            "widthFt": 68,
-            "depthFt": 65,
-            "areaSqFt": 4420,
-            "basis": "Approximate working dimensions"
-          },
-          "eventCapacity": {
-            "seated": 100,
-            "seatedLayout": "marquee dinner",
-            "standing": 300,
-            "standingLayout": "good weather"
-          }
-        },
-        {
-          "path": "images/albury/garden/12-marquee-event-configuration.webp",
+          "path": "images/albury/garden/2026-11-30/marquee-dinner-from-terrace.jpg",
           "title": "Marquee Dinner Configuration",
           "description": "A single ballasted 48-by-52-foot clear-span marquee centres one hundred dinner places on the lawn, retaining ten-foot side clearances, seven feet from the terrace and six feet before the far garden. The 68-by-65-foot lawn holds about 300 standing in good weather or 100 in the seated marquee layout.",
           "roomName": "Garden & Lawn",
@@ -2531,7 +2477,8 @@
             "seatedLayout": "marquee dinner",
             "standing": 300,
             "standingLayout": "good weather"
-          }
+          },
+          "viewSlug": "12-marquee-event-configuration"
         }
       ],
       "kind": "outdoor",
