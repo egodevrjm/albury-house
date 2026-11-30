@@ -3,39 +3,220 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Candid photographs of Alex Wilson at Albury House, with the Around Albury series and the full photo archive.">
   <title>Alex around Albury House</title>
   <style>
-    :root { color-scheme: dark; background: #151715; color: #f5f1e8; font: 16px/1.5 system-ui,sans-serif; }
-    body { margin: 0; }
-    main { max-width: 83rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
-    header { margin-bottom: 2.4rem; }
-    a { color: #ddd0b3; text-underline-offset: .2em; }
-    a:focus-visible { outline: 2px solid #e8cd9e; outline-offset: 3px; }
-    h1 { margin: .5rem 0 0; font-size: clamp(2rem, 5vw, 3.4rem); letter-spacing: -.045em; line-height: 1.1; }
-    section { margin-block: 2.4rem; }
-    h2 { font-size: 1.28rem; margin: 0 0 .9rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: 1.15rem; }
-    figure { margin: 0; overflow: hidden; background: #222420; border: 1px solid #4b493e; border-radius: .4rem; }
-    .image { display: block; background: #101210; }
-    img { display: block; width: 100%; height: 14rem; object-fit: contain; }
-    figcaption { padding: .7rem .8rem .9rem; }
-    p { margin: .18rem 0 .45rem; color: #e0dacf; }
-    .path { display: inline-block; overflow-wrap: anywhere; font-size: .77rem; }
-    code { font-family: ui-monospace,monospace; }
+    :root {
+      color-scheme: light;
+      --paper: #f4f1e8;
+      --ink: #222922;
+      --muted: #536056;
+      --rule: #d1ccbd;
+      --green: #20372e;
+      --cream: #f5eedc;
+      --gold: #ddc49b;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body, figure, blockquote, p { margin: 0; }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    button { font: inherit; cursor: pointer; }
+    img { display: block; width: 100%; }
+    h1, h2, h3 { margin: 0; }
+    h1, .series-intro h2, .archive h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -.045em;
+    }
+    .shell { width: min(100% - clamp(2rem, 7vw, 7rem), 84rem); margin-inline: auto; }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 1.2rem;
+      border-bottom: 1px solid var(--rule);
+      font-size: .85rem;
+      font-weight: 650;
+    }
+    .masthead a { text-decoration: none; }
+    .masthead a:hover { text-decoration: underline; }
+    main { padding-block: clamp(1.65rem, 4vw, 3.75rem) 5rem; }
+    h1 { font-size: clamp(2.45rem, 6.5vw, 6rem); margin-bottom: clamp(1.35rem, 3vw, 2.2rem); }
+    .series-cover { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); background: var(--green); color: var(--cream); }
+    .series-cover figure { display: grid; grid-template-rows: 1fr auto; min-width: 0; margin: 0; }
+    .series-cover .image { min-height: 0; }
+    .series-cover img { height: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 43%; }
+    .series-cover figcaption { padding: .65rem 1rem; background: #172b23; font-size: .84rem; }
+    .series-cover figcaption strong { font-weight: 600; }
+    .series-intro { display: grid; align-content: center; gap: 1.05rem; padding: clamp(1.4rem, 4vw, 4.35rem); }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .13em; font-size: .73rem; font-weight: 750; }
+    .series-intro h2 { font-size: clamp(2.8rem, 5vw, 5rem); }
+    .series-intro blockquote {
+      max-width: 24ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.13rem, 1.75vw, 1.55rem);
+      line-height: 1.42;
+      color: #f3e4cb;
+    }
+    .series-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(.85rem, 2vw, 1.65rem);
+      margin-top: clamp(.85rem, 2vw, 1.65rem);
+    }
+    .series-grid figure { min-width: 0; }
+    .series-grid .image, .archive .image { aspect-ratio: 3 / 2; overflow: hidden; }
+    .image { display: block; background: #242e27; }
+    .image:focus-visible { outline-offset: -4px; outline-color: white; }
+    .series-grid img, .archive img { height: 100%; object-fit: cover; object-position: 50% 38%; }
+    .series-grid figcaption { padding: .45rem 0 .6rem; font-size: .88rem; }
+    .series-grid strong { font-weight: 650; }
+    .archive { margin-top: clamp(2.65rem, 7vw, 6rem); border-top: 1px solid var(--rule); padding-top: clamp(1.65rem, 4vw, 3.5rem); }
+    .archive-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .archive-heading h2 { font-size: clamp(2.35rem, 5.5vw, 4.5rem); }
+    .archive-heading p { color: var(--muted); white-space: nowrap; font-size: .875rem; }
+    .categories { display: flex; gap: .55rem; flex-wrap: wrap; padding-block: 1.2rem; }
+    .categories a {
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      border-radius: 2rem;
+      padding: .42rem .82rem;
+      font-size: .83rem;
+      font-weight: 650;
+    }
+    .categories a:hover { background: var(--green); color: var(--cream); border-color: var(--green); }
+    .archive-section { margin-top: 1rem; padding-block: 1.2rem 1.55rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+    .archive-section h3 { font-size: clamp(1.2rem, 2.1vw, 1.65rem); font-weight: 600; letter-spacing: -.04em; margin-bottom: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.65rem); }
+    .grid figure { min-width: 0; background: #fbf9f3; border: 1px solid var(--rule); }
+    .grid figure:target { outline: 2px solid var(--green); outline-offset: 3px; scroll-margin-top: .85rem; }
+    .grid img[data-portrait] { object-fit: contain; object-position: center; }
+    .grid figcaption { padding: .75rem .85rem .9rem; }
+    .grid strong { font-size: .97rem; }
+    .grid figcaption p { color: var(--muted); margin: .25rem 0 .65rem; font-size: .85rem; }
+    .path { display: inline-block; overflow-wrap: anywhere; font-size: .7rem; color: #48554a; }
+    .path code { font-family: ui-monospace, monospace; }
+    .viewer {
+      border: 1px solid #4e6154;
+      padding: clamp(.85rem, 2vw, 1.4rem);
+      max-height: calc(100% - 1.5rem);
+      width: min(calc(100% - 1.5rem), 68rem);
+      max-width: none;
+      background: #182620;
+      color: var(--cream);
+      overscroll-behavior: contain;
+    }
+    .viewer::backdrop { background: #101613e8; }
+    .viewer-top, .viewer-footer { display: flex; justify-content: space-between; gap: .8rem; align-items: center; }
+    .viewer-top { padding-bottom: .6rem; }
+    .viewer-position { color: #e1d1b1; font-size: .84rem; }
+    .viewer-image { display: grid; place-items: center; min-height: 8rem; background: #111b15; }
+    .viewer-image img { width: auto; height: auto; max-width: 100%; max-height: 62vh; object-fit: contain; }
+    .viewer-footer { padding-top: .75rem; }
+    .viewer-footer h2 { font-size: 1.1rem; line-height: 1.2; }
+    .viewer-caption { color: #fbf1df; font-size: .88rem; margin-block: .2rem; }
+    .viewer-original { color: var(--gold); font-size: .82rem; }
+    .viewer-controls { display: flex; gap: .45rem; }
+    .viewer button { border: 1px solid #758879; color: var(--cream); background: none; min-width: 2.65rem; min-height: 2.65rem; }
+    .viewer button:hover { background: #344d3d; }
+    .viewer-close { font-size: 1.4rem; line-height: 1; }
+    body:has(.viewer[open]) { overflow: hidden; }
+    @media (max-width: 52rem) {
+      .series-cover { grid-template-columns: 1fr; }
+      .series-intro { grid-row: 1; padding-block: 1.35rem 1.55rem; gap: .6rem; }
+      .series-intro blockquote { max-width: 38ch; }
+      .grid, .series-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 30rem) {
+      .grid { grid-template-columns: 1fr; }
+      .viewer-image img { max-height: 53vh; }
+      .archive-heading { align-items: end; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <header>
-      <a href="/ALBURY_HOUSE_TOUR.html">Albury House tour</a>
-      <h1>Alex around Albury House</h1>
-    </header>
-    <section>
-      <h2>Portraits</h2>
+  <header class="masthead shell">
+    <a href="/ALBURY_HOUSE_TOUR.html"><span aria-hidden="true">←</span> Albury House tour</a>
+    <a href="#photo-archive">Photo archive <span aria-hidden="true">↓</span></a>
+  </header>
+  <main class="shell">
+    <h1>Alex around Albury House</h1>
+    <section id="around-albury-series" class="series" aria-labelledby="series-title">
+      <div class="series-cover">
+      <figure>
+        <a class="image" href="images/kitchen-pass-with-rafael.jpg" aria-label="Open image: A chip from the kitchen pass">
+          <img src="images/kitchen-pass-with-rafael.jpg" width="1500" height="1000" fetchpriority="high" decoding="async" alt="Alex nicks a chip while Rafael Bellocq finishes plating in the principal kitchen.">
+        </a>
+        <figcaption><strong>A chip from the kitchen pass</strong></figcaption>
+      </figure>
+        <div class="series-intro">
+          <p class="eyebrow">The seven-photo series</p>
+          <h2 id="series-title">Around Albury</h2>
+          <blockquote>A few from around Albury. I rewrote the second verse three times and nicked one chip. Rafael would like to dispute that last number.</blockquote>
+        </div>
+      </div>
+      <div class="series-grid">
+      <figure>
+        <a class="image" href="images/after-morning-laps.jpg" aria-label="Open image: After morning laps">
+          <img src="images/after-morning-laps.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex lifts his goggles after a swim in Albury’s lap pool.">
+        </a>
+        <figcaption><strong>After morning laps</strong></figcaption>
+      </figure>
+      <figure>
+        <a class="image" href="images/records-on-the-stairs.jpg" aria-label="Open image: Records on the stairs">
+          <img src="images/records-on-the-stairs.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex carries two well-worn records up the main staircase.">
+        </a>
+        <figcaption><strong>Records on the stairs</strong></figcaption>
+      </figure>
+      <figure>
+        <a class="image" href="images/a-line-through-the-verse.jpg" aria-label="Open image: A line through the verse">
+          <img src="images/a-line-through-the-verse.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex works on a lyric in a notebook in his top-floor writing room.">
+        </a>
+        <figcaption><strong>A line through the verse</strong></figcaption>
+      </figure>
+      <figure>
+        <a class="image" href="images/garden-after-rain.jpg" aria-label="Open image: Across the lawn after rain">
+          <img src="images/garden-after-rain.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex walks back towards the house and its bronze terrace canopy after a shower.">
+        </a>
+        <figcaption><strong>Across the lawn after rain</strong></figcaption>
+      </figure>
+      <figure>
+        <a class="image" href="images/studio-control-room-playback.jpg" aria-label="Open image: Listening back at Studio Albury">
+          <img src="images/studio-control-room-playback.jpg" width="1500" height="844" loading="lazy" decoding="async" alt="Alex and the engineer listen to a take at the mixing desk, with the Bechstein visible through the control-room glass.">
+        </a>
+        <figcaption><strong>Listening back at Studio Albury</strong></figcaption>
+      </figure>
+      <figure>
+        <a class="image" href="images/club-alex-after-the-gig.jpg" aria-label="Open image: After the gig at Club Alex">
+          <img src="images/club-alex-after-the-gig.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex tells Jess and Tolu a story on the oxblood banquette, his black-and-gold stage jacket draped over a chair.">
+        </a>
+        <figcaption><strong>After the gig at Club Alex</strong></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section id="photo-archive" class="archive" aria-labelledby="archive-title">
+      <div class="archive-heading">
+        <h2 id="archive-title">Photo archive</h2>
+        <p>58 photos</p>
+      </div>
+      <nav class="categories" aria-label="Photo categories">
+        <a href="#portraits">Portraits</a>
+        <a href="#around-the-house">Around the house</a>
+        <a href="#music-rooms">Music rooms</a>
+        <a href="#gym-and-pool">Gym and pool</a>
+        <a href="#club-alex">Club Alex</a>
+        <a href="#dressing-room-and-staircase">Dressing room and staircase</a>
+      </nav>
+    <section id="portraits" class="archive-section" aria-labelledby="portraits-title">
+      <h3 id="portraits-title">Portraits</h3>
       <div class="grid">
       <figure>
         <a class="image" href="images/alex-face-on.jpg" aria-label="Open image: Face-on portrait">
-          <img src="images/alex-face-on.jpg" width="1200" height="1500" fetchpriority="high" decoding="async" alt="A straight-on close-up in soft dressing-room light.">
+          <img data-portrait src="images/alex-face-on.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="A straight-on close-up in soft dressing-room light.">
         </a>
         <figcaption><strong>Face-on portrait</strong>
           <p>A straight-on close-up in soft dressing-room light.</p>
@@ -62,8 +243,8 @@
       </figure>
       </div>
     </section>
-    <section>
-      <h2>Around the house</h2>
+    <section id="around-the-house" class="archive-section" aria-labelledby="around-the-house-title">
+      <h3 id="around-the-house-title">Around the house</h3>
       <div class="grid">
       <figure id="kitchen-pass-with-rafael">
         <a class="image" href="images/kitchen-pass-with-rafael.jpg" aria-label="Open image: A chip from the kitchen pass">
@@ -166,9 +347,18 @@
       </figure>
       </div>
     </section>
-    <section>
-      <h2>Music rooms</h2>
+    <section id="music-rooms" class="archive-section" aria-labelledby="music-rooms-title">
+      <h3 id="music-rooms-title">Music rooms</h3>
       <div class="grid">
+        <figure id="a-line-through-the-verse">
+          <a class="image" href="images/a-line-through-the-verse.jpg" aria-label="Open image: A line through the verse">
+            <img src="images/a-line-through-the-verse.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex works on a lyric in a notebook in his top-floor writing room.">
+          </a>
+          <figcaption><strong>A line through the verse</strong>
+            <p>Alex works on a lyric in a notebook in his top-floor writing room.</p>
+            <a class="path" href="images/a-line-through-the-verse.jpg"><code>/alex-around-albury/images/a-line-through-the-verse.jpg</code></a>
+          </figcaption>
+        </figure>
       <figure id="studio-control-room-playback">
         <a class="image" href="images/studio-control-room-playback.jpg" aria-label="Open image: Listening back at Studio Albury">
           <img src="images/studio-control-room-playback.jpg" width="1500" height="844" loading="lazy" decoding="async" alt="Alex and the engineer listen to a take at the mixing desk, with the Bechstein visible through the control-room glass.">
@@ -243,9 +433,18 @@
       </figure>
       </div>
     </section>
-    <section>
-      <h2>Gym and pool</h2>
+    <section id="gym-and-pool" class="archive-section" aria-labelledby="gym-and-pool-title">
+      <h3 id="gym-and-pool-title">Gym and pool</h3>
       <div class="grid">
+        <figure id="after-morning-laps">
+          <a class="image" href="images/after-morning-laps.jpg" aria-label="Open image: After morning laps">
+            <img src="images/after-morning-laps.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex lifts his goggles after a swim in Albury’s lap pool.">
+          </a>
+          <figcaption><strong>After morning laps</strong>
+            <p>Alex lifts his goggles after a swim in Albury’s lap pool.</p>
+            <a class="path" href="images/after-morning-laps.jpg"><code>/alex-around-albury/images/after-morning-laps.jpg</code></a>
+          </figcaption>
+        </figure>
       <figure>
         <a class="image" href="images/gym-deadlift.jpg" aria-label="Open image: Deadlift">
           <img src="images/gym-deadlift.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex lifting on the platform in the lower-basement gym.">
@@ -275,8 +474,8 @@
       </figure>
       </div>
     </section>
-    <section>
-      <h2>Club Alex</h2>
+    <section id="club-alex" class="archive-section" aria-labelledby="club-alex-title">
+      <h3 id="club-alex-title">Club Alex</h3>
       <div class="grid">
       <figure id="club-alex-after-the-gig">
         <a class="image" href="images/club-alex-after-the-gig.jpg" aria-label="Open image: After the gig at Club Alex">
@@ -415,12 +614,21 @@
       </figure>
       </div>
     </section>
-    <section>
-      <h2>Dressing room and staircase</h2>
+    <section id="dressing-room-and-staircase" class="archive-section" aria-labelledby="dressing-room-and-staircase-title">
+      <h3 id="dressing-room-and-staircase-title">Dressing room and staircase</h3>
       <div class="grid">
+        <figure id="records-on-the-stairs">
+          <a class="image" href="images/records-on-the-stairs.jpg" aria-label="Open image: Records on the stairs">
+            <img src="images/records-on-the-stairs.jpg" width="1500" height="1000" loading="lazy" decoding="async" alt="Alex carries two well-worn records up the main staircase.">
+          </a>
+          <figcaption><strong>Records on the stairs</strong>
+            <p>Alex carries two well-worn records up the main staircase.</p>
+            <a class="path" href="images/records-on-the-stairs.jpg"><code>/alex-around-albury/images/records-on-the-stairs.jpg</code></a>
+          </figcaption>
+        </figure>
       <figure>
         <a class="image" href="images/current-season-versace-fitting.jpg" aria-label="Open image: Current-season fitting">
-          <img src="images/current-season-versace-fitting.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="The full black-and-gold Versace stage outfit before the gig.">
+          <img data-portrait src="images/current-season-versace-fitting.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="The full black-and-gold Versace stage outfit before the gig.">
         </a>
         <figcaption><strong>Current-season fitting</strong>
           <p>The full black-and-gold Versace stage outfit before the gig.</p>
@@ -429,7 +637,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-barocco-close-up.jpg" aria-label="Open image: Barocco on the stairs">
-          <img src="images/staircase-barocco-close-up.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="A close staircase portrait in the black-and-gold look.">
+          <img data-portrait src="images/staircase-barocco-close-up.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="A close staircase portrait in the black-and-gold look.">
         </a>
         <figcaption><strong>Barocco on the stairs</strong>
           <p>A close staircase portrait in the black-and-gold look.</p>
@@ -447,7 +655,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-black-and-ivory.jpg" aria-label="Open image: Descending the staircase">
-          <img src="images/staircase-black-and-ivory.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Black jacket and ivory trousers on the main stair.">
+          <img data-portrait src="images/staircase-black-and-ivory.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Black jacket and ivory trousers on the main stair.">
         </a>
         <figcaption><strong>Descending the staircase</strong>
           <p>Black jacket and ivory trousers on the main stair.</p>
@@ -456,7 +664,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-capri-ivory.jpg" aria-label="Open image: Capri eveningwear">
-          <img src="images/staircase-capri-ivory.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Ivory tailoring on the main staircase.">
+          <img data-portrait src="images/staircase-capri-ivory.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Ivory tailoring on the main staircase.">
         </a>
         <figcaption><strong>Capri eveningwear</strong>
           <p>Ivory tailoring on the main staircase.</p>
@@ -465,7 +673,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-midnight-pink-sash.jpg" aria-label="Open image: Midnight tailoring">
-          <img src="images/staircase-midnight-pink-sash.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A dark evening look with a pink sash.">
+          <img data-portrait src="images/staircase-midnight-pink-sash.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A dark evening look with a pink sash.">
         </a>
         <figcaption><strong>Midnight tailoring</strong>
           <p>A dark evening look with a pink sash.</p>
@@ -474,7 +682,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-plum-jacquard.jpg" aria-label="Open image: Plum jacquard">
-          <img src="images/staircase-plum-jacquard.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="An eveningwear fitting on the main stair.">
+          <img data-portrait src="images/staircase-plum-jacquard.jpg" width="1125" height="1500" loading="lazy" decoding="async" alt="An eveningwear fitting on the main stair.">
         </a>
         <figcaption><strong>Plum jacquard</strong>
           <p>An eveningwear fitting on the main stair.</p>
@@ -483,7 +691,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-cobalt-knit.jpg" aria-label="Open image: Cobalt knit">
-          <img src="images/staircase-cobalt-knit.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A cobalt sleeveless knit and dark trousers.">
+          <img data-portrait src="images/staircase-cobalt-knit.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A cobalt sleeveless knit and dark trousers.">
         </a>
         <figcaption><strong>Cobalt knit</strong>
           <p>A cobalt sleeveless knit and dark trousers.</p>
@@ -492,7 +700,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-aubergine.jpg" aria-label="Open image: Aubergine embroidery">
-          <img src="images/staircase-aubergine.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A dark embroidered look on the stair.">
+          <img data-portrait src="images/staircase-aubergine.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A dark embroidered look on the stair.">
         </a>
         <figcaption><strong>Aubergine embroidery</strong>
           <p>A dark embroidered look on the stair.</p>
@@ -501,7 +709,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-silver-silk.jpg" aria-label="Open image: Silver silk">
-          <img src="images/staircase-silver-silk.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A pale silk suit beneath the stairwell lights.">
+          <img data-portrait src="images/staircase-silver-silk.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A pale silk suit beneath the stairwell lights.">
         </a>
         <figcaption><strong>Silver silk</strong>
           <p>A pale silk suit beneath the stairwell lights.</p>
@@ -510,7 +718,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-bronze-satin.jpg" aria-label="Open image: Bronze satin">
-          <img src="images/staircase-bronze-satin.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A bronze evening look on the main stair.">
+          <img data-portrait src="images/staircase-bronze-satin.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A bronze evening look on the main stair.">
         </a>
         <figcaption><strong>Bronze satin</strong>
           <p>A bronze evening look on the main stair.</p>
@@ -519,7 +727,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-ornate-jacquard.jpg" aria-label="Open image: Ornate jacquard">
-          <img src="images/staircase-ornate-jacquard.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A patterned evening suit on the main stair.">
+          <img data-portrait src="images/staircase-ornate-jacquard.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="A patterned evening suit on the main stair.">
         </a>
         <figcaption><strong>Ornate jacquard</strong>
           <p>A patterned evening suit on the main stair.</p>
@@ -528,7 +736,7 @@
       </figure>
       <figure>
         <a class="image" href="images/staircase-ivory-cutout.jpg" aria-label="Open image: Ivory suit">
-          <img src="images/staircase-ivory-cutout.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="An ivory cutout suit on the main stair.">
+          <img data-portrait src="images/staircase-ivory-cutout.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="An ivory cutout suit on the main stair.">
         </a>
         <figcaption><strong>Ivory suit</strong>
           <p>An ivory cutout suit on the main stair.</p>
@@ -555,6 +763,86 @@
       </figure>
       </div>
     </section>
+    </section>
   </main>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-top">
+      <span class="viewer-position" aria-live="polite"></span>
+      <button type="button" class="viewer-close" aria-label="Close photo" autofocus>×</button>
+    </div>
+    <div class="viewer-image"></div>
+    <div class="viewer-footer">
+      <div>
+        <h2 id="viewer-title"></h2>
+        <p class="viewer-caption"></p>
+        <a class="viewer-original">Open original</a>
+      </div>
+      <div class="viewer-controls">
+        <button type="button" class="viewer-prev" aria-label="Previous photo">←</button>
+        <button type="button" class="viewer-next" aria-label="Next photo">→</button>
+      </div>
+    </div>
+  </dialog>
+  <script>
+    const viewer = document.querySelector(".viewer");
+
+    if (typeof viewer.showModal === "function") {
+      const picture = viewer.querySelector(".viewer-image");
+      const title = viewer.querySelector("#viewer-title");
+      const caption = viewer.querySelector(".viewer-caption");
+      const original = viewer.querySelector(".viewer-original");
+      const position = viewer.querySelector(".viewer-position");
+      let links = [];
+      let index = 0;
+      let opener;
+
+      function showPhoto(nextIndex) {
+        index = (nextIndex + links.length) % links.length;
+        const link = links[index];
+        const preview = link.querySelector("img");
+        const photo = new Image();
+        photo.src = link.href;
+        photo.alt = preview.alt;
+        photo.width = preview.width;
+        photo.height = preview.height;
+        picture.replaceChildren(photo);
+        title.textContent = link.closest("figure").querySelector("strong").textContent;
+        caption.textContent = preview.alt;
+        original.href = link.href;
+        position.textContent = `${index + 1} of ${links.length}`;
+      }
+
+      document.querySelector("main").addEventListener("click", (event) => {
+        const link = event.target.closest("a.image");
+        if (!link || event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = link;
+        const group = link.closest(".series, .archive-section");
+        links = Array.from(group.querySelectorAll("a.image"));
+        showPhoto(links.indexOf(link));
+        viewer.showModal();
+      });
+
+      viewer.querySelector(".viewer-close").addEventListener("click", () => viewer.close());
+      viewer.querySelector(".viewer-prev").addEventListener("click", () => showPhoto(index - 1));
+      viewer.querySelector(".viewer-next").addEventListener("click", () => showPhoto(index + 1));
+      viewer.addEventListener("keydown", (event) => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        showPhoto(index + (event.key === "ArrowLeft" ? -1 : 1));
+      });
+      viewer.addEventListener("click", (event) => {
+        if (event.target !== viewer) return;
+        const { left, right, top, bottom } = viewer.getBoundingClientRect();
+        if (event.clientX < left || event.clientX > right ||
+            event.clientY < top || event.clientY > bottom) viewer.close();
+      });
+      viewer.addEventListener("close", () => {
+        picture.replaceChildren();
+        opener?.focus({ preventScroll: true });
+      });
+    }
+  </script>
 </body>
 </html>
