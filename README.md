@@ -46,6 +46,8 @@ The daily page, weekly page and MCP share `site/data/public/dining-calendar.json
 
 Use `get_menu_for_date` for one day and `get_menu_range` for a span of dates. Uncovered dates report `covered: false` with an empty regular menu. Six optional occasion menus in `site/data/public/special-menus.json` remain available through `list_special_menus` and `get_special_menu`. Supplying `special_menu_id` to `get_menu_for_date` selects the designated lunch or dinner.
 
+Before preparing a Vercel release, run `npm run restore:media` to fill any missing media from the current production deployment, then `npm run check`. Recovery preserves existing files and fails if any of its inputs are unavailable. Vercel runs `npm run check:media` before accepting a build. It checks local image references and the recovery manifest, and resolves the configured legacy image aliases. Check database-managed image URLs against the preview catalogue and the live MCP after release.
+
 Pantry images: `11-house-sauces.webp` shows P34–P37, and the updated `10-house-ice-creams.webp` shows P29, P30 and P38. The former two-tub photograph is archived with the REFRESH maintenance files.
 
 The individual pantry gallery is at `ALBURY_PANTRY_ITEMS.html`. It lists the numbered products, seasonal cordial recipes and additional published preparations, with individual portraits where available. `get_pantry_item.imageUrl` is the single-product photograph; `imageGroup.imageUrl` is the existing group photograph. Rebuild the canonical page with `python3 aw_v45/site/build_content.py` and the optimized copy with `python3 aw_v45/site/build_pantry_portraits.py --optimized` after changing pantry records.

@@ -8,7 +8,9 @@
     "node": "24.x"
   },
   "scripts": {
-    "check": "npm run typecheck && npm test",
+    "check": "npm run check:media && npm run typecheck && npm test",
+    "check:media": "node scripts/check-media.mjs",
+    "restore:media": "node scripts/restore-live-media.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts"
   },
