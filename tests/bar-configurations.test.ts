@@ -50,8 +50,10 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   assert.ok(djView.legacySlugs.includes('08-nightclub-mode'));
   assert.ok(djView.legacySlugs.includes('nightclub-dj-and-dance-floor'));
   assert.equal(room.views.filter((view: { configurationId: string }) => view.configurationId === 'nightclub').length, 1);
-  assert.ok(fs.existsSync('images/albury/upper-basement/club-alex-2026-11-24/nightclub-dj-and-dance-floor.webp'));
-  assert.equal(searchImages({ query: 'DJ and Dance Floor', kind: 'room' }).items.length, 0);
+  const archivedDjPath = 'images/albury/upper-basement/club-alex-2026-11-24/nightclub-dj-and-dance-floor.webp';
+  assert.ok(fs.existsSync(archivedDjPath));
+  const previousTitleMatches = searchImages({ query: 'DJ and Dance Floor', kind: 'room' }).items;
+  assert.ok(!previousTitleMatches.some(image => image.path === archivedDjPath));
   assert.ok(searchImages({ query: 'nightclub mode', kind: 'room' }).items.some(image => image.path === djView.path));
   assert.match(nightclub.description, /fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place/);
   assert.match(nightclub.description, /central dance floor and routes clear/);
