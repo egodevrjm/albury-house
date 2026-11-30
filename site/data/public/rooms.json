@@ -2352,21 +2352,23 @@
       "id": "exterior",
       "name": "Exterior & Garden",
       "short": "Outdoor area",
-      "plan": "images/albury/floor-plans/garden-masterplan.svg",
+      "plan": "images/albury/floor-plans/garden-masterplan-bronze-canopy-2026-11-30.svg",
       "rooms": [
         {
-          "path": "images/albury/exterior/06-no34-acquisition-projection.webp",
+          "path": "images/albury/exterior/2026-11-30/cedars-future-landscape.jpg",
           "title": "The Cedars — Future Landscape Proposal",
-          "description": "An illustrative future landscape proposal for No. 34, not the August 2025 opening condition. The acquired house is empty, separate and unused; planning is expected to take about two years before works. A future staff house, kitchen garden, event lawn and controlled garden connection remain proposed facilities.",
+          "description": "Illustrative future landscape proposal after planning and works, looking south from the same viewpoint as the August 2025 opening aerial. The scheme gives The Cedars a private staff-house enclosure, a separate kitchen garden and an event lawn, with a controlled hedge-arch connection to Albury. At opening, the acquired villa is empty and the boundary is intact.",
           "roomName": "The Cedars — Future Landscape Proposal",
-          "roomId": "the-cedars-future-landscape-proposal"
+          "roomId": "the-cedars-future-landscape-proposal",
+          "viewSlug": "06-no34-acquisition-projection"
         },
         {
-          "path": "images/albury/exterior/03-drone-property-boundaries-terrace-v2.webp",
-          "title": "Existing Site — Before Landscape Works",
-          "description": "The illustrative pre-works aerial shows Albury and detached No. 34 as separate plots before the new staff-house enclosure, kitchen garden, hedge arch and unified rear landscape are formed.",
-          "roomName": "Existing Site — Before Landscape Works",
-          "roomId": "existing-site-before-landscape-works"
+          "path": "images/albury/exterior/2026-11-30/albury-and-cedars-at-opening.jpg",
+          "title": "Albury and The Cedars — August 2025 Opening",
+          "description": "Illustrative August 2025 aerial looking south from above Duchess of Bedford Walk. Albury’s permanent bronze terrace canopy is in place. No. 34, The Cedars, lies immediately east of Albury on the left of the image. The acquired villa is empty and the two gardens remain separated by the existing stock-brick wall and clipped hedge.",
+          "roomName": "Albury and The Cedars — August 2025 Opening",
+          "roomId": "existing-site-before-landscape-works",
+          "viewSlug": "03-drone-property-boundaries-terrace-v2"
         },
         {
           "path": "images/albury/exterior/04-street-arrival.webp",
@@ -2446,20 +2448,21 @@
           "imageVersion": "20261129-tour-media"
         },
         {
-          "path": "images/albury/garden/05-far-garden-salon-current.webp",
+          "path": "images/albury/exterior/2026-11-30/far-garden-salon-bronze-canopy.jpg",
           "title": "Far-Garden Salon",
-          "description": "The fixed ten-seat north-west salon sits beneath retained canopy and looks south across the full lawn; no sculpture occupies this room.",
+          "description": "The ten-seat salon sits under mature trees in the north-west corner, with a view south across the lawn to the five-bay garden elevation and permanent bronze terrace canopy. The bronze Hepworth stands separately in the west border.",
           "roomName": "Far-Garden Salon",
           "roomId": "far-garden-salon",
           "eventCapacity": {
             "seated": 10
-          }
+          },
+          "viewSlug": "05-far-garden-salon-current"
         },
         {
           "path": "images/albury/garden/10-no-34-boundary.webp",
-          "title": "Former No. 34 Boundary — Existing Condition",
-          "description": "The stock-brick wall, hedge, eight pleached limes and bronze-and-timber bench record the east boundary before the acquired grounds are opened into Albury through the new hedge arch and landscape works.",
-          "roomName": "Former No. 34 Boundary — Existing Condition",
+          "title": "No. 34 Boundary at Opening",
+          "description": "At the August 2025 opening, the stock-brick wall and hedge still separate Albury from The Cedars. Eight pleached limes and a bronze-and-timber bench line Albury’s east border. The controlled hedge arch belongs to the future landscape scheme.",
+          "roomName": "No. 34 Boundary at Opening",
           "roomId": "former-no-34-boundary-existing-condition"
         },
         {
@@ -2495,8 +2498,8 @@
       ],
       "additionalPlans": [
         {
-          "name": "Site and arrival reference",
-          "path": "images/albury/exterior/06-no34-acquisition-projection.webp"
+          "name": "The Cedars — Future landscape proposal",
+          "path": "images/albury/exterior/2026-11-30/cedars-future-landscape.jpg"
         }
       ]
     }

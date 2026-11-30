@@ -146,7 +146,7 @@
       "id": "exterior",
       "name": "Exterior & Garden",
       "short": "Outdoor area",
-      "plan": "images/albury/floor-plans/garden-masterplan.svg",
+      "plan": "images/albury/floor-plans/garden-masterplan-bronze-canopy-2026-11-30.svg",
       "kind": "outdoor",
       "level": null,
       "legacyIds": [
@@ -159,8 +159,8 @@
       ],
       "additionalPlans": [
         {
-          "name": "Site and arrival reference",
-          "path": "images/albury/exterior/06-no34-acquisition-projection.webp"
+          "name": "The Cedars — Future landscape proposal",
+          "path": "images/albury/exterior/2026-11-30/cedars-future-landscape.jpg"
         }
       ],
       "roomCount": 9
