@@ -21,7 +21,7 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   assert.equal(room.floorName, 'Club Alex');
   assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub']);
   assert.equal(room.defaultConfigurationId, 'normal');
-  assert.equal(room.viewCount, 7);
+  assert.equal(room.viewCount, 6);
   for (const config of room.configurations.filter((config: { path?: string }) => config.path)) {
     assert.ok(room.views.some((view: { configurationId: string; path: string }) => view.configurationId === config.id && view.path === config.path));
     assert.ok(fs.existsSync(config.path));
@@ -48,10 +48,10 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   assert.equal(nightclub.path, djView.path);
   assert.equal(nightclub.imageUrl, djView.imageUrl);
   assert.ok(djView.legacySlugs.includes('08-nightclub-mode'));
-  const packedView = room.views.find((view: { title: string }) => view.title.endsWith('DJ and Dance Floor'));
-  assert.equal(packedView?.configurationId, 'nightclub');
-  assert.ok(fs.existsSync(packedView.path));
-  assert.ok(searchImages({ query: 'DJ and Dance Floor', kind: 'room' }).items.some(image => image.path === packedView.path));
+  assert.ok(djView.legacySlugs.includes('nightclub-dj-and-dance-floor'));
+  assert.equal(room.views.filter((view: { configurationId: string }) => view.configurationId === 'nightclub').length, 1);
+  assert.ok(fs.existsSync('images/albury/upper-basement/club-alex-2026-11-24/nightclub-dj-and-dance-floor.webp'));
+  assert.equal(searchImages({ query: 'DJ and Dance Floor', kind: 'room' }).items.length, 0);
   assert.ok(searchImages({ query: 'nightclub mode', kind: 'room' }).items.some(image => image.path === djView.path));
   assert.match(nightclub.description, /fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place/);
   assert.match(nightclub.description, /central dance floor and routes clear/);
@@ -91,5 +91,5 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   const galleryPaths = gallery?.rooms.filter(view => clubIds.includes(view.roomId)).map(view => view.path);
   const mcpPaths = [...room.views, ...backstage.views].map(view => view.path);
   assert.equal(JSON.stringify(galleryPaths), JSON.stringify(mcpPaths));
-  assert.ok(mcpPaths.every(path => /\/club-alex-2026-11-(?:24|25)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
+  assert.ok(mcpPaths.every(path => /\/club-alex-2026-11-(?:24|25|30)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
 });
