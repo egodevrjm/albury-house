@@ -799,8 +799,9 @@
     },
     {
       "id": "images.albury.guide.expansion.goods.lift.in.use",
-      "path": "images/albury/guide-expansion/goods-lift-in-use.webp",
-      "format": "webp"
+      "path": "images/albury/upper-basement/service-2026-11-30/goods-lift-loading.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     },
     {
       "id": "images.albury.guide.expansion.guest.bedroom.three.closer.perspective",
@@ -1658,8 +1659,9 @@
     },
     {
       "id": "images.albury.upper.basement.07.mews.garage.loading.court",
-      "path": "images/albury/upper-basement/07-mews-garage-loading-court.webp",
-      "format": "webp"
+      "path": "images/albury/upper-basement/service-2026-11-30/mews-loading-from-ramp.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     },
     {
       "id": "images.albury.upper.basement.08.security.mews.vestibule",
@@ -1668,8 +1670,9 @@
     },
     {
       "id": "images.albury.upper.basement.09.delivery.staging",
-      "path": "images/albury/upper-basement/09-delivery-staging.webp",
-      "format": "webp"
+      "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     },
     {
       "id": "images.albury.upper.basement.10.laundry.garment.care",
@@ -1699,11 +1702,6 @@
     {
       "id": "images.albury.upper.basement.14.staff.overnight.room",
       "path": "images/albury/upper-basement/14-staff-overnight-room.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.15.mews.service.movement",
-      "path": "images/albury/upper-basement/15-mews-service-movement.webp",
       "format": "webp"
     },
     {
@@ -1747,54 +1745,16 @@
       "format": "webp"
     },
     {
-      "id": "images.albury.upper.basement.new.views.06.staff.office",
-      "path": "images/albury/upper-basement/new-views/06-staff-office.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.07.mews.garage.loading.court",
-      "path": "images/albury/upper-basement/new-views/07-mews-garage-loading-court.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.08.security.mews.vestibule",
-      "path": "images/albury/upper-basement/new-views/08-security-mews-vestibule.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.09.delivery.staging",
-      "path": "images/albury/upper-basement/new-views/09-delivery-staging.webp",
-      "format": "webp"
-    },
-    {
       "id": "images.albury.upper.basement.new.views.10.laundry.garment.care",
-      "path": "images/albury/upper-basement/new-views/10-laundry-garment-care.webp",
-      "format": "webp"
+      "path": "images/albury/upper-basement/service-2026-11-30/laundry-sorting-and-pressing.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     },
     {
       "id": "images.albury.upper.basement.new.views.11.staff.room.changing",
-      "path": "images/albury/upper-basement/new-views/11-staff-room-changing.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.12.service.core",
-      "path": "images/albury/upper-basement/new-views/12-service-core.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.12a.housekeeping.store",
-      "path": "images/albury/upper-basement/new-views/12a-housekeeping-store.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.12b.refuse.recycling.holding",
-      "path": "images/albury/upper-basement/new-views/12b-refuse-recycling-holding.webp",
-      "format": "webp"
-    },
-    {
-      "id": "images.albury.upper.basement.new.views.14.staff.overnight.room",
-      "path": "images/albury/upper-basement/new-views/14-staff-overnight-room.webp",
-      "format": "webp"
+      "path": "images/albury/upper-basement/service-2026-11-30/staff-changing.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     },
     {
       "id": "images.albury.upper.basement.new.views.cinema",
@@ -2541,6 +2501,18 @@
       "id": "images.albury.top-floor.roof-terrace-over-the-rooftops",
       "path": "images/albury/top-floor/2026-11-29/roof-terrace-over-the-rooftops.webp",
       "format": "webp"
+    },
+    {
+      "id": "images.albury.upper.basement.event.kitchen.dry.pantry",
+      "path": "images/albury/upper-basement/service-2026-11-30/event-kitchen-dry-pantry.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
+    },
+    {
+      "id": "images.albury.upper.basement.event.kitchen.wash.up",
+      "path": "images/albury/upper-basement/service-2026-11-30/event-kitchen-wash-up.jpg",
+      "format": "jpg",
+      "imageVersion": "upper-service-20261130"
     }
   ]
 }

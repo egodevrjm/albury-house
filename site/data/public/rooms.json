@@ -515,7 +515,7 @@
         {
           "path": "images/albury/upper-basement/05-service-kitchen-pantry.webp",
           "title": "Event Kitchen & Pantry",
-          "description": "A discreet plating and service kitchen that supports the entertaining floor and large house events. The club bar has a separate service kitchen and pantry off the bartender aisle.",
+          "description": "The upper-basement event kitchen handles large house events. Commercial combi ovens and a hot line flank the stainless prep island, with a heated pass opposite for finished plates. The dry pantry opens off prep and used plates return to a separate wash-up station off the service corridor. Club Alex has a separate bar service kitchen.",
           "roomName": "Event Kitchen & Pantry",
           "roomId": "event-kitchen-pantry"
         },
@@ -536,149 +536,125 @@
         {
           "path": "images/albury/upper-basement/06-staff-office.webp",
           "title": "Staff Office",
-          "description": "The quiet operational centre for schedules, room readiness and house coordination.",
+          "description": "Two workstations and room for paperwork give the house team a base for rotas, room readiness and day-to-day coordination.",
           "roomName": "Staff Office",
-          "roomId": "staff-office"
+          "roomId": "staff-office",
+          "legacySlugs": [
+            "06-staff-office-additional-view"
+          ]
         },
         {
-          "path": "images/albury/upper-basement/new-views/06-staff-office.webp",
-          "title": "Staff Office — Additional View",
-          "description": "Alternative view. The quiet operational centre for schedules, room readiness and house coordination.",
-          "roomName": "Staff Office",
-          "roomId": "staff-office"
-        },
-        {
-          "path": "images/albury/upper-basement/07-mews-garage-loading-court.webp",
-          "title": "Mews Garage & Loading Court",
-          "description": "The upper-basement garage and loading court sit under the terrace and lawn. Vehicles enter down the screened Duchess of Bedford Walk mews ramp beyond the garden’s north wall. The service route joins the garage and loading, event kitchen and backstage. Alex's midnight-green 2025 Aston Martin Vanquish sits beside the modern Range Rover household fleet, with secure charging and a dry service apron reached from the screened rear mews entrance.",
+          "path": "images/albury/upper-basement/service-2026-11-30/mews-loading-from-ramp.jpg",
+          "title": "Mews Garage & Loading Court — Van Unloading",
+          "description": "A delivery van unloads under cover at the foot of the screened Duchess of Bedford Walk ramp. The loading apron stays clear for trolleys going to the glazed receiving doors. Alex’s midnight-green 2025 Aston Martin Vanquish and the house Range Rovers park in separate side bays, with charging in the parking area.",
           "roomName": "Mews Garage & Loading Court",
-          "roomId": "mews-garage-loading-court"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/07-mews-garage-loading-court.webp",
-          "title": "Mews Garage & Loading Court — Additional View",
-          "description": "The upper-basement garage and loading court sit under the terrace and lawn. Vehicles enter down the screened Duchess of Bedford Walk mews ramp beyond the garden’s north wall. The service route joins the garage and loading, event kitchen and backstage. Alternative view. Alex's midnight-green 2025 Aston Martin Vanquish sits beside the modern Range Rover household fleet, with secure charging and a dry service apron reached from the screened rear mews entrance.",
-          "roomName": "Mews Garage & Loading Court",
-          "roomId": "mews-garage-loading-court"
+          "roomId": "mews-garage-loading-court",
+          "viewSlug": "07-mews-garage-loading-court",
+          "legacySlugs": [
+            "07-mews-garage-loading-court-additional-view",
+            "15-mews-service-movement"
+          ],
+          "imageVersion": "upper-service-20261130"
         },
         {
           "path": "images/albury/upper-basement/08-security-mews-vestibule.webp",
           "title": "Security & Mews Vestibule",
-          "description": "The access-control point for people, vehicles, packages, contractors and deliveries.",
+          "description": "The security desk checks in visitors, contractors and deliveries at the mews entrance. Accepted deliveries pass from the covered loading court into the receiving and staging room.",
           "roomName": "Security & Mews Vestibule",
-          "roomId": "security-mews-vestibule"
+          "roomId": "security-mews-vestibule",
+          "legacySlugs": [
+            "08-security-mews-vestibule-additional-view"
+          ]
         },
         {
-          "path": "images/albury/upper-basement/new-views/08-security-mews-vestibule.webp",
-          "title": "Security & Mews Vestibule — Additional View",
-          "description": "Alternative view. The access-control point for people, vehicles, packages, contractors and deliveries.",
-          "roomName": "Security & Mews Vestibule",
-          "roomId": "security-mews-vestibule"
-        },
-        {
-          "path": "images/albury/upper-basement/09-delivery-staging.webp",
-          "title": "Delivery & Staging",
-          "description": "Rolling racks, garment bags, flowers and instrument cases wait beside the goods lift without crossing the house.",
+          "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
+          "title": "Delivery & Staging — Receiving to Service Corridor",
+          "description": "Accepted deliveries are sorted here. The flower sink, garment rail, shelving and parked equipment sit at the edges so trolleys can turn and leave through the double doors. The service corridor leads to the shared goods lift at the street-end core.",
           "roomName": "Delivery & Staging",
-          "roomId": "delivery-staging"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/09-delivery-staging.webp",
-          "title": "Delivery & Staging — Additional View",
-          "description": "Alternative view. Rolling racks, garment bags, flowers and instrument cases wait beside the goods lift without crossing the house.",
-          "roomName": "Delivery & Staging",
-          "roomId": "delivery-staging"
-        },
-        {
-          "path": "images/albury/upper-basement/15-mews-service-movement.webp",
-          "title": "Mews Service Movement",
-          "description": "The upper-basement garage and loading court sit under the terrace and lawn. Vehicles enter down the screened Duchess of Bedford Walk mews ramp beyond the garden’s north wall. The service route joins the garage and loading, event kitchen and backstage. Garments, flowers and instrument cases move in one controlled line from the secure mews side toward delivery staging and the goods lift.",
-          "roomName": "Mews Garage & Loading Court",
-          "roomId": "mews-garage-loading-court"
+          "roomId": "delivery-staging",
+          "viewSlug": "09-delivery-staging",
+          "legacySlugs": [
+            "09-delivery-staging-additional-view"
+          ],
+          "imageVersion": "upper-service-20261130"
         },
         {
           "path": "images/albury/upper-basement/10-laundry-garment-care.webp",
           "title": "Laundry & Garment Care",
-          "description": "Professional washing, steaming, pressing and hanging infrastructure for the house and wardrobe.",
+          "description": "This is the house laundry and garment-care room. The machine bank, work island and hanging rails support washing, folding and steaming, with a separate spot for sorting and pressing.",
           "roomName": "Laundry & Garment Care",
           "roomId": "laundry-garment-care"
         },
         {
-          "path": "images/albury/upper-basement/new-views/10-laundry-garment-care.webp",
-          "title": "Laundry & Garment Care — Additional View",
-          "description": "Alternative view. Professional washing, steaming, pressing and hanging infrastructure for the house and wardrobe.",
+          "title": "Laundry & Garment Care — Sorting and Pressing",
+          "description": "Two sorting hampers and a pressing board sit at the far end of the room. Folded linen goes onto the central table, with shirts hanging opposite the four machines.",
+          "path": "images/albury/upper-basement/service-2026-11-30/laundry-sorting-and-pressing.jpg",
           "roomName": "Laundry & Garment Care",
-          "roomId": "laundry-garment-care"
+          "roomId": "laundry-garment-care",
+          "viewSlug": "laundry-sorting-and-pressing",
+          "imageVersion": "upper-service-20261130",
+          "legacySlugs": [
+            "10-laundry-garment-care-additional-view"
+          ]
         },
         {
           "path": "images/albury/upper-basement/11-staff-room-changing.webp",
           "title": "Staff Room & Changing",
-          "description": "A proper place for shift staff to eat, change and pause away from service corridors.",
+          "description": "The staff room has a table for meals and breaks. Lockers and private changing cubicles are reached from the staff side of the room.",
           "roomName": "Staff Room & Changing",
           "roomId": "staff-room-changing"
         },
         {
-          "path": "images/albury/upper-basement/new-views/11-staff-room-changing.webp",
-          "title": "Staff Room & Changing — Additional View",
-          "description": "Alternative view. A proper place for shift staff to eat, change and pause away from service corridors.",
+          "title": "Staff Room & Changing — Lockers and Cubicles",
+          "description": "Tall lockers, coat hooks and a bench line the changing area, with two private cubicles beyond. The corner of the staff dining table marks the connection back to the break room.",
+          "path": "images/albury/upper-basement/service-2026-11-30/staff-changing.jpg",
           "roomName": "Staff Room & Changing",
-          "roomId": "staff-room-changing"
+          "roomId": "staff-room-changing",
+          "viewSlug": "staff-changing",
+          "imageVersion": "upper-service-20261130",
+          "legacySlugs": [
+            "11-staff-room-changing-additional-view"
+          ]
         },
         {
           "path": "images/albury/upper-basement/14-staff-overnight-room.webp",
           "title": "Staff Overnight Room",
-          "description": "A single bed and chair provide a private on-call rest point beside the staff room on Club Alex. It uses the floor’s existing staff shower.",
+          "description": "A single bed and chair provide a private place to rest during an overnight or on-call shift. The room is beside the staff room and shares the floor’s staff shower.",
           "roomName": "Staff Overnight Room",
-          "roomId": "staff-overnight-room"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/14-staff-overnight-room.webp",
-          "title": "Staff Overnight Room — Additional View",
-          "description": "A single bed and chair provide a private on-call rest point beside the staff room on Club Alex. It uses the floor’s existing staff shower.",
-          "roomName": "Staff Overnight Room",
-          "roomId": "staff-overnight-room"
+          "roomId": "staff-overnight-room",
+          "legacySlugs": [
+            "14-staff-overnight-room-additional-view"
+          ]
         },
         {
           "path": "images/albury/upper-basement/12-service-core.webp",
           "title": "Service Core",
-          "description": "The protected back stair and goods-lift junction connecting every working level of the house.",
+          "description": "The back stair and wide, black-framed goods lift share the street-end service core. Deliveries from the mews come along the service corridor to this lift. It also carries laundry, trunks and cased instruments between working floors.",
           "roomName": "Service Core",
-          "roomId": "service-core"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/12-service-core.webp",
-          "title": "Service Core — Additional View",
-          "description": "Alternative view. The protected back stair and goods-lift junction connecting every working level of the house.",
-          "roomName": "Service Core",
-          "roomId": "service-core"
+          "roomId": "service-core",
+          "legacySlugs": [
+            "12-service-core-additional-view"
+          ]
         },
         {
           "path": "images/albury/upper-basement/12a-housekeeping-store.webp",
           "title": "Housekeeping Store",
-          "description": "Ordered supplies, linen and equipment positioned at the centre of the service route.",
+          "description": "Open shelves hold clean linen and supplies. Housekeeping carts and equipment are parked here for staff to collect on their rounds.",
           "roomName": "Housekeeping Store",
-          "roomId": "housekeeping-store"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/12a-housekeeping-store.webp",
-          "title": "Housekeeping Store — Additional View",
-          "description": "Alternative view. Ordered supplies, linen and equipment positioned at the centre of the service route.",
-          "roomName": "Housekeeping Store",
-          "roomId": "housekeeping-store"
+          "roomId": "housekeeping-store",
+          "legacySlugs": [
+            "12a-housekeeping-store-additional-view"
+          ]
         },
         {
           "path": "images/albury/upper-basement/12b-refuse-recycling-holding.webp",
           "title": "Refuse & Recycling Holding",
-          "description": "A sealed, ventilated holding room allowing waste to leave through the mews without entering principal circulation.",
+          "description": "The ventilated holding room keeps refuse and recycling in separate lidded bins. A washable floor and drain serve the room, and bins leave by the mews route.",
           "roomName": "Refuse & Recycling Holding",
-          "roomId": "refuse-recycling-holding"
-        },
-        {
-          "path": "images/albury/upper-basement/new-views/12b-refuse-recycling-holding.webp",
-          "title": "Refuse & Recycling Holding — Additional View",
-          "description": "Alternative view. A sealed, ventilated holding room allowing waste to leave through the mews without entering principal circulation.",
-          "roomName": "Refuse & Recycling Holding",
-          "roomId": "refuse-recycling-holding"
+          "roomId": "refuse-recycling-holding",
+          "legacySlugs": [
+            "12b-refuse-recycling-holding-additional-view"
+          ]
         },
         {
           "title": "Before dessert — House at Work",
@@ -734,11 +710,34 @@
           "roomId": "event-kitchen-pantry"
         },
         {
-          "title": "Linen Transfer at the Goods Lift",
-          "description": "The protected back stair and goods-lift junction connecting every working level of the house. An illustrative scene of the route in everyday use; the people shown are unnamed.",
-          "path": "images/albury/guide-expansion/goods-lift-in-use.webp",
+          "title": "Event Kitchen & Pantry — Dry Store",
+          "description": "Wire shelving holds dry ingredients in labelled containers, with spare catering pans and lidded tubs below. The doorway on the right opens towards the kitchen prep area.",
+          "path": "images/albury/upper-basement/service-2026-11-30/event-kitchen-dry-pantry.jpg",
+          "roomName": "Event Kitchen & Pantry",
+          "roomId": "event-kitchen-pantry",
+          "viewSlug": "event-kitchen-dry-pantry",
+          "imageVersion": "upper-service-20261130"
+        },
+        {
+          "title": "Event Kitchen & Pantry — Wash-Up",
+          "description": "Used crockery comes back from the service corridor to a landing area, then moves past the pre-rinse sink through the hood dishwasher. Clean plates and racks stack on the far side.",
+          "path": "images/albury/upper-basement/service-2026-11-30/event-kitchen-wash-up.jpg",
+          "roomName": "Event Kitchen & Pantry",
+          "roomId": "event-kitchen-pantry",
+          "viewSlug": "event-kitchen-wash-up",
+          "imageVersion": "upper-service-20261130"
+        },
+        {
+          "title": "Service Core — Loading the Goods Lift",
+          "description": "A trolley from mews receiving goes into the wide goods lift beside the back stair. The flush threshold and steel-lined cabin accommodate catering trolleys, linen and equipment cases.",
+          "path": "images/albury/upper-basement/service-2026-11-30/goods-lift-loading.jpg",
           "roomName": "Service Core",
-          "roomId": "service-core"
+          "roomId": "service-core",
+          "viewSlug": "goods-lift-loading",
+          "imageVersion": "upper-service-20261130",
+          "legacySlugs": [
+            "goods-lift-in-use"
+          ]
         },
         {
           "path": "images/albury/upper-basement/cinema-projection-booth.webp",
