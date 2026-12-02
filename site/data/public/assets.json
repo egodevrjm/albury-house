@@ -2513,6 +2513,11 @@
       "path": "images/albury/upper-basement/service-2026-11-30/event-kitchen-wash-up.jpg",
       "format": "jpg",
       "imageVersion": "upper-service-20261130"
+    },
+    {
+      "id": "images.albury.upper.basement.club.alex.projector.screen",
+      "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
+      "format": "jpg"
     }
   ]
 }

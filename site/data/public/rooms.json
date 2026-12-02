@@ -277,6 +277,12 @@
               "name": "Nightclub",
               "description": "For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. The counter-width motorised screen drops behind the booth and doubles as the screen for the ceiling projector. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth.",
               "path": "images/albury/upper-basement/club-alex-2026-11-30/nightclub.jpg"
+            },
+            {
+              "id": "projection",
+              "name": "Projection",
+              "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
+              "description": "The motorised screen is lowered with football on and the stage clear. It spans the same width as the limestone bar counter. The ceiling projector plays the house television and streaming feeds. Staff operate the projector, screen and source selection from behind the bar."
             }
           ],
           "dimensions": {
@@ -369,6 +375,27 @@
             "08-nightclub-mode",
             "nightclub-dj-and-dance-floor"
           ]
+        },
+        {
+          "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
+          "title": "Bar & Games Room — Projector Screen",
+          "description": "The motorised screen is lowered with football on and the stage clear. It spans the same width as the limestone bar counter. The ceiling projector plays the house television and streaming feeds. Staff operate the projector, screen and source selection from behind the bar.",
+          "roomName": "Bar & Games Room",
+          "roomId": "bar-games-room",
+          "configurationId": "projection",
+          "dimensions": {
+            "widthFt": 100,
+            "depthFt": 45,
+            "areaSqFt": 4500,
+            "basis": "Approximate working dimensions"
+          },
+          "eventCapacity": {
+            "seated": 29,
+            "standing": 250,
+            "packedStandingApprox": 350,
+            "netOpenFloorSqFtApprox": 3500,
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+          }
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/games-end.jpg",
