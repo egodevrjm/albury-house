@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import { mcpWebHandler } from '../api/mcp.js';
 import { getRoom, listRooms, searchImages } from '../lib/albury-data.js';
 
-test('Club Alex opens on the permanent-stage speakeasy and retains a reversible nightclub through MCP', async () => {
+test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub and projection views available through MCP', async () => {
   const response = await mcpWebHandler(new Request('http://localhost/mcp', {
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'application/json, text/event-stream' },
@@ -19,9 +19,9 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   const room = result.structuredContent;
   assert.equal(room.name, 'Bar & Games Room');
   assert.equal(room.floorName, 'Club Alex');
-  assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub']);
+  assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub', 'projection']);
   assert.equal(room.defaultConfigurationId, 'normal');
-  assert.equal(room.viewCount, 6);
+  assert.equal(room.viewCount, 7);
   for (const config of room.configurations.filter((config: { path?: string }) => config.path)) {
     assert.ok(room.views.some((view: { configurationId: string; path: string }) => view.configurationId === config.id && view.path === config.path));
     assert.ok(fs.existsSync(config.path));
@@ -60,6 +60,12 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   assert.match(nightclub.description, /DJ booth sits at centre stage.*clear route to the backstage door/);
   assert.match(nightclub.description, /House lights are off.*Discreetly integrated ceiling fixtures/);
   assert.doesNotMatch(nightclub.description, /Welmar move to storage|northwest DJ recess/);
+  const projection = room.configurations.find((config: { id: string }) => config.id === 'projection');
+  const projectionView = room.views.find((view: { configurationId: string }) => view.configurationId === 'projection');
+  assert.ok(projectionView);
+  assert.equal(projection.imageUrl, projectionView.imageUrl);
+  assert.match(projection.description, /same width as the limestone bar counter/);
+  assert.ok(searchImages({ query: 'projector screen', kind: 'room' }).items.some(image => image.path === projectionView.path));
   assert.equal(room.views[0].configurationId, 'normal');
   assert.equal(getRoom('bar-games-room')?.viewCount, room.viewCount);
   const discovery = listRooms({ query: 'permanent raised stage' });
@@ -93,5 +99,5 @@ test('Club Alex opens on the permanent-stage speakeasy and retains a reversible 
   const galleryPaths = gallery?.rooms.filter(view => clubIds.includes(view.roomId)).map(view => view.path);
   const mcpPaths = [...room.views, ...backstage.views].map(view => view.path);
   assert.equal(JSON.stringify(galleryPaths), JSON.stringify(mcpPaths));
-  assert.ok(mcpPaths.every(path => /\/club-alex-2026-11-(?:24|25|30)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
+  assert.ok(mcpPaths.every(path => /\/club-alex-2026-(?:11-(?:24|25|30)|12-02)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
 });
