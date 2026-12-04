@@ -29,7 +29,12 @@ test('the apartment tour and MCP share a catalogue with deployable images', () =
     // Published editor uploads are served by the room-media endpoint.
     if (/^images\/albury\/managed\/[a-f0-9]{64}\.webp$/.test(view.path)) continue;
     const image = fs.readFileSync(view.path);
-    assert.equal(image.toString('ascii', 8, 12), 'WEBP', view.path);
+    if (/^images\/albury\/house-at-work\/\d{4}-\d{2}-\d{2}\/[^/]+\.jpg$/.test(view.path)) {
+      assert.equal(image.subarray(0, 3).toString('hex'), 'ffd8ff', view.path);
+      assert.equal(image.subarray(-2).toString('hex'), 'ffd9', view.path);
+    } else {
+      assert.equal(image.toString('ascii', 8, 12), 'WEBP', view.path);
+    }
   }
 });
 

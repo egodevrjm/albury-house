@@ -80,7 +80,10 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   assert.match(stage.description, /north-wall stage door.*Backstage Store \/ Preparation Room/);
   const backstage = getRoom('backstage-store-preparation-room', 'upper-basement');
   assert.ok(backstage);
-  assert.equal(backstage.viewCount, 1);
+  assert.equal(backstage.viewCount, 2);
+  const workScene = backstage.views.find(view => view.viewSlug === 'getting-the-stage-ready');
+  assert.ok(workScene);
+  assert.equal(workScene.path, 'images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg');
   assert.match(backstage.description, /10 by 12 ft/);
   assert.match(backstage.description, /bench.*large brass-framed mirror.*vertical.*sconces/);
   assert.match(backstage.description, /opal ceiling light/);
@@ -99,5 +102,7 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   const galleryPaths = gallery?.rooms.filter(view => clubIds.includes(view.roomId)).map(view => view.path);
   const mcpPaths = [...room.views, ...backstage.views].map(view => view.path);
   assert.equal(JSON.stringify(galleryPaths), JSON.stringify(mcpPaths));
-  assert.ok(mcpPaths.every(path => /\/club-alex-2026-(?:11-(?:24|25|30)|12-02)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
+  assert.ok(fs.existsSync(String(workScene.path)));
+  const designPaths = mcpPaths.filter(path => path !== workScene.path);
+  assert.ok(designPaths.every(path => /\/club-alex-2026-(?:11-(?:24|25|30)|12-02)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
 });
