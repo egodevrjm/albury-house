@@ -1,7 +1,91 @@
 {
   "schemaVersion": 1,
-  "intro": "The work that keeps Albury running, from morning prep in the kitchen to fresh linen upstairs, the garden borders and a recording session about to begin.",
+  "intro": "The daily work of Albury House, from the first delivery at the mews to the last entry in the overnight log.",
   "scenes": [
+    {
+      "id": "checking-the-delivery",
+      "title": "Checking the delivery",
+      "image": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
+      "description": "Kitchen porter Peter Collins checks the delivery in the mews staging room. The produce crates sit on a trolley, clear of the route to the service corridor.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery"
+    },
+    {
+      "id": "stems-for-the-house",
+      "title": "Stems for the house",
+      "image": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
+      "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement are ready for the next rooms.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/stems-for-the-house"
+    },
+    {
+      "id": "tomorrows-rota",
+      "title": "Tomorrow’s rota",
+      "image": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
+      "description": "Ottilie Marchant and Louise Baines go over the next day’s rota at the staff office desk.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/staff-office/tomorrows-rota"
+    },
+    {
+      "id": "the-next-fitting",
+      "title": "The next fitting",
+      "image": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
+      "description": "Frankie Doran checks a jacket against the rest of an outfit while Malik Thompson rolls another look onto the fitting floor.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/the-next-fitting"
+    },
+    {
+      "id": "pressing-a-jacket",
+      "title": "Pressing a jacket",
+      "image": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
+      "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/laundry-garment-care/pressing-a-jacket"
+    },
+    {
+      "id": "before-the-first-swim",
+      "title": "Before the first swim",
+      "image": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
+      "description": "Leander Shaw takes a routine water sample beside the lap pool before the first swimmer arrives.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/25-metre-lap-pool/before-the-first-swim"
+    },
+    {
+      "id": "the-engineers-round",
+      "title": "The engineer’s round",
+      "image": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
+      "description": "Martin Keane makes a note beside the pool plant during his routine round.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/plant-water-systems/the-engineers-round"
+    },
+    {
+      "id": "setting-the-dining-table",
+      "title": "Setting the dining table",
+      "image": "images/albury/house-at-work/2026-12-04/setting-the-dining-table.jpg",
+      "description": "Crispin Vale lines up the place settings while Harjit Sethi places the folded napkins. The table is still being laid for dinner.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/setting-the-dining-table"
+    },
+    {
+      "id": "getting-the-stage-ready",
+      "title": "Getting the stage ready",
+      "image": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
+      "description": "Owen Llewellyn checks a microphone case in the backstage store before the band arrives.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready"
+    },
+    {
+      "id": "the-projection-check",
+      "title": "The projection check",
+      "image": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
+      "description": "Imogen Straker checks the cinema picture from the rear projection booth before a screening.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/the-projection-check"
+    },
+    {
+      "id": "after-the-rain",
+      "title": "After the rain",
+      "image": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
+      "description": "Callum Reed sets wet boots on the drip tray and hangs an umbrella in the garden-side boot room.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain"
+    },
+    {
+      "id": "night-desk",
+      "title": "At the night desk",
+      "image": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
+      "description": "Niall Bracken writes up the overnight log at the mews desk after the last arrival.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk"
+    },
     {
       "id": "morning-prep",
       "title": "Morning prep",

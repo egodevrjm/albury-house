@@ -197,6 +197,14 @@
           "roomId": "plant-water-systems"
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
+          "title": "The engineer’s round — House at Work",
+          "description": "Martin Keane makes a note beside the pool plant during his routine round.",
+          "roomName": "Plant & Water Systems",
+          "roomId": "plant-water-systems",
+          "viewSlug": "the-engineers-round"
+        },
+        {
           "path": "images/albury/lower-basement/12-lower-escape-service-passage.webp",
           "title": "Protected Service Passage",
           "description": "The essential protected route linking wellness, cellar, plant and the rear service core.",
@@ -216,6 +224,14 @@
           "path": "images/albury/guide-expansion/25-metre-lap-pool-closer-perspective.webp",
           "roomName": "25-Metre Lap Pool",
           "roomId": "25-metre-lap-pool"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
+          "title": "Before the first swim — House at Work",
+          "description": "Leander Shaw takes a routine water sample beside the lap pool before the first swimmer arrives.",
+          "roomName": "25-Metre Lap Pool",
+          "roomId": "25-metre-lap-pool",
+          "viewSlug": "before-the-first-swim"
         },
         {
           "title": "Professional Gym — Closer Perspective",
@@ -430,6 +446,14 @@
           "imageVersion": "20261129-tour-media"
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
+          "title": "Getting the stage ready — House at Work",
+          "description": "Owen Llewellyn checks a microphone case in the backstage store before the band arrives.",
+          "roomName": "Backstage Store / Preparation Room",
+          "roomId": "backstage-store-preparation-room",
+          "viewSlug": "getting-the-stage-ready"
+        },
+        {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
           "title": "Cinema Approach",
           "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, principal stair and lift, and the service core at the east end. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
@@ -571,6 +595,14 @@
           ]
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
+          "title": "Tomorrow’s rota — House at Work",
+          "description": "Ottilie Marchant and Louise Baines go over the next day’s rota at the staff office desk.",
+          "roomName": "Staff Office",
+          "roomId": "staff-office",
+          "viewSlug": "tomorrows-rota"
+        },
+        {
           "path": "images/albury/upper-basement/service-2026-11-30/mews-loading-from-ramp.jpg",
           "title": "Mews Garage & Loading Court — Van Unloading",
           "description": "A delivery van unloads under cover at the foot of the screened Duchess of Bedford Walk ramp. The loading apron stays clear for trolleys going to the glazed receiving doors. Alex’s midnight-green 2025 Aston Martin Vanquish and the house Range Rovers park in separate side bays, with charging in the parking area.",
@@ -594,6 +626,14 @@
           ]
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
+          "title": "At the night desk — House at Work",
+          "description": "Niall Bracken writes up the overnight log at the mews desk after the last arrival.",
+          "roomName": "Security & Mews Vestibule",
+          "roomId": "security-mews-vestibule",
+          "viewSlug": "night-desk"
+        },
+        {
           "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
           "title": "Delivery & Staging — Receiving to Service Corridor",
           "description": "Accepted deliveries are sorted here. The flower sink, garment rail, shelving and parked equipment sit at the edges so trolleys can turn and leave through the double doors. The service corridor leads to the shared goods lift at the street-end core.",
@@ -604,6 +644,14 @@
             "09-delivery-staging-additional-view"
           ],
           "imageVersion": "upper-service-20261130"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
+          "title": "Checking the delivery — House at Work",
+          "description": "Kitchen porter Peter Collins checks the delivery in the mews staging room. The produce crates sit on a trolley, clear of the route to the service corridor.",
+          "roomName": "Delivery & Staging",
+          "roomId": "delivery-staging",
+          "viewSlug": "checking-the-delivery"
         },
         {
           "path": "images/albury/upper-basement/10-laundry-garment-care.webp",
@@ -698,6 +746,14 @@
           "roomId": "laundry-garment-care"
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
+          "title": "Pressing a jacket — House at Work",
+          "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
+          "roomName": "Laundry & Garment Care",
+          "roomId": "laundry-garment-care",
+          "viewSlug": "pressing-a-jacket"
+        },
+        {
           "title": "Cinema — Closer Perspective",
           "description": "A dark acoustic screening room with consistent navy-to-black velvet seating, rust-gold cushions and warm bronze detailing, used for films, concert footage and private rough cuts. A closer perspective of the established arrangement. The twenty-seat cinema has a rear projection booth with 70mm, 35mm and full digital capability, built out and installed by Bell Theatre Services. Cinema acoustics and sound are by Albury Acoustics; Studio Ashby coordinated the commissions.",
           "path": "images/albury/guide-expansion/cinema-closer-perspective.webp",
@@ -785,6 +841,14 @@
           "eventCapacity": {
             "seated": 20
           }
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
+          "title": "The projection check — House at Work",
+          "description": "Imogen Straker checks the cinema picture from the rear projection booth before a screening.",
+          "roomName": "Cinema",
+          "roomId": "cinema",
+          "viewSlug": "the-projection-check"
         }
       ],
       "level": "Upper Basement",
@@ -1179,6 +1243,14 @@
           "roomId": "boot-room"
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
+          "title": "After the rain — House at Work",
+          "description": "Callum Reed sets wet boots on the drip tray and hangs an umbrella in the garden-side boot room.",
+          "roomName": "Boot Room",
+          "roomId": "boot-room",
+          "viewSlug": "after-the-rain"
+        },
+        {
           "path": "images/albury/ground-floor/12-flower-room.webp",
           "title": "Flower Room",
           "description": "A real floristry workroom sized to support the house and its events, full of vases, buckets and arrangements in progress.",
@@ -1198,6 +1270,14 @@
           "description": "The housekeeper and florist cut, build and sort the weekly arrangements at the long worktable before they move through the service spine.",
           "roomName": "Flower Room",
           "roomId": "flower-room"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
+          "title": "Stems for the house — House at Work",
+          "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement are ready for the next rooms.",
+          "roomName": "Flower Room",
+          "roomId": "flower-room",
+          "viewSlug": "stems-for-the-house"
         },
         {
           "path": "images/albury/ground-floor/13-housekeeping-workroom.webp",
@@ -1324,6 +1404,14 @@
             "standing": 25,
             "includedInWholeHouseGuestLimit": false
           }
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/setting-the-dining-table.jpg",
+          "title": "Setting the dining table — House at Work",
+          "description": "Crispin Vale lines up the place settings while Harjit Sethi places the folded napkins. The table is still being laid for dinner.",
+          "roomName": "Dining Room",
+          "roomId": "dining-room",
+          "viewSlug": "setting-the-dining-table"
         },
         {
           "title": "Garden Room — Closer Perspective",
@@ -2213,6 +2301,14 @@
           "roomName": "Current-Season Dressing",
           "roomId": "current-season-dressing",
           "viewSlug": "current-season-dressing-closer-perspective"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
+          "title": "The next fitting — House at Work",
+          "description": "Frankie Doran checks a jacket against the rest of an outfit while Malik Thompson rolls another look onto the fitting floor.",
+          "roomName": "Current-Season Dressing",
+          "roomId": "current-season-dressing",
+          "viewSlug": "the-next-fitting"
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-main.webp",
