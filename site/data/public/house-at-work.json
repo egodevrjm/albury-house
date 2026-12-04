@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "intro": "Quiet moments behind a house full of guests: plates finished, glasses polished and fresh linen ready for the next room.",
+  "intro": "The work that keeps Albury running, from morning prep in the kitchen to fresh linen upstairs, the garden borders and a recording session about to begin.",
   "scenes": [
+    {
+      "id": "morning-prep",
+      "title": "Morning prep",
+      "image": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
+      "description": "Rafael Bellocq trims fine beans at the island while Tolly Venn tends two stockpots and a tray of brown shrimp at the range. Bethan Pritchard halves apricots at the pastry bench as Dean Wilkes puts away a crate of lemons.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep"
+    },
+    {
+      "id": "along-the-garden-border",
+      "title": "Along the garden border",
+      "image": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
+      "description": "Clem Frobisher cuts back spent flower heads along the lawn. Alice Hargreaves gathers the cuttings into a wheelbarrow on the stone path.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border"
+    },
+    {
+      "id": "fresh-linen-upstairs",
+      "title": "Fresh linen upstairs",
+      "image": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
+      "description": "Amina Yusuf tucks in a fresh sheet in Guest Bedroom Two while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/fresh-linen-upstairs"
+    },
+    {
+      "id": "before-the-first-take",
+      "title": "Before the first take",
+      "image": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
+      "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room before a recording session.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/before-the-first-take"
+    },
     {
       "id": "before-dessert",
       "title": "Before dessert",

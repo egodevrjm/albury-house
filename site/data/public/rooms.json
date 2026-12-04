@@ -1302,6 +1302,14 @@
           "roomId": "principal-kitchen-breakfast-room"
         },
         {
+          "path": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
+          "title": "Morning prep — House at Work",
+          "description": "Rafael Bellocq trims fine beans at the island while Tolly Venn tends two stockpots and a tray of brown shrimp at the range. Bethan Pritchard halves apricots at the pastry bench as Dean Wilkes puts away a crate of lemons.",
+          "roomName": "Principal Kitchen & Breakfast Room",
+          "roomId": "principal-kitchen-breakfast-room",
+          "viewSlug": "morning-prep"
+        },
+        {
           "title": "Dining Room — Closer Perspective",
           "description": "A lived-in ten-seat room with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/dining-room-closer-perspective.webp",
@@ -1443,6 +1451,14 @@
             "standingLayout": "cleared live room"
           },
           "imageVersion": "20261129-tour-media"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
+          "title": "Before the first take — House at Work",
+          "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room before a recording session.",
+          "roomName": "Studio Albury — Live Room",
+          "roomId": "live-tracking-room",
+          "viewSlug": "before-the-first-take"
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
@@ -1819,6 +1835,14 @@
           "path": "images/albury/guide-expansion/guest-bedroom-two-closer-perspective.webp",
           "roomName": "Guest Bedroom Two",
           "roomId": "guest-bedroom-two"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
+          "title": "Fresh linen upstairs — House at Work",
+          "description": "Amina Yusuf tucks in a fresh sheet in Guest Bedroom Two while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
+          "roomName": "Guest Bedroom Two",
+          "roomId": "guest-bedroom-two",
+          "viewSlug": "fresh-linen-upstairs"
         },
         {
           "title": "Guest Bedroom Three — Closer Perspective",
@@ -2510,6 +2534,14 @@
             "standingLayout": "good weather"
           },
           "viewSlug": "12-marquee-event-configuration"
+        },
+        {
+          "path": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
+          "title": "Along the garden border — House at Work",
+          "description": "Clem Frobisher cuts back spent flower heads along the lawn. Alice Hargreaves gathers the cuttings into a wheelbarrow on the stone path.",
+          "roomName": "Garden & Lawn",
+          "roomId": "garden-lawn",
+          "viewSlug": "along-the-garden-border"
         }
       ],
       "kind": "outdoor",

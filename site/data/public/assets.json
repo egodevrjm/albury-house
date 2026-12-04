@@ -2518,6 +2518,26 @@
       "id": "images.albury.upper.basement.club.alex.projector.screen",
       "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
       "format": "jpg"
+    },
+    {
+      "id": "images.albury.house-at-work.morning-prep",
+      "path": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.house-at-work.along-the-garden-border",
+      "path": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.house-at-work.fresh-linen-upstairs",
+      "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.house-at-work.before-the-first-take",
+      "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
+      "format": "jpg"
     }
   ]
 }
