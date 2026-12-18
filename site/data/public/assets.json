@@ -2733,6 +2733,166 @@
       "id": "images.albury.the.cedars.doors.hazel.rowan.willow",
       "path": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
       "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.magnolia.entrance",
+      "path": "images/albury/the-cedars/doors/magnolia-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.magnolia.desk",
+      "path": "images/albury/the-cedars/suites/magnolia-desk.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.mulberry.entrance",
+      "path": "images/albury/the-cedars/doors/mulberry-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.mulberry.hearth",
+      "path": "images/albury/the-cedars/suites/mulberry-hearth.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.mulberry.shower",
+      "path": "images/albury/the-cedars/suites/mulberry-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.wisteria.entrance",
+      "path": "images/albury/the-cedars/doors/wisteria-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.wisteria.bedroom",
+      "path": "images/albury/the-cedars/suites/wisteria-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.wisteria.chairs",
+      "path": "images/albury/the-cedars/suites/wisteria-chairs.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.wisteria.shower",
+      "path": "images/albury/the-cedars/suites/wisteria-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.quince.entrance",
+      "path": "images/albury/the-cedars/doors/quince-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.quince.bedroom",
+      "path": "images/albury/the-cedars/suites/quince-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.quince.desk",
+      "path": "images/albury/the-cedars/suites/quince-desk.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.quince.shower",
+      "path": "images/albury/the-cedars/suites/quince-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.damson.entrance",
+      "path": "images/albury/the-cedars/doors/damson-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.damson.bedroom",
+      "path": "images/albury/the-cedars/suites/damson-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.damson.seat",
+      "path": "images/albury/the-cedars/suites/damson-seat.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.damson.shower",
+      "path": "images/albury/the-cedars/suites/damson-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.fig.entrance",
+      "path": "images/albury/the-cedars/doors/fig-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.fig.bedroom",
+      "path": "images/albury/the-cedars/suites/fig-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.fig.reading",
+      "path": "images/albury/the-cedars/suites/fig-reading.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.fig.shower",
+      "path": "images/albury/the-cedars/suites/fig-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.hazel.entrance",
+      "path": "images/albury/the-cedars/doors/hazel-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.hazel.joined",
+      "path": "images/albury/the-cedars/suites/hazel-joined.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.hazel.shower",
+      "path": "images/albury/the-cedars/suites/hazel-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.rowan.entrance",
+      "path": "images/albury/the-cedars/doors/rowan-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.rowan.bedroom",
+      "path": "images/albury/the-cedars/suites/rowan-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.rowan.joined",
+      "path": "images/albury/the-cedars/suites/rowan-joined.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.rowan.shower",
+      "path": "images/albury/the-cedars/suites/rowan-shower.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.willow.entrance",
+      "path": "images/albury/the-cedars/doors/willow-entrance.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.willow.bedroom",
+      "path": "images/albury/the-cedars/suites/willow-bedroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.willow.twins",
+      "path": "images/albury/the-cedars/suites/willow-twins.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.suites.willow.shower",
+      "path": "images/albury/the-cedars/suites/willow-shower.jpg",
+      "format": "jpg"
     }
   ]
 }

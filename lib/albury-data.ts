@@ -278,7 +278,7 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
     });
   };
   for (const asset of assets) add(asset, "asset");
-  for (const room of rooms) for (const view of room.views) add(view, "room", view.title, view.doorCaption ?? view.description);
+  for (const room of rooms) for (const view of room.views) add(view, "room", view.title, view.description);
   for (const item of items) add(item, "collection", item.title, item.description);
   for (const item of Object.values(culinary.media)) add(item, "culinary", item.title, item.description);
   for (const dish of Object.values(diningCalendar.dishes)) {
@@ -438,6 +438,9 @@ export function getRoom(id: string, floorId?: string) {
     suiteGuideUrl: PUBLIC_BASE_URL + "/THE_CEDARS.html",
     suites: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.views[0]?.suiteName).map(r => ({
       name: r.views[0].suiteName, roomId: r.id, bed: r.views[0].bed, convertible: r.views[0].convertible, artworks:r.artworks,
+      tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/" + r.id,
+      coverUrl: imageUrl(r.views.find(v=>v.doorView)?.path),
+      interiorViewCount: r.views.filter(v=>!v.doorView).length,
     })),
     interiorTourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars",
     interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars").map(r => ({

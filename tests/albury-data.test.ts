@@ -315,7 +315,14 @@ test("The Cedars has a separate interior tour, with flexible bedding and two vie
     const room=getRoom(String(suite.name))!;
     assert.equal(room.id,suite.roomId);
     assert.equal(room.artworks?.length,1);
-    assert.ok(room.views.some(v=>v.doorView));
+    assert.ok(!room.views[0].doorView);
+    assert.equal(room.views.filter(v=>v.doorView).length,1);
+    assert.match(String(suite.coverUrl), new RegExp("/" + String(suite.name).toLowerCase() + "-entrance.jpg$"));
+    const photos=room.views.filter(v=>!v.doorView);
+    assert.ok(new Set(photos.map(v=>v.path)).size>=3);
+    assert.ok(photos.some(v=>String(v.viewSlug).endsWith("-shower")));
+    assert.ok(room.views.every(v=>v.suiteName===suite.name));
+    assert.equal(suite.interiorViewCount,photos.length);
   }
   assert.match(guest.description, /twelve a bed each/);
   assert.equal(getFloor("cedars"), undefined);
@@ -323,10 +330,12 @@ test("The Cedars has a separate interior tour, with flexible bedding and two vie
   assert.equal(rooms.total, 19);
   assert.equal(guest.interiors?.length, rooms.total);
   const views = rooms.items.flatMap(r => getRoom(r.id)!.views);
-  assert.equal(views.length, 24);
-  assert.equal(views.filter(v=>!v.doorView).length,15);
-  assert.equal(new Set(views.map(v=>v.path)).size, 18);
-  const images = searchImages({query:"The Cedars", kind:"room", limit:50}).items;
+  assert.equal(views.length, 48);
+  assert.equal(new Set(views.filter(v=>v.doorView).map(v=>v.path)).size,9);
+  assert.equal(new Set(views.filter(v=>v.suiteName&&!v.doorView).map(v=>v.path)).size,27);
+  assert.equal(views.filter(v=>!v.doorView).length,39);
+  assert.equal(new Set(views.map(v=>v.path)).size, 47);
+  const images = searchImages({query:"The Cedars", kind:"room", limit:100}).items;
   for (const v of views) assert.ok(images.some(i => i.path === v.path), String(v.path));
   assert.equal(getRoom("cedars-dining-room")!.viewCount, 2);
   assert.match(getRoom("cedars-convertible-suite")!.description, /two full-size single beds/);

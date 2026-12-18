@@ -25,8 +25,18 @@
 #cedars-stay dd{font:clamp(32px,4vw,52px)/1 Georgia,serif;margin:0}
 @media(max-width:820px){#cedars-stay{display:block}#cedars-stay dl{min-width:0;margin:20px 0 0}#cedars-stay dt{font-size:12px}}
 
-.room-card-image[data-door]:not([data-door=""]){aspect-ratio:3/2;overflow:hidden;background:#e8ddc7}
-.room-card-image[data-door]:not([data-door=""]) img{height:100%;width:100%;object-fit:cover;transform:scale(1.8);transition:none}
-.room-card-image[data-door="left"] img{transform-origin:10% 35%}
-.room-card-image[data-door="centre"] img{transform-origin:50% 35%}
-.room-card-image[data-door="right"] img{transform-origin:90% 35%}
+
+.cedars-group{grid-column:1/-1;min-width:0}
+.cedars-group>h2{font:normal clamp(32px,4vw,48px)/1.2 Georgia,serif;letter-spacing:-.025em;border-bottom:1px solid #cfc5b3;margin:0 0 24px;padding:0 0 14px}
+.cedars-group+.cedars-group{margin-top:22px}
+.suite-entry{min-width:0;text-align:center}
+.suite-card .room-card-image{background:none}
+.suite-card .room-card-image img,.suite-card:hover .room-card-image img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;transform:none}
+.suite-card h2{margin:16px 0 6px}
+.enter-suite{display:inline-block;color:#254731;font:600 13px/1.6 system-ui,sans-serif;margin-top:9px}
+.suite-card:hover .enter-suite{text-decoration:underline;text-underline-offset:4px}
+.door-thumb img{object-fit:contain;background:#e5dfd1}
+.suite-dialog .room-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.suite-dialog .room-thumb span{font-size:12px}
+@media(min-width:761px){.cedars-group .room-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.cedars-group:first-child .suite-card{max-width:84vw;margin:auto}}

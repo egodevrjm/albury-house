@@ -366,8 +366,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "An ivory magnolia opens across a celadon door. Inside, a striped scalloped headboard faces the garden light. The writing desk looks into the trees, and the private shower room has twin basins.",
-        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
-        "doorPosition": "left",
+        "doorPath": "images/albury/the-cedars/doors/magnolia-entrance.jpg",
         "art": {
           "id": "cedars-magnolia-orozco",
           "artist": "Gabriel Orozco",
@@ -378,7 +377,13 @@
           "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
           "placement": "Beside the garden-facing desk",
           "detail": "Orozco superimposed part of his garden plan on an aerial photograph taken five years after planting. From Magnolia’s desk, a guest can compare it with a London garden in its first season."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-garden-suite",
+        "interiorPaths": [
+          "images/albury/the-cedars/garden-suite.jpg",
+          "images/albury/the-cedars/suites/magnolia-desk.jpg",
+          "images/albury/the-cedars/shower-room.jpg"
+        ]
       },
       {
         "name": "Mulberry",
@@ -387,8 +392,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "Dark mulberries hang against butter cream. This former study retains its yellow bookshelves and marble fireplace, with a reading chair by the hearth and a cane-backed bed.",
-        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
-        "doorPosition": "centre",
+        "doorPath": "images/albury/the-cedars/doors/mulberry-entrance.jpg",
         "art": {
           "id": "cedars-mulberry-joffe",
           "artist": "Chantal Joffe",
@@ -399,7 +403,13 @@
           "sourceUrl": "https://houseofvoltaire.org/products/chantal-joffe-maggies-song/",
           "placement": "Beside the reading chair",
           "detail": "Joffe’s daughter Esme plays guitar in the family sitting room. The print takes its title from one of her songs. The whippet drawing stays above the fireplace."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-study-suite",
+        "interiorPaths": [
+          "images/albury/the-cedars/study-suite.jpg",
+          "images/albury/the-cedars/suites/mulberry-hearth.jpg",
+          "images/albury/the-cedars/suites/mulberry-shower.jpg"
+        ]
       },
       {
         "name": "Wisteria",
@@ -408,8 +418,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "Long violet racemes fall across lilac vinyl. A pair of reading chairs overlook the garden in a room of chalk white, lilac and pale oak.",
-        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
-        "doorPosition": "right",
+        "doorPath": "images/albury/the-cedars/doors/wisteria-entrance.jpg",
         "art": {
           "id": "cedars-wisteria-stephenson",
           "artist": "Mary Stephenson",
@@ -420,7 +429,13 @@
           "sourceUrl": "https://houseofvoltaire.org/products/dust-pink-2023-mary-stephenson/",
           "placement": "Between the two reading chairs",
           "detail": "An empty, dusty pink landscape brings a little warmth to the chalk white and lilac of the room."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-wisteria",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/wisteria-bedroom.jpg",
+          "images/albury/the-cedars/suites/wisteria-chairs.jpg",
+          "images/albury/the-cedars/suites/wisteria-shower.jpg"
+        ]
       },
       {
         "name": "Quince",
@@ -429,8 +444,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "Golden quinces and a single white flower fill the door. Butter yellow, warm ivory and woven furniture surround an especially generous writing desk.",
-        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
-        "doorPosition": "left",
+        "doorPath": "images/albury/the-cedars/doors/quince-entrance.jpg",
         "art": {
           "id": "cedars-quince-imai",
           "artist": "Ulala Imai",
@@ -441,7 +455,13 @@
           "sourceUrl": "https://www.countereditions.com/artists/ulala-imai/ulala-imai-melody-8095.html",
           "placement": "Above the writing desk",
           "detail": "A teddy bear and a banana share a still life. The title gives the pair an unlikely musical connection."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-quince",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/quince-bedroom.jpg",
+          "images/albury/the-cedars/suites/quince-desk.jpg",
+          "images/albury/the-cedars/suites/quince-shower.jpg"
+        ]
       },
       {
         "name": "Damson",
@@ -450,8 +470,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "Purple damsons hang on a dusty pink ground. A deep window seat, natural linen and pale ash soften the plum colours inside.",
-        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
-        "doorPosition": "centre",
+        "doorPath": "images/albury/the-cedars/doors/damson-entrance.jpg",
         "art": {
           "id": "cedars-damson-party",
           "artist": "Nicolas Party",
@@ -462,7 +481,13 @@
           "sourceUrl": "https://www.countereditions.com/nicolas-party-8098.html",
           "placement": "Opposite the window seat",
           "detail": "A bowl of peaches takes on the colour of the damsons on the door."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-damson",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/damson-bedroom.jpg",
+          "images/albury/the-cedars/suites/damson-seat.jpg",
+          "images/albury/the-cedars/suites/damson-shower.jpg"
+        ]
       },
       {
         "name": "Fig",
@@ -471,8 +496,7 @@
         "bed": "Fixed super king",
         "convertible": false,
         "description": "A cut fig shows its coral centre against terracotta. Broad olive leaves on the door lead into a Mediterranean palette of warm clay and green.",
-        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
-        "doorPosition": "right",
+        "doorPath": "images/albury/the-cedars/doors/fig-entrance.jpg",
         "art": {
           "id": "cedars-fig-showering",
           "artist": "Antonia Showering",
@@ -483,7 +507,13 @@
           "sourceUrl": "https://www.countereditions.com/us/medium/lithograph/ica-75-years-antonia-showering-8078.html",
           "placement": "On the wall facing the bed",
           "detail": "Figures wade through water beneath distant hills. The further they move into the water, the harder it becomes to tell bodies from reflections."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-fig",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/fig-bedroom.jpg",
+          "images/albury/the-cedars/suites/fig-reading.jpg",
+          "images/albury/the-cedars/suites/fig-shower.jpg"
+        ]
       },
       {
         "name": "Hazel",
@@ -492,8 +522,7 @@
         "bed": "Zip-and-link super king or two full-size single beds",
         "convertible": true,
         "description": "Hazelnuts and catkins cover the ochre door. Checked headboards, individual reading lights and two little sailing prints dress the twin arrangement. A luggage bench stands by the wardrobe.",
-        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
-        "doorPosition": "left",
+        "doorPath": "images/albury/the-cedars/doors/hazel-entrance.jpg",
         "art": {
           "id": "cedars-hazel-johnson",
           "artist": "Rashid Johnson",
@@ -504,7 +533,13 @@
           "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
           "placement": "Opposite the two beds",
           "detail": "Johnson’s boat, drawn in restless marks, faces the two small sailing prints above the headboards. Both guests get the same view when the beds are apart."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-convertible-suite",
+        "interiorPaths": [
+          "images/albury/the-cedars/convertible-suite.jpg",
+          "images/albury/the-cedars/suites/hazel-joined.jpg",
+          "images/albury/the-cedars/suites/hazel-shower.jpg"
+        ]
       },
       {
         "name": "Rowan",
@@ -513,8 +548,7 @@
         "bed": "Zip-and-link super king or two full-size single beds",
         "convertible": true,
         "description": "Orange-red berries stand out against ivory. The room has soft coral and oatmeal textiles, graphic patterns and a reading light for each guest.",
-        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
-        "doorPosition": "centre",
+        "doorPath": "images/albury/the-cedars/doors/rowan-entrance.jpg",
         "art": {
           "id": "cedars-rowan-ilori",
           "artist": "Yinka Ilori",
@@ -525,7 +559,13 @@
           "sourceUrl": "https://cristearoberts.com/viewing-room/86-yinka-ilori-melodious-flower/",
           "placement": "Above the luggage bench",
           "detail": "A single flower in three colours fills a square just forty centimetres across. Guests see it as they put down their bags."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-rowan",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/rowan-bedroom.jpg",
+          "images/albury/the-cedars/suites/rowan-joined.jpg",
+          "images/albury/the-cedars/suites/rowan-shower.jpg"
+        ]
       },
       {
         "name": "Willow",
@@ -534,8 +574,7 @@
         "bed": "Zip-and-link super king or two full-size single beds",
         "convertible": true,
         "description": "Slender green leaves trail down a celadon door. Pale green, chalk white and natural wood keep the room light and quiet.",
-        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
-        "doorPosition": "right",
+        "doorPath": "images/albury/the-cedars/doors/willow-entrance.jpg",
         "art": {
           "id": "cedars-willow-leite",
           "artist": "Patricia Leite",
@@ -546,7 +585,13 @@
           "sourceUrl": "https://shop.whitechapelgallery.org/products/patricia-leite-untitled-2024",
           "placement": "By the window, out of direct sunlight",
           "detail": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall gives guests space to look closely."
-        }
+        },
+        "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-willow",
+        "interiorPaths": [
+          "images/albury/the-cedars/suites/willow-bedroom.jpg",
+          "images/albury/the-cedars/suites/willow-twins.jpg",
+          "images/albury/the-cedars/suites/willow-shower.jpg"
+        ]
       }
     ]
   }
