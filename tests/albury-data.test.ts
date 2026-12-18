@@ -260,3 +260,13 @@ test("staff facilities sit behind the guest boundary without adding a floor or g
   assert.match(getRoom("friends-floor-landing")!.description, /Guests stay on the suite side/);
   assert.match(getRoom("linen-housekeeping-workroom")!.description, /staff-only/);
 });
+
+test("the open stair ends at raised ground and the basement stairs have separate views", () => {
+  const hall = getRoom("new-main-stair-hall")!;
+  assert.match(hall.description, /open main stairwell starts at raised ground/i);
+  assert.match(String(hall.views[0].path), /main-stair-raised-ground\.jpg$/);
+  assert.match(String(hall.views[1].path), /main-stair-top-down\.jpg$/);
+  assert.ok(hall.views.some(v => String(v.path).endsWith("/club-alex-descent.jpg")));
+  assert.ok(getRoom("spa-arrival-gallery")!.views.some(v => String(v.path).endsWith("/spa-descent.jpg")));
+  assert.doesNotMatch(JSON.stringify(hall), /main-stair-in-use\.webp|02-main-stair-hall\.webp|red glow visible from the main stair hall/);
+});

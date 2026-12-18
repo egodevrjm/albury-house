@@ -12,12 +12,20 @@
           "title": "Spa Arrival Gallery",
           "description": "The quiet threshold to a fully subterranean private wellness floor, lit entirely from within.",
           "roomName": "Spa Arrival Gallery",
-          "roomId": "spa-arrival-gallery"
+          "roomId": "spa-arrival-gallery",
+          "roomDescription": "A separate stone stair leads into the spa arrival gallery in the lower basement. Concealed lighting picks out each tread on the way down to the wellness floor."
         },
         {
           "path": "images/albury/lower-basement/new-views/00-spa-arrival-gallery.webp",
           "title": "Spa Arrival Gallery — Additional View",
           "description": "Alternative view. The quiet threshold to a fully subterranean private wellness floor, lit entirely from within.",
+          "roomName": "Spa Arrival Gallery",
+          "roomId": "spa-arrival-gallery"
+        },
+        {
+          "path": "images/albury/stair-circulation/2026-11-26/spa-descent.jpg",
+          "title": "Separate Stair to the Spa",
+          "description": "Warm light catches the stone treads and bronze handrail as the stair turns into the lower-basement spa arrival gallery. This descent is separate from the Club Alex stair and the open stairwell upstairs.",
           "roomName": "Spa Arrival Gallery",
           "roomId": "spa-arrival-gallery"
         },
@@ -456,7 +464,7 @@
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
           "title": "Cinema Approach",
-          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, principal stair and lift, and the service core at the east end. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
+          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
           "roomName": "Cinema Approach",
           "roomId": "cinema-approach",
           "eventCapacity": {
@@ -467,7 +475,7 @@
         {
           "path": "images/albury/upper-basement/new-views/01b-cinema-approach-lobby.webp",
           "title": "Cinema Approach — Additional View",
-          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, principal stair and lift, and the service core at the east end. Alternative view. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
+          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. Alternative view. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
           "roomName": "Cinema Approach",
           "roomId": "cinema-approach",
           "eventCapacity": {
@@ -914,23 +922,37 @@
           }
         },
         {
-          "path": "images/albury/ground-floor/02-main-stair-hall.webp",
-          "title": "New Main Stair Hall",
-          "description": "An entirely new architectural stair and contemporary-art spine for the merged house: dramatic, youthful and free of preserved-staircase sentiment.",
+          "path": "images/albury/stair-circulation/2026-11-26/main-stair-raised-ground.jpg",
+          "title": "Main Stair Hall — Raised Ground",
+          "description": "The oak handrail curves up beside the Kiefer. Amber and smoked glass pendants hang above the bronze bench. The open stairwell ends here on the herringbone floor. The enclosed stair to Club Alex is beside the passenger lift on the right.",
+          "roomDescription": "The open main stairwell starts at raised ground. A poured-bronze bench stands at the foot of the oak stair, with Anselm Kiefer’s painting beside the first flight. Look down through the amber and smoked glass pendants and you see the herringbone floor of the hall. Beside the passenger lift, a separate enclosed stair leads down past Tracey Emin’s neon to Club Alex. The spa has its own staircase.",
+          "viewSlug": "02-main-stair-hall",
+          "legacySlugs": [
+            "02-main-stair-hall-additional-view",
+            "main-stair-in-use"
+          ],
           "roomName": "New Main Stair Hall",
           "roomId": "new-main-stair-hall"
         },
         {
-          "path": "images/albury/ground-floor/new-views/02-main-stair-hall.webp",
-          "title": "New Main Stair Hall — Additional View",
-          "description": "Alternative view. An entirely new architectural stair and contemporary-art spine for the merged house: dramatic, youthful and free of preserved-staircase sentiment.",
+          "path": "images/albury/stair-circulation/2026-11-26/main-stair-top-down.jpg",
+          "title": "Main Stairwell — Top-Down View",
+          "description": "Looking straight down through the pendants, you can follow the oak rail around the landings to the herringbone floor at raised ground. Daylight falls across the hall from the arched garden doors.",
+          "viewSlug": "15-main-stair-top-down",
           "roomName": "New Main Stair Hall",
           "roomId": "new-main-stair-hall"
         },
         {
-          "path": "images/albury/ground-floor/15-main-stair-top-down.webp",
-          "title": "Main Stair from Above",
-          "description": "Looking down through successive landings makes the pale plaster, slim black rails, oxblood-edged runner, art wall and suspended amber glass read as one new architectural composition.",
+          "path": "images/albury/stair-circulation/2026-11-26/main-stair-art-and-daylight.jpg",
+          "title": "Main Stairwell — Art and Daylight",
+          "description": "From the upper landing, the windows, paintings and amber glass come into view together. A narrow oxblood border follows the dark runner up each flight.",
+          "roomName": "New Main Stair Hall",
+          "roomId": "new-main-stair-hall"
+        },
+        {
+          "path": "images/albury/stair-circulation/2026-11-26/club-alex-descent.jpg",
+          "title": "Separate Stair to Club Alex",
+          "description": "Beside the passenger lift, an enclosed stair leads down to Club Alex in the upper basement. Tracey Emin’s red neon, You Were Always Coming Home, runs along the left wall above the handrail.",
           "roomName": "New Main Stair Hall",
           "roomId": "new-main-stair-hall"
         },
@@ -1424,13 +1446,6 @@
           "eventCapacity": {
             "standing": 40
           }
-        },
-        {
-          "title": "Guests on the Main Stair",
-          "description": "An entirely new architectural stair and contemporary-art spine for the merged house: dramatic, youthful and free of preserved-staircase sentiment. An illustrative scene of the route in everyday use; the people shown are unnamed.",
-          "path": "images/albury/guide-expansion/main-stair-in-use.webp",
-          "roomName": "New Main Stair Hall",
-          "roomId": "new-main-stair-hall"
         },
         {
           "title": "Linen on the Service Route",
