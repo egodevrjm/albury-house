@@ -2893,6 +2893,11 @@
       "id": "images.albury.the.cedars.suites.willow.shower",
       "path": "images/albury/the-cedars/suites/willow-shower.jpg",
       "format": "jpg"
+    },
+    {
+      "id": "images.albury.exterior.the.cedars.guest.terrace",
+      "path": "images/albury/exterior/the-cedars/guest-terrace.jpg",
+      "format": "jpg"
     }
   ]
 }

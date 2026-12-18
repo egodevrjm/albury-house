@@ -2604,6 +2604,14 @@
           "viewSlug": "rafael-bellocq"
         },
         {
+          "path": "images/albury/exterior/the-cedars/guest-terrace.jpg",
+          "title": "The Cedars — From the Private Terrace",
+          "viewSlug": "guest-terrace",
+          "description": "From the private terrace, the lawn stretches north under mature trees. The yew arch on the left leads back to Albury. On the right, espalier pears grow against the brick wall behind the vegetable beds.",
+          "roomId": "the-cedars",
+          "roomName": "The Cedars"
+        },
+        {
           "path": "images/albury/exterior/the-cedars/gardens-map.png",
           "title": "The Cedars — Garden Map of Both Properties",
           "description": "The gardens of Albury House and The Cedars, with north at the top. Follow the path from Albury’s lawn through the yew arch to the guest lawn, fenced terrace and kitchen garden. This illustrated map is a guide to the grounds, not a measured survey.",
@@ -3466,6 +3474,78 @@
           "roomDescription": "A round card table stands beside the dormer windows, with a backgammon board and games on hand. A straight ochre-striped sofa, two armchairs and an apricot footstool face the television.",
           "level": "Top floor",
           "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/guest-terrace.jpg",
+          "title": "The Cedars — From the Private Terrace",
+          "viewSlug": "guest-terrace",
+          "description": "From the private terrace, the lawn stretches north under mature trees. The yew arch on the left leads back to Albury. On the right, espalier pears grow against the brick wall behind the vegetable beds.",
+          "roomId": "cedars-garden",
+          "roomName": "The Cedars garden",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "From the private terrace"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/garden-table.jpg",
+          "title": "The Cedars — Coffee on the Lawn",
+          "description": "A seated view across the lawn towards the rear of The Cedars. The kitchen garden is on the left, the archway back to Albury on the right, and a low fence encloses the private terrace.",
+          "roomName": "The Cedars garden",
+          "roomId": "cedars-garden",
+          "viewSlug": "garden-table",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "Coffee on the lawn"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/yew-arch.jpg",
+          "title": "The Cedars — Through the Yew Arch",
+          "description": "From Albury’s east border, the gravel path passes through the clipped yew arch into The Cedars. Open iron gates frame the guest lawn and a table beyond the hydrangeas.",
+          "roomName": "The Cedars garden",
+          "roomId": "cedars-garden",
+          "viewSlug": "yew-arch",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "Through the yew arch"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/kitchen-garden.jpg",
+          "title": "The Cedars — The Kitchen Garden",
+          "description": "On the east side of The Cedars, pears grow against the brick wall beside raised beds of chard, lettuces, tomatoes and herbs. Clem Frobisher’s team planted the kitchen garden for its first summer.",
+          "roomName": "The Cedars garden",
+          "roomId": "cedars-garden",
+          "viewSlug": "kitchen-garden",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "The kitchen garden"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/rafael-bellocq.jpg",
+          "title": "The Cedars — Rafael Bellocq in the Kitchen Garden",
+          "description": "Rafael Bellocq, Albury’s private chef, stands among the beds at The Cedars with a sprig of basil and a basket of tomatoes and herbs. The lawn and villa are visible behind him.",
+          "roomName": "The Cedars garden",
+          "roomId": "cedars-garden",
+          "viewSlug": "rafael-bellocq",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "Rafael among the beds"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/gardens-map.png",
+          "title": "The Cedars — Garden Map of Both Properties",
+          "description": "The gardens of Albury House and The Cedars, with north at the top. Follow the path from Albury’s lawn through the yew arch to the guest lawn, fenced terrace and kitchen garden. This illustrated map is a guide to the grounds, not a measured survey.",
+          "roomName": "The Cedars garden",
+          "roomId": "cedars-garden",
+          "viewSlug": "gardens-map",
+          "level": "Garden",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
+          "viewLabel": "Map of both gardens"
         }
       ]
     }

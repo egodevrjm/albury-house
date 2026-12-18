@@ -1676,7 +1676,7 @@
           ],
           "x": 70,
           "y": 108,
-          "width": 276,
+          "width": 227,
           "height": 150,
           "kind": "principal",
           "id": "cedars-front-lounge",
@@ -1688,9 +1688,9 @@
           "label": [
             "Garden sitting room"
           ],
-          "x": 366,
+          "x": 316,
           "y": 108,
-          "width": 276,
+          "width": 227,
           "height": 150,
           "kind": "principal",
           "id": "cedars-garden-sitting-room",
@@ -1702,9 +1702,9 @@
           "label": [
             "Dining room"
           ],
-          "x": 662,
+          "x": 562,
           "y": 108,
-          "width": 276,
+          "width": 227,
           "height": 150,
           "kind": "principal",
           "id": "cedars-dining-room",
@@ -1716,9 +1716,9 @@
           "label": [
             "Kitchen and breakfast room"
           ],
-          "x": 958,
+          "x": 808,
           "y": 108,
-          "width": 276,
+          "width": 227,
           "height": 150,
           "kind": "principal",
           "id": "cedars-breakfast-kitchen",
@@ -1730,12 +1730,26 @@
           "label": [
             "Guest cloakroom"
           ],
-          "x": 1254,
+          "x": 1054,
           "y": 108,
-          "width": 276,
+          "width": 227,
           "height": 150,
           "kind": "wet",
           "id": "cedars-cloakroom",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "The Cedars garden"
+          ],
+          "x": 1300,
+          "y": 108,
+          "width": 227,
+          "height": 150,
+          "kind": "principal",
+          "id": "cedars-garden",
           "parentId": null,
           "children": []
         },
@@ -1944,7 +1958,7 @@
       ],
       "arrival": "cedars-front-lounge",
       "headings": [
-        "GROUND FLOOR",
+        "GROUND FLOOR AND GARDEN",
         "SUITES   /   MAGNOLIA TO QUINCE",
         "SUITES   /   DAMSON TO WILLOW",
         "SHARED ROOMS UPSTAIRS"

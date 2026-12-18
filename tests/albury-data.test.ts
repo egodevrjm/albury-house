@@ -291,12 +291,12 @@ test("The Cedars is open for guests and distinct from Albury’s on-call rooms",
   assert.doesNotMatch(JSON.stringify([getSummary(), exterior]), /future staff house|staff-house enclosure|boundary is intact|arch belongs to the future/i);
 });
 
-test("The Cedars gallery keeps its aerial, four garden photographs and shared garden map", () => {
+test("The Cedars gallery keeps its aerial, five garden photographs and shared garden map", () => {
   const guest = getRoom("the-cedars")!;
   const paths = guest.views.map(view => String(view.path));
   assert.match(paths[0], /the-cedars-guest-house\.jpg$/);
   const gallery = searchImages({ query: "The Cedars", kind: "room", limit: 50 });
-  for (const file of ["yew-arch.jpg", "garden-table.jpg", "kitchen-garden.jpg", "rafael-bellocq.jpg", "gardens-map.png"]) {
+  for (const file of ["guest-terrace.jpg", "yew-arch.jpg", "garden-table.jpg", "kitchen-garden.jpg", "rafael-bellocq.jpg", "gardens-map.png"]) {
     const path = "images/albury/exterior/the-cedars/" + file;
     assert.equal(paths.filter(p => p === path).length, 1);
     assert.ok(gallery.items.some(item => item.path === path), file);
@@ -327,14 +327,23 @@ test("The Cedars has a separate interior tour, with flexible bedding and two vie
   assert.match(guest.description, /twelve a bed each/);
   assert.equal(getFloor("cedars"), undefined);
   const rooms = listRooms({floorId:"cedars", limit:50});
-  assert.equal(rooms.total, 19);
-  assert.equal(guest.interiors?.length, rooms.total);
+  assert.equal(rooms.total, 20);
+  assert.equal(guest.interiors?.length, rooms.total-1);
+  const garden=getRoom("cedars-garden","cedars")!;
+  assert.equal(getRoom("The Cedars garden")?.id,garden.id);
+  assert.equal(guest.garden?.roomId,garden.id);
+  assert.equal(guest.garden?.views.length,6);
+  assert.equal(garden.parentRoomId,"the-cedars");
+  assert.ok(rooms.items.some(r=>r.id===garden.id));
+  assert.ok(!guest.interiors?.some(r=>r.id===garden.id));
+  assert.deepEqual(garden.views.map(v=>v.viewSlug),["guest-terrace","garden-table","yew-arch","kitchen-garden","rafael-bellocq","gardens-map"]);
+  assert.ok(garden.views.every(v=>guest.views.some(w=>w.path===v.path)));
   const views = rooms.items.flatMap(r => getRoom(r.id)!.views);
-  assert.equal(views.length, 48);
+  assert.equal(views.length, 54);
   assert.equal(new Set(views.filter(v=>v.doorView).map(v=>v.path)).size,9);
   assert.equal(new Set(views.filter(v=>v.suiteName&&!v.doorView).map(v=>v.path)).size,27);
-  assert.equal(views.filter(v=>!v.doorView).length,39);
-  assert.equal(new Set(views.map(v=>v.path)).size, 47);
+  assert.equal(views.filter(v=>!v.doorView).length,45);
+  assert.equal(new Set(views.map(v=>v.path)).size, 53);
   const images = searchImages({query:"The Cedars", kind:"room", limit:100}).items;
   for (const v of views) assert.ok(images.some(i => i.path === v.path), String(v.path));
   assert.equal(getRoom("cedars-dining-room")!.viewCount, 2);
