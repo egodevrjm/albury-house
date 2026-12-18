@@ -99,3 +99,16 @@ test('Citrus foundations are four distinct core cordials with matching bottle as
   const bloodOrange = await call('get_pantry_item', { item: 'P44' });
   assert.match(bloodOrange.openingAvailability, /seasonal.*reserve/);
 });
+
+test('Rafael is discoverable by his own restaurant, current media work and pantry business', async () => {
+  const rafael = await call('get_household_member', { person: 'rafael-bellocq' });
+  assert.match(rafael.career, /^Rafael made his name as chef-patron of Bellocq/);
+  for (const phrase of ['42-cover', '2019 guide', 'retained it in 2020', 'Saturday Kitchen every third week', 'MasterChef: The Professionals', 'monthly cooking column in FT Weekend Magazine', '30% of Bellocq Foods', 'late 2020 to 2024', 'January 2025']) {
+    assert.ok(rafael.career.includes(phrase), phrase);
+  }
+  for (const query of ['Bellocq Foods', 'MasterChef', 'FT Weekend Magazine']) {
+    const discovery = await call('search_albury', { query, domains: ['staff'] });
+    assert.ok(discovery.results.some((r: { id: string }) => r.id === rafael.id), query);
+  }
+  assert.match(rafael.remit, /Élodie runs the kitchen/);
+});
