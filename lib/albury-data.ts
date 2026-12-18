@@ -419,6 +419,10 @@ export function getRoom(id: string, floorId?: string) {
   } else if (neighbour === "former-no-34-boundary-existing-condition") {
     id = "east-garden-border";
   }
+  if (["cedars-garden","the-cedars-garden","cedars-gardens","the-cedars-gardens"].includes(neighbour) || (floorId==="cedars" && neighbour==="garden")) {
+    id="cedars-garden";
+    if(floorId==="garden"||floorId==="exterior")floorId="cedars";
+  }
   if (floorId === "garden" && ["the-cedars", "east-garden-border"].includes(id)) floorId = "exterior";
   // Keep the existing tour ID and deep links for the staff landing and its adjoining rooms.
   const staffName = normalize(id).replace(/^third-floor\//, "").replace(/\s+/g, "-");
@@ -435,6 +439,8 @@ export function getRoom(id: string, floorId?: string) {
     document.floorId === room.floorId && document.roomIds?.includes(room.localId));
   return { ...room, ...(room.id === "the-cedars" ? {
     interiorSection: "cedars",
+    garden: { roomId: "cedars-garden", tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/cedars-garden",
+      views: room.views.filter(v=>v.path!==room.views[0].path).map(v=>({title:v.title,url:imageUrl(v.path,v.imageVersion)})) },
     suiteGuideUrl: PUBLIC_BASE_URL + "/THE_CEDARS.html",
     suites: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.views[0]?.suiteName).map(r => ({
       name: r.views[0].suiteName, roomId: r.id, bed: r.views[0].bed, convertible: r.views[0].convertible, artworks:r.artworks,
@@ -443,7 +449,7 @@ export function getRoom(id: string, floorId?: string) {
       interiorViewCount: r.views.filter(v=>!v.doorView).length,
     })),
     interiorTourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars",
-    interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars").map(r => ({
+    interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.id !== "cedars-garden").map(r => ({
       id: r.id, name: r.name, level: r.level, description: r.description,
       views: r.views.map(view => ({ title: view.title, url: imageUrl(view.path, view.imageVersion) })),
     })),
