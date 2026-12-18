@@ -36,6 +36,9 @@
  document.querySelector('#room-floors').innerHTML='<a href="#/all">Whole house &amp; grounds</a>'+floors.map(f=>`<a href="#/${f.id}" title="${esc(f.level||(f.id==='cedars'?'Guest house':'Outdoor area'))}">${esc(f.name)}</a>`).join('');
  function renderGrid(){
  const guest=browseFloor==='cedars';
+ const walkLink=document.querySelector('.room-tools a[href^="ALBURY_WALK"]');
+ walkLink.href=guest?'ALBURY_WALK.html#/cedars/cedars-front-lounge':'ALBURY_WALK.html';
+ walkLink.textContent=guest?'Walk The Cedars →':'Walk the house by map →';
  document.querySelector('#cedars-intro').hidden=!guest;
  document.querySelector('#albury-intro').hidden=guest;
  document.querySelector('#cedars-stay').hidden=!guest;

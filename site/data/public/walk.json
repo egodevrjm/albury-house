@@ -1658,6 +1658,212 @@
       "references": [
         "existing-site-before-landscape-works"
       ]
+    },
+    {
+      "id": "cedars",
+      "footprint": {
+        "x": 40,
+        "y": 40,
+        "width": 1520,
+        "height": 865,
+        "note": "Room directory by use"
+      },
+      "rooms": [
+        {
+          "number": "01",
+          "label": [
+            "Front lounge"
+          ],
+          "x": 70,
+          "y": 120,
+          "width": 276,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-front-lounge",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "02",
+          "label": [
+            "Garden sitting room"
+          ],
+          "x": 366,
+          "y": 120,
+          "width": 276,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-garden-sitting-room",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "03",
+          "label": [
+            "Dining room"
+          ],
+          "x": 662,
+          "y": 120,
+          "width": 276,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-dining-room",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "04",
+          "label": [
+            "Kitchen and breakfast room"
+          ],
+          "x": 958,
+          "y": 120,
+          "width": 276,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-breakfast-kitchen",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "05",
+          "label": [
+            "Guest cloakroom"
+          ],
+          "x": 1254,
+          "y": 120,
+          "width": 276,
+          "height": 195,
+          "kind": "wet",
+          "id": "cedars-cloakroom",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "06",
+          "label": [
+            "Garden suite"
+          ],
+          "x": 70,
+          "y": 400,
+          "width": 350,
+          "height": 195,
+          "kind": "guest",
+          "id": "cedars-garden-suite",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "07",
+          "label": [
+            "Garden suite shower room"
+          ],
+          "x": 440,
+          "y": 400,
+          "width": 350,
+          "height": 195,
+          "kind": "wet",
+          "id": "cedars-shower-room",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "08",
+          "label": [
+            "Convertible suite"
+          ],
+          "x": 810,
+          "y": 400,
+          "width": 350,
+          "height": 195,
+          "kind": "guest",
+          "id": "cedars-convertible-suite",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "09",
+          "label": [
+            "Former study suite"
+          ],
+          "x": 1180,
+          "y": 400,
+          "width": 350,
+          "height": 195,
+          "kind": "guest",
+          "id": "cedars-study-suite",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "10",
+          "label": [
+            "First-floor lounge"
+          ],
+          "x": 70,
+          "y": 680,
+          "width": 350,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-reading-lounge",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "11",
+          "label": [
+            "Upstairs pantry"
+          ],
+          "x": 440,
+          "y": 680,
+          "width": 350,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-pantry",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "12",
+          "label": [
+            "Upstairs kitchen"
+          ],
+          "x": 810,
+          "y": 680,
+          "width": 350,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-guest-kitchen",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "13",
+          "label": [
+            "Top-floor lounge"
+          ],
+          "x": 1180,
+          "y": 680,
+          "width": 350,
+          "height": 195,
+          "kind": "principal",
+          "id": "cedars-games-lounge",
+          "parentId": null,
+          "children": []
+        }
+      ],
+      "viewBox": [
+        15,
+        15,
+        1570,
+        915
+      ],
+      "arrival": "cedars-front-lounge",
+      "headings": [
+        "GROUND FLOOR",
+        "GUEST SUITES AND SHOWER ROOM",
+        "SHARED ROOMS UPSTAIRS"
+      ]
     }
   ]
 }

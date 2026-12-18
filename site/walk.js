@@ -2,7 +2,7 @@
  await window.ALBURY_ROOMS_READY;
   'use strict';
   const content = window.ALBURY_CONTENT;
-  const sections = content.rooms.tour.filter(s => s.kind !== 'guest-house');
+  const sections = content.rooms.tour;
   const maps = content.walk.sections;
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -26,7 +26,7 @@
   const entryFor=(s,r)=>flatten(mapFor(s).rooms).find(e=>e.id===r);
   const roomLink=(s,r)=>`ALBURY_HOUSE_TOUR.html#/${encodeURIComponent(s)}/${encodeURIComponent(r)}`;
   const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  $('walk-floors').innerHTML=sections.map(s=>`<button data-floor="${esc(s.id)}">${esc(s.name)}<small>${esc(s.level || 'Grounds & arrivals')}</small></button>`).join('');
+  $('walk-floors').innerHTML=sections.map(s=>`<button data-floor="${esc(s.id)}">${esc(s.name)}<small>${esc(s.level || (s.id==='cedars'?'Guest house':'Grounds & arrivals'))}</small></button>`).join('');
   $('walk-floor-select').innerHTML=sections.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}${s.level && s.level!==s.name?' · '+esc(s.level):''}</option>`).join('');
 
   function labelLines(text,width) {
@@ -65,21 +65,21 @@
   }
   function renderMap() {
     const f=map.footprint;
-    const barrier=map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
+    const barrier=map.headings ? map.headings.map((heading,index)=>`<text x="70" y="${95+280*index}" fill="currentColor" font-size="23" letter-spacing="2">${esc(heading)}</text>`).join('') : map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
     svg.innerHTML=`<defs><pattern id="void-lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#edece2"/><path d="M0 0V14" stroke="#c6c9b9" stroke-width="2"/></pattern></defs><rect class="map-footprint" x="${f.x}" y="${f.y}" width="${f.width}" height="${f.height}"/>${map.rooms.map(renderShape).join('')}${barrier}`;
     svg.setAttribute('aria-label',`${section.name} — interactive schematic. Select a room to explore.`);
     $('map-title').textContent=section.name;
-    $('map-level').textContent=section.kind==='floor' ? section.level : 'Grounds & arrivals';
-    $('floor-view').textContent=section.kind==='floor'?'Floor map':'Area map';
+    $('map-level').textContent=section.kind==='floor' ? section.level : section.id==='cedars'?'Guest house · Room directory':'Grounds & arrivals';
+    $('floor-view').textContent=section.kind==='floor'?'Floor map':section.id==='cedars'?'All rooms':'Area map';
     $('walk-room-list').innerHTML=flatten(map.rooms).filter(r=>r.id).map(r=>`<button data-room="${esc(r.id)}">${esc(roomFor(section.id,r.id).name)}</button>`).join('')+(map.references?.length ? `<p>Background references</p>${map.references.map(id=>`<a href="${roomLink(section.id,id)}">${esc(roomFor(section.id,id).name)} ↗</a>`).join('')}`:'');
-    document.querySelector('.walk-directory summary').textContent=section.kind==='floor'?'Rooms on this floor':'Places in this area';
+    document.querySelector('.walk-directory summary').textContent=section.kind==='floor'?'Rooms on this floor':section.id==='cedars'?'Rooms in The Cedars':'Places in this area';
     document.querySelectorAll('[data-floor]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.floor===section.id)));
     $('walk-floor-select').value=section.id;
     $('walk-room-select').innerHTML=flatten(map.rooms).filter(r=>r.id).map(r=>`<option value="${esc(r.id)}">${esc(roomFor(section.id,r.id).name)}</option>`).join('');
     const index=sections.findIndex(s=>s.id===section.id);
     $('floor-down').disabled=index===0 || section.kind!=='floor';
     $('floor-up').disabled=index===6 || section.kind!=='floor';
-    $('full-plan-link').href=section.plan;
+    $('map-orientation').textContent=section.id==='cedars'?'Rooms grouped by use':'↑ North · Schematic, not to scale';
   }
   function setViewBox(box) {viewBox=box;svg.setAttribute('viewBox',box.join(' '));}
   function fit() {
@@ -153,12 +153,17 @@
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);
     const gardenPlan=rid==='the-cedars' && section.additionalPlans?.find(p=>p.path.endsWith('/gardens-map.png'));
-    $('full-plan-link').href=gardenPlan?.path||section.plan;
+    $('full-plan-link').href=gardenPlan?.path||section.plan||'ALBURY_HOUSE_TOUR.html#/cedars';
     $('full-plan-link').textContent=gardenPlan?'Map of both gardens ↗':'Original floor plan ↗';
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();
-    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<a href="ALBURY_HOUSE_TOUR.html#/cedars">Explore the guest house interiors →</a>');
+    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-front-lounge">Enter The Cedars →</button>');
+    if (sid==='cedars') {
+      $('room-connections').insertAdjacentHTML('beforeend','<button data-go="exterior/the-cedars">Back to the gardens →</button>');
+      $('full-plan-link').href='ALBURY_HOUSE_TOUR.html#/cedars';
+      $('full-plan-link').textContent='All Cedars interiors ↗';
+    }
     if(changed || mode==='room')fit();
     if(url && location.hash!==`#/${sid}/${rid}`)history.pushState(null,'',`#/${sid}/${rid}`);
     document.title=`${room.name} · Walk Albury — Albury House`;
