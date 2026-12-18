@@ -226,3 +226,22 @@ test("the published figures distinguish the room, the club footprint and the who
   assert.equal(eventCapacity.inStoryClubFloorSafetyLimit, 400);
   assert.equal(eventCapacity.plannedWholeHouseGuestLimit, 800);
 });
+
+test("guest floor names, individual suites and bathrooms tell the same story", () => {
+  const dorm = getFloor("The Dorm")!;
+  const suites = dorm.rooms.filter(r => /^guest-room-(four|five|six|seven|eight)$/.test(r.id));
+  assert.equal(suites.length, 5);
+  assert.match(getRoom("friends-floor-landing")!.description, /five private luxury suites/i);
+  for (const suite of suites) {
+    for (const feature of [/large bed/i, /desk/i, /shower room/i, /suite/i]) {
+      assert.match(suite.description, feature);
+    }
+  }
+  assert.doesNotMatch(JSON.stringify(dorm), /compact (double |but complete|ensuite)|dormitory/i);
+  for (const id of ["principal-guest-bathroom", "guest-bathroom-two", "guest-bathroom-three"]) {
+    const bathroom = getRoom(id)!;
+    assert.match(bathroom.description, /\bbath\b/i);
+    assert.match(bathroom.description, /shower/i);
+  }
+  assert.match(getRoom("second-floor-landing")!.description, /three principal guest suites/i);
+});

@@ -833,7 +833,7 @@
             "WIDE ACOUSTIC WINDOW TO LIVE ROOM"
           ],
           "x": 760,
-          "y": 511.0,
+          "y": 511,
           "width": 540,
           "height": 192,
           "kind": "principal",
@@ -849,7 +849,7 @@
             "ROOM"
           ],
           "x": 448,
-          "y": 511.0,
+          "y": 511,
           "width": 120,
           "height": 192,
           "kind": "service",
@@ -863,8 +863,8 @@
             "TECHNICAL &",
             "INSTRUMENT STORE"
           ],
-          "x": 574.0,
-          "y": 511.0,
+          "x": 574,
+          "y": 511,
           "width": 180,
           "height": 192,
           "kind": "service",
@@ -879,9 +879,9 @@
             "BAR · DINING · PLAYBACK · TELEVISION"
           ],
           "x": 100,
-          "y": 511.0,
-          "width": 342.0,
-          "height": 414.0,
+          "y": 511,
+          "width": 342,
+          "height": 414,
           "kind": "principal",
           "id": "rec-room",
           "parentId": null,
@@ -923,7 +923,7 @@
             "COAT",
             "CUPBOARD"
           ],
-          "x": 886.0,
+          "x": 886,
           "y": 709,
           "width": 132,
           "height": 96,
@@ -940,9 +940,9 @@
             "STORE"
           ],
           "x": 772,
-          "y": 811.0,
+          "y": 811,
           "width": 132,
-          "height": 114.0,
+          "height": 114,
           "kind": "service",
           "small": true,
           "id": "studio-cleaning-store",
@@ -1189,8 +1189,8 @@
         {
           "number": "02",
           "label": [
-            "GUEST ROOM 4",
-            "ENSUITE"
+            "SUITE 4",
+            "SHOWER ROOM"
           ],
           "x": 170,
           "y": 175,
@@ -1204,8 +1204,8 @@
         {
           "number": "03",
           "label": [
-            "GUEST ROOM 5",
-            "ENSUITE"
+            "SUITE 5",
+            "SHOWER ROOM"
           ],
           "x": 450,
           "y": 175,
@@ -1219,8 +1219,8 @@
         {
           "number": "04",
           "label": [
-            "GUEST ROOM 6",
-            "ENSUITE"
+            "SUITE 6",
+            "SHOWER ROOM"
           ],
           "x": 730,
           "y": 175,
@@ -1234,8 +1234,8 @@
         {
           "number": "05",
           "label": [
-            "GUEST ROOM 7",
-            "ENSUITE"
+            "SUITE 7",
+            "SHOWER ROOM"
           ],
           "x": 1010,
           "y": 175,
@@ -1249,8 +1249,8 @@
         {
           "number": "06",
           "label": [
-            "GUEST ROOM 8",
-            "ENSUITE"
+            "SUITE 8",
+            "SHOWER ROOM"
           ],
           "x": 1230,
           "y": 175,
@@ -1264,8 +1264,8 @@
         {
           "number": "07",
           "label": [
-            "FRIENDS' SALON",
-            "LARGE TV · GAMES · BREAKFAST / CARDS"
+            "FRIENDS’ SALON",
+            "LOUNGE · DINING · GAMES"
           ],
           "x": 170,
           "y": 440,

@@ -1733,10 +1733,10 @@
         {
           "path": "images/albury/stair-circulation/2026-11-30/second-floor-landing.jpg",
           "title": "Second-Floor Landing — Cross-Gallery and Stairwell",
-          "description": "The guest-suite cross-gallery meets the oak handrail of the open main stairwell. The friends’ landing is visible above, with the amber and smoked glass pendants continuing through the shared void.",
+          "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower. The guest-suite cross-gallery meets the oak handrail of the open main stairwell. The friends’ landing is visible above, with the amber and smoked glass pendants continuing through the shared void.",
           "roomName": "Second-Floor Landing",
           "roomId": "second-floor-landing",
-          "roomDescription": "A broad cross-gallery with daylight on both sides makes the joined double-house footprint unmistakable.",
+          "roomDescription": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower. Daylight reaches the broad cross-gallery from both sides.",
           "viewSlug": "01-landing-current",
           "legacySlugs": [
             "01-landing-current-additional-view"
@@ -1745,7 +1745,7 @@
         {
           "path": "images/albury/second-floor/02-principal-guest-bedroom-current.webp",
           "title": "Principal Guest Bedroom",
-          "description": "The senior guest bedroom includes a full sitting area, writing desk, fireplace and concealed television.",
+          "description": "This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower.",
           "roomName": "Principal Guest Bedroom",
           "roomId": "principal-guest-bedroom"
         },
@@ -1759,7 +1759,7 @@
         {
           "path": "images/albury/second-floor/new-views/02-principal-guest-bedroom-current.webp",
           "title": "Principal Guest Bedroom — Additional View",
-          "description": "Alternative view. The senior guest bedroom includes a full sitting area, writing desk, fireplace and concealed television.",
+          "description": "Alternative view. This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower.",
           "roomName": "Principal Guest Bedroom",
           "roomId": "principal-guest-bedroom"
         },
@@ -1815,42 +1815,42 @@
         {
           "path": "images/albury/second-floor/05-guest-bedroom-2-current.webp",
           "title": "Guest Bedroom Two",
-          "description": "The blue-grey garden suite balances a four-poster bed with a desk, fireplace and reading chair.",
+          "description": "This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower.",
           "roomName": "Guest Bedroom Two",
           "roomId": "guest-bedroom-two"
         },
         {
           "path": "images/albury/second-floor/new-views/05-guest-bedroom-2-current.webp",
           "title": "Guest Bedroom Two — Additional View",
-          "description": "Alternative view. The blue-grey garden suite balances a four-poster bed with a desk, fireplace and reading chair.",
+          "description": "Alternative view. This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower.",
           "roomName": "Guest Bedroom Two",
           "roomId": "guest-bedroom-two"
         },
         {
           "path": "images/albury/second-floor/06-guest-bathroom-2-current.webp",
           "title": "Guest Bathroom Two",
-          "description": "A restrained limestone shower room with dark-oak vanity, bench and bronze fittings.",
+          "description": "The private limestone bathroom for Guest Bedroom Two has a bath and a separate shower, a dark-oak vanity, a bench and bronze fittings.",
           "roomName": "Guest Bathroom Two",
           "roomId": "guest-bathroom-two"
         },
         {
           "path": "images/albury/second-floor/new-views/06-guest-bathroom-2-current.webp",
           "title": "Guest Bathroom Two — Additional View",
-          "description": "Alternative view. A restrained limestone shower room with dark-oak vanity, bench and bronze fittings.",
+          "description": "Alternative view. The private limestone bathroom for Guest Bedroom Two has a bath and a separate shower, a dark-oak vanity, a bench and bronze fittings.",
           "roomName": "Guest Bathroom Two",
           "roomId": "guest-bathroom-two"
         },
         {
           "path": "images/albury/second-floor/07-guest-bedroom-3-current.webp",
           "title": "Guest Bedroom Three",
-          "description": "Olive plaster, walnut and a nineteenth-century Bukhara suzani over the bed give the second double suite its own adult character.",
+          "description": "This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower.",
           "roomName": "Guest Bedroom Three",
           "roomId": "guest-bedroom-three"
         },
         {
           "path": "images/albury/second-floor/new-views/07-guest-bedroom-3-current.webp",
           "title": "Guest Bedroom Three — Additional View",
-          "description": "Alternative view. Olive plaster, walnut and a nineteenth-century Bukhara suzani over the bed give the second double suite its own adult character.",
+          "description": "Alternative view. This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower.",
           "roomName": "Guest Bedroom Three",
           "roomId": "guest-bedroom-three"
         },
@@ -1912,14 +1912,14 @@
         },
         {
           "title": "Principal Guest Bedroom — Closer Perspective",
-          "description": "The senior guest bedroom includes a full sitting area, writing desk, fireplace and concealed television. A closer perspective of the established arrangement.",
+          "description": "This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/principal-guest-bedroom-closer-perspective.webp",
           "roomName": "Principal Guest Bedroom",
           "roomId": "principal-guest-bedroom"
         },
         {
           "title": "Guest Bedroom Two — Closer Perspective",
-          "description": "The blue-grey garden suite balances a four-poster bed with a desk, fireplace and reading chair. A closer perspective of the established arrangement.",
+          "description": "This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-bedroom-two-closer-perspective.webp",
           "roomName": "Guest Bedroom Two",
           "roomId": "guest-bedroom-two"
@@ -1934,7 +1934,7 @@
         },
         {
           "title": "Guest Bedroom Three — Closer Perspective",
-          "description": "Olive plaster, walnut and a nineteenth-century Bukhara suzani over the bed give the second double suite its own adult character. A closer perspective of the established arrangement.",
+          "description": "This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-bedroom-three-closer-perspective.webp",
           "roomName": "Guest Bedroom Three",
           "roomId": "guest-bedroom-three"
@@ -1945,7 +1945,8 @@
       "aliases": [
         "Second Floor",
         "Principal Guest Suites"
-      ]
+      ],
+      "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower."
     },
     {
       "id": "third-floor",
@@ -1956,10 +1957,10 @@
         {
           "path": "images/albury/stair-circulation/2026-11-30/friends-floor-landing.jpg",
           "title": "Friends’ Floor Landing — The Highest Open Landing",
-          "description": "The highest open landing looks down the pendant-lit well. The guest corridor runs past the terracotta bench towards the shared salon. The final flight to Alex’s apartment continues separately in an enclosed stair.",
+          "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort. The highest open landing looks down the pendant-lit well. The guest corridor runs past the terracotta bench towards the shared salon. The final flight to Alex’s apartment continues separately in an enclosed stair.",
           "roomName": "Friends’ Floor Landing",
           "roomId": "friends-floor-landing",
-          "roomDescription": "A broad, relaxed landing connects five compact ensuites, the shared salon and the rear working hub.",
+          "roomDescription": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort. The broad landing leads to the Friends’ Salon and the suites.",
           "viewSlug": "01-landing",
           "legacySlugs": [
             "01-landing-additional-view"
@@ -1968,14 +1969,14 @@
         {
           "path": "images/albury/third-floor/02-guest-room-4.webp",
           "title": "Guest Room Four",
-          "description": "A rust-accented double room with wardrobe, desk, luggage bench and private shower.",
+          "description": "The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
           "roomName": "Guest Room Four",
           "roomId": "guest-room-four"
         },
         {
           "path": "images/albury/third-floor/new-views/02-guest-room-4.webp",
           "title": "Guest Room Four — Additional View",
-          "description": "Alternative view. A rust-accented double room with wardrobe, desk, luggage bench and private shower.",
+          "description": "Alternative view. The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
           "roomName": "Guest Room Four",
           "roomId": "guest-room-four"
         },
@@ -1989,56 +1990,56 @@
         {
           "path": "images/albury/third-floor/12-guest-room-4-ensuite.webp",
           "title": "Guest Room Four — Ensuite",
-          "description": "The warm terrazzo shower room is compact but complete, remaining properly separated from the rust-accented bedroom by a private threshold.",
+          "description": "The suite’s private shower room opens off the rust-accented bedroom and is finished in warm terrazzo.",
           "roomName": "Guest Room Four",
           "roomId": "guest-room-four"
         },
         {
           "path": "images/albury/third-floor/new-views/12-guest-room-4-ensuite.webp",
           "title": "Guest Room Four — Ensuite — Additional View",
-          "description": "Alternative view. A rust-accented double room with wardrobe, desk, luggage bench and private shower.",
+          "description": "Alternative view. The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
           "roomName": "Guest Room Four",
           "roomId": "guest-room-four"
         },
         {
           "path": "images/albury/third-floor/03-guest-room-5.webp",
           "title": "Guest Room Five",
-          "description": "Cobalt and warm oak give this compact double ensuite a sharper, more graphic identity.",
+          "description": "Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room.",
           "roomName": "Guest Room Five",
           "roomId": "guest-room-five"
         },
         {
           "path": "images/albury/third-floor/new-views/03-guest-room-5.webp",
           "title": "Guest Room Five — Additional View",
-          "description": "Alternative view. Cobalt and warm oak give this compact double ensuite a sharper, more graphic identity.",
+          "description": "Alternative view. Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room.",
           "roomName": "Guest Room Five",
           "roomId": "guest-room-five"
         },
         {
           "path": "images/albury/third-floor/04-guest-room-6.webp",
           "title": "Guest Room Six",
-          "description": "A quieter sage room with blond oak, garden light and a terrazzo shower room.",
+          "description": "Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
         },
         {
           "path": "images/albury/third-floor/new-views/04-guest-room-6.webp",
           "title": "Guest Room Six — Additional View",
-          "description": "Alternative view. A quieter sage room with blond oak, garden light and a terrazzo shower room.",
+          "description": "Alternative view. Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
         },
         {
           "path": "images/albury/third-floor/05-guest-room-7.webp",
           "title": "Guest Room Seven",
-          "description": "Dusty rose, burgundy and a lit vanity make this room particularly useful during fashion week.",
+          "description": "This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
           "roomName": "Guest Room Seven",
           "roomId": "guest-room-seven"
         },
         {
           "path": "images/albury/third-floor/new-views/05-guest-room-7.webp",
           "title": "Guest Room Seven — Additional View",
-          "description": "Alternative view. Dusty rose, burgundy and a lit vanity make this room particularly useful during fashion week.",
+          "description": "Alternative view. This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
           "roomName": "Guest Room Seven",
           "roomId": "guest-room-seven"
         },
@@ -2052,7 +2053,7 @@
         {
           "path": "images/albury/third-floor/new-views/13-guest-room-7-ensuite.webp",
           "title": "Guest Room Seven — Ensuite — Additional View",
-          "description": "Alternative view. Dusty rose, burgundy and a lit vanity make this room particularly useful during fashion week.",
+          "description": "Alternative view. This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
           "roomName": "Guest Room Seven",
           "roomId": "guest-room-seven"
         },
@@ -2066,28 +2067,28 @@
         {
           "path": "images/albury/third-floor/06-guest-room-8.webp",
           "title": "Guest Room Eight",
-          "description": "Charcoal, walnut and a yellow chair create the most playful of the five guest rooms.",
+          "description": "A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room.",
           "roomName": "Guest Room Eight",
           "roomId": "guest-room-eight"
         },
         {
           "path": "images/albury/third-floor/new-views/06-guest-room-8.webp",
           "title": "Guest Room Eight — Additional View",
-          "description": "Alternative view. Charcoal, walnut and a yellow chair create the most playful of the five guest rooms.",
+          "description": "Alternative view. A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room.",
           "roomName": "Guest Room Eight",
           "roomId": "guest-room-eight"
         },
         {
           "path": "images/albury/third-floor/07-friends-salon.webp",
           "title": "Friends’ Salon",
-          "description": "A large television, current games console, two full-size arcade cabinets, turntable, modular sofa and dining table make this the floor’s social centre.",
+          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets.",
           "roomName": "Friends’ Salon",
           "roomId": "friends-salon"
         },
         {
           "path": "images/albury/third-floor/new-views/07-friends-salon.webp",
           "title": "Friends’ Salon — Additional View",
-          "description": "Alternative view. A large television, current games console, two full-size arcade cabinets, turntable, modular sofa and dining table make this the floor’s social centre.",
+          "description": "Alternative view. At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets.",
           "roomName": "Friends’ Salon",
           "roomId": "friends-salon"
         },
@@ -2101,14 +2102,14 @@
         {
           "path": "images/albury/third-floor/08-guest-pantry.webp",
           "title": "Guest Pantry",
-          "description": "The self-service hub carries the fullest guest-floor palette: bottle-green, oxblood, dusty-blue and warm-ochre marked caddies, ceramics, biscuit tin, tray, napkins and tea towel, with colour-cued Rafael jars alongside coffee, tea, water and breakfast refrigeration.",
+          "description": "The five suites share this pantry alongside the large lounge and dining area. Guests help themselves to coffee, tea, water and breakfast from the fridge. Rafael’s jars sit beside the biscuit tin and the house caddies in bottle green, oxblood, dusty blue and ochre.",
           "roomName": "Guest Pantry",
           "roomId": "guest-pantry"
         },
         {
           "path": "images/albury/third-floor/new-views/08-guest-pantry.webp",
           "title": "Guest Pantry — Additional View",
-          "description": "Alternative view. The self-service hub carries the fullest guest-floor palette: bottle-green, oxblood, dusty-blue and warm-ochre marked caddies, ceramics, biscuit tin, tray, napkins and tea towel, with colour-cued Rafael jars alongside coffee, tea, water and breakfast refrigeration.",
+          "description": "Alternative view. The five suites share this pantry alongside the large lounge and dining area. Guests help themselves to coffee, tea, water and breakfast from the fridge. Rafael’s jars sit beside the biscuit tin and the house caddies in bottle green, oxblood, dusty blue and ochre.",
           "roomName": "Guest Pantry",
           "roomId": "guest-pantry"
         },
@@ -2156,42 +2157,42 @@
         },
         {
           "title": "Guest Room Four — Closer Perspective",
-          "description": "A rust-accented double room with wardrobe, desk, luggage bench and private shower. A closer perspective of the established arrangement.",
+          "description": "The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-four-closer-perspective.webp",
           "roomName": "Guest Room Four",
           "roomId": "guest-room-four"
         },
         {
           "title": "Guest Room Five — Closer Perspective",
-          "description": "Cobalt and warm oak give this compact double ensuite a sharper, more graphic identity. A closer perspective of the established arrangement.",
+          "description": "Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-five-closer-perspective.webp",
           "roomName": "Guest Room Five",
           "roomId": "guest-room-five"
         },
         {
           "title": "Guest Room Six — Closer Perspective",
-          "description": "A quieter sage room with blond oak, garden light and a terrazzo shower room. A closer perspective of the established arrangement.",
+          "description": "Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-six-closer-perspective.webp",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
         },
         {
           "title": "Guest Room Seven — Closer Perspective",
-          "description": "Dusty rose, burgundy and a lit vanity make this room particularly useful during fashion week. A closer perspective of the established arrangement.",
+          "description": "This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-seven-closer-perspective.webp",
           "roomName": "Guest Room Seven",
           "roomId": "guest-room-seven"
         },
         {
           "title": "Guest Room Eight — Closer Perspective",
-          "description": "Charcoal, walnut and a yellow chair create the most playful of the five guest rooms. A closer perspective of the established arrangement.",
+          "description": "A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-eight-closer-perspective.webp",
           "roomName": "Guest Room Eight",
           "roomId": "guest-room-eight"
         },
         {
           "title": "Friends’ Salon — Closer Perspective",
-          "description": "A large television, current games console, two full-size arcade cabinets, turntable, modular sofa and dining table make this the floor’s social centre. A closer perspective of the established arrangement.",
+          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/friends-salon-closer-perspective.webp",
           "roomName": "Friends’ Salon",
           "roomId": "friends-salon"
@@ -2202,7 +2203,8 @@
       "aliases": [
         "Third Floor",
         "Friends' Floor"
-      ]
+      ],
+      "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort."
     },
     {
       "id": "top-floor",

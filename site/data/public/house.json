@@ -112,7 +112,8 @@
         "Second Floor",
         "Principal Guest Suites"
       ],
-      "roomCount": 11
+      "roomCount": 11,
+      "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower."
     },
     {
       "id": "third-floor",
@@ -125,7 +126,8 @@
         "Third Floor",
         "Friends' Floor"
       ],
-      "roomCount": 11
+      "roomCount": 11,
+      "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort."
     },
     {
       "id": "top-floor",
