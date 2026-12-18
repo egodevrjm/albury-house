@@ -1700,9 +1700,24 @@
       "format": "webp"
     },
     {
-      "id": "images.albury.upper.basement.14.staff.overnight.room",
-      "path": "images/albury/upper-basement/14-staff-overnight-room.webp",
+      "id": "images.albury.upper.basement.staff.kitchen",
+      "path": "images/albury/upper-basement/staff-kitchen.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.third.floor.on.call.1",
+      "path": "images/albury/third-floor/on-call-1.webp",
       "format": "webp"
+    },
+    {
+      "id": "images.albury.third.floor.on.call.2",
+      "path": "images/albury/third-floor/on-call-2.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.third.floor.on.call.3",
+      "path": "images/albury/third-floor/on-call-3.jpg",
+      "format": "jpg"
     },
     {
       "id": "images.albury.upper.basement.17.screening.in.progress",

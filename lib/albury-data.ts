@@ -412,6 +412,11 @@ export function listRooms(input: { floorId?: string; outdoorAreaId?: string; que
 }
 
 export function getRoom(id: string, floorId?: string) {
+  // Keep the existing tour ID and deep links for the staff landing and its adjoining rooms.
+  const staffName = normalize(id).replace(/^third-floor\//, "").replace(/\s+/g, "-");
+  if (["staff-spine", "staff-on-call-bedrooms", "on-call-bedrooms", "staff-overnight-room"].includes(staffName)) {
+    id = "service-wc-rear-landing";
+  }
   const candidates = currentCatalogue().rooms.filter(room => (!floorId || room.sectionId === floorId) &&
     (room.id === id || `${room.sectionId}/${room.localId}` === id || room.localId === id || normalize(room.name) === normalize(id)));
   if (candidates.length > 1) throw new Error(`Ambiguous room ${id}; use a floor-qualified room_id (${candidates.map(room => room.id).join(", ")}) or provide floor_id.`);

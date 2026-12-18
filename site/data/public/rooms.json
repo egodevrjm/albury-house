@@ -675,7 +675,7 @@
         {
           "path": "images/albury/upper-basement/11-staff-room-changing.webp",
           "title": "Staff Room & Changing",
-          "description": "The staff room has a table for meals and breaks. Lockers and private changing cubicles are reached from the staff side of the room.",
+          "description": "The staff room has a table for meals and breaks, with the small staff kitchen through the adjoining door. Lockers and private changing cubicles open off the changing area.",
           "roomName": "Staff Room & Changing",
           "roomId": "staff-room-changing"
         },
@@ -692,19 +692,16 @@
           ]
         },
         {
-          "path": "images/albury/upper-basement/14-staff-overnight-room.webp",
-          "title": "Staff Overnight Room",
-          "description": "A single bed and chair provide a private place to rest during an overnight or on-call shift. The room is beside the staff room and shares the floor’s staff shower.",
-          "roomName": "Staff Overnight Room",
-          "roomId": "staff-overnight-room",
-          "legacySlugs": [
-            "14-staff-overnight-room-additional-view"
-          ]
+          "path": "images/albury/upper-basement/staff-kitchen.jpg",
+          "title": "Staff Kitchen",
+          "description": "A small staff kitchen opens directly off the staff room in the upper basement. A sink, kettle, microwave and two-ring hob fit along the L-shaped worktop. Staff can make tea or a hot meal here while the event kitchen is busy serving Club Alex.",
+          "roomName": "Staff Kitchen",
+          "roomId": "staff-kitchen"
         },
         {
           "path": "images/albury/upper-basement/12-service-core.webp",
           "title": "Service Core",
-          "description": "The back stair and wide, black-framed goods lift share the street-end service core. Deliveries from the mews come along the service corridor to this lift. It also carries laundry, trunks and cased instruments between working floors.",
+          "description": "The back stair and wide, black-framed goods lift share the street-end service core. Deliveries from the mews come along the service corridor to this lift. It also carries laundry, trunks and cased instruments between working floors. On the third floor both open into the staff-only rear landing, behind the secure door.",
           "roomName": "Service Core",
           "roomId": "service-core",
           "legacySlugs": [
@@ -856,7 +853,8 @@
       "aliases": [
         "Upper Basement",
         "Lower Ground"
-      ]
+      ],
+      "description": "Club Alex, the cinema, tasting room and listening lounge occupy the guest side. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
     },
     {
       "id": "raised-ground",
@@ -1957,10 +1955,10 @@
         {
           "path": "images/albury/stair-circulation/2026-11-30/friends-floor-landing.jpg",
           "title": "Friends’ Floor Landing — The Highest Open Landing",
-          "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort. The highest open landing looks down the pendant-lit well. The guest corridor runs past the terracotta bench towards the shared salon. The final flight to Alex’s apartment continues separately in an enclosed stair.",
+          "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The broad landing leads past the terracotta bench to the Friends’ Salon. An enclosed stair continues to Alex’s apartment.",
           "roomName": "Friends’ Floor Landing",
           "roomId": "friends-floor-landing",
-          "roomDescription": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort. The broad landing leads to the Friends’ Salon and the suites.",
+          "roomDescription": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift. The main stair opens onto the guest side.",
           "viewSlug": "01-landing",
           "legacySlugs": [
             "01-landing-additional-view"
@@ -2018,14 +2016,14 @@
         {
           "path": "images/albury/third-floor/04-guest-room-6.webp",
           "title": "Guest Room Six",
-          "description": "Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
+          "description": "Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
         },
         {
           "path": "images/albury/third-floor/new-views/04-guest-room-6.webp",
           "title": "Guest Room Six — Additional View",
-          "description": "Alternative view. Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
+          "description": "Alternative view. Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
         },
@@ -2081,7 +2079,7 @@
         {
           "path": "images/albury/third-floor/07-friends-salon.webp",
           "title": "Friends’ Salon",
-          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets.",
+          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. The lounge, dining table and guest pantry are all on the suite side of the locked staff door.",
           "roomName": "Friends’ Salon",
           "roomId": "friends-salon"
         },
@@ -2102,7 +2100,7 @@
         {
           "path": "images/albury/third-floor/08-guest-pantry.webp",
           "title": "Guest Pantry",
-          "description": "The five suites share this pantry alongside the large lounge and dining area. Guests help themselves to coffee, tea, water and breakfast from the fridge. Rafael’s jars sit beside the biscuit tin and the house caddies in bottle green, oxblood, dusty blue and ochre.",
+          "description": "On the guest side of the secure door, the pantry serves the five suites and the large shared lounge and dining area. Guests help themselves to tea, coffee, water and breakfast here. Rafael’s jars sit beside the biscuit tin and the house caddies.",
           "roomName": "Guest Pantry",
           "roomId": "guest-pantry"
         },
@@ -2116,43 +2114,65 @@
         {
           "path": "images/albury/third-floor/09-linen-housekeeping-workroom.webp",
           "title": "Linen & Housekeeping Workroom",
-          "description": "The main upper-house workroom provides folding, steaming, linen storage and housekeeping support.",
+          "description": "The linen workroom is in the staff-only rear half of the third floor, behind the secure door. Housekeeping can bring linen up in the goods lift, fold and steam it here and put it away without crossing the guest lounge.",
           "roomName": "Linen & Housekeeping Workroom",
           "roomId": "linen-housekeeping-workroom"
         },
         {
           "path": "images/albury/third-floor/new-views/09-linen-housekeeping-workroom.webp",
           "title": "Linen & Housekeeping Workroom — Additional View",
-          "description": "Alternative view. The main upper-house workroom provides folding, steaming, linen storage and housekeeping support.",
+          "description": "Alternative view. The linen workroom is in the staff-only rear half of the third floor, behind the secure door. Housekeeping can bring linen up in the goods lift, fold and steam it here and put it away without crossing the guest lounge.",
           "roomName": "Linen & Housekeeping Workroom",
           "roomId": "linen-housekeeping-workroom"
         },
         {
           "path": "images/albury/third-floor/10-luggage-garment-store.webp",
           "title": "Luggage & Garment Store",
-          "description": "Suitcases, garment bags, hat boxes and packing equipment are organised away from bedrooms and landings.",
+          "description": "Staff store suitcases, garment bags, hat boxes and packing equipment in the rear staff spine. Only staff have a key to the secure door. Guests ask housekeeping for their luggage.",
           "roomName": "Luggage & Garment Store",
           "roomId": "luggage-garment-store"
         },
         {
           "path": "images/albury/third-floor/new-views/10-luggage-garment-store.webp",
           "title": "Luggage & Garment Store — Additional View",
-          "description": "Alternative view. Suitcases, garment bags, hat boxes and packing equipment are organised away from bedrooms and landings.",
+          "description": "Alternative view. Staff store suitcases, garment bags, hat boxes and packing equipment in the rear staff spine. Only staff have a key to the secure door. Guests ask housekeeping for their luggage.",
           "roomName": "Luggage & Garment Store",
           "roomId": "luggage-garment-store"
         },
         {
+          "path": "images/albury/third-floor/on-call-1.webp",
+          "title": "On-Call Bedroom One",
+          "description": "A single bed, reading light, chair and wardrobe furnish the first on-call bedroom. It has its own en-suite shower room. Staff only, behind the secure door on the rear half of the third floor.",
+          "roomName": "Staff Spine & On-Call Bedrooms",
+          "roomId": "service-wc-rear-landing",
+          "roomDescription": "The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. Staff on overnight duty reach the bedrooms from the service stair or goods lift. Each bedroom has its own shower room."
+        },
+        {
+          "path": "images/albury/third-floor/on-call-2.webp",
+          "title": "On-Call Bedroom Two",
+          "description": "The second on-call bedroom has a single bed, a bedside lamp, an armchair and a private en-suite shower room. Staff only, behind the secure door on the rear half of the third floor.",
+          "roomName": "Staff Spine & On-Call Bedrooms",
+          "roomId": "service-wc-rear-landing"
+        },
+        {
+          "path": "images/albury/third-floor/on-call-3.jpg",
+          "title": "On-Call Bedroom Three",
+          "description": "The third on-call bedroom looks onto the garden. Its own en-suite shower room opens beside the wardrobe. Staff only, behind the secure door on the rear half of the third floor.",
+          "roomName": "Staff Spine & On-Call Bedrooms",
+          "roomId": "service-wc-rear-landing"
+        },
+        {
           "path": "images/albury/third-floor/11-service-wc-rear-landing.webp",
           "title": "Service WC & Rear Landing",
-          "description": "A discreet staff WC, rear stair and goods-lift landing complete the upper service spine.",
-          "roomName": "Service WC & Rear Landing",
+          "description": "The service stair and goods lift arrive beside the staff WC, inside the locked rear half of the third floor. Staff reach the three on-call bedrooms and linen workroom from here. Guests have no access.",
+          "roomName": "Staff Spine & On-Call Bedrooms",
           "roomId": "service-wc-rear-landing"
         },
         {
           "path": "images/albury/third-floor/new-views/11-service-wc-rear-landing.webp",
           "title": "Service WC & Rear Landing — Additional View",
-          "description": "Alternative view. A discreet staff WC, rear stair and goods-lift landing complete the upper service spine.",
-          "roomName": "Service WC & Rear Landing",
+          "description": "Alternative view. The service stair and goods lift arrive beside the staff WC, inside the locked rear half of the third floor. Staff reach the three on-call bedrooms and linen workroom from here. Guests have no access.",
+          "roomName": "Staff Spine & On-Call Bedrooms",
           "roomId": "service-wc-rear-landing"
         },
         {
@@ -2171,7 +2191,7 @@
         },
         {
           "title": "Guest Room Six — Closer Perspective",
-          "description": "Garden light falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room. A closer perspective of the established arrangement.",
+          "description": "Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/guest-room-six-closer-perspective.webp",
           "roomName": "Guest Room Six",
           "roomId": "guest-room-six"
@@ -2204,7 +2224,7 @@
         "Third Floor",
         "Friends' Floor"
       ],
-      "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort."
+      "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift."
     },
     {
       "id": "top-floor",

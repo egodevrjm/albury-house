@@ -34,12 +34,12 @@
 <rect x="912" y="315" width="144" height="204" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
 <text x="984.0" y="411.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">DELIVERY &amp;</text>
 <text x="984.0" y="432.92999999999995" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STAGING</text>
-<rect x="600" y="615" width="300" height="180" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
-<text x="750.0" y="699.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">LAUNDRY &amp;</text>
-<text x="750.0" y="720.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">GARMENT CARE</text>
-<rect x="324" y="615" width="264" height="180" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
-<text x="456.0" y="699.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STAFF ROOM</text>
-<text x="456.0" y="720.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">&amp; CHANGING</text>
+<rect x="324" y="615" width="300" height="180" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
+<text x="474.0" y="699.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">LAUNDRY &amp;</text>
+<text x="474.0" y="720.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">GARMENT CARE</text>
+<rect x="636" y="615" width="264" height="180" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
+<text x="768.0" y="699.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STAFF ROOM</text>
+<text x="768.0" y="720.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">&amp; CHANGING</text>
 <rect x="1092" y="1755" width="180" height="180" fill="#f5f0e1" stroke="#466358" stroke-width="1.7"/>
 <text x="1182.0" y="1839.8700000000001" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">SERVICE</text>
 <text x="1182.0" y="1860.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">CORE</text>
@@ -49,8 +49,8 @@
 <rect x="324" y="435" width="168" height="132" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
 <text x="408.0" y="495.87" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">REFUSE &amp;</text>
 <text x="408.0" y="516.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">RECYCLING</text>
-<rect x="696" y="435" width="204" height="132" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
-<text x="798.0" y="506.4" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STAFF OVERNIGHT</text>
+<rect x="696" y="435" width="204" height="168" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
+<text x="798.0" y="524.4" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STAFF KITCHEN</text>
 <rect x="612" y="1011" width="144" height="120" fill="#ebe2d4" stroke="#466358" stroke-width="1.7"/>
 <text x="684.0" y="1065.8700000000001" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">BACKSTAGE</text>
 <text x="684.0" y="1086.93" text-anchor="middle" fill="#204038" font-family="Arial,sans-serif" font-weight="bold" font-size="18.0">STORE / PREP</text>

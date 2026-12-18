@@ -402,7 +402,7 @@
             "LAUNDRY &",
             "GARMENT CARE"
           ],
-          "x": 600,
+          "x": 324,
           "y": 615,
           "width": 300,
           "height": 180,
@@ -417,7 +417,7 @@
             "STAFF ROOM",
             "& CHANGING"
           ],
-          "x": 324,
+          "x": 636,
           "y": 615,
           "width": 264,
           "height": 180,
@@ -477,14 +477,14 @@
         {
           "number": "18",
           "label": [
-            "STAFF OVERNIGHT"
+            "STAFF KITCHEN"
           ],
           "x": 696,
           "y": 435,
           "width": 204,
-          "height": 132,
+          "height": 168,
           "kind": "service",
-          "id": "staff-overnight-room",
+          "id": "staff-kitchen",
           "parentId": null,
           "children": []
         },
@@ -1183,7 +1183,7 @@
         "y": 150,
         "width": 1310,
         "height": 730,
-        "note": "NOS. 30 + 32 · ORIGINAL VICTORIAN VILLA REUNITED"
+        "note": "REAR HALF · STAFF KEY REQUIRED   /   FRONT HALF · FIVE PRIVATE SUITES"
       },
       "rooms": [
         {
@@ -1193,13 +1193,14 @@
             "SHOWER ROOM"
           ],
           "x": 170,
-          "y": 175,
-          "width": 260,
-          "height": 245,
+          "y": 550,
+          "width": 302,
+          "height": 146,
           "kind": "guest",
           "id": "guest-room-four",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "03",
@@ -1207,14 +1208,15 @@
             "SUITE 5",
             "SHOWER ROOM"
           ],
-          "x": 450,
-          "y": 175,
-          "width": 260,
-          "height": 245,
+          "x": 170,
+          "y": 706,
+          "width": 302,
+          "height": 149,
           "kind": "guest",
           "id": "guest-room-five",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "04",
@@ -1222,14 +1224,15 @@
             "SUITE 6",
             "SHOWER ROOM"
           ],
-          "x": 730,
-          "y": 175,
-          "width": 260,
-          "height": 245,
+          "x": 482,
+          "y": 706,
+          "width": 310,
+          "height": 149,
           "kind": "guest",
           "id": "guest-room-six",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "05",
@@ -1237,14 +1240,15 @@
             "SUITE 7",
             "SHOWER ROOM"
           ],
-          "x": 1010,
-          "y": 175,
-          "width": 200,
-          "height": 245,
+          "x": 1128,
+          "y": 550,
+          "width": 302,
+          "height": 146,
           "kind": "guest",
           "id": "guest-room-seven",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "06",
@@ -1252,14 +1256,15 @@
             "SUITE 8",
             "SHOWER ROOM"
           ],
-          "x": 1230,
-          "y": 175,
-          "width": 200,
-          "height": 245,
+          "x": 1128,
+          "y": 706,
+          "width": 302,
+          "height": 149,
           "kind": "guest",
           "id": "guest-room-eight",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "07",
@@ -1267,14 +1272,15 @@
             "FRIENDS’ SALON",
             "LOUNGE · DINING · GAMES"
           ],
-          "x": 170,
-          "y": 440,
-          "width": 530,
-          "height": 415,
+          "x": 482,
+          "y": 550,
+          "width": 636,
+          "height": 146,
           "kind": "principal",
           "id": "friends-salon",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "01",
@@ -1282,29 +1288,30 @@
             "THIRD-FLOOR",
             "LANDING"
           ],
-          "x": 720,
-          "y": 440,
-          "width": 270,
-          "height": 180,
+          "x": 802,
+          "y": 706,
+          "width": 148,
+          "height": 149,
           "kind": "circulation",
           "id": "friends-floor-landing",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "08",
           "label": [
-            "GUEST PANTRY",
-            "COFFEE · WATER · BREAKFAST"
+            "GUEST PANTRY"
           ],
-          "x": 720,
-          "y": 640,
-          "width": 270,
-          "height": 215,
-          "kind": "service",
+          "x": 960,
+          "y": 706,
+          "width": 158,
+          "height": 149,
+          "kind": "principal",
           "id": "guest-pantry",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": false
         },
         {
           "number": "09",
@@ -1312,14 +1319,15 @@
             "LINEN & HOUSEKEEPING",
             "WORKROOM"
           ],
-          "x": 1010,
-          "y": 440,
-          "width": 200,
-          "height": 200,
+          "x": 944,
+          "y": 175,
+          "width": 486,
+          "height": 150,
           "kind": "service",
           "id": "linen-housekeeping-workroom",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": true
         },
         {
           "number": "10",
@@ -1327,29 +1335,31 @@
             "LUGGAGE &",
             "GARMENT STORE"
           ],
-          "x": 1230,
-          "y": 440,
-          "width": 200,
-          "height": 200,
+          "x": 944,
+          "y": 335,
+          "width": 486,
+          "height": 118,
           "kind": "service",
           "id": "luggage-garment-store",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": true
         },
         {
           "number": "11",
           "label": [
-            "SERVICE WC",
-            "& REAR LANDING"
+            "THREE EN-SUITE ON-CALL BEDROOMS",
+            "SERVICE STAIR · GOODS LIFT · STAFF WC"
           ],
-          "x": 1010,
-          "y": 660,
-          "width": 420,
-          "height": 195,
+          "x": 170,
+          "y": 175,
+          "width": 764,
+          "height": 278,
           "kind": "circulation",
           "id": "service-wc-rear-landing",
           "parentId": null,
-          "children": []
+          "children": [],
+          "staffOnly": true
         }
       ],
       "viewBox": [
@@ -1407,7 +1417,7 @@
             "PRINCIPAL BATHROOM",
             "BATH · SHOWER / STEAM"
           ],
-          "x": 570,
+          "x": 570.0,
           "y": 235,
           "width": 240,
           "height": 300,

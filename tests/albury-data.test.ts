@@ -213,7 +213,7 @@ test("staff biographies, descriptions and portraits are complete in the intended
     assert.doesNotMatch(String(person.remit), /-born|-raised|began in|worked restaurant/);
   }
   assert.doesNotMatch(String(people.find(person => person.id === "clem-frobisher")?.remit), /No\. 34|planning|Cedars/);
-  assert.doesNotMatch(getRoom("staff-overnight-room")!.description, /No\. 34|Cedars|planning/);
+  assert.doesNotMatch(getRoom("staff-kitchen")!.description, /No\. 34|Cedars|planning/);
   assert.ok(listRooms({limit:100}).items.every(room => room.name.length < 100));
 });
 
@@ -244,4 +244,19 @@ test("guest floor names, individual suites and bathrooms tell the same story", (
     assert.match(bathroom.description, /shower/i);
   }
   assert.match(getRoom("second-floor-landing")!.description, /three principal guest suites/i);
+});
+
+test("staff facilities sit behind the guest boundary without adding a floor or guest capacity", () => {
+  assert.equal(getSummary().totals.rooms, 99);
+  const kitchen = getRoom("staff-kitchen")!;
+  assert.equal(kitchen.floorId, "upper-basement");
+  assert.match(kitchen.description, /staff room/i);
+  assert.equal(getRoom("staff-overnight-room", "upper-basement"), undefined);
+  const spine = getRoom("staff-spine")!;
+  assert.equal(spine.floorId, "third-floor");
+  assert.match(spine.description, /three small en-suite on-call bedrooms/i);
+  assert.match(spine.description, /only staff have a key/i);
+  assert.equal(spine.views.filter(view => String(view.title).startsWith("On-Call Bedroom")).length, 3);
+  assert.match(getRoom("friends-floor-landing")!.description, /Guests stay on the suite side/);
+  assert.match(getRoom("linen-housekeeping-workroom")!.description, /staff-only/);
 });

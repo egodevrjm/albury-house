@@ -73,7 +73,8 @@
         "Upper Basement",
         "Lower Ground"
       ],
-      "roomCount": 18
+      "roomCount": 18,
+      "description": "Club Alex, the cinema, tasting room and listening lounge occupy the guest side. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
     },
     {
       "id": "raised-ground",
@@ -127,7 +128,7 @@
         "Friends' Floor"
       ],
       "roomCount": 11,
-      "description": "The Dorm is the household nickname for the third floor. Five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and enough space to spend the day there in comfort."
+      "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift."
     },
     {
       "id": "top-floor",
@@ -327,5 +328,6 @@
       "Lawn in good weather",
       "Cleared Studio Albury live room"
     ]
-  }
+  },
+  "staffAndService": "About a third of the existing house is given over to staff and service. The upper basement has the staff room and its own small kitchen. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear."
 }

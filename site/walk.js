@@ -49,6 +49,8 @@
     if(!r.id)return `<g class="map-void"><rect x="${r.x}" y="${r.y}" width="${r.width}" height="${r.height}"/><text x="${r.x+r.width/2}" y="${r.y+r.height/2}"><tspan x="${r.x+r.width/2}">Live room below</tspan><tspan x="${r.x+r.width/2}" dy="28">Double-height void</tspan></text></g>`;
     const canonical=roomFor(section.id,r.id);
     let label=canonical.name;
+    if(r.id==='service-wc-rear-landing')label='Staff only · Three en-suite on-call bedrooms · Service stair, goods lift and WC';
+    if(r.id==='friends-salon')label='Friends’ Salon · Lounge and dining';
     if(r.width<180 || r.height<90) label=r.label.join(' ').toLowerCase().replace(/^./,c=>c.toUpperCase());
     if(r.id==='live-tracking-room')label='Live room · East half double height';
     if(r.id==='vocal-booth')label='Voice booth · 3–4 people';
@@ -62,7 +64,8 @@
   }
   function renderMap() {
     const f=map.footprint;
-    svg.innerHTML=`<defs><pattern id="void-lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#edece2"/><path d="M0 0V14" stroke="#c6c9b9" stroke-width="2"/></pattern></defs><rect class="map-footprint" x="${f.x}" y="${f.y}" width="${f.width}" height="${f.height}"/>${map.rooms.map(renderShape).join('')}`;
+    const barrier=map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
+    svg.innerHTML=`<defs><pattern id="void-lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#edece2"/><path d="M0 0V14" stroke="#c6c9b9" stroke-width="2"/></pattern></defs><rect class="map-footprint" x="${f.x}" y="${f.y}" width="${f.width}" height="${f.height}"/>${map.rooms.map(renderShape).join('')}${barrier}`;
     svg.setAttribute('aria-label',`${section.name} — interactive schematic. Select a room to explore.`);
     $('map-title').textContent=section.name;
     $('map-level').textContent=section.kind==='floor' ? section.level : 'Grounds & arrivals';
@@ -99,6 +102,8 @@
   }
   function connections() {
     const links=[];
+    if(section.id==='upper-basement' && room.id==='staff-room-changing')links.push({id:'staff-kitchen',text:'Staff kitchen →'});
+    if(section.id==='upper-basement' && room.id==='staff-kitchen')links.push({id:'staff-room-changing',text:'Staff room →'});
     if(shape.parentId)links.push({id:shape.parentId,text:`Return to ${roomFor(section.id,shape.parentId).name}`});
     for(const child of shape.children||[])links.push({id:child.id,text:`Step inside: ${roomFor(section.id,child.id).name}`});
     if(section.id==='music-nobile' && room.id==='live-tracking-room')links.push({id:'control-room',text:'Explore the control room →'});
@@ -109,6 +114,8 @@
     if(section.id==='exterior' && ['street-arrival','front-elevation'].includes(room.id))$('room-connections').innerHTML+='<button data-go="raised-ground/entrance-reception-hall">Enter Albury House →</button>';
   }
   function select(sid,rid,{record=true,url=true}={}) {
+    if(sid==='upper-basement' && rid==='staff-overnight-room')rid='staff-kitchen';
+    if(sid==='third-floor' && ['staff-spine','staff-on-call-bedrooms','on-call-bedrooms'].includes(rid))rid='service-wc-rear-landing';
     const nextMap=mapFor(sid);
     if(!nextMap)return select('raised-ground','entrance-reception-hall',{record,url});
     let nextShape=entryFor(sid,rid);
@@ -136,7 +143,7 @@
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
       'exterior/former-no-34-boundary-existing-condition':'The current boundary with acquired No. 34. The neighbouring house remains unintegrated and unused at story opening.'
     };
-    const description=room.views[0].description || '';
+    const description=(sid==='third-floor' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);
@@ -148,7 +155,7 @@
     document.title=`${room.name} · Walk Albury — Albury House`;
   }
   function route(){if(location.hash==='#walk-map')return;const parts=location.hash.replace(/^#\/?/,'').split('/').map(s=>{try{return decodeURIComponent(s);}catch{return '';}});select(parts[0]||'raised-ground',parts[1],{url:false});}
-  function moveRoom(delta){const list=flatten(map.rooms).filter(r=>r.id);const i=list.findIndex(r=>r.id===room.id);select(section.id,list[(i+delta+list.length)%list.length].id);}
+  function moveRoom(delta){const list=flatten(map.rooms).filter(r=>r.id && (map.id!=='third-floor'||r.staffOnly===shape.staffOnly));const i=list.findIndex(r=>r.id===room.id);select(section.id,list[(i+delta+list.length)%list.length].id);}
   function moveFloor(delta){const i=sections.findIndex(s=>s.id===section.id);const next=sections[i+delta];if(next?.kind==='floor')select(next.id,mapFor(next.id).arrival);}
   document.addEventListener('click',event=>{
     if(moved){moved=false;return;}
