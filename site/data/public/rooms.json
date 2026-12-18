@@ -2551,6 +2551,46 @@
           ]
         },
         {
+          "path": "images/albury/exterior/the-cedars/yew-arch.jpg",
+          "title": "The Cedars — Through the Yew Arch",
+          "description": "From Albury’s east border, the gravel path passes through the clipped yew arch into The Cedars. Open iron gates frame the guest lawn and a table beyond the hydrangeas.",
+          "roomName": "The Cedars",
+          "roomId": "the-cedars",
+          "viewSlug": "yew-arch"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/garden-table.jpg",
+          "title": "The Cedars — Coffee on the Lawn",
+          "description": "A seated view across the lawn towards the rear of The Cedars. The kitchen garden is on the left, the archway back to Albury on the right, and a low fence encloses the private terrace.",
+          "roomName": "The Cedars",
+          "roomId": "the-cedars",
+          "viewSlug": "garden-table"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/kitchen-garden.jpg",
+          "title": "The Cedars — The Kitchen Garden",
+          "description": "On the east side of The Cedars, pears grow against the brick wall beside raised beds of chard, lettuces, tomatoes and herbs. Clem Frobisher’s team planted the kitchen garden for its first summer.",
+          "roomName": "The Cedars",
+          "roomId": "the-cedars",
+          "viewSlug": "kitchen-garden"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/rafael-bellocq.jpg",
+          "title": "The Cedars — Rafael Bellocq in the Kitchen Garden",
+          "description": "Rafael Bellocq, Albury’s private chef, stands among the beds at The Cedars with a sprig of basil and a basket of tomatoes and herbs. The lawn and villa are visible behind him.",
+          "roomName": "The Cedars",
+          "roomId": "the-cedars",
+          "viewSlug": "rafael-bellocq"
+        },
+        {
+          "path": "images/albury/exterior/the-cedars/gardens-map.png",
+          "title": "The Cedars — Garden Map of Both Properties",
+          "description": "The gardens of Albury House and The Cedars, with north at the top. Follow the path from Albury’s lawn through the yew arch to the guest lawn, fenced terrace and kitchen garden. This illustrated map is a guide to the grounds, not a measured survey.",
+          "roomName": "The Cedars",
+          "roomId": "the-cedars",
+          "viewSlug": "gardens-map"
+        },
+        {
           "path": "images/albury/exterior/cedars-before-landscaping.jpg",
           "title": "The Cedars — Before Landscaping",
           "description": "Historical illustration looking south from Duchess of Bedford Walk, before Clem Frobisher’s team landscaped the garden. The Cedars is on the left. By the August 2025 opening, the guest house, kitchen garden and archway to Albury were complete.",
@@ -2703,6 +2743,10 @@
         {
           "name": "The Cedars — Guest House and Gardens",
           "path": "images/albury/exterior/the-cedars-guest-house.jpg"
+        },
+        {
+          "name": "Garden map · Albury House and The Cedars",
+          "path": "images/albury/exterior/the-cedars/gardens-map.png"
         }
       ]
     }

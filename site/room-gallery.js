@@ -77,7 +77,11 @@
  const plans=floors.flatMap(f=>[{id:f.id,name:f.name+(f.level&&f.name!==f.level?' — '+f.level:''),plan:f.plan},...(f.additionalPlans||[]).map((p,i)=>({id:f.id+'-plan-'+i,name:f.name+' — '+p.name,plan:p.path}))]);
  document.querySelector('#plan-floor').innerHTML=plans.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('');
  function renderPlan(){const f=plans.find(f=>f.id===document.querySelector('#plan-floor').value);document.querySelector('#plan-image').src=f.plan;document.querySelector('#plan-image').alt=f.name+' plan of Albury';document.querySelector('#plan-original').href=f.plan;document.querySelector('#plan-title').textContent=f.name+' · plan'}
- function openPlan(){document.querySelector('#plan-floor').value=selected?.floor.id||(browseFloor==='all'?'raised-ground':browseFloor);renderPlan();planDialog.showModal()}
+ function openPlan(){
+   const jointPlan=selected?.id==='the-cedars' && plans.find(p=>p.plan.endsWith('/gardens-map.png'));
+   document.querySelector('#plan-floor').value=jointPlan?.id||selected?.floor.id||(browseFloor==='all'?'raised-ground':browseFloor);
+   renderPlan();planDialog.showModal()
+ }
  document.querySelector('#show-plans').onclick=openPlan;document.querySelector('#room-plan').onclick=openPlan;document.querySelector('#plan-close').onclick=()=>planDialog.close();document.querySelector('#plan-floor').onchange=renderPlan;
  for(const d of [dialog,planDialog])d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom){if(d===planDialog)d.close();else closeRoom()}}});
  search.addEventListener('input',()=>{const u=new URL(location.href);if(search.value)u.searchParams.set('q',search.value);else u.searchParams.delete('q');history.replaceState(null,'',u);renderGrid()});

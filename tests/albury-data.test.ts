@@ -289,3 +289,17 @@ test("The Cedars is open for guests and distinct from Albury’s on-call rooms",
   assert.ok(exterior.rooms.some(r => r.id === guest.id));
   assert.doesNotMatch(JSON.stringify([getSummary(), exterior]), /future staff house|staff-house enclosure|boundary is intact|arch belongs to the future/i);
 });
+
+test("The Cedars gallery keeps its aerial, four garden photographs and shared garden map", () => {
+  const guest = getRoom("the-cedars")!;
+  const paths = guest.views.map(view => String(view.path));
+  assert.match(paths[0], /the-cedars-guest-house\.jpg$/);
+  const gallery = searchImages({ query: "The Cedars", kind: "room", limit: 50 });
+  for (const file of ["yew-arch.jpg", "garden-table.jpg", "kitchen-garden.jpg", "rafael-bellocq.jpg", "gardens-map.png"]) {
+    const path = "images/albury/exterior/the-cedars/" + file;
+    assert.equal(paths.filter(p => p === path).length, 1);
+    assert.ok(gallery.items.some(item => item.path === path), file);
+  }
+  const plans = getOutdoorArea("exterior")!.additionalPlans;
+  assert.ok(plans.some(p => p.planUrl?.endsWith("/the-cedars/gardens-map.png")));
+});

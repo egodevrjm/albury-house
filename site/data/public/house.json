@@ -164,6 +164,10 @@
         {
           "name": "The Cedars — Guest House and Gardens",
           "path": "images/albury/exterior/the-cedars-guest-house.jpg"
+        },
+        {
+          "name": "Garden map · Albury House and The Cedars",
+          "path": "images/albury/exterior/the-cedars/gardens-map.png"
         }
       ],
       "roomCount": 9

@@ -492,6 +492,31 @@
       "format": "jpg"
     },
     {
+      "id": "images.albury.exterior.the.cedars.yew.arch",
+      "path": "images/albury/exterior/the-cedars/yew-arch.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.exterior.the.cedars.garden.table",
+      "path": "images/albury/exterior/the-cedars/garden-table.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.exterior.the.cedars.kitchen.garden",
+      "path": "images/albury/exterior/the-cedars/kitchen-garden.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.exterior.the.cedars.rafael.bellocq",
+      "path": "images/albury/exterior/the-cedars/rafael-bellocq.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.exterior.the.cedars.gardens.map",
+      "path": "images/albury/exterior/the-cedars/gardens-map.png",
+      "format": "png"
+    },
+    {
       "id": "images.albury.exterior.04.street.arrival",
       "path": "images/albury/exterior/04-street-arrival.webp",
       "format": "webp"

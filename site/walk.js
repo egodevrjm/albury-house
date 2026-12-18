@@ -152,6 +152,9 @@
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);
+    const gardenPlan=rid==='the-cedars' && section.additionalPlans?.find(p=>p.path.endsWith('/gardens-map.png'));
+    $('full-plan-link').href=gardenPlan?.path||section.plan;
+    $('full-plan-link').textContent=gardenPlan?'Map of both gardens ↗':'Original floor plan ↗';
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();
