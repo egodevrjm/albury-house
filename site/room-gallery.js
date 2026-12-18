@@ -54,11 +54,11 @@
    const first=g.views[0],door=g.views.find(v=>v.doorView),suite=isSuite(g)&&door;
    if(suite){
      const count=g.views.filter(v=>!v.doorView).length;
-     return `<article class="suite-entry" aria-labelledby="${g.id}-name"><a class="room-card suite-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(door))}" alt="Illustrated door to ${esc(g.name)}" width="1024" height="1536" loading="lazy"></div><h2 id="${g.id}-name">${esc(g.name)}</h2><p>${first.convertible?'Super king or two singles':'Fixed super king'} · Private shower room</p><span class="enter-suite">Inside ${esc(first.suiteName)} · ${count} views →</span></a></article>`;
+     return `<article class="suite-entry" aria-labelledby="${g.id}-name"><a class="room-card suite-card" aria-label="Enter ${esc(g.name)} · ${count} interior views · ${first.convertible?'Super king or two singles':'Fixed super king'}" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(door))}" alt="Illustrated door to ${esc(g.name)}" width="1024" height="1536" loading="lazy"></div><h2 id="${g.id}-name">${esc(g.name)}</h2><p>${first.convertible?'Super king or two singles':'Fixed super king'} · Private shower room</p><span class="enter-suite">Inside ${esc(first.suiteName)} · ${count} views →</span></a></article>`;
    }
    return `<a class="room-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(first))}" alt="${esc(g.name)}" width="1536" height="1024" loading="lazy"><span class="view-badge">${g.views.length} ${g.views.length===1?'view':'views'}</span></div><h2>${esc(g.name)}</h2><p>${esc(g.floor.name)}${g.floor.id==='cedars'?' · '+esc(first.level):g.floor.level&&g.floor.name!==g.floor.level?' · '+esc(g.floor.level):''}</p></a>`;
  }
- const section=(title,list)=>list.length?`<section class="cedars-group"><h2>${title}</h2><div class="room-grid">${list.map(card).join('')}</div></section>`:'';
+ const section=(title,list)=>list.length?`<section class="cedars-group" aria-label="${esc(title)}"><h2>${title}</h2><div class="room-grid">${list.map(card).join('')}</div></section>`:'';
  grid.innerHTML=visible.length?(guest?section('The suites',visible.filter(isSuite))+section('Shared rooms',visible.filter(g=>!isSuite(g))):visible.map(card).join('')):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
  document.querySelector('#room-count').textContent=`${visible.length} rooms & spaces · ${visible.reduce((n,g)=>n+g.views.length,0)} views`;
  document.querySelectorAll('#room-floors a').forEach(a=>a.setAttribute('aria-current',a.hash==='#/'+browseFloor?'page':'false'));
