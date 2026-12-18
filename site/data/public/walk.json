@@ -1672,11 +1672,25 @@
         {
           "number": "",
           "label": [
-            "Front lounge"
+            "Arrival at The Cedars"
           ],
           "x": 70,
           "y": 108,
-          "width": 227,
+          "width": 194,
+          "height": 150,
+          "kind": "principal",
+          "id": "cedars-arrival",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Front lounge"
+          ],
+          "x": 281,
+          "y": 108,
+          "width": 194,
           "height": 150,
           "kind": "principal",
           "id": "cedars-front-lounge",
@@ -1688,9 +1702,9 @@
           "label": [
             "Garden sitting room"
           ],
-          "x": 316,
+          "x": 492,
           "y": 108,
-          "width": 227,
+          "width": 194,
           "height": 150,
           "kind": "principal",
           "id": "cedars-garden-sitting-room",
@@ -1702,9 +1716,9 @@
           "label": [
             "Dining room"
           ],
-          "x": 562,
+          "x": 703,
           "y": 108,
-          "width": 227,
+          "width": 194,
           "height": 150,
           "kind": "principal",
           "id": "cedars-dining-room",
@@ -1716,9 +1730,9 @@
           "label": [
             "Kitchen and breakfast room"
           ],
-          "x": 808,
+          "x": 914,
           "y": 108,
-          "width": 227,
+          "width": 194,
           "height": 150,
           "kind": "principal",
           "id": "cedars-breakfast-kitchen",
@@ -1730,9 +1744,9 @@
           "label": [
             "Guest cloakroom"
           ],
-          "x": 1054,
+          "x": 1125,
           "y": 108,
-          "width": 227,
+          "width": 194,
           "height": 150,
           "kind": "wet",
           "id": "cedars-cloakroom",
@@ -1744,9 +1758,9 @@
           "label": [
             "The Cedars garden"
           ],
-          "x": 1300,
+          "x": 1336,
           "y": 108,
-          "width": 227,
+          "width": 194,
           "height": 150,
           "kind": "principal",
           "id": "cedars-garden",
@@ -1956,9 +1970,9 @@
         1570,
         915
       ],
-      "arrival": "cedars-front-lounge",
+      "arrival": "cedars-arrival",
       "headings": [
-        "GROUND FLOOR AND GARDEN",
+        "ARRIVAL, GROUND FLOOR AND GARDEN",
         "SUITES   /   MAGNOLIA TO QUINCE",
         "SUITES   /   DAMSON TO WILLOW",
         "SHARED ROOMS UPSTAIRS"

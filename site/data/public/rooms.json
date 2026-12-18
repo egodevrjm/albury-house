@@ -2572,6 +2572,14 @@
           ]
         },
         {
+          "path": "images/albury/exterior/the-cedars/street-front.jpg",
+          "title": "The Cedars — No. 34 from Upper Phillimore Gardens",
+          "viewSlug": "street-front",
+          "description": "The number 34 is set into the stone gatepost. A short path leads through the iron railings to a dark green door beneath a fanlight. The pale stone bay rises through the warm brick front to the slate roof. Albury House stands next door to the west.",
+          "roomId": "the-cedars",
+          "roomName": "The Cedars"
+        },
+        {
           "path": "images/albury/exterior/the-cedars/yew-arch.jpg",
           "title": "The Cedars — Through the Yew Arch",
           "description": "From Albury’s east border, the gravel path passes through the clipped yew arch into The Cedars. Open iron gates frame the guest lawn and a table beyond the hydrangeas.",
@@ -2791,6 +2799,30 @@
         "Guest house"
       ],
       "rooms": [
+        {
+          "path": "images/albury/exterior/the-cedars/street-front.jpg",
+          "title": "The Cedars — No. 34 from Upper Phillimore Gardens",
+          "viewSlug": "street-front",
+          "description": "The number 34 is set into the stone gatepost. A short path leads through the iron railings to a dark green door beneath a fanlight. The pale stone bay rises through the warm brick front to the slate roof. Albury House stands next door to the west.",
+          "roomName": "Arrival at The Cedars",
+          "roomId": "cedars-arrival",
+          "level": "Street entrance",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars is the detached Victorian guest house at 34 Upper Phillimore Gardens, immediately east of Albury House. It has its own street entrance. A path through the yew arch links the gardens behind the houses.",
+          "viewLabel": "The front of No. 34"
+        },
+        {
+          "roomName": "Arrival at The Cedars",
+          "roomId": "cedars-arrival",
+          "level": "Street entrance",
+          "parentRoomId": "the-cedars",
+          "roomDescription": "The Cedars is the detached Victorian guest house at 34 Upper Phillimore Gardens, immediately east of Albury House. It has its own street entrance. A path through the yew arch links the gardens behind the houses.",
+          "title": "The Cedars — The two houses from above",
+          "viewLabel": "The two houses from above",
+          "path": "images/albury/exterior/the-cedars-guest-house.jpg",
+          "viewSlug": "from-above",
+          "description": "Looking south from the mews, The Cedars is on the left. Its kitchen garden runs along the eastern wall. The opening in the hedge leads to Albury’s lawn on the right."
+        },
         {
           "path": "images/albury/the-cedars/linked-rooms.jpg",
           "roomName": "Front lounge",

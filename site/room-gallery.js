@@ -38,7 +38,7 @@
  function renderGrid(){
  const guest=browseFloor==='cedars';
  const walkLink=document.querySelector('.room-tools a[href^="ALBURY_WALK"]');
- walkLink.href=guest?'ALBURY_WALK.html#/cedars/cedars-front-lounge':'ALBURY_WALK.html';
+ walkLink.href=guest?'ALBURY_WALK.html#/cedars/cedars-arrival':'ALBURY_WALK.html';
  walkLink.textContent=guest?'Walk The Cedars →':'Walk the house by map →';
  document.querySelector('#cedars-intro').hidden=!guest;
  document.querySelector('#albury-intro').hidden=guest;
@@ -49,12 +49,15 @@
  // Magnolia’s en suite also has a standalone address in the house walk.
  visible=visible.filter(g=>g.id!=='cedars-shower-room');
  const isSuite=g=>g.floor.id==='cedars'&&!!g.views[0].suiteName;
- if(guest)visible.sort((a,b)=>Number(isSuite(b))-Number(isSuite(a)));
+ const isArrival=g=>g.id==='cedars-arrival';
+ const groupOrder=g=>isArrival(g)?0:isSuite(g)?1:g.id==='cedars-garden'?3:2;
+ if(guest)visible.sort((a,b)=>groupOrder(a)-groupOrder(b));
  const isGarden=g=>g.floor.id==='cedars'&&g.id==='cedars-garden';
- function gardenGallery(g){
+ function outsideGallery(g){
    if(!g)return '';
-   const views=g.views.map(v=>`<a class="room-card" href="${url(g,v)}"><div class="room-card-image"><img src="${esc(imageUrl(v))}" alt="${esc(v.viewLabel||v.title)}" width="1536" height="1024" loading="lazy"></div><h2>${esc(v.viewLabel||v.title)}</h2></a>`).join('');
-   return `<section class="cedars-group" aria-label="The garden"><h2>The garden</h2><div class="room-grid">${views}</div></section>`;
+   const views=g.views.map(v=>`<a class="room-card" href="${url(g,v)}"><div class="room-card-image"><img src="${esc(imageUrl(v))}" alt="" width="1536" height="1024" loading="lazy"></div><h2>${esc(v.viewLabel||v.title)}</h2></a>`).join('');
+   const heading=isArrival(g)?'Arrival at No. 34':'The garden';
+   return `<section class="cedars-group" aria-label="${heading}"><h2>${heading}</h2><div class="room-grid${isArrival(g)?' arrival-views':''}">${views}</div></section>`;
  }
  function card(g){
    const first=g.views[0],door=g.views.find(v=>v.doorView),suite=isSuite(g)&&door;
@@ -65,7 +68,7 @@
    return `<a class="room-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(first))}" alt="${esc(g.name)}" width="1536" height="1024" loading="lazy"><span class="view-badge">${g.views.length} ${g.views.length===1?'view':'views'}</span></div><h2>${esc(g.name)}</h2><p>${esc(g.floor.name)}${g.floor.id==='cedars'?' · '+esc(first.level):g.floor.level&&g.floor.name!==g.floor.level?' · '+esc(g.floor.level):''}</p></a>`;
  }
  const section=(title,list)=>list.length?`<section class="cedars-group" aria-label="${esc(title)}"><h2>${title}</h2><div class="room-grid">${list.map(card).join('')}</div></section>`:'';
- grid.innerHTML=visible.length?(guest?section('The suites',visible.filter(isSuite))+section('Shared rooms',visible.filter(g=>!isSuite(g)&&!isGarden(g)))+gardenGallery(visible.find(isGarden)):visible.map(card).join('')):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
+ grid.innerHTML=visible.length?(guest?outsideGallery(visible.find(isArrival))+section('The suites',visible.filter(isSuite))+section('Shared rooms',visible.filter(g=>!isSuite(g)&&!isGarden(g)&&!isArrival(g)))+outsideGallery(visible.find(isGarden)):visible.map(card).join('')):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
  document.querySelector('#room-count').textContent=`${visible.length} rooms & spaces · ${visible.reduce((n,g)=>n+g.views.length,0)} views`;
  document.querySelectorAll('#room-floors a').forEach(a=>a.setAttribute('aria-current',a.hash==='#/'+browseFloor?'page':'false'));
  document.querySelector('#room-clear')?.addEventListener('click',()=>{search.value='';const u=new URL(location.href);u.searchParams.delete('q');history.replaceState(null,'',u);navigate(guest?'#/cedars':'#/all')});
@@ -79,8 +82,8 @@
  document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=v.description;
  const suiteLink=document.querySelector('#cedars-link');
  suiteLink.hidden=g.id!=='the-cedars'&&g.floor.id!=='cedars';
- suiteLink.href=g.id==='cedars-garden'?'#/cedars':g.id==='the-cedars'?'#/cedars':'THE_CEDARS.html'+(v.suiteName?'#'+v.suiteName.toLowerCase():'');
- suiteLink.textContent=g.id==='cedars-garden'?'Back to The Cedars →':g.id==='the-cedars'?'Explore inside The Cedars →':v.suiteName?v.suiteName+' · Door and artwork →':'Nine suites, nine artists →';
+ suiteLink.href=['cedars-garden','cedars-arrival'].includes(g.id)?'#/cedars':g.id==='the-cedars'?'#/cedars':'THE_CEDARS.html'+(v.suiteName?'#'+v.suiteName.toLowerCase():'');
+ suiteLink.textContent=['cedars-garden','cedars-arrival'].includes(g.id)?'Back to The Cedars →':g.id==='the-cedars'?'Explore inside The Cedars →':v.suiteName?v.suiteName+' · Door and artwork →':'Nine suites, nine artists →';
  document.querySelector('#room-plan').textContent=g.floor.id==='cedars'||g.id==='the-cedars'?'Garden map':'Plan';
  if(g.id==='the-cedars'){const more=document.createElement('a');more.href='ALBURY_HOUSE_GUIDE.html#garden';more.textContent='Guest house and garden details →';document.querySelector('#room-description').append(' ',more)}
  document.querySelector('#view-position').textContent=(viewIndex+1)+' / '+g.views.length;
@@ -103,7 +106,7 @@
  const idx=visible.indexOf(g);document.querySelector('#room-previous').disabled=idx<=0;document.querySelector('#room-next').disabled=idx<0||idx===visible.length-1;
  document.title=g.name+' — Albury';if(!dialog.open){dialog.showModal();dialog.scrollTop=0}
  }
- function closeRoom(){const previous=lastGroup;if(planDialog.open)planDialog.close();navigate('#/'+browseFloor);if(previous)[...grid.querySelectorAll('.room-card')].find(a=>a.hash===url(previous,previous.id==='cedars-garden'&&browseFloor==='cedars'?previous.views[viewIndex]:previous.views[0]))?.focus({preventScroll:true});}
+ function closeRoom(){const previous=lastGroup;if(planDialog.open)planDialog.close();navigate('#/'+browseFloor);if(previous)[...grid.querySelectorAll('.room-card')].find(a=>a.hash===url(previous,['cedars-garden','cedars-arrival'].includes(previous.id)&&browseFloor==='cedars'?previous.views[viewIndex]:previous.views[0]))?.focus({preventScroll:true});}
  document.querySelector('#room-close').onclick=closeRoom;document.querySelector('#room-return').onclick=closeRoom;dialog.addEventListener('cancel',e=>{e.preventDefault();closeRoom()});
  function stepView(n){if(!selected)return;const v=selected.views[viewIndex+n];if(v)navigate(url(selected,v),true)}
  function stepRoom(n){const g=visible[visible.indexOf(selected)+n];if(g){navigate(url(g),true);dialog.scrollTop=0}}

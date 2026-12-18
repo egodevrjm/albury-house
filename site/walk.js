@@ -158,8 +158,9 @@
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();
-    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-front-lounge">Enter The Cedars →</button><button data-go="cedars/cedars-garden">Explore the guest garden →</button>');
+    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-arrival">Approach No. 34 →</button><button data-go="cedars/cedars-garden">Explore the guest garden →</button>');
     if (sid==='cedars') {
+      if(rid==='cedars-arrival') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-front-lounge">Enter the front lounge →</button>');
       $('room-connections').insertAdjacentHTML('beforeend',rid==='cedars-garden'?'<button data-go="cedars/cedars-garden-sitting-room">Inside the garden sitting room →</button><button data-go="exterior/garden-lawn">Through the arch to Albury →</button>':'<button data-go="cedars/cedars-garden">Out to the garden →</button>');
       $('full-plan-link').href='ALBURY_HOUSE_TOUR.html#/cedars';
       $('full-plan-link').textContent='The Cedars tour ↗';

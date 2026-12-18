@@ -497,6 +497,11 @@
       "format": "jpg"
     },
     {
+      "id": "images.albury.exterior.the.cedars.street.front",
+      "path": "images/albury/exterior/the-cedars/street-front.jpg",
+      "format": "jpg"
+    },
+    {
       "id": "images.albury.exterior.the.cedars.yew.arch",
       "path": "images/albury/exterior/the-cedars/yew-arch.jpg",
       "format": "jpg"
