@@ -412,6 +412,14 @@ export function listRooms(input: { floorId?: string; outdoorAreaId?: string; que
 }
 
 export function getRoom(id: string, floorId?: string) {
+  // The guest house is a separate property reached from the garden.
+  const neighbour = slug(id.replace(/^(exterior|garden)\//i, ""));
+  if (["the-cedars", "cedars", "the-cedars-guest-house", "guest-house", "no-34", "no34", "34-upper-phillimore-gardens", "the-cedars-future-landscape-proposal"].includes(neighbour)) {
+    id = "the-cedars";
+  } else if (neighbour === "former-no-34-boundary-existing-condition") {
+    id = "east-garden-border";
+  }
+  if (floorId === "garden" && ["the-cedars", "east-garden-border"].includes(id)) floorId = "exterior";
   // Keep the existing tour ID and deep links for the staff landing and its adjoining rooms.
   const staffName = normalize(id).replace(/^third-floor\//, "").replace(/\s+/g, "-");
   if (["staff-spine", "staff-on-call-bedrooms", "on-call-bedrooms", "staff-overnight-room"].includes(staffName)) {

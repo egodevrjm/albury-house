@@ -11,13 +11,15 @@
  }
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const slug=v=>v.viewSlug??v.path.split('/').pop().replace(/\.[^.]+$/,'')+(v.path.includes('/new-views/')?'-additional-view':'');
- floors.forEach(floor=>{const map=new Map();floor.rooms.forEach(view=>{if(!map.has(view.roomId))map.set(view.roomId,{id:view.roomId,name:view.roomName,floor,views:[]});map.get(view.roomId).views.push(view)});const rooms=[...map.values()];if(floor.id==='exterior'){const order=['street-arrival','front-elevation','duchess-of-bedford-walk-mews','existing-site-before-landscape-works','the-cedars-future-landscape-proposal'];rooms.sort((a,b)=>(order.includes(a.id)?order.indexOf(a.id):order.length)-(order.includes(b.id)?order.indexOf(b.id):order.length))}groups.push(...rooms)});
+ floors.forEach(floor=>{const map=new Map();floor.rooms.forEach(view=>{if(!map.has(view.roomId))map.set(view.roomId,{id:view.roomId,name:view.roomName,floor,views:[]});map.get(view.roomId).views.push(view)});const rooms=[...map.values()];if(floor.id==='exterior'){const order=['street-arrival','front-elevation','duchess-of-bedford-walk-mews','the-cedars','east-garden-border','existing-site-before-landscape-works'];rooms.sort((a,b)=>(order.includes(a.id)?order.indexOf(a.id):order.length)-(order.includes(b.id)?order.indexOf(b.id):order.length))}groups.push(...rooms)});
  const grid=document.querySelector('#room-grid'),search=document.querySelector('#room-search'),dialog=document.querySelector('#room-dialog'),planDialog=document.querySelector('#plan-dialog');
  let browseFloor='all',selected=null,viewIndex=0,visible=groups,gridKey='',lastGroup=null;
  const matchesSlug=(view,value)=>slug(view)===value||(view.legacySlugs||[]).includes(value);
  const url=(g,v=g.views[0])=>'#/'+g.floor.id+'/'+g.id+'/'+slug(v);
  function parts(){try{return decodeURIComponent(location.hash.replace(/^#\/?/,'')).split('/')}catch{return []}}
  function legacyRedirect(p){
+ if(['garden','exterior'].includes(p[0]) && p[1]==='the-cedars-future-landscape-proposal'){location.replace('#/exterior/the-cedars/the-cedars-guest-house');return true}
+ if(['garden','exterior'].includes(p[0]) && p[1]==='former-no-34-boundary-existing-condition'){location.replace('#/exterior/east-garden-border/10-no-34-boundary');return true}
  if(p[0]==='upper-basement' && (p[1]==='staff-overnight-room'||p[1]?.startsWith('14-staff-overnight-room'))){location.replace('#/upper-basement/staff-kitchen/staff-kitchen');return true}
  if(p[0]==='third-floor' && ['staff-spine','staff-on-call-bedrooms','on-call-bedrooms'].includes(p[1])){location.replace('#/third-floor/service-wc-rear-landing/on-call-1');return true}
  if(p[0]==='guide'){location.replace('ALBURY_HOUSE_GUIDE.html#'+(p[1]||'overview'));return true}if(p[0]==='collections'){location.replace('ALBURY_HOUSE_COLLECTIONS.html#'+p.slice(1).join('/'));return true}return false}
@@ -26,7 +28,7 @@
  if(floors.some(f=>f.id===first[0]))browseFloor=first[0];
  search.value=new URLSearchParams(location.search).get('q')||'';
  document.querySelector('#room-floors').innerHTML='<a href="#/all">Whole house &amp; grounds</a>'+floors.map(f=>`<a href="#/${f.id}" title="${esc(f.level||'Outdoor area')}">${esc(f.name)}</a>`).join('');
- function renderGrid(){const q=search.value.toLocaleLowerCase().trim(),key=browseFloor+'|'+q;if(key===gridKey)return;gridKey=key;visible=groups.filter(g=>(browseFloor==='all'||g.floor.id===browseFloor)&&[g.name,g.floor.name,g.floor.level,...(g.floor.aliases||[]),...g.views.map(v=>v.title+' '+v.description)].join(' ').toLocaleLowerCase().includes(q));
+ function renderGrid(){const q=search.value.toLocaleLowerCase().trim(),key=browseFloor+'|'+q;if(key===gridKey)return;gridKey=key;visible=groups.filter(g=>(browseFloor==='all'||g.floor.id===browseFloor)&&[g.name,g.floor.name,g.floor.level,...(g.floor.aliases||[]),...g.views.map(v=>v.title+' '+v.description+' '+(v.roomDescription||''))].join(' ').toLocaleLowerCase().includes(q));
  grid.innerHTML=visible.length?visible.map(g=>`<a class="room-card" href="${url(g)}"><div class="room-card-image"><img src="${esc(imageUrl(g.views[0]))}" alt="${esc(g.name)}" width="1536" height="1024" loading="lazy"><span class="view-badge">${g.views.length} ${g.views.length===1?'view':'views'}</span></div><h2>${esc(g.name)}</h2><p>${esc(g.floor.name)}${g.floor.level&&g.floor.name!==g.floor.level?' · '+esc(g.floor.level):''}</p></a>`).join(''):'<div class="room-empty"><h2>No matching rooms</h2><p>Try another name or floor.</p><button type="button" id="room-clear">Show all rooms</button></div>';
  document.querySelector('#room-count').textContent=`${visible.length} rooms & spaces · ${visible.reduce((n,g)=>n+g.views.length,0)} views`;
  document.querySelectorAll('#room-floors a').forEach(a=>a.setAttribute('aria-current',a.hash==='#/'+browseFloor?'page':'false'));
@@ -38,7 +40,9 @@
  if(!selected){browseFloor=f?f.id:'all';if(dialog.open)dialog.close();document.title='Room tour — Albury';renderGrid();return}
  renderGrid();const g=selected,v=g.views[viewIndex];lastGroup=g;
  document.querySelector('#room-position').textContent=g.floor.name+(g.floor.level&&g.floor.name!==g.floor.level?' · '+g.floor.level:'')+' · '+g.views.length+(g.views.length===1?' view':' views');document.querySelector('#room-title').textContent=g.name;
- document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=v.description;document.querySelector('#view-position').textContent=(viewIndex+1)+' / '+g.views.length;
+ document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=v.description;
+ if(g.id==='the-cedars'){const more=document.createElement('a');more.href='ALBURY_HOUSE_GUIDE.html#garden';more.textContent='Guest house and garden details →';document.querySelector('#room-description').append(' ',more)}
+ document.querySelector('#view-position').textContent=(viewIndex+1)+' / '+g.views.length;
  const photoUrl=imageUrl(v);
  const img=document.querySelector('#room-image');document.querySelector('#image-error').hidden=true;img.onload=()=>{document.querySelector('#image-error').hidden=true};img.onerror=()=>{document.querySelector('#image-error').hidden=false};img.src=photoUrl;img.alt=v.title+', '+g.floor.name+', Albury';document.querySelector('#room-image-link').href=photoUrl;document.querySelector('#room-download').href=photoUrl;
  document.querySelector('#view-previous').disabled=viewIndex===0;document.querySelector('#view-next').disabled=viewIndex===g.views.length-1;

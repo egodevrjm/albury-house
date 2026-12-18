@@ -4,7 +4,7 @@
   "summary": {
     "permanentEmployees": 48,
     "scheduledSpecialists": 5,
-    "servicePartners": 13,
+    "servicePartners": 15,
     "departments": 9
   },
   "people": [
@@ -13,7 +13,7 @@
       "name": "Ottilie Marchant",
       "department": "House management",
       "role": "House Manager",
-      "remit": "Overall running, budgets, readiness, inspections, contractors and guest-facing operation.",
+      "remit": "Ottilie oversees the household, budgets, readiness, inspections, contractors and guest-facing operations. She also runs The Cedars, Albury’s guest house, and contracts Larchfield Residential Services to staff it when occupied.",
       "employmentType": "permanent",
       "ageAtStoryOpen": 44,
       "gender": "Woman",
@@ -508,7 +508,7 @@
       "name": "Clem Frobisher",
       "department": "Garden",
       "role": "Head Gardener",
-      "remit": "Leads care of Albury’s existing garden, planting, trained fruit, cutting flowers and seasonal maintenance, supported by Alice.",
+      "remit": "Clem’s team landscaped the 0.7-acre garden at The Cedars as an extension of Albury’s garden. He leads care of both gardens, including the first season of the kitchen garden, planting, trained fruit, cutting flowers and seasonal maintenance, supported by Alice.",
       "employmentType": "permanent",
       "ageAtStoryOpen": 59,
       "gender": "Man",
@@ -815,7 +815,7 @@
       "id": "greystone",
       "name": "Greystone",
       "type": "Security provider",
-      "remit": "Close protection and security infrastructure coordinated through Kevin Marsh and Saskia Rooke."
+      "remit": "Close protection and security infrastructure coordinated through Kevin Marsh and Saskia Rooke. Cover extends to The Cedars, Albury’s guest house next door."
     },
     {
       "id": "the-stave",
@@ -882,6 +882,18 @@
       "name": "Chelsea Textiles",
       "type": "Design & commissioning",
       "remit": "Asset Execution — Bespoke House Linens. Executed bespoke house linens under the Studio Ashby-led project."
+    },
+    {
+      "id": "larchfield-residential-services",
+      "name": "Larchfield Residential Services",
+      "type": "Guest house staffing agency",
+      "remit": "Supplies staff for The Cedars when guests are staying, under contract to Ottilie Marchant. Agency staff are separate from Albury’s 48 permanent employees."
+    },
+    {
+      "id": "harker-vane",
+      "name": "Harker Vane",
+      "type": "Interiors practice · Chelsea",
+      "remit": "Studio Ashby recommended Harker Vane for The Cedars. The practice redecorated the Victorian villa in a clean, modern style, retaining its structure. Handover was in early July 2025."
     }
   ]
 }

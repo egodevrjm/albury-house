@@ -88,7 +88,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_outdoor_areas", {
     title: "List Albury outdoor areas",
-    description: "Return the single Exterior & Garden area covering the frontage, arrival, mews, terraces and garden. This is not an internal floor.",
+    description: "Return the single Exterior & Garden area covering the frontage, arrival, mews, terraces, garden and The Cedars guest house next door. This is not an internal floor.",
     inputSchema: z.object({}), annotations: readOnly,
   }, async () => catalogueGuarded(() => ({ outdoorAreas: listOutdoorAreas() })));
 
@@ -106,7 +106,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_room", {
     title: "Get an Albury room",
-    description: "Return one room with its floor, description, images and any floor-plan documents. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
+    description: "Return one room with its floor, description, images and any floor-plan documents. For The Cedars, Albury’s nine-suite guest house, use room_id the-cedars. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
     inputSchema: z.object({ room_id: z.string().min(1), floor_id: z.string().optional() }), annotations: readOnly,
   }, async ({ room_id, floor_id }) => catalogueGuarded(() => getRoom(room_id, floor_id) ?? (() => { throw new Error(`No Albury room found for ${room_id}.`); })()));
 

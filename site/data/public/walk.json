@@ -310,9 +310,9 @@
             "WINE & SPIRITS",
             "TASTING ROOM"
           ],
-          "x": 378.0,
+          "x": 378,
           "y": 1755,
-          "width": 186.0,
+          "width": 186,
           "height": 180,
           "kind": "principal",
           "id": "wine-spirits-tasting-room",
@@ -325,9 +325,9 @@
             "WINE & SPIRITS",
             "LOUNGE"
           ],
-          "x": 570.0,
+          "x": 570,
           "y": 1755,
-          "width": 174.0,
+          "width": 174,
           "height": 180,
           "kind": "principal",
           "small": true,
@@ -340,9 +340,9 @@
           "label": [
             "POWDER"
           ],
-          "x": 750.0,
+          "x": 750,
           "y": 1755,
-          "width": 126.0,
+          "width": 126,
           "height": 180,
           "kind": "wet",
           "small": true,
@@ -1417,7 +1417,7 @@
             "PRINCIPAL BATHROOM",
             "BATH · SHOWER / STEAM"
           ],
-          "x": 570.0,
+          "x": 570,
           "y": 235,
           "width": 240,
           "height": 300,
@@ -1606,15 +1606,28 @@
           "children": []
         },
         {
-          "id": "former-no-34-boundary-existing-condition",
+          "id": "east-garden-border",
           "label": [
-            "No. 34 boundary"
+            "East border",
+            "Archway"
           ],
           "x": 1090,
           "y": 190,
           "width": 140,
-          "height": 570,
-          "kind": "service",
+          "height": 300,
+          "kind": "outdoor",
+          "children": []
+        },
+        {
+          "id": "the-cedars",
+          "label": [
+            "The Cedars"
+          ],
+          "x": 1090,
+          "y": 510,
+          "width": 140,
+          "height": 250,
+          "kind": "principal",
           "children": []
         },
         {
@@ -1643,8 +1656,7 @@
         }
       ],
       "references": [
-        "existing-site-before-landscape-works",
-        "the-cedars-future-landscape-proposal"
+        "existing-site-before-landscape-works"
       ]
     }
   ]

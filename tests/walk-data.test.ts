@@ -12,7 +12,7 @@ const maps:Section[] = load('walk').sections;
 const catalogue = load('rooms').tour as {id:string;kind:string;rooms:{roomId:string;path:string}[]}[];
 const flatten = (rooms:Shape[]):Shape[] => rooms.flatMap(r=>[r,...flatten(r.children||[])]);
 
-test('walk maps cover every current room once and keep historical/proposal views separate',()=>{
+test('walk maps cover every current room once and keep historical views separate',()=>{
   assert.equal(maps.length,8);
   let current=0;
   for(const section of catalogue){
@@ -26,9 +26,10 @@ test('walk maps cover every current room once and keep historical/proposal views
     assert.equal(new Set(all).size,all.length);
     current+=mapped.length;
   }
-  assert.equal(current,97);
+  assert.equal(current,98);
+  assert.ok(maps.find(m=>m.id==='exterior')!.rooms.some(r=>r.id==='the-cedars'));
   assert.deepEqual(maps.find(m=>m.id==='exterior')!.references,[
-    'existing-site-before-landscape-works','the-cedars-future-landscape-proposal'
+    'existing-site-before-landscape-works'
   ]);
 });
 

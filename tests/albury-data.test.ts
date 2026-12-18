@@ -29,7 +29,7 @@ test("summary exposes the complete Albury reference", () => {
   assert.equal(summary.totals.tourSections, 8);
   assert.equal(summary.totals.permanentStaff, 48);
   assert.equal(summary.totals.scheduledSpecialists, 5);
-  assert.equal(summary.totals.externalPartners, 13);
+  assert.equal(summary.totals.externalPartners, 15);
   assert.equal(summary.totals.pantryOpeningItems, 47);
   assert.equal(summary.totals.pantrySeasonalRecipes, 2);
   assert.equal(summary.totals.pantryImageGroups, 21);
@@ -169,7 +169,7 @@ test("rooms group coherent views and expose public images", () => {
 test("staff and partners preserve the opening establishment", () => {
   assert.equal(listStaff({ employmentType: "permanent" }).total, 48);
   assert.equal(listStaff({ employmentType: "scheduled" }).total, 5);
-  assert.equal(listPartners().length, 13);
+  assert.equal(listPartners().length, 15);
   assert.equal(listPartners("studio")[0]?.name, "Miloco");
 });
 
@@ -212,7 +212,7 @@ test("staff biographies, descriptions and portraits are complete in the intended
     assert.ok(String(person.career).length > 80);
     assert.doesNotMatch(String(person.remit), /-born|-raised|began in|worked restaurant/);
   }
-  assert.doesNotMatch(String(people.find(person => person.id === "clem-frobisher")?.remit), /No\. 34|planning|Cedars/);
+  assert.match(String(people.find(person => person.id === "clem-frobisher")?.remit), /The Cedars.*kitchen garden/);
   assert.doesNotMatch(getRoom("staff-kitchen")!.description, /No\. 34|Cedars|planning/);
   assert.ok(listRooms({limit:100}).items.every(room => room.name.length < 100));
 });
@@ -269,4 +269,22 @@ test("the open stair ends at raised ground and the basement stairs have separate
   assert.ok(hall.views.some(v => String(v.path).endsWith("/club-alex-descent.jpg")));
   assert.ok(getRoom("spa-arrival-gallery")!.views.some(v => String(v.path).endsWith("/spa-descent.jpg")));
   assert.doesNotMatch(JSON.stringify(hall), /main-stair-in-use\.webp|02-main-stair-hall\.webp|red glow visible from the main stair hall/);
+});
+
+test("The Cedars is open for guests and distinct from Albury’s on-call rooms", () => {
+  const guest = getRoom("the-cedars")!;
+  assert.equal(guest.name, "The Cedars");
+  for (const alias of ["No. 34", "The Cedars", "exterior/the-cedars", "the-cedars-future-landscape-proposal"]) {
+    assert.equal(getRoom(alias)?.id, guest.id);
+  }
+  for (const term of ["nine full suites", "large bed", "private shower room", "desk", "early July 2025", "Larchfield Residential Services", "Ottilie Marchant", "Greystone", "Harker Vane", "archway is already open", "first season"]) {
+    assert.ok(guest.description.includes(term), term);
+  }
+  assert.match(String(guest.views[0].path), /the-cedars-guest-house\.jpg$/);
+  assert.equal(listPartners("Larchfield")[0]?.id, "larchfield-residential-services");
+  assert.equal(listPartners("Harker Vane")[0]?.id, "harker-vane");
+  assert.match(getRoom("former-no-34-boundary-existing-condition")!.description, /archway/);
+  const exterior = getOutdoorArea("exterior")!;
+  assert.ok(exterior.rooms.some(r => r.id === guest.id));
+  assert.doesNotMatch(JSON.stringify([getSummary(), exterior]), /future staff house|staff-house enclosure|boundary is intact|arch belongs to the future/i);
 });

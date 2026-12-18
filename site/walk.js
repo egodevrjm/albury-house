@@ -102,6 +102,8 @@
   }
   function connections() {
     const links=[];
+    if(section.id==='exterior' && ['east-garden-border','garden-lawn'].includes(room.id))links.push({id:'the-cedars',text:'Through the arch to The Cedars →'});
+    if(section.id==='exterior' && room.id==='the-cedars')links.push({id:'garden-lawn',text:'Return to Albury’s lawn →'});
     if(section.id==='upper-basement' && room.id==='staff-room-changing')links.push({id:'staff-kitchen',text:'Staff kitchen →'});
     if(section.id==='upper-basement' && room.id==='staff-kitchen')links.push({id:'staff-room-changing',text:'Staff room →'});
     if(shape.parentId)links.push({id:shape.parentId,text:`Return to ${roomFor(section.id,shape.parentId).name}`});
@@ -116,6 +118,8 @@
   function select(sid,rid,{record=true,url=true}={}) {
     if(sid==='upper-basement' && rid==='staff-overnight-room')rid='staff-kitchen';
     if(sid==='third-floor' && ['staff-spine','staff-on-call-bedrooms','on-call-bedrooms'].includes(rid))rid='service-wc-rear-landing';
+    if(sid==='exterior' && rid==='the-cedars-future-landscape-proposal')rid='the-cedars';
+    if(sid==='exterior' && rid==='former-no-34-boundary-existing-condition')rid='east-garden-border';
     const nextMap=mapFor(sid);
     if(!nextMap)return select('raised-ground','entrance-reception-hall',{record,url});
     let nextShape=entryFor(sid,rid);
@@ -141,7 +145,7 @@
       'music-nobile/control-room':'Studio Albury’s control room looks into the live room through the wide acoustic window.',
       'music-nobile/vocal-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably accommodating 3–4 people for voice work.',
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
-      'exterior/former-no-34-boundary-existing-condition':'The current boundary with acquired No. 34. The neighbouring house remains unintegrated and unused at story opening.'
+      'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Its nine suites have a large bed, desk and private shower room each. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
     };
     const description=(sid==='third-floor' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;

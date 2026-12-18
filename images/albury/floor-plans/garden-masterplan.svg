@@ -86,9 +86,9 @@
 <rect x="350" y="970" width="600" height="42" fill="#292b25" stroke="#8c9885"/>
 <text x="650" y="1000" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">ALBURY 30–32 · GARDEN ELEVATION / SOUTH</text>
 <text x="995" y="240" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="15" text-anchor="start">EAST: THE CEDARS / NO. 34</text>
-<text x="995" y="269" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">Separate detached villa</text>
+<text x="995" y="269" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">Detached guest house · nine suites</text>
 <text x="995" y="292" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="12" text-anchor="start">0.7-acre garden (not shown to scale)</text>
-<text x="995" y="315" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="12" text-anchor="start">No connection at story opening</text>
+<text x="995" y="315" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="12" text-anchor="start">Open garden archway · kitchen garden in use</text>
 <text x="995" y="405" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">FIXED ELEMENTS</text>
 <text x="995" y="432" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">One west Hepworth: x10 / y74</text>
 <text x="995" y="459" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">East bench directly opposite</text>
@@ -102,4 +102,4 @@
 <text x="995" y="675" fill="#e9e1d2" font-family="Arial,sans-serif" font-size="13" text-anchor="start">Basement reach lines are not surveys</text>
 <text x="70" y="1088" fill="#a0b2a4" font-family="Arial,sans-serif" font-size="13" text-anchor="start">Plan uses equal scales on both axes. Steps are included in the terrace envelope; no extra depth is added.</text>
 <text x="70" y="1115" fill="#a0b2a4" font-family="Arial,sans-serif" font-size="13" text-anchor="start">Room elevations, exact structural footprints and full-site boundary geometry require separate drawings.</text>
-</svg>
+<g aria-label="Archway to The Cedars, schematic"><path d="M929 367H979m-9 -8 9 8-9 8" fill="none" stroke="#f2d9a3" stroke-width="3"/><text x="995" y="372" fill="#f2d9a3" font-family="Arial,sans-serif" font-size="13">Garden archway · schematic</text></g></svg>
