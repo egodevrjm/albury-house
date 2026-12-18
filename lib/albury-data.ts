@@ -228,7 +228,7 @@ function roomGroups(sections: TourSection[], collections: Collection[]) {
       sectionId: String(floor.id),
       sectionName: String(floor.name),
       kind: String(floor.kind),
-      level: typeof floor.level === "string" ? floor.level : null,
+      level: typeof roomViews[0]?.level === "string" && floor.kind === "guest-house" ? roomViews[0].level : typeof floor.level === "string" ? floor.level : null,
       floorId: floor.kind === "floor" ? String(floor.id) : null,
       floorName: floor.kind === "floor" ? String(floor.name) : null,
       outdoorAreaId: floor.kind === "outdoor" ? String(floor.id) : null,
@@ -432,7 +432,14 @@ export function getRoom(id: string, floorId?: string) {
   if (!room) return undefined;
   const documents = floorPlanDocuments.filter((document) =>
     document.floorId === room.floorId && document.roomIds?.includes(room.localId));
-  return { ...room, floorPlanDocuments: documents.length ? documents : undefined };
+  return { ...room, ...(room.id === "the-cedars" ? {
+    interiorSection: "cedars",
+    interiorTourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars",
+    interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars").map(r => ({
+      id: r.id, name: r.name, level: r.level, description: r.description,
+      views: r.views.map(view => ({ title: view.title, url: imageUrl(view.path, view.imageVersion) })),
+    })),
+  } : {}), floorPlanDocuments: documents.length ? documents : undefined };
 }
 
 export function listStaff(input: { department?: string; employmentType?: string; query?: string; offset?: number; limit?: number }) {

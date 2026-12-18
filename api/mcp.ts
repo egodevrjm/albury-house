@@ -88,7 +88,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_outdoor_areas", {
     title: "List Albury outdoor areas",
-    description: "Return the single Exterior & Garden area covering the frontage, arrival, mews, terraces, garden and The Cedars guest house next door. This is not an internal floor.",
+    description: "Return the single Exterior & Garden area covering the frontage, arrival, mews, terraces, garden and the approach to The Cedars. For the guest house interiors use list_rooms with floor_id cedars. This is not an internal floor.",
     inputSchema: z.object({}), annotations: readOnly,
   }, async () => catalogueGuarded(() => ({ outdoorAreas: listOutdoorAreas() })));
 
@@ -100,13 +100,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_rooms", {
     title: "List Albury rooms",
-    description: "List coherent rooms and outdoor spaces, optionally by internal floor or outdoor area. Outdoor records have a section and outdoorAreaId, with floorId null. Multiple photographs of the same space are grouped as views.",
+    description: "List rooms by floor or outdoor area. Use floor_id cedars for the separate guest house interiors at No. 34. Outdoor records have a section and outdoorAreaId, with floorId null. Multiple photographs of the same space are grouped as views.",
     inputSchema: z.object({ floor_id: z.string().optional(), outdoor_area_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
   }, async ({ floor_id, outdoor_area_id, ...input }) => catalogueGuarded(() => listRooms({ floorId: floor_id, outdoorAreaId: outdoor_area_id, ...input })));
 
   server.registerTool("get_room", {
     title: "Get an Albury room",
-    description: "Return one room with its floor, description, images and any floor-plan documents. For The Cedars, Albury’s nine-suite guest house, use room_id the-cedars. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
+    description: "Return one room with its floor, description, images and any floor-plan documents. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use cedars-convertible-suite for the twin layout. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
     inputSchema: z.object({ room_id: z.string().min(1), floor_id: z.string().optional() }), annotations: readOnly,
   }, async ({ room_id, floor_id }) => catalogueGuarded(() => getRoom(room_id, floor_id) ?? (() => { throw new Error(`No Albury room found for ${room_id}.`); })()));
 

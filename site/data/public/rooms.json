@@ -2540,14 +2540,29 @@
         {
           "path": "images/albury/exterior/the-cedars-guest-house.jpg",
           "title": "The Cedars — Albury’s Guest House",
-          "description": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. The villa on the left has a fenced guest garden, a kitchen garden and a large archway through to Albury. Ottilie runs the house, with Larchfield staffing it when occupied.",
+          "description": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. The villa on the left has a fenced guest garden, a kitchen garden and a large archway through to Albury. Ottilie runs the house, with Larchfield staffing it when occupied. Three of the nine suites can be made up as twins.",
           "roomName": "The Cedars",
           "roomId": "the-cedars",
           "viewSlug": "the-cedars-guest-house",
-          "roomDescription": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine. The ground floor has shared living, dining and lounge rooms. Upstairs, nine full suites occupy the six original bedroom suites and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Every floor has a self-service kitchen, pantry and lounge. Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses. A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season. Plans for shared entrance gates and removal of the remaining garden boundaries are awaiting planning approval and could take years. The garden archway is already open. AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure.",
+          "roomDescription": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine. Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Six suites have a fixed double bed. Three have zip-and-link beds that can be made up as one super king or two full-size singles. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall. Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses. A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season. Plans for shared entrance gates and removal of the remaining garden boundaries are awaiting planning approval and could take years. The garden archway is already open. AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure. Harker Vane kept the sash windows, fireplaces and plaster cornices. Pale ash, celadon, butter yellow and apricot run through the rooms, with stripes, checks and freestanding furniture.",
           "legacySlugs": [
             "06-no34-acquisition-projection",
             "the-cedars-future-landscape-proposal"
+          ],
+          "containedRoomIds": [
+            "cedars-front-lounge",
+            "cedars-garden-sitting-room",
+            "cedars-dining-room",
+            "cedars-breakfast-kitchen",
+            "cedars-cloakroom",
+            "cedars-garden-suite",
+            "cedars-shower-room",
+            "cedars-convertible-suite",
+            "cedars-study-suite",
+            "cedars-reading-lounge",
+            "cedars-pantry",
+            "cedars-guest-kitchen",
+            "cedars-games-lounge"
           ]
         },
         {
@@ -2747,6 +2762,188 @@
         {
           "name": "Garden map · Albury House and The Cedars",
           "path": "images/albury/exterior/the-cedars/gardens-map.png"
+        }
+      ]
+    },
+    {
+      "id": "cedars",
+      "name": "The Cedars",
+      "short": "No. 34",
+      "kind": "guest-house",
+      "level": null,
+      "aliases": [
+        "the-cedars",
+        "No. 34",
+        "Guest house"
+      ],
+      "rooms": [
+        {
+          "path": "images/albury/the-cedars/linked-rooms.jpg",
+          "roomName": "Front lounge",
+          "roomId": "cedars-front-lounge",
+          "viewSlug": "linked-rooms",
+          "title": "The Cedars — The two reception rooms",
+          "description": "Folding doors open between the front lounge and the garden sitting room. Guests can talk around the chess table at one end and sit by the fireplace at the other, with a clear view through to the garden.",
+          "roomDescription": "Folding doors open between the front lounge and the garden sitting room. Guests can talk around the chess table at one end and sit by the fireplace at the other, with a clear view through to the garden. Two straight, celery-striped sofas face each other across a low ash chess table. The turntable and records sit on a primrose cabinet beneath a photograph of pear trees.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/front-lounge.jpg",
+          "roomName": "Front lounge",
+          "roomId": "cedars-front-lounge",
+          "viewSlug": "front-lounge",
+          "title": "The Cedars — Chess and records",
+          "description": "Two straight, celery-striped sofas face each other across a low ash chess table. The turntable and records sit on a primrose cabinet beneath a photograph of pear trees.",
+          "roomDescription": "Folding doors open between the front lounge and the garden sitting room. Guests can talk around the chess table at one end and sit by the fireplace at the other, with a clear view through to the garden. Two straight, celery-striped sofas face each other across a low ash chess table. The turntable and records sit on a primrose cabinet beneath a photograph of pear trees.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/garden-sitting-room.jpg",
+          "roomName": "Garden sitting room",
+          "roomId": "cedars-garden-sitting-room",
+          "viewSlug": "garden-sitting-room",
+          "title": "The Cedars — The garden bay",
+          "description": "French doors in the bay open onto the terrace. A curved apricot settee and a pair of cane chairs gather around an oval stone table beside the original marble fireplace.",
+          "roomDescription": "French doors in the bay open onto the terrace. A curved apricot settee and a pair of cane chairs gather around an oval stone table beside the original marble fireplace.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/dining-room.jpg",
+          "roomName": "Dining room",
+          "roomId": "cedars-dining-room",
+          "viewSlug": "dining-room",
+          "title": "The Cedars — The everyday table",
+          "description": "Two pleated paper lights hang over the oval ash table. Green-tipped spindle chairs pick up the colour of the walls. The table takes extra leaves when everyone eats together.",
+          "roomDescription": "Two pleated paper lights hang over the oval ash table. Green-tipped spindle chairs pick up the colour of the walls. The table takes extra leaves when everyone eats together. With the leaves in, the same table seats all eighteen guests. There’s room to serve along both sides, with a drinks trolley by the door and garden windows down the long wall.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/dinner-for-eighteen.jpg",
+          "roomName": "Dining room",
+          "roomId": "cedars-dining-room",
+          "viewSlug": "dinner-for-eighteen",
+          "title": "The Cedars — Supper for eighteen",
+          "description": "With the leaves in, the same table seats all eighteen guests. There’s room to serve along both sides, with a drinks trolley by the door and garden windows down the long wall.",
+          "roomDescription": "Two pleated paper lights hang over the oval ash table. Green-tipped spindle chairs pick up the colour of the walls. The table takes extra leaves when everyone eats together. With the leaves in, the same table seats all eighteen guests. There’s room to serve along both sides, with a drinks trolley by the door and garden windows down the long wall.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/breakfast-kitchen.jpg",
+          "roomName": "Kitchen and breakfast room",
+          "roomId": "cedars-breakfast-kitchen",
+          "viewSlug": "breakfast-kitchen",
+          "title": "The Cedars — Breakfast downstairs",
+          "description": "A long refectory table and a checked bench seat guests alongside the island. The double ovens and hob are on one side, the coffee machine and toaster by the windows. The walk-in pantry opens off the kitchen.",
+          "roomDescription": "A long refectory table and a checked bench seat guests alongside the island. The double ovens and hob are on one side, the coffee machine and toaster by the windows. The walk-in pantry opens off the kitchen.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/cloakroom.jpg",
+          "roomName": "Guest cloakroom",
+          "roomId": "cedars-cloakroom",
+          "viewSlug": "cloakroom",
+          "title": "The Cedars — Off the entrance hall",
+          "description": "A downstairs WC and fluted stone basin serve the reception rooms, so visitors can leave the bedroom floors private. Apricot stripes meet butter-yellow tiles beneath a wavy ash mirror.",
+          "roomDescription": "A downstairs WC and fluted stone basin serve the reception rooms, so visitors can leave the bedroom floors private. Apricot stripes meet butter-yellow tiles beneath a wavy ash mirror.",
+          "level": "Ground floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/garden-suite.jpg",
+          "roomName": "Garden suite",
+          "roomId": "cedars-garden-suite",
+          "viewSlug": "garden-suite",
+          "title": "The Cedars — The desk overlooking the garden",
+          "description": "The writing desk faces the treetops. A pale green striped headboard, a butter-yellow quilt and a terracotta bolster pick up the colours downstairs. The private shower room opens directly off the bedroom.",
+          "roomDescription": "The writing desk faces the treetops. A pale green striped headboard, a butter-yellow quilt and a terracotta bolster pick up the colours downstairs. The private shower room opens directly off the bedroom.",
+          "level": "Upstairs",
+          "parentRoomId": "the-cedars",
+          "containedRoomIds": [
+            "cedars-shower-room"
+          ]
+        },
+        {
+          "path": "images/albury/the-cedars/shower-room.jpg",
+          "roomName": "Garden suite shower room",
+          "roomId": "cedars-shower-room",
+          "viewSlug": "shower-room",
+          "title": "The Cedars — Twin basins and walk-in shower",
+          "description": "The garden suite has two basins set into a long ash vanity, with space for two washbags. The walk-in shower has a clear screen and glazed celadon tiles. Frosted lower panes give privacy at the sash window.",
+          "roomDescription": "The garden suite has two basins set into a long ash vanity, with space for two washbags. The walk-in shower has a clear screen and glazed celadon tiles. Frosted lower panes give privacy at the sash window.",
+          "level": "Upstairs",
+          "parentRoomId": "cedars-garden-suite"
+        },
+        {
+          "path": "images/albury/the-cedars/convertible-suite.jpg",
+          "roomName": "Convertible suite",
+          "roomId": "cedars-convertible-suite",
+          "viewSlug": "convertible-suite",
+          "title": "The Cedars — The twin arrangement",
+          "description": "One of three convertible suites, shown with its zip-and-link super king separated into two full-size single beds. Each has a reading light and a checked headboard. There’s a desk by the sash window, a luggage bench and a private shower room.",
+          "roomDescription": "One of three convertible suites, shown with its zip-and-link super king separated into two full-size single beds. Each has a reading light and a checked headboard. There’s a desk by the sash window, a luggage bench and a private shower room.",
+          "level": "Upstairs",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/study-suite.jpg",
+          "roomName": "Former study suite",
+          "roomId": "cedars-study-suite",
+          "viewSlug": "study-suite",
+          "title": "The Cedars — The library shelves",
+          "description": "One of the three suites created from former studies and sitting rooms. The original fireplace stands between yellow bookcases. The room has a cane-backed double bed, a writing desk, a reading chair and its own shower room.",
+          "roomDescription": "One of the three suites created from former studies and sitting rooms. The original fireplace stands between yellow bookcases. The room has a cane-backed double bed, a writing desk, a reading chair and its own shower room.",
+          "level": "Upstairs",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/reading-lounge.jpg",
+          "roomName": "First-floor lounge",
+          "roomId": "cedars-reading-lounge",
+          "viewSlug": "reading-lounge",
+          "title": "The Cedars — The reading bay",
+          "description": "A round yellow table sits in the bay overlooking the garden. Apricot check armchairs, a green reading chair and a low bookcase make this a quiet place to read or have breakfast.",
+          "roomDescription": "A round yellow table sits in the bay overlooking the garden. Apricot check armchairs, a green reading chair and a low bookcase make this a quiet place to read or have breakfast.",
+          "level": "First floor",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/pantry.jpg",
+          "roomName": "Upstairs pantry",
+          "roomId": "cedars-pantry",
+          "viewSlug": "pantry",
+          "title": "The Cedars — The breakfast larder",
+          "description": "Behind the fluted glass door, open ash shelves hold crockery and glasses. Guests can help themselves to bread, fruit, oats, granola and preserves at the terrazzo counter.",
+          "roomDescription": "Behind the fluted glass door, open ash shelves hold crockery and glasses. Guests can help themselves to bread, fruit, oats, granola and preserves at the terrazzo counter.",
+          "level": "Upstairs",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/guest-kitchen.jpg",
+          "roomName": "Upstairs kitchen",
+          "roomId": "cedars-guest-kitchen",
+          "viewSlug": "guest-kitchen",
+          "title": "The Cedars — Cooking upstairs",
+          "description": "The self-service kitchen has an induction hob, oven, fridge, sink and espresso machine. An apricot stripe in the tiles continues into the adjoining pantry. Guests can cook here independently of the downstairs kitchen.",
+          "roomDescription": "The self-service kitchen has an induction hob, oven, fridge, sink and espresso machine. An apricot stripe in the tiles continues into the adjoining pantry. Guests can cook here independently of the downstairs kitchen.",
+          "level": "Upstairs",
+          "parentRoomId": "the-cedars"
+        },
+        {
+          "path": "images/albury/the-cedars/games-lounge.jpg",
+          "roomName": "Top-floor lounge",
+          "roomId": "cedars-games-lounge",
+          "viewSlug": "games-lounge",
+          "title": "The Cedars — Games and films under the eaves",
+          "description": "A round card table stands beside the dormer windows, with a backgammon board and games on hand. A straight ochre-striped sofa, two armchairs and an apricot footstool face the television.",
+          "roomDescription": "A round card table stands beside the dormer windows, with a backgammon board and games on hand. A straight ochre-striped sofa, two armchairs and an apricot footstool face the television.",
+          "level": "Top floor",
+          "parentRoomId": "the-cedars"
         }
       ]
     }

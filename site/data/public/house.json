@@ -340,11 +340,21 @@
     "address": "34 Upper Phillimore Gardens, Kensington, London",
     "suites": 9,
     "description": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening.",
-    "accommodation": "The ground floor has shared living, dining and lounge rooms. Upstairs, nine full suites occupy the six original bedroom suites and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Every floor has a self-service kitchen, pantry and lounge.",
+    "accommodation": "Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Six suites have a fixed double bed. Three have zip-and-link beds that can be made up as one super king or two full-size singles. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall.",
     "guests": "On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine.",
     "management": "Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses.",
     "garden": "A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season.",
     "planning": "Plans for shared entrance gates and removal of the remaining garden boundaries are awaiting planning approval and could take years. The garden archway is already open.",
-    "history": "AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure."
+    "history": "AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure.",
+    "design": "Harker Vane kept the sash windows, fireplaces and plaster cornices. Pale ash, celadon, butter yellow and apricot run through the rooms, with stripes, checks and freestanding furniture.",
+    "sectionId": "cedars",
+    "interiorsUrl": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/cedars",
+    "fixedDoubles": 6,
+    "convertibleSuites": 3,
+    "capacity": {
+      "privateSuites": 9,
+      "separateBeds": 12,
+      "sharing": 18
+    }
   }
 }

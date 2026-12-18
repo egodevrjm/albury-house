@@ -2,7 +2,7 @@
  await window.ALBURY_ROOMS_READY;
   'use strict';
   const content = window.ALBURY_CONTENT;
-  const sections = content.rooms.tour;
+  const sections = content.rooms.tour.filter(s => s.kind !== 'guest-house');
   const maps = content.walk.sections;
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -146,7 +146,7 @@
       'music-nobile/control-room':'Studio Albury’s control room looks into the live room through the wide acoustic window.',
       'music-nobile/vocal-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably accommodating 3–4 people for voice work.',
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
-      'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Its nine suites have a large bed, desk and private shower room each. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
+      'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Each of its nine suites has a desk and private shower room. Three super kings split into twins. Up to 12 guests can have separate beds, or 18 can share. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
     };
     const description=(sid==='third-floor' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
@@ -158,6 +158,7 @@
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();
+    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<a href="ALBURY_HOUSE_TOUR.html#/cedars">Explore the guest house interiors →</a>');
     if(changed || mode==='room')fit();
     if(url && location.hash!==`#/${sid}/${rid}`)history.pushState(null,'',`#/${sid}/${rid}`);
     document.title=`${room.name} · Walk Albury — Albury House`;

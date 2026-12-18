@@ -12,3 +12,15 @@
   text-align: center;
   font-weight: 600;
 }
+
+#cedars-intro[hidden], #albury-intro[hidden], #cedars-stay[hidden], #cedars-link[hidden]{display:none}
+#cedars-stay{display:flex;gap:24px 40px;align-items:center;justify-content:space-between;background:#e3e8d9;padding:clamp(18px,3vw,36px);color:#25342c;margin-bottom:28px}
+#cedars-stay h2{font-size:clamp(24px,3vw,34px);margin:0}
+#cedars-stay p{font:16px/1.55 system-ui,sans-serif;max-width:55ch;margin:8px 0 14px}
+#cedars-link,#cedars-stay a{font:600 14px/1.6 system-ui,sans-serif;color:#354a39}
+#cedars-stay dl{display:flex;align-self:center;flex:1;min-width:350px;max-width:520px;margin:0}
+#cedars-stay dl div{display:flex;flex:1;flex-direction:column-reverse;align-items:center;text-align:center;gap:6px;padding:0 6px}
+#cedars-stay dl div+div{border-left:1px solid #b8c2ae}
+#cedars-stay dt{font:13px/1.4 system-ui,sans-serif}
+#cedars-stay dd{font:clamp(32px,4vw,52px)/1 Georgia,serif;margin:0}
+@media(max-width:820px){#cedars-stay{display:block}#cedars-stay dl{min-width:0;margin:20px 0 0}#cedars-stay dt{font-size:12px}}

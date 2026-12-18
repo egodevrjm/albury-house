@@ -26,7 +26,7 @@ test("summary exposes the complete Albury reference", () => {
   assert.equal(summary.asOf, "2025-08-11");
   assert.equal(summary.totals.floors, 7);
   assert.equal(summary.totals.outdoorAreas, 1);
-  assert.equal(summary.totals.tourSections, 8);
+  assert.equal(summary.totals.tourSections, 9);
   assert.equal(summary.totals.permanentStaff, 48);
   assert.equal(summary.totals.scheduledSpecialists, 5);
   assert.equal(summary.totals.externalPartners, 15);
@@ -247,7 +247,8 @@ test("guest floor names, individual suites and bathrooms tell the same story", (
 });
 
 test("staff facilities sit behind the guest boundary without adding a floor or guest capacity", () => {
-  assert.equal(getSummary().totals.rooms, 99);
+  const totalRooms = getSummary().totals.rooms;
+  assert.equal(totalRooms - listRooms({floorId:"cedars"}).total, 99);
   const kitchen = getRoom("staff-kitchen")!;
   assert.equal(kitchen.floorId, "upper-basement");
   assert.match(kitchen.description, /staff room/i);
@@ -302,4 +303,23 @@ test("The Cedars gallery keeps its aerial, four garden photographs and shared ga
   }
   const plans = getOutdoorArea("exterior")!.additionalPlans;
   assert.ok(plans.some(p => p.planUrl?.endsWith("/the-cedars/gardens-map.png")));
+});
+
+test("The Cedars has a separate interior tour, with flexible bedding and two views of the dining room", () => {
+  const guest = getRoom("the-cedars")!;
+  assert.match(guest.description, /Three have zip-and-link beds/);
+  assert.match(guest.description, /twelve a bed each/);
+  assert.equal(getFloor("cedars"), undefined);
+  const rooms = listRooms({floorId:"cedars", limit:50});
+  assert.equal(rooms.total, 13);
+  assert.equal(guest.interiors?.length, rooms.total);
+  const views = rooms.items.flatMap(r => getRoom(r.id)!.views);
+  assert.equal(views.length, 15);
+  assert.equal(new Set(views.map(v=>v.path)).size, 15);
+  const images = searchImages({query:"The Cedars", kind:"room", limit:50}).items;
+  for (const v of views) assert.ok(images.some(i => i.path === v.path), String(v.path));
+  assert.equal(getRoom("cedars-dining-room")!.viewCount, 2);
+  assert.match(getRoom("cedars-convertible-suite")!.description, /two full-size single beds/);
+  assert.equal(getRoom("cedars-shower-room")!.parentRoomId, "cedars-garden-suite");
+  assert.ok(rooms.items.every(r=>r.floorId===null && r.outdoorAreaId===null));
 });

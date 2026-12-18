@@ -2643,6 +2643,81 @@
       "id": "images.albury.house-at-work.night-desk",
       "path": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
       "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.linked.rooms",
+      "path": "images/albury/the-cedars/linked-rooms.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.front.lounge",
+      "path": "images/albury/the-cedars/front-lounge.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.garden.sitting.room",
+      "path": "images/albury/the-cedars/garden-sitting-room.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.dining.room",
+      "path": "images/albury/the-cedars/dining-room.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.dinner.for.eighteen",
+      "path": "images/albury/the-cedars/dinner-for-eighteen.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.breakfast.kitchen",
+      "path": "images/albury/the-cedars/breakfast-kitchen.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.cloakroom",
+      "path": "images/albury/the-cedars/cloakroom.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.garden.suite",
+      "path": "images/albury/the-cedars/garden-suite.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.shower.room",
+      "path": "images/albury/the-cedars/shower-room.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.convertible.suite",
+      "path": "images/albury/the-cedars/convertible-suite.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.study.suite",
+      "path": "images/albury/the-cedars/study-suite.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.reading.lounge",
+      "path": "images/albury/the-cedars/reading-lounge.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.pantry",
+      "path": "images/albury/the-cedars/pantry.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.guest.kitchen",
+      "path": "images/albury/the-cedars/guest-kitchen.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.games.lounge",
+      "path": "images/albury/the-cedars/games-lounge.jpg",
+      "format": "jpg"
     }
   ]
 }
