@@ -114,6 +114,12 @@
       room.href='ALBURY_HOUSE_TOUR.html#/'+encodeURIComponent(item.location.sectionId)+'/'+encodeURIComponent(item.location.roomId);
       room.textContent=item.location.roomName;
       artLocation.append(room,item.location.placement ? ' · '+item.location.placement : '');
+      if(item.realArtwork && item.sourceUrl?.startsWith('https://')){
+        const source=document.createElement('a');
+        source.href=item.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';
+        source.textContent='View the work at '+item.publisher+' ↗';
+        artLocation.append(document.createElement('br'),source);
+      }
     }
     const credit=document.querySelector('#collection-art-credit');
     credit.textContent=[item.provenance||item.attribution,item.value ? 'Story valuation '+item.value : ''].filter(Boolean).join(' · ');

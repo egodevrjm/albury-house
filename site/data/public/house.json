@@ -340,7 +340,7 @@
     "address": "34 Upper Phillimore Gardens, Kensington, London",
     "suites": 9,
     "description": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening.",
-    "accommodation": "Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Six suites have a fixed double bed. Three have zip-and-link beds that can be made up as one super king or two full-size singles. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall.",
+    "accommodation": "Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Magnolia, Mulberry, Wisteria, Quince, Damson and Fig each have a fixed super king. Hazel, Rowan and Willow each have a zip-and-link super king that splits into two full-size singles. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall.",
     "guests": "On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine.",
     "management": "Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses.",
     "garden": "A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season.",
@@ -355,6 +355,199 @@
       "privateSuites": 9,
       "separateBeds": 12,
       "sharing": 18
-    }
+    },
+    "suiteDesign": "Studio Frith designed the full-height matte botanical vinyl on the landing side of each suite door. The name is part of the illustration. Guests use names throughout the house. Harker Vane furnished the interiors. Each suite has a different artist’s edition.",
+    "suiteGuideUrl": "https://albury-house.vercel.app/THE_CEDARS.html",
+    "suiteDirectory": [
+      {
+        "name": "Magnolia",
+        "roomId": "cedars-garden-suite",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "An ivory magnolia opens across a celadon door. Inside, a striped scalloped headboard faces the garden light. The writing desk looks into the trees, and the private shower room has twin basins.",
+        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
+        "doorPosition": "left",
+        "art": {
+          "id": "cedars-magnolia-orozco",
+          "artist": "Gabriel Orozco",
+          "title": "Planting Motion Plan",
+          "year": 2021,
+          "medium": "Inkjet print",
+          "publisher": "South London Gallery",
+          "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
+          "placement": "Beside the garden-facing desk",
+          "detail": "Orozco superimposed part of his garden plan on an aerial photograph taken five years after planting. From Magnolia’s desk, a guest can compare it with a London garden in its first season."
+        }
+      },
+      {
+        "name": "Mulberry",
+        "roomId": "cedars-study-suite",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "Dark mulberries hang against butter cream. This former study retains its yellow bookshelves and marble fireplace, with a reading chair by the hearth and a cane-backed bed.",
+        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
+        "doorPosition": "centre",
+        "art": {
+          "id": "cedars-mulberry-joffe",
+          "artist": "Chantal Joffe",
+          "title": "Maggie’s Song",
+          "year": 2024,
+          "medium": "Lithograph",
+          "publisher": "House of Voltaire",
+          "sourceUrl": "https://houseofvoltaire.org/products/chantal-joffe-maggies-song/",
+          "placement": "Beside the reading chair",
+          "detail": "Joffe’s daughter Esme plays guitar in the family sitting room. The print takes its title from one of her songs. The whippet drawing stays above the fireplace."
+        }
+      },
+      {
+        "name": "Wisteria",
+        "roomId": "cedars-wisteria",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "Long violet racemes fall across lilac vinyl. A pair of reading chairs overlook the garden in a room of chalk white, lilac and pale oak.",
+        "doorPath": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
+        "doorPosition": "right",
+        "art": {
+          "id": "cedars-wisteria-stephenson",
+          "artist": "Mary Stephenson",
+          "title": "Dust Pink",
+          "year": 2023,
+          "medium": "Giclée print",
+          "publisher": "House of Voltaire",
+          "sourceUrl": "https://houseofvoltaire.org/products/dust-pink-2023-mary-stephenson/",
+          "placement": "Between the two reading chairs",
+          "detail": "An empty, dusty pink landscape brings a little warmth to the chalk white and lilac of the room."
+        }
+      },
+      {
+        "name": "Quince",
+        "roomId": "cedars-quince",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "Golden quinces and a single white flower fill the door. Butter yellow, warm ivory and woven furniture surround an especially generous writing desk.",
+        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
+        "doorPosition": "left",
+        "art": {
+          "id": "cedars-quince-imai",
+          "artist": "Ulala Imai",
+          "title": "Melody",
+          "year": 2024,
+          "medium": "21-colour screenprint",
+          "publisher": "Counter Editions",
+          "sourceUrl": "https://www.countereditions.com/artists/ulala-imai/ulala-imai-melody-8095.html",
+          "placement": "Above the writing desk",
+          "detail": "A teddy bear and a banana share a still life. The title gives the pair an unlikely musical connection."
+        }
+      },
+      {
+        "name": "Damson",
+        "roomId": "cedars-damson",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "Purple damsons hang on a dusty pink ground. A deep window seat, natural linen and pale ash soften the plum colours inside.",
+        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
+        "doorPosition": "centre",
+        "art": {
+          "id": "cedars-damson-party",
+          "artist": "Nicolas Party",
+          "title": "Purple Peaches",
+          "year": 2024,
+          "medium": "28-colour screenprint",
+          "publisher": "Counter Editions",
+          "sourceUrl": "https://www.countereditions.com/nicolas-party-8098.html",
+          "placement": "Opposite the window seat",
+          "detail": "A bowl of peaches takes on the colour of the damsons on the door."
+        }
+      },
+      {
+        "name": "Fig",
+        "roomId": "cedars-fig",
+        "sectionId": "cedars",
+        "bed": "Fixed super king",
+        "convertible": false,
+        "description": "A cut fig shows its coral centre against terracotta. Broad olive leaves on the door lead into a Mediterranean palette of warm clay and green.",
+        "doorPath": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
+        "doorPosition": "right",
+        "art": {
+          "id": "cedars-fig-showering",
+          "artist": "Antonia Showering",
+          "title": "New Lives",
+          "year": 2023,
+          "medium": "Eight-colour lithograph",
+          "publisher": "Counter Editions",
+          "sourceUrl": "https://www.countereditions.com/us/medium/lithograph/ica-75-years-antonia-showering-8078.html",
+          "placement": "On the wall facing the bed",
+          "detail": "Figures wade through water beneath distant hills. The further they move into the water, the harder it becomes to tell bodies from reflections."
+        }
+      },
+      {
+        "name": "Hazel",
+        "roomId": "cedars-convertible-suite",
+        "sectionId": "cedars",
+        "bed": "Zip-and-link super king or two full-size singles",
+        "convertible": true,
+        "description": "Hazelnuts and catkins cover the ochre door. Checked headboards, individual reading lights and two little sailing prints dress the twin arrangement. A luggage bench stands by the wardrobe.",
+        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
+        "doorPosition": "left",
+        "art": {
+          "id": "cedars-hazel-johnson",
+          "artist": "Rashid Johnson",
+          "title": "Seascape",
+          "year": 2021,
+          "medium": "Six-channel screenprint",
+          "publisher": "South London Gallery",
+          "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
+          "placement": "Opposite the two beds",
+          "detail": "Johnson’s boat, drawn in restless marks, faces the two small sailing prints above the headboards. Both guests get the same view when the beds are apart."
+        }
+      },
+      {
+        "name": "Rowan",
+        "roomId": "cedars-rowan",
+        "sectionId": "cedars",
+        "bed": "Zip-and-link super king or two full-size singles",
+        "convertible": true,
+        "description": "Orange-red berries stand out against ivory. The room has soft coral and oatmeal textiles, graphic patterns and a reading light for each guest.",
+        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
+        "doorPosition": "centre",
+        "art": {
+          "id": "cedars-rowan-ilori",
+          "artist": "Yinka Ilori",
+          "title": "Melodious Flower 7",
+          "year": 2024,
+          "medium": "Screenprint",
+          "publisher": "Cristea Roberts Gallery",
+          "sourceUrl": "https://cristearoberts.com/viewing-room/86-yinka-ilori-melodious-flower/",
+          "placement": "Above the luggage bench",
+          "detail": "A single flower in three colours fills a square just forty centimetres across. Guests see it as they put down their bags."
+        }
+      },
+      {
+        "name": "Willow",
+        "roomId": "cedars-willow",
+        "sectionId": "cedars",
+        "bed": "Zip-and-link super king or two full-size singles",
+        "convertible": true,
+        "description": "Slender green leaves trail down a celadon door. Pale green, chalk white and natural wood keep the room light and quiet.",
+        "doorPath": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
+        "doorPosition": "right",
+        "art": {
+          "id": "cedars-willow-leite",
+          "artist": "Patricia Leite",
+          "title": "Untitled",
+          "year": 2024,
+          "medium": "17-colour silkscreen",
+          "publisher": "Whitechapel Gallery",
+          "sourceUrl": "https://shop.whitechapelgallery.org/products/patricia-leite-untitled-2024",
+          "placement": "By the window, out of direct sunlight",
+          "detail": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall gives guests space to look closely."
+        }
+      }
+    ]
   }
 }

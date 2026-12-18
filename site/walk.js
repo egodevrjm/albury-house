@@ -65,7 +65,7 @@
   }
   function renderMap() {
     const f=map.footprint;
-    const barrier=map.headings ? map.headings.map((heading,index)=>`<text x="70" y="${95+280*index}" fill="currentColor" font-size="23" letter-spacing="2">${esc(heading)}</text>`).join('') : map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
+    const barrier=map.headings ? map.headings.map((heading,index)=>`<text x="70" y="${90+214*index}" fill="currentColor" font-size="23" letter-spacing="2">${esc(heading)}</text>`).join('') : map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
     svg.innerHTML=`<defs><pattern id="void-lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#edece2"/><path d="M0 0V14" stroke="#c6c9b9" stroke-width="2"/></pattern></defs><rect class="map-footprint" x="${f.x}" y="${f.y}" width="${f.width}" height="${f.height}"/>${map.rooms.map(renderShape).join('')}${barrier}`;
     svg.setAttribute('aria-label',`${section.name} — interactive schematic. Select a room to explore.`);
     $('map-title').textContent=section.name;
@@ -146,9 +146,9 @@
       'music-nobile/control-room':'Studio Albury’s control room looks into the live room through the wide acoustic window.',
       'music-nobile/vocal-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably accommodating 3–4 people for voice work.',
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
-      'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Each of its nine suites has a desk and private shower room. Three super kings split into twins. Up to 12 guests can have separate beds, or 18 can share. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
+      'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Each of its nine suites has a desk and private shower room. Hazel, Rowan and Willow have super kings that split into twins. Up to 12 guests can have separate beds, or 18 can share. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
     };
-    const description=(sid==='third-floor' && room.views[0].roomDescription) || room.views[0].description || '';
+    const description=(sid==='third-floor' && room.views[0].roomDescription) || (sid==='cedars' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);

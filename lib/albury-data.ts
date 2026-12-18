@@ -211,7 +211,7 @@ function roomGroups(sections: TourSection[], collections: Collection[]) {
     const { sectionId, roomId, placement } = item.location;
     const key = `${sectionId}/${roomId}`;
     const entries = artworkByRoom.get(key) ?? [];
-    entries.push({ id: item.id, title: item.title, artist: item.artist, placement });
+    entries.push({ id: item.id, title: item.title, artist: item.artist, placement, ...(item.realArtwork ? { year: item.year, medium: item.medium, sourceUrl: item.sourceUrl } : {}) });
     artworkByRoom.set(key, entries);
   }
   return sections.flatMap((floor) => {
@@ -278,7 +278,7 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
     });
   };
   for (const asset of assets) add(asset, "asset");
-  for (const room of rooms) for (const view of room.views) add(view, "room", view.title, view.description);
+  for (const room of rooms) for (const view of room.views) add(view, "room", view.title, view.doorCaption ?? view.description);
   for (const item of items) add(item, "collection", item.title, item.description);
   for (const item of Object.values(culinary.media)) add(item, "culinary", item.title, item.description);
   for (const dish of Object.values(diningCalendar.dishes)) {
@@ -426,7 +426,8 @@ export function getRoom(id: string, floorId?: string) {
     id = "service-wc-rear-landing";
   }
   const candidates = currentCatalogue().rooms.filter(room => (!floorId || room.sectionId === floorId) &&
-    (room.id === id || `${room.sectionId}/${room.localId}` === id || room.localId === id || normalize(room.name) === normalize(id)));
+    (room.id === id || `${room.sectionId}/${room.localId}` === id || room.localId === id || normalize(room.name) === normalize(id) ||
+     (room.sectionId === "cedars" && room.views[0]?.suiteName && normalize(room.views[0].suiteName) === normalize(id.replace(/^(?:the[ -])?cedars[ /-]/i, "")))));
   if (candidates.length > 1) throw new Error(`Ambiguous room ${id}; use a floor-qualified room_id (${candidates.map(room => room.id).join(", ")}) or provide floor_id.`);
   const room = candidates[0];
   if (!room) return undefined;
@@ -434,6 +435,10 @@ export function getRoom(id: string, floorId?: string) {
     document.floorId === room.floorId && document.roomIds?.includes(room.localId));
   return { ...room, ...(room.id === "the-cedars" ? {
     interiorSection: "cedars",
+    suiteGuideUrl: PUBLIC_BASE_URL + "/THE_CEDARS.html",
+    suites: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.views[0]?.suiteName).map(r => ({
+      name: r.views[0].suiteName, roomId: r.id, bed: r.views[0].bed, convertible: r.views[0].convertible, artworks:r.artworks,
+    })),
     interiorTourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars",
     interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars").map(r => ({
       id: r.id, name: r.name, level: r.level, description: r.description,

@@ -2718,6 +2718,21 @@
       "id": "images.albury.the.cedars.games.lounge",
       "path": "images/albury/the-cedars/games-lounge.jpg",
       "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.magnolia.mulberry.wisteria",
+      "path": "images/albury/the-cedars/doors/magnolia-mulberry-wisteria.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.quince.damson.fig",
+      "path": "images/albury/the-cedars/doors/quince-damson-fig.jpg",
+      "format": "jpg"
+    },
+    {
+      "id": "images.albury.the.cedars.doors.hazel.rowan.willow",
+      "path": "images/albury/the-cedars/doors/hazel-rowan-willow.jpg",
+      "format": "jpg"
     }
   ]
 }

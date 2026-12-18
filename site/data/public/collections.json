@@ -497,7 +497,7 @@
       "id": "art",
       "name": "Art Collection",
       "short": "Story-opening works and room placements",
-      "description": "Alex’s Albury works at the story opening. Studio Ashby hung the collection before the July 2025 handover and chose framed prints for staff and service areas. The novel’s registered collections have an approximate £35 million book value, mostly attributable to art. Ownership, provenance and valuations are fictional. The room renders illustrate the interiors and may show earlier artwork arrangements.",
+      "description": "Alex’s collection at Albury and The Cedars. Harker Vane’s nine guest suites at No. 34 each have a different artist’s edition. Studio Ashby hung the works in Albury House before the July 2025 handover and chose framed prints for staff and service areas. The novel’s registered collections have an approximate £35 million book value, mostly attributable to art. Ownership, provenance and valuations are fictional. The room renders illustrate the interiors and may show earlier artwork arrangements.",
       "rooms": [
         {
           "id": "nara-sleepless-nights",
@@ -1330,6 +1330,195 @@
           },
           "attribution": "Nadia Belhadj (b. 1982, Marseille), 2021",
           "fictional": true
+        },
+        {
+          "id": "cedars-magnolia-orozco",
+          "title": "Planting Motion Plan",
+          "artist": "Gabriel Orozco",
+          "year": 2021,
+          "medium": "Inkjet print",
+          "attribution": "Gabriel Orozco, 2021 · Inkjet print",
+          "tier": "edition",
+          "description": "Orozco superimposed part of his garden plan on an aerial photograph taken five years after planting. From Magnolia’s desk, a guest can compare it with a London garden in its first season.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-garden-suite",
+            "roomName": "The Cedars · Magnolia",
+            "placement": "Beside the garden-facing desk."
+          },
+          "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
+          "publisher": "South London Gallery",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-mulberry-joffe",
+          "title": "Maggie’s Song",
+          "artist": "Chantal Joffe",
+          "year": 2024,
+          "medium": "Lithograph",
+          "attribution": "Chantal Joffe, 2024 · Lithograph",
+          "tier": "edition",
+          "description": "Joffe’s daughter Esme plays guitar in the family sitting room. The print takes its title from one of her songs. The whippet drawing stays above the fireplace.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-study-suite",
+            "roomName": "The Cedars · Mulberry",
+            "placement": "Beside the reading chair."
+          },
+          "sourceUrl": "https://houseofvoltaire.org/products/chantal-joffe-maggies-song/",
+          "publisher": "House of Voltaire",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-wisteria-stephenson",
+          "title": "Dust Pink",
+          "artist": "Mary Stephenson",
+          "year": 2023,
+          "medium": "Giclée print",
+          "attribution": "Mary Stephenson, 2023 · Giclée print",
+          "tier": "edition",
+          "description": "An empty, dusty pink landscape brings a little warmth to the chalk white and lilac of the room.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-wisteria",
+            "roomName": "The Cedars · Wisteria",
+            "placement": "Between the two reading chairs."
+          },
+          "sourceUrl": "https://houseofvoltaire.org/products/dust-pink-2023-mary-stephenson/",
+          "publisher": "House of Voltaire",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-quince-imai",
+          "title": "Melody",
+          "artist": "Ulala Imai",
+          "year": 2024,
+          "medium": "21-colour screenprint",
+          "attribution": "Ulala Imai, 2024 · 21-colour screenprint",
+          "tier": "edition",
+          "description": "A teddy bear and a banana share a still life. The title gives the pair an unlikely musical connection.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-quince",
+            "roomName": "The Cedars · Quince",
+            "placement": "Above the writing desk."
+          },
+          "sourceUrl": "https://www.countereditions.com/artists/ulala-imai/ulala-imai-melody-8095.html",
+          "publisher": "Counter Editions",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-damson-party",
+          "title": "Purple Peaches",
+          "artist": "Nicolas Party",
+          "year": 2024,
+          "medium": "28-colour screenprint",
+          "attribution": "Nicolas Party, 2024 · 28-colour screenprint",
+          "tier": "edition",
+          "description": "A bowl of peaches takes on the colour of the damsons on the door.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-damson",
+            "roomName": "The Cedars · Damson",
+            "placement": "Opposite the window seat."
+          },
+          "sourceUrl": "https://www.countereditions.com/nicolas-party-8098.html",
+          "publisher": "Counter Editions",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-fig-showering",
+          "title": "New Lives",
+          "artist": "Antonia Showering",
+          "year": 2023,
+          "medium": "Eight-colour lithograph",
+          "attribution": "Antonia Showering, 2023 · Eight-colour lithograph",
+          "tier": "edition",
+          "description": "Figures wade through water beneath distant hills. The further they move into the water, the harder it becomes to tell bodies from reflections.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-fig",
+            "roomName": "The Cedars · Fig",
+            "placement": "On the wall facing the bed."
+          },
+          "sourceUrl": "https://www.countereditions.com/us/medium/lithograph/ica-75-years-antonia-showering-8078.html",
+          "publisher": "Counter Editions",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-hazel-johnson",
+          "title": "Seascape",
+          "artist": "Rashid Johnson",
+          "year": 2021,
+          "medium": "Six-channel screenprint",
+          "attribution": "Rashid Johnson, 2021 · Six-channel screenprint",
+          "tier": "edition",
+          "description": "Johnson’s boat, drawn in restless marks, faces the two small sailing prints above the headboards. Both guests get the same view when the beds are apart.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-convertible-suite",
+            "roomName": "The Cedars · Hazel",
+            "placement": "Opposite the two beds."
+          },
+          "sourceUrl": "https://shop.southlondongallery.org/products/slg130-portfolio-2021",
+          "publisher": "South London Gallery",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-rowan-ilori",
+          "title": "Melodious Flower 7",
+          "artist": "Yinka Ilori",
+          "year": 2024,
+          "medium": "Screenprint",
+          "attribution": "Yinka Ilori, 2024 · Screenprint",
+          "tier": "edition",
+          "description": "A single flower in three colours fills a square just forty centimetres across. Guests see it as they put down their bags.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-rowan",
+            "roomName": "The Cedars · Rowan",
+            "placement": "Above the luggage bench."
+          },
+          "sourceUrl": "https://cristearoberts.com/viewing-room/86-yinka-ilori-melodious-flower/",
+          "publisher": "Cristea Roberts Gallery",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
+        },
+        {
+          "id": "cedars-willow-leite",
+          "title": "Untitled",
+          "artist": "Patricia Leite",
+          "year": 2024,
+          "medium": "17-colour silkscreen",
+          "attribution": "Patricia Leite, 2024 · 17-colour silkscreen",
+          "tier": "edition",
+          "description": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall gives guests space to look closely.",
+          "location": {
+            "sectionId": "cedars",
+            "roomId": "cedars-willow",
+            "roomName": "The Cedars · Willow",
+            "placement": "By the window, out of direct sunlight."
+          },
+          "sourceUrl": "https://shop.whitechapelgallery.org/products/patricia-leite-untitled-2024",
+          "publisher": "Whitechapel Gallery",
+          "fictional": true,
+          "fictionalPlacement": true,
+          "realArtwork": true
         }
       ]
     }

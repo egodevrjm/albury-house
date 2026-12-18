@@ -106,7 +106,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_room", {
     title: "Get an Albury room",
-    description: "Return one room with its floor, description, images and any floor-plan documents. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use cedars-convertible-suite for the twin layout. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
+    description: "Return one room with its floor, description, images and any floor-plan documents. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use suite names such as Magnolia, Mulberry or Hazel directly. Hazel, Rowan and Willow convert to twins. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
     inputSchema: z.object({ room_id: z.string().min(1), floor_id: z.string().optional() }), annotations: readOnly,
   }, async ({ room_id, floor_id }) => catalogueGuarded(() => getRoom(room_id, floor_id) ?? (() => { throw new Error(`No Albury room found for ${room_id}.`); })()));
 

@@ -1670,182 +1670,266 @@
       },
       "rooms": [
         {
-          "number": "01",
+          "number": "",
           "label": [
             "Front lounge"
           ],
           "x": 70,
-          "y": 120,
+          "y": 108,
           "width": 276,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-front-lounge",
           "parentId": null,
           "children": []
         },
         {
-          "number": "02",
+          "number": "",
           "label": [
             "Garden sitting room"
           ],
           "x": 366,
-          "y": 120,
+          "y": 108,
           "width": 276,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-garden-sitting-room",
           "parentId": null,
           "children": []
         },
         {
-          "number": "03",
+          "number": "",
           "label": [
             "Dining room"
           ],
           "x": 662,
-          "y": 120,
+          "y": 108,
           "width": 276,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-dining-room",
           "parentId": null,
           "children": []
         },
         {
-          "number": "04",
+          "number": "",
           "label": [
             "Kitchen and breakfast room"
           ],
           "x": 958,
-          "y": 120,
+          "y": 108,
           "width": 276,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-breakfast-kitchen",
           "parentId": null,
           "children": []
         },
         {
-          "number": "05",
+          "number": "",
           "label": [
             "Guest cloakroom"
           ],
           "x": 1254,
-          "y": 120,
+          "y": 108,
           "width": 276,
-          "height": 195,
+          "height": 150,
           "kind": "wet",
           "id": "cedars-cloakroom",
           "parentId": null,
           "children": []
         },
         {
-          "number": "06",
+          "number": "",
           "label": [
-            "Garden suite"
+            "Magnolia suite"
           ],
           "x": 70,
-          "y": 400,
-          "width": 350,
-          "height": 195,
+          "y": 322,
+          "width": 276,
+          "height": 150,
           "kind": "guest",
           "id": "cedars-garden-suite",
           "parentId": null,
           "children": []
         },
         {
-          "number": "07",
+          "number": "",
           "label": [
-            "Garden suite shower room"
+            "Magnolia shower room"
           ],
-          "x": 440,
-          "y": 400,
-          "width": 350,
-          "height": 195,
+          "x": 366,
+          "y": 322,
+          "width": 276,
+          "height": 150,
           "kind": "wet",
           "id": "cedars-shower-room",
           "parentId": null,
           "children": []
         },
         {
-          "number": "08",
+          "number": "",
           "label": [
-            "Convertible suite"
+            "Mulberry suite"
           ],
-          "x": 810,
-          "y": 400,
-          "width": 350,
-          "height": 195,
-          "kind": "guest",
-          "id": "cedars-convertible-suite",
-          "parentId": null,
-          "children": []
-        },
-        {
-          "number": "09",
-          "label": [
-            "Former study suite"
-          ],
-          "x": 1180,
-          "y": 400,
-          "width": 350,
-          "height": 195,
+          "x": 662,
+          "y": 322,
+          "width": 276,
+          "height": 150,
           "kind": "guest",
           "id": "cedars-study-suite",
           "parentId": null,
           "children": []
         },
         {
-          "number": "10",
+          "number": "",
+          "label": [
+            "Wisteria suite"
+          ],
+          "x": 958,
+          "y": 322,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-wisteria",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Quince suite"
+          ],
+          "x": 1254,
+          "y": 322,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-quince",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Damson suite"
+          ],
+          "x": 70,
+          "y": 536,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-damson",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Fig suite"
+          ],
+          "x": 366,
+          "y": 536,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-fig",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Hazel suite"
+          ],
+          "x": 662,
+          "y": 536,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-convertible-suite",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Rowan suite"
+          ],
+          "x": 958,
+          "y": 536,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-rowan",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
+          "label": [
+            "Willow suite"
+          ],
+          "x": 1254,
+          "y": 536,
+          "width": 276,
+          "height": 150,
+          "kind": "guest",
+          "id": "cedars-willow",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "",
           "label": [
             "First-floor lounge"
           ],
           "x": 70,
-          "y": 680,
+          "y": 750,
           "width": 350,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-reading-lounge",
           "parentId": null,
           "children": []
         },
         {
-          "number": "11",
+          "number": "",
           "label": [
             "Upstairs pantry"
           ],
           "x": 440,
-          "y": 680,
+          "y": 750,
           "width": 350,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-pantry",
           "parentId": null,
           "children": []
         },
         {
-          "number": "12",
+          "number": "",
           "label": [
             "Upstairs kitchen"
           ],
           "x": 810,
-          "y": 680,
+          "y": 750,
           "width": 350,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-guest-kitchen",
           "parentId": null,
           "children": []
         },
         {
-          "number": "13",
+          "number": "",
           "label": [
             "Top-floor lounge"
           ],
           "x": 1180,
-          "y": 680,
+          "y": 750,
           "width": 350,
-          "height": 195,
+          "height": 150,
           "kind": "principal",
           "id": "cedars-games-lounge",
           "parentId": null,
@@ -1861,7 +1945,8 @@
       "arrival": "cedars-front-lounge",
       "headings": [
         "GROUND FLOOR",
-        "GUEST SUITES AND SHOWER ROOM",
+        "SUITES   /   MAGNOLIA TO QUINCE",
+        "SUITES   /   DAMSON TO WILLOW",
         "SHARED ROOMS UPSTAIRS"
       ]
     }

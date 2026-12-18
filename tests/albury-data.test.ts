@@ -307,15 +307,25 @@ test("The Cedars gallery keeps its aerial, four garden photographs and shared ga
 
 test("The Cedars has a separate interior tour, with flexible bedding and two views of the dining room", () => {
   const guest = getRoom("the-cedars")!;
-  assert.match(guest.description, /Three have zip-and-link beds/);
+  assert.match(guest.description, /Hazel, Rowan and Willow each have a zip-and-link/);
+  assert.equal(guest.suites?.length,9);
+  assert.equal(new Set(guest.suites?.map(s=>s.artworks?.[0].artist)).size,9);
+  assert.deepEqual(guest.suites?.filter(s=>s.convertible).map(s=>s.name),["Hazel","Rowan","Willow"]);
+  for(const suite of guest.suites ?? []){
+    const room=getRoom(String(suite.name))!;
+    assert.equal(room.id,suite.roomId);
+    assert.equal(room.artworks?.length,1);
+    assert.ok(room.views.some(v=>v.doorView));
+  }
   assert.match(guest.description, /twelve a bed each/);
   assert.equal(getFloor("cedars"), undefined);
   const rooms = listRooms({floorId:"cedars", limit:50});
-  assert.equal(rooms.total, 13);
+  assert.equal(rooms.total, 19);
   assert.equal(guest.interiors?.length, rooms.total);
   const views = rooms.items.flatMap(r => getRoom(r.id)!.views);
-  assert.equal(views.length, 15);
-  assert.equal(new Set(views.map(v=>v.path)).size, 15);
+  assert.equal(views.length, 24);
+  assert.equal(views.filter(v=>!v.doorView).length,15);
+  assert.equal(new Set(views.map(v=>v.path)).size, 18);
   const images = searchImages({query:"The Cedars", kind:"room", limit:50}).items;
   for (const v of views) assert.ok(images.some(i => i.path === v.path), String(v.path));
   assert.equal(getRoom("cedars-dining-room")!.viewCount, 2);

@@ -26,9 +26,9 @@ test('walk maps cover every current room once and keep historical views separate
     assert.equal(new Set(all).size,all.length);
     current+=mapped.length;
   }
-  assert.equal(current,111);
+  assert.equal(current,117);
   const guestMap = maps.find(m=>m.id==='cedars')!;
-  assert.equal(guestMap.rooms.length,13);
+  assert.equal(guestMap.rooms.length,19);
   assert.equal(current-guestMap.rooms.length,98);
   assert.ok(maps.find(m=>m.id==='exterior')!.rooms.some(r=>r.id==='the-cedars'));
   assert.deepEqual(maps.find(m=>m.id==='exterior')!.references,[
