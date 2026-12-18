@@ -18,10 +18,16 @@
  const url=(g,v=g.views[0])=>'#/'+g.floor.id+'/'+g.id+'/'+slug(v);
  function parts(){try{return decodeURIComponent(location.hash.replace(/^#\/?/,'')).split('/')}catch{return []}}
  function legacyRedirect(p){
- if(['garden','exterior'].includes(p[0]) && p[1]==='the-cedars-future-landscape-proposal'){location.replace('#/exterior/the-cedars/the-cedars-guest-house');return true}
- if(['garden','exterior'].includes(p[0]) && p[1]==='former-no-34-boundary-existing-condition'){location.replace('#/exterior/east-garden-border/10-no-34-boundary');return true}
- if(p[0]==='upper-basement' && (p[1]==='staff-overnight-room'||p[1]?.startsWith('14-staff-overnight-room'))){location.replace('#/upper-basement/staff-kitchen/staff-kitchen');return true}
- if(p[0]==='third-floor' && ['staff-spine','staff-on-call-bedrooms','on-call-bedrooms'].includes(p[1])){location.replace('#/third-floor/service-wc-rear-landing/on-call-1');return true}
+ // Resolve same-page legacy routes in place so initialisation continues on a cold load.
+ function replaceRoute(hash){
+   history.replaceState(history.state,'',hash);
+   p.splice(0,p.length,...parts());
+   return false;
+ }
+ if(['garden','exterior'].includes(p[0]) && p[1]==='the-cedars-future-landscape-proposal'){return replaceRoute('#/exterior/the-cedars/the-cedars-guest-house')}
+ if(['garden','exterior'].includes(p[0]) && p[1]==='former-no-34-boundary-existing-condition'){return replaceRoute('#/exterior/east-garden-border/10-no-34-boundary')}
+ if(p[0]==='upper-basement' && (p[1]==='staff-overnight-room'||p[1]?.startsWith('14-staff-overnight-room'))){return replaceRoute('#/upper-basement/staff-kitchen/staff-kitchen')}
+ if(p[0]==='third-floor' && ['staff-spine','staff-on-call-bedrooms','on-call-bedrooms'].includes(p[1])){return replaceRoute('#/third-floor/service-wc-rear-landing/on-call-1')}
  if(p[0]==='guide'){location.replace('ALBURY_HOUSE_GUIDE.html#'+(p[1]||'overview'));return true}if(p[0]==='collections'){location.replace('ALBURY_HOUSE_COLLECTIONS.html#'+p.slice(1).join('/'));return true}return false}
  const canonicalId=id=>floors.find(f=>f.id===id||(f.legacyIds||[]).includes(id))?.id||id;
  const first=parts();first[0]=canonicalId(first[0]);if(legacyRedirect(first))return;

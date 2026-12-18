@@ -274,6 +274,7 @@ test("the open stair ends at raised ground and the basement stairs have separate
 test("The Cedars is open for guests and distinct from Albury’s on-call rooms", () => {
   const guest = getRoom("the-cedars")!;
   assert.equal(guest.name, "The Cedars");
+  assert.equal(searchImages({query:"Cedars", kind:"room", limit:1}).items[0]?.path, guest.views[0].path);
   for (const alias of ["No. 34", "The Cedars", "exterior/the-cedars", "the-cedars-future-landscape-proposal"]) {
     assert.equal(getRoom(alias)?.id, guest.id);
   }

@@ -52,6 +52,7 @@
     if(r.id==='service-wc-rear-landing')label='Staff only · Three en-suite on-call bedrooms · Service stair, goods lift and WC';
     if(r.id==='friends-salon')label='Friends’ Salon · Lounge and dining';
     if(r.width<180 || r.height<90) label=r.label.join(' ').toLowerCase().replace(/^./,c=>c.toUpperCase());
+    if(r.id==='the-cedars')label=canonical.name;
     if(r.id==='live-tracking-room')label='Live room · East half double height';
     if(r.id==='vocal-booth')label='Voice booth · 3–4 people';
     if(r.id==='instrument-isolation-booth')label='String booth · Quartet in the round';
