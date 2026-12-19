@@ -611,7 +611,7 @@ export function getCollectionItem(id: string) {
 }
 
 export function getGuestProvision(kind?: string) {
-  const provisions = hospitality.collections.filter((item) => !kind || normalize(item.id).includes(normalize(kind)) || matches(item, kind)).map((item) => ({ ...withImage(item), whiteImageUrl: imageUrl(item.whitePath) }));
+  const provisions: Dict[] = hospitality.collections.filter((item) => !kind || normalize(item.id).includes(normalize(kind)) || matches(item, kind)).map((item) => ({ ...withImage(item), whiteImageUrl: imageUrl(item.whitePath) }));
   const photographs = guestPhotos.filter(photo => matches(photo, kind));
   const code = kind?.trim().toUpperCase();
   const register = code ? guestPieces.filter(item => /^[GF]\d{2}$/.test(code)
