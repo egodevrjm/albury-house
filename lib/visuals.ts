@@ -1,0 +1,246 @@
+import { createRequire } from "node:module";
+import { PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
+import { visualImages, type Visual } from "./visual-images.js";
+
+const read = createRequire(import.meta.url);
+type Photo = {
+  image_id:string; room_id:string; room_name:string; floor_id:string; access:string; room_note:string;
+  view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
+};
+const tour:Photo[] = read("../site/data/public/tour-photographs.json");
+const calendar: {dishes:Record<string, {versions:Record<string,string>; category:string}>} = read("../site/data/public/dining-calendar.json");
+const staff: {id:string; name:string; role:string}[] = read("../site/data/public/staff.json").people;
+const key = (s:string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const matches = (q:string, text:string) => key(q).split(" ").every(w=>key(text).includes(w));
+type Detail = "brief"|"standard"|"full";
+type Request = {room_id:string;floor_id?:string;configuration?:string;detail?:Detail};
+type Filter = {detail?:Detail; query?:string; image_id?:string; offset?:number; limit?:number};
+type RecordData = Record<string,unknown>;
+const guidance = "Photographs are separate reference moments. They do not establish current people, clothing, actions or service.";
+const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
+function resolve(name:string, floor?:string){
+  const pieces=name.split("/");
+  if (pieces.length>1) {
+    if (floor && floor!==pieces[0]) throw Error("Conflicting floor identifiers.");
+    floor=pieces[0];name=pieces[1];
+  }
+  const id=aliases[key(name)]??name;
+  const list=tour.filter(p=>(!floor||floor===p.floor_id)&&[p.room_id,p.room_name,...(Array.isArray(p.room_aliases)?p.room_aliases:[])].some(v=>key(v)===key(id)));
+  if (!list.length) throw Error("No tour photographs for "+name+". Use a room_id from list_rooms and its floor_id.");
+  if(new Set(list.map(p=>p.floor_id+"/"+p.room_id)).size!==1) throw Error("Ambiguous room. Specify floor_id or floor/room.");
+  return list[0];
+}
+function configuration(p:Photo, raw?:string) {
+  if(p.room_id!=="bar-games-room"){
+    if(raw) throw Error("This room has no separate photographic configurations.");
+    return undefined;
+  }
+  const value=key(raw??"speakeasy");
+  const config=({normal:"speakeasy","live":"live music","club night":"nightclub","screen":"projection"} as Record<string,string>)[value]??value;
+  if(!["speakeasy","live music","quartet","projection","nightclub"].includes(config)) throw Error("Choose speakeasy, live music, quartet, nightclub or projection.");
+  return config;
+}
+function views(p:Photo, config?:string) {
+  return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
+}
+const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.visible_details,tour_url:p.tour_url});
+const roomKey=(p:Photo)=>({room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access});
+const club = {
+  orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
+  fixed_features:"A 36 × 16 ft stage, the floor-level mahogany Welmar at its east wing, the east-wall limestone counter with six bottle-green stools, the 13 ft oxblood banquette opposite the stage and the games area remain in place.",
+  connections:"The north stage door leads backstage. The door behind the bartender leads to the service kitchen. The south double doors open to the stair and lift lobby.",
+  finishes:"Bottle-green panelling, herringbone timber, brass, copper pendants and ribbed oxblood leather. Two concert posters hang to the left of the stage and a framed pianist hangs over the Welmar."
+};
+export function roomVisual(input:Request){
+  const p=resolve(input.room_id,input.floor_id), config=configuration(p,input.configuration), list=views(p,config);
+  const detail=input.detail??"standard";
+  const r=publishedRoom(p.room_id,p.floor_id) as RecordData|undefined;
+  const mode=config==="speakeasy"?"normal":config==="quartet"?"live-music":config?.replace(" ","-");
+  const setup=(r?.configurations as RecordData[]|undefined)?.find(c=>c.id===mode);
+  const chosen=detail==="brief"?list.slice(0,1):detail==="standard"?list.slice(0,3):list;
+  return {...roomKey(p),configuration:config,room_note:p.room_note,photo_count:list.length,
+    ...(config && detail!=="brief"?{layout:club,setup:config==="quartet"?list[0].visible_details:setup?.description}:{}),
+    ...(detail==="full"?{dimensions:r?.dimensions??undefined,ceiling:r?.ceilingHeight??undefined,artworks:r?.artworks,connections:neighbours(p)}:{}),
+    perspectives:chosen.map(ref),other_image_ids:list.slice(chosen.length).map(v=>v.image_id),reference_use:guidance};
+}
+export function perspective(input: Request & {perspective?:string;image_id?:string}) {
+  const p=resolve(input.room_id,input.floor_id);
+  const config=input.configuration?configuration(p,input.configuration):undefined;
+  const list=views(p,config);
+  const term=input.perspective??"";
+  const q=({"entrance":"from-the-double-doors","from the entrance":"from-the-double-doors","stage":"from-the-stage","bar":"evening-speakeasy","games":"games-end"} as Record<string,string>)[key(term)];
+  const exact=list.filter(v=>input.image_id?v.image_id===input.image_id:[v.view,v.view_slug,v.image_id].some(s=>key(s)===key(term))||(p.room_id==="bar-games-room" && q===v.view_slug));
+  const found=exact.length||input.image_id||!term?exact:list.filter(v=>matches(term,v.view+" "+v.view_slug));
+  if(found.length!==1) return {...roomKey(p),matched:false,available:(found.length?found:list).map(v=>({view:v.view,image_id:v.image_id,configuration:v.configuration}))};
+  const v=found[0];return {...roomKey(p),matched:true,configuration:v.configuration,...ref(v),room_note:p.room_note};
+}
+
+// Edges describe documented connections, including approaches across a lobby.
+// Never infer a door from neighbouring rectangles on the schematic.
+const edges: [string,string,string][] = [
+ ["private-vestibule","private-gallery","The oak door separates the shared landing from the gallery."],
+ ["private-gallery","private-lounge","The west opening frames the sofa and the open score on the Steinway."],
+ ["private-gallery","study-writing-room","Sliding doors on the street side lead into the writing room."],
+ ["private-gallery","library-awards-secure-collection","The reading room is on the street side of the gallery."],
+ ["private-gallery","roof-terrace","The north passage runs beside the dressing room to the glazed terrace doors."],
+ ["private-suite-lobby","alexs-bedroom","The foot of the bed is visible through the bedroom doorway."],
+ ["private-suite-lobby","principal-bathroom","The white bath shows through the separate bathroom door."],
+ ["private-suite-lobby","current-season-dressing","The brass rail is visible beyond the end of the runner."],
+ ["street-arrival","entrance-reception-hall","The front door opens from the forecourt into the raised-ground hall."],
+ ["entrance-reception-hall","new-main-stair-hall","The main stair starts on raised ground."],
+ ["entrance-reception-hall","music-room","On entering from the street, the Music Room is on the left."],
+ ["entrance-reception-hall","guest-salon-media-room","On entering from the street, the guest salon is on the right."],
+ ["entrance-reception-hall","formal-drawing-room","The doors to the drawing room open off the hall."],
+ ["entrance-reception-hall","principal-kitchen-breakfast-room","The arch ahead of the front door frames the breakfast bay."],
+ ["entrance-reception-hall","dining-room","The smaller opening beside the breakfast arch leads towards the dining room."],
+ ["principal-kitchen-breakfast-room","butlers-pantry-dining-service-lobby","Service passes from the kitchen into the butler’s pantry."],
+ ["butlers-pantry-dining-service-lobby","dining-room","The pantry provides the dining room service entrance."],
+ ["music-room","garden-room","The route from the Music Room to the terrace passes through the garden sitting room."],
+ ["garden-room","rear-terrace","The sitting room opens towards the limestone terrace."],
+ ["rear-terrace","garden-lawn","The terrace steps face the lawn."],
+ ["garden-lawn","east-garden-border","The border path runs past the bench and pleached limes."],
+ ["east-garden-border","the-cedars","The gravel path passes through the yew arch into the garden at No. 34."],
+ ["new-main-stair-hall","main-acoustic-lobby","One flight up from raised ground leads to Studio Albury."],
+ ["new-main-stair-hall","club-lobby","The open stair ends at raised ground. Take the separate enclosed stair beside the lift past the red Emin neon."],
+ ["club-lobby","bar-games-room","Green double doors with brass handles enter the club from the south."],
+ ["club-lobby","cinema-approach","Facing the club, the cinema is to the left."],
+ ["cinema-approach","cinema","The guest approach ends at the screening room doors."],
+ ["bar-games-room","event-kitchen-pantry","The service kitchen door is at the rear of the bartender’s aisle."],
+ ["bar-games-room","backstage-store-preparation-room","The stage door is at platform level in the north wall."],
+ ["staff-room-changing","staff-kitchen","An adjoining door connects the staff kitchen."],
+ ["protected-service-passage","reserve-wine-spirits-cellar","The service passage gives access without crossing the pool deck."],
+ ["protected-service-passage","plant-water-systems","Plant is reached from the protected passage."],
+ ["recovery-mobility-lounge","sauna","The sauna is the first wet room east of recovery."],
+ ["sauna","steam-room","Follow the wet route between these separate rooms."],
+ ["steam-room","cold-plunge","The wet route continues past the steam room to the plunge."]
+];
+function neighbours(p:Photo){
+  return edges.filter(([a,b])=>a===p.room_id||b===p.room_id).map(([a,b,note])=>({room_id:a===p.room_id?b:a,note}));
+}
+export function transition(input:{from_room_id:string;to_room_id:string;from_floor_id?:string;to_floor_id?:string;detail?:Detail}){
+ const a=resolve(input.from_room_id,input.from_floor_id),b=resolve(input.to_room_id,input.to_floor_id);
+ const queue=[{p:a,steps:[] as {room_id:string;note:string}[]}],seen=new Set<Photo>([a]);
+ let route:typeof queue[number]|undefined;
+ while(queue.length){
+   const here=queue.shift()!;
+   if(here.p===b){route=here;break}
+   for(const link of neighbours(here.p)){
+     const p=resolve(link.room_id);
+     if(seen.has(p)||(!/staff|service/i.test(a.access+" "+b.access)&&/staff only/i.test(p.access)))continue;
+     seen.add(p);queue.push({p,steps:[...here.steps,link]});
+   }
+ }
+ const endpoint=(p:Photo)=>({...roomKey(p),room_note:p.room_note,view:ref(p)});
+ return {from:endpoint(a),to:endpoint(b),route_documented:!!route,
+   steps:route?.steps.map(step=>({...step,...(input.detail==="full"?{reference:ref(resolve(step.room_id))}:{})}))??[],
+   guidance:route?"Use the recorded approaches. A step may cross a lobby or passage.":"Only the endpoints are documented here. Do not invent a connecting door or turn."};
+}
+
+function present(v:Visual,detail:Detail){
+ const {image_id,title,description,visible_details,room_id,floor_id,configuration,staff,activity,kind,dish_id,pantry_id,photo_season}=v;
+ const base={image_id,title,kind,room_id,floor_id,activity,configuration,dish_id,pantry_id,photo_season};
+ if(detail==="brief")return {...base,caption:description,visible_details};
+ if(detail==="full")return {...v,room_context:room_id?resolve(room_id,floor_id).room_note:undefined};
+ return {...base,caption:description,visible_details,staff,groups:v.groups};
+}
+function select(data:Visual[],f:Filter) {
+ const id=f.image_id;
+ const filtered=data.filter(v=>(!id||[v.id,v.path,v.id.replace(/^(alex|work)\./,"")].includes(id))
+   && (!f.query||matches(f.query,[v.id,v.title,v.description,v.visible_details,v.room_name,v.room_id,v.groups?.join(" "),v.activity,v.staff?.map(s=>s.name+" "+s.role).join(" ")].join(" "))));
+ const off=f.offset??0,limit=f.limit??(f.detail==="full"?4:6);
+ const items=filtered.slice(off,off+limit).map(v=>present(v,f.detail??"standard"));
+ return {total:filtered.length,offset:off,next_offset:off+limit<filtered.length?off+limit:null,items,reference_use:guidance};
+}
+type LocationFilter=Filter & {location?:string;room_id?:string;floor_id?:string;configuration?:string};
+function locationSet(kind:"alex"|"work",input:LocationFilter){
+ const location=input.room_id??input.location;
+ const p=location?resolve(location,input.floor_id):undefined;
+ const mode=input.configuration?configuration(p??resolve("bar-games-room"),input.configuration):undefined;
+ return visualImages.filter(v=>v.kind===kind&&(!p||v.room_id===p.room_id&&v.floor_id===p.floor_id)
+   &&(!input.floor_id||input.floor_id===v.floor_id)&&(!mode||mode===v.configuration));
+}
+export function alexVisual(input:LocationFilter & {group?:string}){
+ return select(locationSet("alex",input).filter(v=>!input.group||v.groups?.some(g=>key(g)===key(input.group!))),input);
+}
+export function workingScene(input:LocationFilter & {activity?:string; staff_id?:string}){
+ const data=locationSet("work",input).filter(v=>(!input.activity||matches(input.activity,v.activity+" "+v.title))
+   &&(!input.staff_id||v.staff?.some(s=>key(s.id)===key(input.staff_id!)||key(s.name)===key(input.staff_id!))));
+ return select(data,input);
+}
+const food=visualImages.filter(v=>["culinary","pantry","hospitality"].includes(v.kind));
+type FoodFilter=Filter & {dish_id?:string;pantry_id?:string;kind?:string;date?:string};
+function menuRefs(date:string){
+ const menu=getMenuForDate(date);
+ const list:{dishId:string; description:string;meal:string}[]=[];
+ function collect(row:unknown,meal:string) {
+   if (!row||typeof row!=="object") return;
+   const item=row as RecordData;
+   if(typeof item.dishId==="string")list.push({dishId:item.dishId,meal,description:String(item.main??item.description)});
+   for(const field of ["pudding","vegan","standby"])collect(item[field],meal+" "+field);
+ }
+ for (const row of menu.meals) collect(row,String(row.meal));
+ for (const row of menu.snackOptions) collect(row,"Snack");
+ return {menu,list};
+}
+export function foodVisual(input:FoodFilter) {
+ const dish=input.dish_id?.toUpperCase(),pantry=input.pantry_id?.toUpperCase();
+ const dated=input.date?menuRefs(input.date):undefined;
+ const data=food.filter(v=>(!dish||dish===v.dish_id)&&(!pantry||pantry===v.pantry_id)&&(!input.kind||v.kind===input.kind)
+   &&(!dated||dish||pantry||input.image_id||!v.dish_id&&!!input.query||dated.list.some(d=>d.dishId===v.dish_id)));
+ const result=select(data,input);
+ return {...result,date:input.date,calendar_covered:dated?.menu.covered,calendar_season:dated?.menu.seasonLabel,
+   reference_use:"Visible details describe the pictured version. Use the dated menu for service. Unlisted dishes, portions and presentation are not guaranteed.",
+   items:result.items.map(row=>{
+     const d=row.dish_id?calendar.dishes[row.dish_id]:undefined;
+     const onMenu=dated?.list.filter(m=>m.dishId===row.dish_id);
+     return {...row,category:d?.category,seasonal_versions:input.detail==="full"?d?.versions:undefined,
+       dated_service:d&&dated?.menu.covered?onMenu:undefined,
+       matches_photo_season:row.photo_season&&dated?.menu.covered?row.photo_season===dated.menu.seasonLabel:undefined};
+   })};
+}
+type Scene=Request & {characters?:string[];date?:string;time?:string;meal?:string;include?:string[];dish_id?:string;activity?:string};
+export function scene(input:Scene){
+ const p=resolve(input.room_id,input.floor_id);
+ const config=configuration(p,input.configuration);
+ const chars=input.characters??[];
+ const wants=(part:string)=>!input.include||input.include.includes(part);
+ const limit=input.detail==="full"?4:input.detail==="brief"?1:2;
+ const requested=chars.map(c=>{
+   const person=staff.find(s=>key(s.id)===key(c)||key(s.name)===key(c));
+   return person?{id:person.id,name:person.name,role:person.role}:{id:c};
+ });
+ const rank=(v:Visual)=>chars.filter(c=>matches(c,v.description+" "+(v.staff??[]).map(s=>s.name).join(" "))).length;
+ const sorted=(items:Visual[])=>items.sort((a,b)=>rank(b)-rank(a));
+ const ctx={...input,configuration:config,limit};
+ const dated=input.date&&wants("food")?menuRefs(input.date):undefined;
+ const hour=input.time?Number(input.time.slice(0,2)):undefined;
+ const meal=input.meal??(hour===undefined?undefined:hour>=6&&hour<11?"Breakfast":hour>=12&&hour<15?"Lunch":hour>=18&&hour<23?"Dinner":"Snack");
+ let food_context;
+ if(wants("food")){
+   const menu=dated?.menu;
+   const relevant=dated?.list.filter(x=>!meal||x.meal.startsWith(meal));
+   const picks=input.dish_id?[input.dish_id.toUpperCase()]:relevant?.map(x=>x.dishId)??[];
+   const photos=picks.map(id=>food.find(v=>v.dish_id===id)).filter((v):v is Visual=>!!v);
+   if(!input.dish_id&&meal==="Breakfast"&&menu?.covered)photos.push(...food.filter(v=>/breakfast-eggs|bethan-morning-pastries/.test(v.path)));
+   food_context={calendar_covered:menu?.covered,season:menu?.seasonLabel,meal_filter:meal,filter_from_time:!!input.time&&!input.meal,
+    kitchen_lead:menu?.kitchenLead,menu_url:menu?.menuUrl,breakfast:(!meal||meal==="Breakfast")?menu?.meals.find(r=>r.meal==="Breakfast")?.main:undefined,
+    menu_choices:relevant,reference_photos:photos.slice(0,limit).map(v=>present(v,input.detail??"standard")),
+    guidance:"Time narrows the menu search only. The menu and example plating do not establish what anyone ordered or ate."};
+ }
+ let lighting;
+ if(wants("lighting")){
+   let weather;
+   if(input.date){
+     try{const f=getForecast(input.date) as RecordData; weather={condition:f.condition,source:f.forecastUrl};}catch{weather=null}
+   }
+   const details=views(p,config).flatMap(v=>v.visible_details.split(/(?<=\.) /).filter(line=>/\b(light|lights|glow|lit|daylight|window\w*|lamps?|pendants?|dusk|sun\w*|shadow\w*|glazed|dark|illuminated)\b/i.test(line)).map(description=>({image_id:v.image_id,description})));
+   lighting={observations:details.slice(0,limit),weather,guidance:"Lighting belongs to each photograph. Weather is a daily story reference, not a light reading at the requested time."};
+ }
+ const alex=()=>sorted(locationSet("alex",ctx)).filter(v=>!chars.length||chars.some(c=>["alex","alex wilson"].includes(key(c)))||rank(v)>0);
+ const work=()=>sorted(locationSet("work",{...ctx,configuration:undefined})).filter(v=>!input.activity||matches(input.activity,v.activity+" "+v.title));
+ return {...roomKey(p),date:input.date,time:input.time,configuration:config,reference_use:guidance,
+   architecture:wants("architecture")?roomVisual(input):undefined,
+   character_references:wants("character_references")?{requested,photographs:select(alex(),ctx).items}:undefined,
+   working_activity:wants("working_activity")?select(work(),ctx).items:undefined,
+   food:food_context,lighting};
+}

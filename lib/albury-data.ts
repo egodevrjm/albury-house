@@ -1,3 +1,4 @@
+import { visualImages, supplemental, enrichImage } from "./visual-images.js";
 import { applyCollectionEdits, collectionItemId, type Collection } from "./collection-edits.js";
 import { createFoodCatalogue, pantryGroups, pantryItems, withPantryEditorItems } from "./food-catalogue.js";
 import { AsyncLocalStorage } from "node:async_hooks";
@@ -601,8 +602,16 @@ export function searchImages(input: { query?: string; kind?: string; offset?: nu
   return paginate(filtered, input.offset, input.limit);
 }
 
-export function getImage(idOrPath: string) {
-  return tourPhotos.find(p => p.id === idOrPath || p.path === idOrPath || normalize(p.title) === normalize(idOrPath)) ?? currentCatalogue().images.find((item) => item.id === idOrPath || item.path === idOrPath || normalize(item.title) === normalize(idOrPath));
+export function getImage(idOrPath: string): Dict | undefined {
+  const exact = (p: Dict) => p.id === idOrPath || p.path === idOrPath;
+  const titled = (p: Dict) => normalize(p.title) === normalize(idOrPath);
+  const catalogue = currentCatalogue().images;
+  const photo = tourPhotos.find(exact) ?? supplemental.find(exact);
+  if(photo) return photo;
+  const asset = catalogue.find(exact);
+  if(asset) return enrichImage(asset);
+  const candidate = visualImages.find(exact) ?? tourPhotos.find(titled) ?? catalogue.find(titled) ?? supplemental.find(titled);
+  return candidate && enrichImage(candidate);
 }
 
 export function eventsForDate(date: string, category?: string) {
@@ -677,8 +686,8 @@ export function searchPublishedImages(input: { query?: string; kind?: string; to
   const catalogue = currentCatalogue();
   const guestPaths = new Set(catalogue.rooms.filter(r => r.sectionId === "cedars").flatMap(r => r.views.map(v => v.path)));
   const images: Dict[] = input.tour_only ? tourPhotos : [
-    ...tourPhotos,
-    ...catalogue.images.filter(i => !tourIds.has(String(i.id)) && (i.kind !== "room" || guestPaths.has(i.path))),
+    ...tourPhotos, ...supplemental,
+    ...catalogue.images.filter(i => !tourIds.has(String(i.id)) && (i.kind !== "room" || guestPaths.has(i.path))).map(enrichImage),
   ];
   return paginate(images.filter(i => (!input.kind || input.kind === i.kind) && matches(i, input.query)), input.offset, input.limit);
 }
@@ -738,7 +747,9 @@ export function publishedSummary() {
   const rooms = publicRooms();
   return { ...summary, totals: { ...summary.totals, rooms: rooms.length,
     roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
-    houseTourPhotographs: tourPhotos.length, images: searchPublishedImages({limit:1}).total } };
+    houseTourPhotographs: tourPhotos.length,
+    alexPhotographs: supplemental.filter(p=>p.kind==="alex").length, workingScenes:supplemental.filter(p=>p.kind==="work").length,
+    foodAndHospitalityPhotographs: visualImages.length-supplemental.length, images: searchPublishedImages({limit:1}).total } };
 }
 
 export function searchPublishedAlbury(input: Parameters<typeof searchAlbury>[0]) {

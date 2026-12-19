@@ -1,3 +1,4 @@
+import * as visuals from "../lib/visuals.js";
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
 import { nodeHandler } from "../lib/node-http.js";
@@ -56,6 +57,58 @@ const catalogueGuarded = (operation: () => unknown | Promise<unknown>) =>
   guarded(() => withPublishedRoomCatalogue(operation));
 
 export const mcpWebHandler = createMcpHandler((server) => {
+  const identifier=z.string().trim().min(1);
+  const optionalText=identifier.optional();
+  const detail=z.enum(["brief","standard","full"]).default("standard");
+  const roomFields={room_id:identifier,floor_id:optionalText,configuration:optionalText,detail};
+  const locationFields={room_id:optionalText,location:optionalText,floor_id:optionalText};
+  const lookup={query:optionalText,image_id:optionalText,offset:z.number().int().nonnegative().default(0),limit:z.number().int().min(1).max(20).optional(),detail};
+
+  server.registerTool("get_room_visual_description", {
+    title: "Room visual description",
+    description: "Read a room's photographed layout, materials, fixed features and sightlines. Use full for every relevant view. For bar-games-room choose speakeasy (default), live music, quartet, nightclub or projection.",
+    inputSchema: z.object({...roomFields}), annotations: readOnly,
+  }, async input => catalogueGuarded(() => visuals.roomVisual(input)));
+
+  server.registerTool("get_room_perspective", {
+    title: "View from a position",
+    description: "Find an actual camera view by perspective (e.g. from the stage), view slug or image_id. Omit the viewpoint to list available angles. No invented sightlines.",
+    inputSchema: z.object({...roomFields, perspective:optionalText, image_id:optionalText}), annotations: readOnly,
+  }, async input => guarded(() => visuals.perspective(input)));
+
+  server.registerTool("get_visual_transition", {
+    title: "Move between rooms",
+    description: "Return the documented route between two Albury room IDs. If no route is known use only the endpoint descriptions.",
+    inputSchema: z.object({from_room_id:identifier,to_room_id:identifier,from_floor_id:optionalText,to_floor_id:optionalText,detail}), annotations: readOnly,
+  }, async input => guarded(() => visuals.transition(input)));
+
+  server.registerTool("get_alex_visual_description", {
+    title: "Alex around Albury",
+    description: "Find Alex photographs by location (a room ID), group, person or clothing in query, or image_id. Read appearance, posture, setting and photographic context. These are examples, not current events.",
+    inputSchema: z.object({...lookup,...locationFields,group:optionalText,configuration:optionalText}), annotations: readOnly,
+  }, async input => guarded(() => visuals.alexVisual(input)));
+
+  server.registerTool("get_working_scene", {
+    title: "The house at work",
+    description: "Find illustrated tasks by room_id, staff_id, query, image_id or activity such as morning-prep. Staff roles are reference information, not a shift roster.",
+    inputSchema: z.object({...lookup,...locationFields,activity:optionalText,staff_id:optionalText}), annotations: readOnly,
+  }, async input => guarded(() => visuals.workingScene(input)));
+
+  server.registerTool("get_food_visual_description", {
+    title: "Food, drink and hospitality photographs",
+    description: "Look up a dish_id such as L01, pantry_id such as P01, image_id, query or date. Read plating, packaging and the photographed season. Full includes seasonal recipes. Date checks actual menu coverage.",
+    inputSchema: z.object({...lookup,kind:z.enum(["culinary","pantry","hospitality"]).optional(),dish_id:optionalText,pantry_id:optionalText,date:isoDate.optional()}), annotations: readOnly,
+  }, async input => guarded(() => visuals.foodVisual(input)));
+
+  server.registerTool("get_visual_scene", {
+    title: "Combined Albury scene reference",
+    description: "Use one room_id and optional story date, 24-hour London time, characters and include fields for a compact scene reference. Separate reference photos from present action. A time filter suggests a meal, never a confirmed order.",
+    inputSchema: z.object({...roomFields,date:isoDate.optional(),time:z.string().regex(/^(?:[01]\d|2[0-3]):[0-5]\d$/).optional(),
+      characters:z.array(identifier).max(30).optional(),activity:optionalText,dish_id:optionalText,
+      meal:z.enum(["Breakfast","Lunch","Dinner","Snack"]).optional(),
+      include:z.array(z.enum(["architecture","working_activity","character_references","food","lighting"])).optional()}), annotations: readOnly,
+  }, async input => catalogueGuarded(() => visuals.scene(input)));
+
   server.registerTool("search_albury", {
     title: "Search Albury House",
     description: "Search rooms, household staff, external partners, pantry preparations, house collections, food, hospitality and personal courier/post gifts, and dated London events. This is the broad discovery tool for the closed Albury House reference.",
@@ -226,8 +279,8 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("search_images", {
     title: "Search Albury images",
-    description: "Search house, room, staff, culinary, pantry, hospitality and collection images. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
-    inputSchema: z.object({ query: z.string().optional(), tour_only: z.boolean().optional(), kind: z.enum(["asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
+    description: "Search Alex around Albury (alex), house at work (work), house, room, staff, culinary, pantry, hospitality and collection images. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
+    inputSchema: z.object({ query: z.string().optional(), tour_only: z.boolean().optional(), kind: z.enum(["alex", "work", "asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
   }, async (input) => catalogueGuarded(() => searchImages(input)));
 
   server.registerTool("get_image", {
@@ -281,8 +334,9 @@ export const mcpWebHandler = createMcpHandler((server) => {
     inputSchema: z.object({ date: isoDate.describe("Exact story date in YYYY-MM-DD form, for example 2025-08-20.") }), annotations: readOnly,
   }, async ({ date }) => guarded(() => getDateContext(date)));
 }, {
-  serverInfo: { name: "Albury House MCP", version: "1.1.0" },
+  serverInfo: { name: "Albury House MCP", version: "1.2.0" },
   instructions: [
+    "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
     "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
     "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and authored daily London weather.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",

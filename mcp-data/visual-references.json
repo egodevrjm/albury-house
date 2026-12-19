@@ -1,0 +1,3401 @@
+[
+  {
+    "id": "alex.kitchen-pass-with-rafael",
+    "title": "A chip from the kitchen pass",
+    "path": "alex-around-albury/images/kitchen-pass-with-rafael.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "groups": [
+      "Around Albury",
+      "Around the house"
+    ],
+    "description": "Alex nicks a chip while Rafael Bellocq finishes plating in the principal kitchen.",
+    "visible_details": "In an open-neck cream shirt with the sleeves rolled, Alex reaches across the stone counter to the bowl of chips. Rafael, in charcoal, turns towards him with his hands still over the plate. The garden window is at their right.",
+    "staff": [
+      {
+        "id": "rafael-bellocq",
+        "name": "Rafael Bellocq",
+        "role": "Private Chef"
+      }
+    ]
+  },
+  {
+    "id": "alex.after-morning-laps",
+    "title": "After morning laps",
+    "path": "alex-around-albury/images/after-morning-laps.jpg",
+    "kind": "alex",
+    "floor_id": "lower-basement",
+    "room_id": "25-metre-lap-pool",
+    "room_name": "25-metre lap pool",
+    "groups": [
+      "Around Albury",
+      "Gym and pool"
+    ],
+    "description": "Alex lifts his goggles after a swim in Albury’s lap pool.",
+    "visible_details": "His hair is wet and pushed up under the goggles. He sits forward in navy trunks on a white towel with one elbow on his knee. The lane line runs away behind his shoulder."
+  },
+  {
+    "id": "alex.records-on-the-stairs",
+    "title": "Records on the stairs",
+    "path": "alex-around-albury/images/records-on-the-stairs.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Around Albury",
+      "Dressing room and staircase"
+    ],
+    "description": "Alex carries two well-worn records up the main staircase.",
+    "visible_details": "Seen from above the bend in the stair, Alex smiles up in a cream cable knit and dark trousers. The sleeves are pressed against his ribs under one arm, the other hand on the polished rail. Amber pendants hang in the well."
+  },
+  {
+    "id": "alex.a-line-through-the-verse",
+    "title": "A line through the verse",
+    "path": "alex-around-albury/images/a-line-through-the-verse.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "study-writing-room",
+    "room_name": "Study and writing room",
+    "groups": [
+      "Around Albury",
+      "Music rooms"
+    ],
+    "description": "Alex works on a lyric in a notebook in his top-floor writing room.",
+    "visible_details": "A pen rests on the open notebook. Alex turns to his left in a rumpled white shirt. A mug and closed laptop occupy opposite ends of the desk, with the keyboard and two guitars under the sloping roof behind him."
+  },
+  {
+    "id": "alex.garden-after-rain",
+    "title": "Across the lawn after rain",
+    "path": "alex-around-albury/images/garden-after-rain.jpg",
+    "kind": "alex",
+    "floor_id": "exterior",
+    "room_id": "garden-lawn",
+    "room_name": "The lawn",
+    "groups": [
+      "Around Albury",
+      "Around the house"
+    ],
+    "description": "Alex walks back towards the house and its bronze terrace canopy after a shower.",
+    "visible_details": "A wide frame from the far end of the lawn makes Alex a small figure against the rear elevation. He glances over his shoulder in a white shirt and dark trousers. Light catches the wet grass beneath the trees."
+  },
+  {
+    "id": "alex.studio-control-room-playback",
+    "title": "Listening back at Studio Albury",
+    "path": "alex-around-albury/images/studio-control-room-playback.jpg",
+    "kind": "alex",
+    "floor_id": "music-nobile",
+    "room_id": "control-room",
+    "room_name": "Studio Albury — Control Room",
+    "groups": [
+      "Around Albury",
+      "Music rooms"
+    ],
+    "description": "Alex and the engineer listen to a take at the mixing desk, with the Bechstein visible through the control-room glass.",
+    "visible_details": "Seen from behind the console, Alex sits sideways in a dark T-shirt, chin against his hand. The engineer faces the faders. Two monitors frame the daylight and the open piano beyond the glass."
+  },
+  {
+    "id": "alex.club-alex-after-the-gig",
+    "title": "After the gig at Club Alex",
+    "path": "alex-around-albury/images/club-alex-after-the-gig.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Around Albury",
+      "Club Alex"
+    ],
+    "description": "Alex tells Jess and Tolu a story on the oxblood banquette, his black-and-gold stage jacket draped over a chair.",
+    "visible_details": "Alex has one arm along the seat back and the other hand out mid-story. He wears a dark sleeveless top. The three faces turn towards one another across a small shaded lamp, with the embroidered jacket in the foreground."
+  },
+  {
+    "id": "alex.alex-face-on",
+    "title": "Face-on portrait",
+    "path": "alex-around-albury/images/alex-face-on.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "current-season-dressing",
+    "room_name": "Current-season dressing",
+    "groups": [
+      "Portraits"
+    ],
+    "description": "A straight-on close-up in soft dressing-room light.",
+    "visible_details": "Head and shoulders square to the lens, eyes level, lips closed. Loose dark waves fall over his forehead. A plain slate crew neck and a dark timber background leave the face evenly lit."
+  },
+  {
+    "id": "alex.garden-room-cream-knit",
+    "title": "Garden room",
+    "path": "alex-around-albury/images/garden-room-cream-knit.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "garden-room",
+    "room_name": "Garden Room",
+    "groups": [
+      "Portraits"
+    ],
+    "description": "Alex in a cream cable-knit jumper by the garden doors.",
+    "visible_details": "Reclining against an olive cushion, Alex turns towards the open glazed doors. Side light catches the raised cable pattern across the chest and sleeves of his cream jumper."
+  },
+  {
+    "id": "alex.tea-in-the-armchair",
+    "title": "Tea in the armchair",
+    "path": "alex-around-albury/images/tea-in-the-armchair.jpg",
+    "kind": "alex",
+    "groups": [
+      "Portraits"
+    ],
+    "description": "Alex with a cup of tea in a pale linen jacket.",
+    "visible_details": "Alex sits back with his legs crossed, cup raised in one hand and saucer in the other. The shirt is open under pale tailoring with a dark pocket square. A standing figure is out of focus in the doorway."
+  },
+  {
+    "id": "alex.selfie-on-the-terrace",
+    "title": "Terrace selfie",
+    "path": "alex-around-albury/images/selfie-on-the-terrace.png",
+    "kind": "alex",
+    "floor_id": "exterior",
+    "room_id": "rear-terrace",
+    "room_name": "The rear terrace",
+    "groups": [
+      "Selfies"
+    ],
+    "description": "Alex takes a phone selfie beneath the bronze terrace canopy at blue hour.",
+    "visible_details": "His extended arm cuts across the lower left corner. An open navy collar frames his face against the warm ceiling lights, with a strip of blue evening sky beyond the canopy."
+  },
+  {
+    "id": "alex.selfie-with-the-cousins-v2",
+    "title": "Selfie with Lucas and Jonty",
+    "path": "alex-around-albury/images/selfie-with-the-cousins-v2.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Selfies"
+    ],
+    "description": "Alex, Lucas Ashby and Jonty Dawson squeeze into a phone selfie by the staircase.",
+    "visible_details": "Alex holds the phone out in front in an open cream shirt. Two smiling faces lean in from either side, with the carpeted flight rising directly behind them."
+  },
+  {
+    "id": "alex.selfie-with-freddie-and-hugo-v2",
+    "title": "Selfie with Freddie and Hugo",
+    "path": "alex-around-albury/images/selfie-with-freddie-and-hugo-v2.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Selfies"
+    ],
+    "description": "Alex snaps a selfie with Freddie Ashworth and Hugo Manners in front of the Club Alex jukebox.",
+    "visible_details": "The three heads touch at the centre of the vertical frame. Alex is in cream between pale blue and black shirts. Pinball displays and the lit arch of the jukebox fill the narrow gap above them."
+  },
+  {
+    "id": "alex.late-night-toast",
+    "title": "Toast after midnight",
+    "path": "alex-around-albury/images/late-night-toast.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex, Sami Haddad and Kieran Dudley are still talking in the kitchen over toast and tea.",
+    "visible_details": "The brass tap fills the foreground. Alex leans against the counter in a pale button-neck top with toast on a plate. The other two face him from beneath the black pendants, one holding a slice up as he talks."
+  },
+  {
+    "id": "alex.iris-in-the-garden-room",
+    "title": "Iris in the garden room",
+    "path": "alex-around-albury/images/iris-in-the-garden-room.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "garden-room",
+    "room_name": "Garden Room",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Iris Law makes the case for keeping a crooked stem. Alex is about to laugh.",
+    "visible_details": "Iris holds up the stem in front of the garden doors. Alex leans towards her with his knuckles against his mouth, an open white shirt and dark trousers. Scissors, cut stems and flowers cover the low table."
+  },
+  {
+    "id": "alex.lila-on-the-terrace",
+    "title": "Lila on the terrace",
+    "path": "alex-around-albury/images/lila-on-the-terrace.jpg",
+    "kind": "alex",
+    "floor_id": "exterior",
+    "room_id": "rear-terrace",
+    "room_name": "The rear terrace",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Lila Moss shows Alex a picture on her digital camera under the terrace canopy.",
+    "visible_details": "The two sit shoulder to shoulder at the outdoor table. Lila holds the small silver camera in both hands and looks sideways at Alex. He smiles back, forearms folded beside a candle and pale hydrangeas."
+  },
+  {
+    "id": "alex.clearing-up-with-rafael",
+    "title": "Clearing up with Rafael",
+    "path": "alex-around-albury/images/clearing-up-with-rafael.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex dries a plate while Rafael Bellocq stacks the washing-up at the principal kitchen island.",
+    "visible_details": "Both men are in dark tops. Alex stands at the left holding a white tea towel around the plate. Rafael leans over the sink beneath the brass tap, looking across at him.",
+    "staff": [
+      {
+        "id": "rafael-bellocq",
+        "name": "Rafael Bellocq",
+        "role": "Private Chef"
+      }
+    ]
+  },
+  {
+    "id": "alex.terrace-at-blue-hour",
+    "title": "Terrace at blue hour",
+    "path": "alex-around-albury/images/terrace-at-blue-hour.jpg",
+    "kind": "alex",
+    "floor_id": "exterior",
+    "room_id": "rear-terrace",
+    "room_name": "The rear terrace",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex with a cup of tea under the bronze canopy, looking towards the garden.",
+    "visible_details": "In white shirtsleeves, Alex leans forward on the pale outdoor sofa with a cup held low. The line of bronze posts recedes along the left of the frame. Small lights reflect on the terrace."
+  },
+  {
+    "id": "alex.bedroom-on-the-bed",
+    "title": "Morning in the bedroom",
+    "path": "alex-around-albury/images/bedroom-on-the-bed.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "alexs-bedroom",
+    "room_name": "Bedroom",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex sits on the edge of his bed with a paperback.",
+    "visible_details": "Barefoot in a grey T-shirt and loose dark trousers, he sits forward with the book hanging between his knees. The red bedcover is rumpled behind him, with the fireplace and dormer window across the room."
+  },
+  {
+    "id": "alex.kitchen-toast",
+    "title": "Morning toast",
+    "path": "alex-around-albury/images/kitchen-toast.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Buttering toast at the principal kitchen island.",
+    "visible_details": "A waist-height view across the island shows Alex in a charcoal T-shirt and drawstring trousers, knife poised over the plate. A white mug and folded cloth sit beside him, the range on the right."
+  },
+  {
+    "id": "alex.kitchen-toast-first-take",
+    "title": "Morning toast, first take",
+    "path": "alex-around-albury/images/kitchen-toast-first-take.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "An earlier angle on the same breakfast scene.",
+    "visible_details": "The camera looks straight down the length of the kitchen. Alex stands slightly left of centre with both hands over breakfast, the brass tap behind his elbow. The long green cabinets are visible at left."
+  },
+  {
+    "id": "alex.writing-room-dusk",
+    "title": "Writing room at dusk",
+    "path": "alex-around-albury/images/writing-room-dusk.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "study-writing-room",
+    "room_name": "Study and writing room",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex working through a line in his notebook.",
+    "visible_details": "Alex props his head on his hand, pen over the page, with the neck of his dark green shirt open. The desk lamp lights the papers, mug and headphones while the windows are turning blue."
+  },
+  {
+    "id": "alex.writing-room-dusk-first-take",
+    "title": "Writing room, first take",
+    "path": "alex-around-albury/images/writing-room-dusk-first-take.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "study-writing-room",
+    "room_name": "Study and writing room",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "A quieter take at the upstairs desk.",
+    "visible_details": "His gaze has dropped towards the notebook and his cheek rests deeper into his palm. The open laptop is on his left, guitars on his right and a strip of dusk shows between the two windows."
+  },
+  {
+    "id": "alex.private-cinema",
+    "title": "Film in the house cinema",
+    "path": "alex-around-albury/images/private-cinema.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "cinema",
+    "room_name": "Cinema and projection booth",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex in the navy seats with a bowl of popcorn.",
+    "visible_details": "A pale long-sleeved shirt picks him out against the rows of dark upholstered seats. He sits with one leg crossed, fingers at his temple and popcorn beside him. Low lights mark the aisle."
+  },
+  {
+    "id": "alex.loft-gaming",
+    "title": "Loft gaming",
+    "path": "alex-around-albury/images/loft-gaming.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "private-lounge",
+    "room_name": "Private lounge",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "Alex with a controller in the upstairs lounge.",
+    "visible_details": "A close arm’s-length view from the blue sofa, with Alex in a dark tee and pale joggers. A white controller rests in his hand. The football pitch on screen and a sloping roof window are behind him."
+  },
+  {
+    "id": "alex.terrace-after-a-run",
+    "title": "Terrace after a run",
+    "path": "alex-around-albury/images/terrace-after-a-run.jpg",
+    "kind": "alex",
+    "floor_id": "exterior",
+    "room_id": "rear-terrace",
+    "room_name": "The rear terrace",
+    "groups": [
+      "Around the house"
+    ],
+    "description": "A glass of water and a breather on the limestone steps.",
+    "visible_details": "One foot is up on the step. In a navy sports shirt and black shorts he rests a hand on his thigh and holds the water near his chest. Dining chairs and the canopy recede behind him."
+  },
+  {
+    "id": "alex.studio-between-takes-with-jess",
+    "title": "Between takes with Jess",
+    "path": "alex-around-albury/images/studio-between-takes-with-jess.jpg",
+    "kind": "alex",
+    "floor_id": "music-nobile",
+    "room_id": "live-tracking-room",
+    "room_name": "Studio Albury — Live Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex and Jess Okonkwo share a laugh beside the open Bechstein, her viola and bow still in hand.",
+    "visible_details": "Seated at the keyboard in a dark T-shirt, Alex twists round laughing at Jess. She stands in the window light with her viola hanging by its neck and the bow lowered at her side."
+  },
+  {
+    "id": "alex.music-room-steinway",
+    "title": "At the Steinway",
+    "path": "alex-around-albury/images/music-room-steinway.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex at the house grand in the Music Room.",
+    "visible_details": "A wide side view from the seating area. Alex sits in a dark knit at the left of the open grand. Tall windows silhouette the lid, with stringed instruments against the right-hand wall."
+  },
+  {
+    "id": "alex.music-room-steinway-first-take",
+    "title": "At the Steinway, first take",
+    "path": "alex-around-albury/images/music-room-steinway-first-take.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "An earlier view of Alex playing by the bay windows.",
+    "visible_details": "The near edge of the blue sofa and the coffee table frame the lower left. Alex looks down at the keys, his feet visible beneath the piano. A rust chair cuts into the opposite corner."
+  },
+  {
+    "id": "alex.music-room-piano-and-voice",
+    "title": "Piano and voice",
+    "path": "alex-around-albury/images/music-room-piano-and-voice.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex at the grand with a vocalist in the Music Room.",
+    "visible_details": "The singer stands beyond the curved end of the piano in a pale top and long dark skirt, facing Alex across the raised lid. Bookshelves, sofas and the glass table give the distance from the camera."
+  },
+  {
+    "id": "alex.music-room-band-rehearsal",
+    "title": "Music Room rehearsal",
+    "path": "alex-around-albury/images/music-room-band-rehearsal.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex on acoustic guitar with the band around him.",
+    "visible_details": "Alex stands in the centre in a blue shirt and white trainers with the acoustic guitar on a strap. Bass and drums are to the left, electric guitar and keys to the right. The view is through the seating area."
+  },
+  {
+    "id": "alex.studio-albury-bechstein",
+    "title": "At the Bechstein",
+    "path": "alex-around-albury/images/studio-albury-bechstein.jpg",
+    "kind": "alex",
+    "floor_id": "music-nobile",
+    "room_id": "live-tracking-room",
+    "room_name": "Studio Albury — Live Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex playing the grand in Studio Albury’s live room.",
+    "visible_details": "In a black vest at the open grand, he turns towards the camera with his hands still at the keys. The rim and strings fill the right foreground. Afternoon light falls across the timber floor behind him."
+  },
+  {
+    "id": "alex.studio-albury-bechstein-bench-view",
+    "title": "From the Bechstein bench",
+    "path": "alex-around-albury/images/studio-albury-bechstein-bench-view.jpg",
+    "kind": "alex",
+    "floor_id": "music-nobile",
+    "room_id": "live-tracking-room",
+    "room_name": "Studio Albury — Live Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "The open lid and keys with Alex’s forearm in the foreground.",
+    "visible_details": "A player’s view along the keys into the open grand. A watch and one forearm enter from the right, with the soundboard and strings in sharp focus and the tall windows beyond. His face is outside the frame."
+  },
+  {
+    "id": "alex.studio-albury-cello",
+    "title": "Cello in the live room",
+    "path": "alex-around-albury/images/studio-albury-cello.jpg",
+    "kind": "alex",
+    "floor_id": "music-nobile",
+    "room_id": "live-tracking-room",
+    "room_name": "Studio Albury — Live Room",
+    "groups": [
+      "Music rooms"
+    ],
+    "description": "Alex playing cello with the Bechstein behind him.",
+    "visible_details": "The cello stands between his knees with the endpin on the timber floor. Alex wears a light blue shirt and dark trousers, looking down the fingerboard as he draws the bow. The grand is well behind him on the right."
+  },
+  {
+    "id": "alex.gym-deadlift",
+    "title": "Deadlift",
+    "path": "alex-around-albury/images/gym-deadlift.jpg",
+    "kind": "alex",
+    "floor_id": "lower-basement",
+    "room_id": "professional-gym",
+    "room_name": "Professional gym",
+    "groups": [
+      "Gym and pool"
+    ],
+    "description": "Alex lifting on the platform in the lower-basement gym.",
+    "visible_details": "Full-length view at the top of a deadlift. Alex stands in a fitted grey T-shirt, shorts, white socks and dark trainers. The loaded bar lies across his thighs, with rectangular ceiling lights receding behind."
+  },
+  {
+    "id": "alex.gym-dumbbell-row",
+    "title": "Dumbbell row",
+    "path": "alex-around-albury/images/gym-dumbbell-row.jpg",
+    "kind": "alex",
+    "floor_id": "lower-basement",
+    "room_id": "professional-gym",
+    "room_name": "Professional gym",
+    "groups": [
+      "Gym and pool"
+    ],
+    "description": "A single-arm row on the flat bench.",
+    "visible_details": "Braced with one hand on the end of the bench, Alex draws the dumbbell up close to his waist. His stance is wide and his back nearly level, with racks and plates along the left wall."
+  },
+  {
+    "id": "alex.lap-pool-after-a-swim",
+    "title": "Out of the pool",
+    "path": "alex-around-albury/images/lap-pool-after-a-swim.jpg",
+    "kind": "alex",
+    "floor_id": "lower-basement",
+    "room_id": "25-metre-lap-pool",
+    "room_name": "25-metre lap pool",
+    "groups": [
+      "Gym and pool"
+    ],
+    "description": "Alex pushing up onto the deck after his laps.",
+    "visible_details": "A low, head-on view at water level. Both palms are flat on the coping and water streams off his shoulders and chest as he lifts himself up. The lane and ceiling panels recede in a straight line behind him."
+  },
+  {
+    "id": "alex.matchday-with-the-boys",
+    "title": "Matchday with the Boys",
+    "path": "alex-around-albury/images/matchday-with-the-boys.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex and Josh Adeyemi argue over Arsenal–United while Sami Haddad looks on and Kit Farrell films the reaction.",
+    "visible_details": "Four men lean in across a round table with tumblers and a small glowing lamp. Alex wears a red and white football shirt. A phone is held upright at the right and the match fills the screen beyond.",
+    "configuration": "projection"
+  },
+  {
+    "id": "alex.billiards-with-the-boys",
+    "title": "Billiards with the Boys",
+    "path": "alex-around-albury/images/billiards-with-the-boys.png",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Freddie tells a school story while Hugo gives him a look, Alex and Lucas trade a grin, and Jonty lines up a shot at Club Alex.",
+    "visible_details": "A view along the green baize under a wide brass shade. Alex stands at the far cushion in an open cream shirt. At right the player bends low over his cue. The other three are looking across the table.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-welmar-beside-stage",
+    "title": "The Welmar beside the stage",
+    "path": "alex-around-albury/images/club-alex-welmar-beside-stage.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex at the floor-level upright beside the raised Club Alex stage.",
+    "visible_details": "The empty raised platform stretches to the left of the upright. Alex, in a dark top, turns from the keys towards the room. A lamp and the back of a red chair mark the near edge of the frame.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-seven-piece-gig",
+    "title": "Seven-piece gig",
+    "path": "alex-around-albury/images/club-alex-seven-piece-gig.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex sings handheld with Megan and Aisha sharing one mic at the stage edge.",
+    "visible_details": "Alex stands centre stage with the mic up, his black jacket open over his chest. Two singers share a stand to the right. Amber spots pick out the band against the green wall.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-alex-close-up",
+    "title": "Close-up at the mic",
+    "path": "alex-around-albury/images/club-alex-alex-close-up.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex sings and plays the sunburst J-45 in his open black-and-gold Versace jacket.",
+    "visible_details": "Close view from the audience. A fine chain shows between the scrolling gold lapels, his mouth close to the stand mic. His fretting hand and the upper curve of the guitar fill the lower edge.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-handheld-portrait-revision",
+    "title": "Handheld vocal, likeness revision",
+    "path": "alex-around-albury/images/club-alex-handheld-portrait-revision.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "An earlier five-piece take with Alex singing out front.",
+    "visible_details": "Seen across the front monitors, he sings with the mic raised and one knee bent. The drummer is just behind him, with two standing players to the left and the red keyboard to the right.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-handheld-five-piece",
+    "title": "Handheld vocal, five-piece",
+    "path": "alex-around-albury/images/club-alex-handheld-five-piece.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex steps forward with the mic while the band plays.",
+    "visible_details": "His boots are planted near the stage lip and his free hand is out to the side. The red keyboard and floor-level upright are both visible on the right of the wide frame.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-five-piece-j45",
+    "title": "Five-piece with the J-45",
+    "path": "alex-around-albury/images/club-alex-five-piece-j45.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex plays guitar and sings with the red Nord on keys.",
+    "visible_details": "A wide frontal view puts the sunburst guitar at the centre, with the bass player in white to one side and the seated keyboard player to the other. Table lamps mark the two near corners.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-six-piece-tambourine",
+    "title": "Six-piece gig, alternate",
+    "path": "alex-around-albury/images/club-alex-six-piece-tambourine.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "An earlier stage setup with Maya on tambourine.",
+    "visible_details": "The kit is visible between Alex and the bassist. Alex plays at the stand mic, with a separate standing performer to the right of the red keyboard. The full width of the low platform is visible.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-six-piece-rehearsal",
+    "title": "Six-piece rehearsal, alternate",
+    "path": "alex-around-albury/images/club-alex-six-piece-rehearsal.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "An earlier setup with Maya at the charts and Jess at the Hammond.",
+    "visible_details": "Alex and his guitar are front and centre. The keyboard has a substantial timber case, with a standing musician reading from a black music stand on the far right. Floor lights mark the stage edge.",
+    "configuration": "live music"
+  },
+  {
+    "id": "alex.club-alex-at-the-bar",
+    "title": "At the limestone bar",
+    "path": "alex-around-albury/images/club-alex-at-the-bar.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex leaning on the counter in the amber-lit bar.",
+    "visible_details": "One elbow on the limestone and the opposite hand in his pocket, he looks into the lens in a white shirt and dark trousers. The copper shades and green stools diminish in a line behind him.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-wide-bar-portrait",
+    "title": "At the bar, wide angle",
+    "path": "alex-around-albury/images/club-alex-wide-bar-portrait.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "A fuller view across the venue to the stage.",
+    "visible_details": "Alex is a full-length figure on the right with his ankles crossed against the bar. A wide expanse of parquet separates him from the empty platform, with small lamps marking out the tables.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-original-bar-portrait",
+    "title": "At the bar, first take",
+    "path": "alex-around-albury/images/club-alex-original-bar-portrait.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "The original lamplit portrait beside the limestone counter.",
+    "visible_details": "A waist-up view with Alex’s forearm over the counter edge. Light catches his rolled white sleeves, the bottles and the brass footrests. The banquette is visible across the room.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-billiards",
+    "title": "Billiards",
+    "path": "alex-around-albury/images/club-alex-billiards.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex chalks a cue by the full-size table.",
+    "visible_details": "In a burgundy shirt with sleeves pushed up, Alex holds the cue upright and works the tip with his other hand. The shaded baize is on the left, the illuminated jukebox behind him.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-welmar-candid",
+    "title": "The Welmar, looking up",
+    "path": "alex-around-albury/images/club-alex-welmar-candid.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex at the old upright in cream trousers and a dark knit.",
+    "visible_details": "He looks round from the keyboard, his wide cream trousers bright against the dark stool. A shaded lamp cuts into the foreground. The framed pianist is visible above the polished upright.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.club-alex-welmar-profile",
+    "title": "The Welmar, profile",
+    "path": "alex-around-albury/images/club-alex-welmar-profile.jpg",
+    "kind": "alex",
+    "floor_id": "upper-basement",
+    "room_id": "bar-games-room",
+    "room_name": "Bar and games room",
+    "groups": [
+      "Club Alex"
+    ],
+    "description": "Alex at the upright in a pale knit, seen from the side.",
+    "visible_details": "Side-on at the same keyboard, he looks down with both hands on the keys. A pale long-sleeved knit and dark trousers reverse the tones of the seated portrait.",
+    "configuration": "speakeasy"
+  },
+  {
+    "id": "alex.lucas-on-the-landing",
+    "title": "Lucas on the landing",
+    "path": "alex-around-albury/images/lucas-on-the-landing.png",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "Coats in hand, Alex and his cousin Lucas Ashby stop to talk about the painting on the main staircase.",
+    "visible_details": "The two stand side by side with their coats folded over their arms. Alex, in white and denim, follows Lucas’s pointing finger towards the pale surface of the large work beside the flight."
+  },
+  {
+    "id": "alex.halfway-down-the-stairs",
+    "title": "A pause on the stairs",
+    "path": "alex-around-albury/images/halfway-down-the-stairs.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "Alex stops for a chat on the main staircase, coffee in hand beneath the amber pendants.",
+    "visible_details": "A white collar shows above Alex’s navy jumper. He looks up with the cup against his chest and his other hand on the dark rail. The camera looks down across the open well."
+  },
+  {
+    "id": "alex.current-season-versace-fitting",
+    "title": "Current-season fitting",
+    "path": "alex-around-albury/images/current-season-versace-fitting.jpg",
+    "kind": "alex",
+    "floor_id": "top-floor",
+    "room_id": "current-season-dressing",
+    "room_name": "Current-season dressing",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "The full black-and-gold Versace stage outfit before the gig.",
+    "visible_details": "A full-length view on bare timber beneath the roof light. He adjusts his cuff in an open black jacket densely embroidered in gold, narrow dark trousers and pointed boots. Lit hanging rails frame the mirror behind him."
+  },
+  {
+    "id": "alex.staircase-barocco-close-up",
+    "title": "Barocco on the stairs",
+    "path": "alex-around-albury/images/staircase-barocco-close-up.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A close staircase portrait in the black-and-gold look.",
+    "visible_details": "Close to the camera in a plain black jacket, he wears the gold scrollwork on an open shirt beneath it. The curved handrail crosses the lower right corner and the landing window lights his hair."
+  },
+  {
+    "id": "alex.staircase-versace-full-length",
+    "title": "Versace on the staircase",
+    "path": "alex-around-albury/images/staircase-versace-full-length.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A full-length frame beneath the stairwell lights.",
+    "visible_details": "A wide view includes the full drop of the amber pendants. In black tailoring over a patterned shirt he leans on the newel with one foot up. A low sculptural bench sits across the landing."
+  },
+  {
+    "id": "alex.staircase-black-and-ivory",
+    "title": "Descending the staircase",
+    "path": "alex-around-albury/images/staircase-black-and-ivory.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "Black jacket and ivory trousers on the main stair.",
+    "visible_details": "A dark sheer shirt is open low over belted ivory trousers. He descends with one hand on the rail, brown shoes visible against the dark runner. The frame takes in his full height."
+  },
+  {
+    "id": "alex.staircase-capri-ivory",
+    "title": "Capri eveningwear",
+    "path": "alex-around-albury/images/staircase-capri-ivory.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "Ivory tailoring on the main staircase.",
+    "visible_details": "A long ivory jacket and matching trousers frame an open black shirt. One hand is in a pocket and the other rests on the rail as he looks off to the side."
+  },
+  {
+    "id": "alex.staircase-midnight-pink-sash",
+    "title": "Midnight tailoring",
+    "path": "alex-around-albury/images/staircase-midnight-pink-sash.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A dark evening look with a pink sash.",
+    "visible_details": "He stands squarely on a lower step in a sleeveless black evening outfit with a deep V. The long bright pink sash falls from one hip against the dark trousers."
+  },
+  {
+    "id": "alex.staircase-plum-jacquard",
+    "title": "Plum jacquard",
+    "path": "alex-around-albury/images/staircase-plum-jacquard.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "An eveningwear fitting on the main stair.",
+    "visible_details": "The dark, open-fronted tailoring carries a large wine and gold pattern down the legs and long loose panels. A fringed end trails sideways as he comes down the stairs."
+  },
+  {
+    "id": "alex.staircase-cobalt-knit",
+    "title": "Cobalt knit",
+    "path": "alex-around-albury/images/staircase-cobalt-knit.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A cobalt sleeveless knit and dark trousers.",
+    "visible_details": "Broad curved cutouts cross the cobalt top, leaving his shoulders and arms bare. His dark trousers have a high waist. One hand follows the rail and his head is turned slightly."
+  },
+  {
+    "id": "alex.staircase-aubergine",
+    "title": "Aubergine embroidery",
+    "path": "alex-around-albury/images/staircase-aubergine.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A dark embroidered look on the stair.",
+    "visible_details": "A rust and black patterned, fitted top opens low at the chest above plain dark high-waisted trousers. The light from the landing window catches his shoulders as he descends."
+  },
+  {
+    "id": "alex.staircase-silver-silk",
+    "title": "Silver silk",
+    "path": "alex-around-albury/images/staircase-silver-silk.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A pale silk suit beneath the stairwell lights.",
+    "visible_details": "The loose, silver-grey suit catches the window light in long folds. The jacket hangs open and the trousers fall over the shoes. His hand rests lightly on the rail."
+  },
+  {
+    "id": "alex.staircase-bronze-satin",
+    "title": "Bronze satin",
+    "path": "alex-around-albury/images/staircase-bronze-satin.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A bronze evening look on the main stair.",
+    "visible_details": "Soft bronze fabric falls in folds from the neck, leaving both arms bare. The wide trousers gather at his shoes. The full-length portrait includes the dark runner and amber glass beside him."
+  },
+  {
+    "id": "alex.staircase-ornate-jacquard",
+    "title": "Ornate jacquard",
+    "path": "alex-around-albury/images/staircase-ornate-jacquard.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A patterned evening suit on the main stair.",
+    "visible_details": "Saturated red and gold patterning covers the open jacket and trousers. A length of matching fabric sweeps out beside the leg. He approaches the bottom of the stairs facing the camera."
+  },
+  {
+    "id": "alex.staircase-ivory-cutout",
+    "title": "Ivory suit",
+    "path": "alex-around-albury/images/staircase-ivory-cutout.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "An ivory cutout suit on the main stair.",
+    "visible_details": "The sharply cut ivory outfit has a plunging front and open sides at the waist. His legs cross in mid-step and the taper of the rail emphasises his height."
+  },
+  {
+    "id": "alex.staircase-group-fashion-portrait",
+    "title": "Staircase group portrait",
+    "path": "alex-around-albury/images/staircase-group-fashion-portrait.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "Alex and friends in eveningwear on the stairs.",
+    "visible_details": "Six people fill several steps. Alex sits forward in black with his arms resting on his knees. A woman in a pale satin dress leans towards him. Four others are arranged above them against the painting and rail."
+  },
+  {
+    "id": "alex.staircase-friends-alternate",
+    "title": "Staircase group, alternate",
+    "path": "alex-around-albury/images/staircase-friends-alternate.jpg",
+    "kind": "alex",
+    "floor_id": "raised-ground",
+    "room_id": "new-main-stair-hall",
+    "room_name": "Main stair hall",
+    "groups": [
+      "Dressing room and staircase"
+    ],
+    "description": "A second group pose on the Albury staircase.",
+    "visible_details": "The group occupies the left half of the wider landing view. Alex and the woman in ivory sit close together below the standing figures. The hanging glass lights and low bronze bench remain visible at right."
+  },
+  {
+    "id": "work.checking-the-delivery",
+    "activity": "checking-the-delivery",
+    "title": "Checking the delivery",
+    "path": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "delivery-staging",
+    "room_name": "Receiving and staging",
+    "kind": "work",
+    "description": "Kitchen porter Peter Collins checks the delivery in the mews staging room. The produce crates sit on a trolley, clear of the route to the service corridor.",
+    "visible_details": "He lifts the lining of a shallow wooden crate to expose the greens. Flower buckets stand on the left and clothes hang at the back of the narrow room.",
+    "staff": [
+      {
+        "id": "peter-collins",
+        "name": "Peter Collins",
+        "role": "Kitchen Porter / Steward"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#checking-the-delivery"
+  },
+  {
+    "id": "work.stems-for-the-house",
+    "activity": "stems-for-the-house",
+    "title": "Stems for the house",
+    "path": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
+    "floor_id": "raised-ground",
+    "room_id": "flower-room",
+    "room_name": "Flower room",
+    "kind": "work",
+    "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement are ready for the next rooms.",
+    "visible_details": "The stone top is scattered with leaves and clipped ends. She works with the scissors beside a clear vase, with a metal bucket by the window.",
+    "staff": [
+      {
+        "id": "joanne-hall",
+        "name": "Joanne Hall",
+        "role": "Deputy Head Housekeeper"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#stems-for-the-house"
+  },
+  {
+    "id": "work.tomorrows-rota",
+    "activity": "tomorrows-rota",
+    "title": "Tomorrow’s rota",
+    "path": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "staff-office",
+    "room_name": "Staff office",
+    "kind": "work",
+    "description": "Ottilie Marchant and Louise Baines go over the next day’s rota at the staff office desk.",
+    "visible_details": "One woman leans over the seated woman’s shoulder, pointing at the papers. A second, unoccupied workstation runs along the opposite wall.",
+    "staff": [
+      {
+        "id": "ottilie-marchant",
+        "name": "Ottilie Marchant",
+        "role": "House Manager"
+      },
+      {
+        "id": "louise-baines",
+        "name": "Louise Baines",
+        "role": "Household Operations & Events Coordinator"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#tomorrows-rota"
+  },
+  {
+    "id": "work.the-next-fitting",
+    "activity": "the-next-fitting",
+    "title": "The next fitting",
+    "path": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
+    "floor_id": "top-floor",
+    "room_id": "current-season-dressing",
+    "room_name": "Current-season dressing",
+    "kind": "work",
+    "description": "Frankie Doran checks a jacket against the rest of an outfit while Malik Thompson rolls another look onto the fitting floor.",
+    "visible_details": "Two figures stand by a movable rail to the right of the central mirror. The clear timber floor and roof light make a broad fitting space between the lit wardrobes.",
+    "staff": [
+      {
+        "id": "frances-frankie-doran",
+        "name": "Frances “Frankie” Doran",
+        "role": "Wardrobe Director"
+      },
+      {
+        "id": "malik-thompson",
+        "name": "Malik Thompson",
+        "role": "Senior Wardrobe Attendant / Personal Dresser"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-next-fitting"
+  },
+  {
+    "id": "work.pressing-a-jacket",
+    "activity": "pressing-a-jacket",
+    "title": "Pressing a jacket",
+    "path": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "laundry-garment-care",
+    "room_name": "Laundry and garment care",
+    "kind": "work",
+    "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
+    "visible_details": "The iron is pressed over a light protective layer on the dark jacket. A run of front-loading machines fills the wall beyond the folding island.",
+    "staff": [
+      {
+        "id": "blythe-carrow",
+        "name": "Blythe Carrow",
+        "role": "Laundry & Garment-Care Specialist"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#pressing-a-jacket"
+  },
+  {
+    "id": "work.before-the-first-swim",
+    "activity": "before-the-first-swim",
+    "title": "Before the first swim",
+    "path": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
+    "floor_id": "lower-basement",
+    "room_id": "25-metre-lap-pool",
+    "room_name": "25-metre lap pool",
+    "kind": "work",
+    "description": "Leander Shaw takes a routine water sample beside the lap pool before the first swimmer arrives.",
+    "visible_details": "A man in black kneels with one hand just below the waterline. A small dark case is on the deck near his knee, with empty loungers behind him.",
+    "staff": [
+      {
+        "id": "leander-shaw",
+        "name": "Leander Shaw",
+        "role": "Pool & Wellness Technician"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-swim"
+  },
+  {
+    "id": "work.the-engineers-round",
+    "activity": "the-engineers-round",
+    "title": "The engineer’s round",
+    "path": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
+    "floor_id": "lower-basement",
+    "room_id": "plant-water-systems",
+    "room_name": "Plant and water systems",
+    "kind": "work",
+    "description": "Martin Keane makes a note beside the pool plant during his routine round.",
+    "visible_details": "A handheld pad is open beside upright filters and a pipe manifold. The long clear aisle separates the equipment from a bank of dark plant cabinets.",
+    "staff": [
+      {
+        "id": "martin-keane",
+        "name": "Martin Keane",
+        "role": "Chief House Engineer"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-engineers-round"
+  },
+  {
+    "id": "work.setting-the-dining-table",
+    "activity": "setting-the-dining-table",
+    "title": "Setting the dining table",
+    "path": "images/albury/house-at-work/2026-12-04/setting-the-dining-table.jpg",
+    "floor_id": "raised-ground",
+    "room_id": "dining-room",
+    "room_name": "Dining room",
+    "kind": "work",
+    "description": "Crispin Vale lines up the place settings while Harjit Sethi places the folded napkins. The table is still being laid for dinner.",
+    "visible_details": "One person leans over a chair while the other approaches with a stack of linen. Two broad pendant shades hang over the timber table between the garden doors and fireplace.",
+    "staff": [
+      {
+        "id": "crispin-vale",
+        "name": "Crispin Vale",
+        "role": "Butler / Front-of-House Steward"
+      },
+      {
+        "id": "harjit-sethi",
+        "name": "Harjit Sethi",
+        "role": "Deputy Butler"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#setting-the-dining-table"
+  },
+  {
+    "id": "work.getting-the-stage-ready",
+    "activity": "getting-the-stage-ready",
+    "title": "Getting the stage ready",
+    "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "backstage-store-preparation-room",
+    "room_name": "Backstage",
+    "kind": "work",
+    "description": "Owen Llewellyn checks a microphone case in the backstage store before the band arrives.",
+    "visible_details": "An open foam-lined case sits on the red bench below the mirror. Shelves of cases and equipment line the opposite side of the narrow room.",
+    "staff": [
+      {
+        "id": "owen-llewellyn",
+        "name": "Owen Llewellyn",
+        "role": "Studio Manager / House Engineer"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#getting-the-stage-ready"
+  },
+  {
+    "id": "work.the-projection-check",
+    "activity": "the-projection-check",
+    "title": "The projection check",
+    "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "cinema",
+    "room_name": "Cinema and projection booth",
+    "kind": "work",
+    "description": "Imogen Straker checks the cinema picture from the rear projection booth before a screening.",
+    "visible_details": "The operator is seated at the desk on the right, looking through the booth glass. Two tall dark projectors with exposed reels stand behind her.",
+    "staff": [
+      {
+        "id": "imogen-straker",
+        "name": "Imogen Straker",
+        "role": "AV / Music Systems Consultant"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-projection-check"
+  },
+  {
+    "id": "work.after-the-rain",
+    "activity": "after-the-rain",
+    "title": "After the rain",
+    "path": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
+    "floor_id": "raised-ground",
+    "room_id": "boot-room",
+    "room_name": "Boot room",
+    "kind": "work",
+    "description": "Callum Reed sets wet boots on the drip tray and hangs an umbrella in the garden-side boot room.",
+    "visible_details": "A man bends to the low boot tray below hooks crowded with outdoor coats. The long padded bench follows the left wall towards a small window.",
+    "staff": [
+      {
+        "id": "callum-reed",
+        "name": "Callum Reed",
+        "role": "House Attendant"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#after-the-rain"
+  },
+  {
+    "id": "work.night-desk",
+    "activity": "night-desk",
+    "title": "At the night desk",
+    "path": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
+    "floor_id": "upper-basement",
+    "room_id": "security-mews-vestibule",
+    "room_name": "Security and mews vestibule",
+    "kind": "work",
+    "description": "Niall Bracken writes up the overnight log at the mews desk after the last arrival.",
+    "visible_details": "A brass desk lamp lights the open ledger. Two camera feeds are visible behind the seated man. The glazed entry is dark.",
+    "staff": [
+      {
+        "id": "niall-bracken",
+        "name": "Niall Bracken",
+        "role": "Night Security / Concierge"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#night-desk"
+  },
+  {
+    "id": "work.morning-prep",
+    "activity": "morning-prep",
+    "title": "Morning prep",
+    "path": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
+    "floor_id": "raised-ground",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Kitchen and breakfast bay",
+    "kind": "work",
+    "description": "Rafael Bellocq trims fine beans at the island while Tolly Venn tends two stockpots and a tray of brown shrimp at the range. Bethan Pritchard halves apricots at the pastry bench as Dean Wilkes puts away a crate of lemons.",
+    "visible_details": "A stone island divides the room lengthways. One cook works close to the camera at right and another faces the range at left. Two colleagues are further back, with the breakfast table beyond.",
+    "staff": [
+      {
+        "id": "rafael-bellocq",
+        "name": "Rafael Bellocq",
+        "role": "Private Chef"
+      },
+      {
+        "id": "tolly-venn",
+        "name": "Tolly Venn",
+        "role": "Chef de Partie / Second Cook"
+      },
+      {
+        "id": "dean-wilkes",
+        "name": "Dean Wilkes",
+        "role": "Kitchen Porter / Steward"
+      },
+      {
+        "id": "bethan-pritchard",
+        "name": "Bethan Pritchard",
+        "role": "Pastry & Pantry Chef"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#morning-prep"
+  },
+  {
+    "id": "work.along-the-garden-border",
+    "activity": "along-the-garden-border",
+    "title": "Along the garden border",
+    "path": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
+    "floor_id": "exterior",
+    "room_id": "garden-lawn",
+    "room_name": "The lawn",
+    "kind": "work",
+    "description": "Clem Frobisher cuts back spent flower heads along the lawn. Alice Hargreaves gathers the cuttings into a wheelbarrow on the stone path.",
+    "visible_details": "One gardener crouches beside the planting while the second stands behind a green wheelbarrow. The path follows the left edge of the lawn.",
+    "staff": [
+      {
+        "id": "clem-frobisher",
+        "name": "Clem Frobisher",
+        "role": "Head Gardener"
+      },
+      {
+        "id": "alice-hargreaves",
+        "name": "Alice Hargreaves",
+        "role": "Assistant Gardener"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#along-the-garden-border"
+  },
+  {
+    "id": "work.fresh-linen-upstairs",
+    "activity": "fresh-linen-upstairs",
+    "title": "Fresh linen upstairs",
+    "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
+    "floor_id": "second-floor",
+    "room_id": "guest-bedroom-two",
+    "room_name": "Guest Bedroom Two",
+    "kind": "work",
+    "description": "Amina Yusuf tucks in a fresh sheet in Guest Bedroom Two while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
+    "visible_details": "One person bends over the near corner of the bed and another adjusts the pillows. A trolley of folded white linen stands beneath the wall-mounted screen.",
+    "staff": [
+      {
+        "id": "mairi-elphinstone",
+        "name": "Mairi Elphinstone",
+        "role": "Head Housekeeper"
+      },
+      {
+        "id": "amina-yusuf",
+        "name": "Amina Yusuf",
+        "role": "Housekeeper"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#fresh-linen-upstairs"
+  },
+  {
+    "id": "work.before-the-first-take",
+    "activity": "before-the-first-take",
+    "title": "Before the first take",
+    "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
+    "floor_id": "music-nobile",
+    "room_id": "live-tracking-room",
+    "room_name": "Studio Albury — Live Room",
+    "kind": "work",
+    "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room before a recording session.",
+    "visible_details": "A standing engineer reaches up to the boom from beside the keyboard. The open equipment case is on the rug by the stool and the high windows light the floor behind.",
+    "staff": [
+      {
+        "id": "owen-llewellyn",
+        "name": "Owen Llewellyn",
+        "role": "Studio Manager / House Engineer"
+      }
+    ],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-take"
+  },
+  {
+    "id": "work.before-dessert",
+    "activity": "before-dessert",
+    "title": "Before dessert",
+    "path": "images/albury-culinary/dessert-service.webp",
+    "floor_id": "upper-basement",
+    "room_id": "event-kitchen-pantry",
+    "room_name": "Event kitchen and pantry",
+    "kind": "work",
+    "description": "Lemon tart and raspberries are plated at the upper-basement service-kitchen island, ready for service.",
+    "visible_details": "A cook in a white jacket leans across a row of plates. Dark pendant shades concentrate the light over the counter and a high tap rises at the right.",
+    "staff": [],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dessert"
+  },
+  {
+    "id": "work.before-dinner",
+    "activity": "before-dinner",
+    "title": "Before dinner",
+    "path": "images/albury-culinary/pantry-service.webp",
+    "floor_id": "raised-ground",
+    "room_id": "butlers-pantry-dining-service-lobby",
+    "room_name": "Butler’s pantry",
+    "kind": "work",
+    "description": "Glasses are polished and a tray assembled in the raised-ground butler’s pantry, close to the dining room.",
+    "visible_details": "A white cloth surrounds the bowl of a glass. A metal tray of stemware waits on the right, opposite open glass shelves and a small vase of flowers.",
+    "staff": [],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dinner"
+  },
+  {
+    "id": "work.between-stays",
+    "activity": "between-stays",
+    "title": "Between stays",
+    "path": "images/albury-culinary/laundry-working.webp",
+    "floor_id": "upper-basement",
+    "room_id": "laundry-garment-care",
+    "room_name": "Laundry and garment care",
+    "kind": "work",
+    "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
+    "visible_details": "A folded stack occupies one end of the pale timber island. Black front-loading machines face the hanging whites and upright steamers across the room.",
+    "staff": [],
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#between-stays"
+  },
+  {
+    "id": "images.albury.culinary.bethan.afternoon.baking",
+    "title": "Something for the afternoon",
+    "path": "images/albury-culinary/bethan-afternoon-baking.webp",
+    "kind": "culinary",
+    "description": "Lemon cake, madeleines and financiers for tea, coffee and something sweet between meals.",
+    "visible_details": "A cut glazed loaf sits behind two smaller plates, shell-shaped madeleines on the left and rectangular golden cakes on the right."
+  },
+  {
+    "id": "images.albury.culinary.bethan.bread",
+    "title": "Bread for the house",
+    "path": "images/albury-culinary/bethan-bread.webp",
+    "kind": "culinary",
+    "description": "Sourdough, seeded loaf and focaccia, baked for the table and everyday service.",
+    "visible_details": "Flour-dusted slices fan out in front of a seeded loaf. A black tray of dimpled, herb-flecked bread sits alongside."
+  },
+  {
+    "id": "images.albury.culinary.bethan.morning.pastries",
+    "title": "Morning pastries",
+    "path": "images/albury-culinary/bethan-morning-pastries.webp",
+    "kind": "culinary",
+    "description": "Croissants, pains au chocolat and brioche from the breakfast repertoire.",
+    "visible_details": "Croissants and dark chocolate-filled pastries overlap on a cooling rack beside a sliced glossy loaf."
+  },
+  {
+    "id": "images.albury.culinary.breakfast.eggs",
+    "title": "Scrambled eggs & sourdough",
+    "path": "images/albury-culinary/breakfast-eggs.webp",
+    "kind": "culinary",
+    "description": "Chives and slow-roasted tomatoes; yoghurt, granola and peach alongside.",
+    "visible_details": "Soft folds of egg on two slices of toast, scattered with chopped chives. Two roasted tomato halves sit on the right, with a small fruit bowl and coffee behind."
+  },
+  {
+    "id": "images.albury.culinary.chicken.tarragon",
+    "title": "Roast chicken & tarragon",
+    "path": "images/albury-culinary/chicken-tarragon.webp",
+    "kind": "culinary",
+    "description": "Little Gem, new potatoes and house-mustard dressing.",
+    "visible_details": "Carved roast chicken fills the left of an oval platter, with halved little lettuces and skin-on potatoes on the right."
+  },
+  {
+    "id": "images.albury.culinary.cordial.ginger",
+    "title": "Ginger & lemongrass",
+    "path": "images/albury-culinary/cordial-ginger.webp",
+    "kind": "culinary",
+    "description": "Bright and gently warming. Shown with sparkling water and ice; still water is equally welcome.",
+    "visible_details": "A tall pale drink with ice and a long stalk stands beside a small screw-top bottle. Ginger and cut lemongrass lie on the counter."
+  },
+  {
+    "id": "images.albury.culinary.cordial.passion",
+    "title": "Passion fruit & lime",
+    "path": "images/albury-culinary/cordial-passion.webp",
+    "kind": "culinary",
+    "description": "Tropical fruit with a sharp citrus finish. Chilled and diluted to taste.",
+    "visible_details": "Black seeds show through a tall amber drink packed with ice. A lime wheel hangs over the rim, with a cut passion fruit beside the bottle."
+  },
+  {
+    "id": "images.albury.culinary.dry.martini",
+    "title": "Dry Martini",
+    "path": "images/albury-culinary/dry-martini.webp",
+    "kind": "culinary",
+    "description": "Gin and dry vermouth, stirred cold, with a lemon twist.",
+    "visible_details": "A thin yellow twist shows through the clear conical glass. The stem stands on a square napkin, olives on a pick to the left."
+  },
+  {
+    "id": "images.albury.culinary.hake.dinner",
+    "title": "Hake, brown butter & capers",
+    "path": "images/albury-culinary/hake-dinner.webp",
+    "kind": "culinary",
+    "description": "Crushed Charlotte potatoes and fine green beans.",
+    "visible_details": "A thick rectangular fillet with a golden surface sits in caper-studded butter. Crushed potatoes and a neat bundle of beans fill the back of the plate."
+  },
+  {
+    "id": "images.albury.culinary.journey.food",
+    "title": "For the journey",
+    "path": "images/albury-culinary/journey-food.webp",
+    "kind": "culinary",
+    "description": "Breakfast bags, packed lunches and separately packed food gifts.",
+    "visible_details": "Sandwich halves in an open kraft box, a lidded pot, red apple and wrapped bar are grouped in front of a dark green carry bag."
+  },
+  {
+    "id": "images.albury.culinary.late.supper",
+    "title": "A late return",
+    "path": "images/albury-culinary/late-supper.webp",
+    "kind": "culinary",
+    "description": "Prepared food and service from the duty team when the household returns late.",
+    "visible_details": "A shallow bowl of red-sauced food, green salad and bread in a lined basket share a tray beside a lit table lamp."
+  },
+  {
+    "id": "images.albury.culinary.old.fashioned",
+    "title": "Old Fashioned",
+    "path": "images/albury-culinary/old-fashioned.webp",
+    "kind": "culinary",
+    "description": "Bourbon, sugar and bitters, with orange peel over a large cube.",
+    "visible_details": "An orange twist curves around a large cube in a low heavy glass of amber liquid, on a cream napkin in lamplight."
+  },
+  {
+    "id": "images.albury.culinary.studio.break",
+    "title": "Studio breaks",
+    "path": "images/albury-culinary/studio-break.webp",
+    "kind": "culinary",
+    "description": "Sandwiches, bowls, salads and pasta served in the rec room during a break.",
+    "visible_details": "Two wooden trays on a low table each hold a bowl, separate greens, wrapped bread and water. A green sofa is behind."
+  },
+  {
+    "id": "images.albury.culinary.sweet.baking",
+    "title": "Something sweet",
+    "path": "images/albury-culinary/sweet-baking.webp",
+    "kind": "culinary",
+    "description": "Butter shortbread, dark-chocolate sea-salt sablés, fruit, brownies and house ice cream with salted caramel or chocolate fudge sauce as wanted.",
+    "visible_details": "A plate of pale fingers, dark biscuits and chocolate squares surrounds a small bowl of raspberries and a single pale scoop."
+  },
+  {
+    "id": "images.albury.culinary.tommys.margarita",
+    "title": "Tommy’s Margarita",
+    "path": "images/albury-culinary/tommys-margarita.webp",
+    "kind": "culinary",
+    "description": "Tequila, fresh lime and agave. Shaken and served over ice.",
+    "visible_details": "A short glass of cloudy pale green liquid and ice, with a metal shaker and halved lime behind on the bar."
+  },
+  {
+    "id": "images.albury.culinary.vanilla.syrup",
+    "title": "Vanilla syrup",
+    "path": "images/albury-culinary/vanilla-syrup.webp",
+    "kind": "culinary",
+    "description": "For mixed drinks, milkshakes and desserts.",
+    "visible_details": "A squat bottle of amber syrup with a pale label and gold cap stands beside two dark vanilla pods in window light."
+  },
+  {
+    "id": "images.albury.culinary.warm.toastie",
+    "title": "Something warm",
+    "path": "images/albury-culinary/warm-toastie.webp",
+    "kind": "culinary",
+    "description": "Soup with sourdough; a mushroom and Comté toastie with mustard and leaves; an omelette with toast; tomato and basil pasta.",
+    "visible_details": "Two toasted sandwich triangles with dark filling sit beside leaves and a ramekin of grainy mustard. A cup is just behind."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.butter.shortbread",
+    "title": "Bethan’s butter shortbread",
+    "path": "images/albury-culinary/signature-bakes/butter-shortbread.webp",
+    "kind": "culinary",
+    "description": "The familiar buttery house shortbread; a dependable guest-lounge tin staple.",
+    "visible_details": "Two thick shortbread fingers on a plain saucer, one propped against the other. The cut edges show a fine crumb."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.chocolate.sables",
+    "title": "Dark-chocolate and sea-salt sablés",
+    "path": "images/albury-culinary/signature-bakes/chocolate-sables.webp",
+    "kind": "culinary",
+    "description": "Chocolate-rich, lightly salted biscuits for coffee and late evenings.",
+    "visible_details": "Three dark rounds with coarse white flakes on their flat tops, spaced on a cream plate."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.brown.butter.oat",
+    "title": "Brown-butter oat biscuits",
+    "path": "images/albury-culinary/signature-bakes/brown-butter-oat.webp",
+    "kind": "culinary",
+    "description": "Bethan’s crisp-edged oat biscuit with warm brown-butter depth; a rotating fresh bake.",
+    "visible_details": "Two golden rectangular biscuits with rough oat-covered edges lean together on a small plate."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.black.cherry.thumbprints",
+    "title": "Black-cherry thumbprint biscuits",
+    "path": "images/albury-culinary/signature-bakes/black-cherry-thumbprints.webp",
+    "kind": "culinary",
+    "description": "Small butter biscuits with P05 bourbon and black cherry confiture; Hatfield bourbon remains credited in the filling.",
+    "visible_details": "Three round biscuits with deep, glossy cherry-red centres and pale crumbly rims."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.lemon.madeleines",
+    "title": "Lemon madeleines",
+    "path": "images/albury-culinary/signature-bakes/lemon-madeleines.webp",
+    "kind": "culinary",
+    "description": "Baked for tea and served fresh rather than left in the biscuit tin.",
+    "visible_details": "Three golden shells lean together with their fluted faces turned out."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.pistachio.orange.financiers",
+    "title": "Pistachio and orange financiers",
+    "path": "images/albury-culinary/signature-bakes/pistachio-orange-financiers.webp",
+    "kind": "culinary",
+    "description": "Small almond-and-pistachio cakes for a fresh afternoon plate.",
+    "visible_details": "Three small browned rectangles with bright green flecks along the tops and darker toasted edges."
+  },
+  {
+    "id": "images.albury.culinary.signature.bakes.chocolate.brownies",
+    "title": "Chocolate brownies",
+    "path": "images/albury-culinary/signature-bakes/chocolate-brownies.webp",
+    "kind": "culinary",
+    "description": "A generous square for coffee, studio breaks or a late return.",
+    "visible_details": "One thick square with a thin cracked top and a dense, much darker cut face, centred on a plain saucer."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.ginger.spark.cocktail",
+    "title": "Ginger & lemongrass spark — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/ginger-spark-cocktail.webp",
+    "kind": "culinary",
+    "description": "Hatfield bourbon, ginger and lemongrass cordial, lime and Limestone Springs sparkling water",
+    "visible_details": "Ice reaches the top of a narrow highball. A thin green wheel is pressed against the glass in pale gold liquid."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.passion.highball.cocktail",
+    "title": "Passion fruit & lime highball — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/passion-highball-cocktail.webp",
+    "kind": "culinary",
+    "description": "Tequila, passion-fruit and lime cordial, fresh lime and Limestone Springs sparkling water",
+    "visible_details": "A tall vivid yellow drink with black seeds suspended between the cubes and a lime wedge on the rim."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.elderflower.fizz.cocktail",
+    "title": "Elderflower & lemon fizz — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/elderflower-fizz-cocktail.webp",
+    "kind": "culinary",
+    "description": "Gin, elderflower and lemon cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "A pale cloudy highball with clear cubes and a long yellow twist curled over the lip."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.raspberry.cooler.cocktail",
+    "title": "Raspberry verbena cooler — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/raspberry-cooler-cocktail.webp",
+    "kind": "culinary",
+    "description": "Vodka, raspberry and lemon verbena cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "A saturated pink highball with a small lemon curl at the rim. Light falls through the ice onto the worktop."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.blackcurrant.bay.spritz.cocktail",
+    "title": "Blackcurrant & bay spritz — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/blackcurrant-bay-spritz-cocktail.webp",
+    "kind": "culinary",
+    "description": "Gin, blackcurrant and bay cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "A dark berry-red drink in a round stemmed glass with a single broad green leaf among the ice."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.peach.thyme.spritz.cocktail",
+    "title": "White peach & thyme spritz — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/peach-thyme-spritz-cocktail.webp",
+    "kind": "culinary",
+    "description": "Sparkling wine, white peach and thyme cordial and Limestone Springs sparkling water",
+    "visible_details": "A translucent peach drink in a stemmed glass, topped with a fine upright sprig of thyme."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.grapefruit.rosemary.fizz.cocktail",
+    "title": "Pink grapefruit & rosemary fizz — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/grapefruit-rosemary-fizz-cocktail.webp",
+    "kind": "culinary",
+    "description": "Gin, pink grapefruit and rosemary cordial and Limestone Springs sparkling water",
+    "visible_details": "A long pink drink with a slice of pink citrus and a rosemary tip standing above the rim."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.pear.cardamom.highball.cocktail",
+    "title": "Pear & cardamom highball — Cocktail",
+    "path": "images/albury-culinary/cordial-serves/pear-cardamom-highball-cocktail.webp",
+    "kind": "culinary",
+    "description": "Hatfield bourbon, pear and green cardamom cordial and Limestone Springs sparkling water",
+    "visible_details": "A narrow glass of amber liquid and ice, a thin curved pear slice against one side."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.ginger.spark.alcohol.free",
+    "title": "Ginger & lemongrass spark — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/ginger-spark-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Ginger and lemongrass cordial, lime and Limestone Springs sparkling water",
+    "visible_details": "A short straight tumbler with a pale iced drink and a lime wheel visible through its side."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.passion.highball.alcohol.free",
+    "title": "Passion fruit & lime highball — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/passion-highball-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Passion-fruit and lime cordial, fresh lime and Limestone Springs sparkling water",
+    "visible_details": "A low tumbler packed with yellow pulp and dark seeds beneath crushed ice and a lime wedge."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.elderflower.fizz.alcohol.free",
+    "title": "Elderflower & lemon fizz — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/elderflower-fizz-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Elderflower and lemon cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "A short glass of nearly clear liquid with ice and a long yellow curl against the glass."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.raspberry.cooler.alcohol.free",
+    "title": "Raspberry verbena cooler — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/raspberry-cooler-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Raspberry and lemon verbena cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "A low pink drink with visible bubbles around the ice and a lemon twist hooked over the edge."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.blackcurrant.bay.spritz.alcohol.free",
+    "title": "Blackcurrant & bay spritz — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/blackcurrant-bay-spritz-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Blackcurrant and bay cordial, lemon and Limestone Springs sparkling water",
+    "visible_details": "Deep red liquid darkens towards the thick glass base. A green leaf projects above the ice."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.peach.thyme.spritz.alcohol.free",
+    "title": "White peach & thyme spritz — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/peach-thyme-spritz-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "White peach and thyme cordial, Limestone Springs sparkling water and fresh lemon",
+    "visible_details": "A small angular tumbler of pale peach liquid with a broad citrus slice and a sprig rising diagonally."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.grapefruit.rosemary.fizz.alcohol.free",
+    "title": "Pink grapefruit & rosemary fizz — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/grapefruit-rosemary-fizz-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Pink grapefruit and rosemary cordial, Limestone Springs sparkling water and fresh grapefruit",
+    "visible_details": "A pink citrus wedge leans across a low glass of ice beneath a rosemary sprig."
+  },
+  {
+    "id": "images.albury.culinary.cordial.serves.pear.cardamom.highball.alcohol.free",
+    "title": "Pear & cardamom highball — Alcohol-free",
+    "path": "images/albury-culinary/cordial-serves/pear-cardamom-highball-alcohol-free.webp",
+    "kind": "culinary",
+    "description": "Pear and green cardamom cordial, chilled black tea and Limestone Springs sparkling water",
+    "visible_details": "A translucent sliver of pear stands against the rim of a short amber drink full of large cubes."
+  },
+  {
+    "id": "images.albury.culinary.club.sandwich",
+    "title": "Chicken club sandwich",
+    "path": "images/albury-culinary/club-sandwich-terrace.webp",
+    "kind": "culinary",
+    "description": "Hand-carved roast chicken, crisp bacon, ripe tomato and crisp lettuce between evenly golden toasted bread; house-pickled cucumber and lightly salted crisps. Photographed at the terrace dining table.",
+    "visible_details": "Stacked club triangles with visible green and red layers are served with pickle slices and crisps on a terrace table overlooking the lawn."
+  },
+  {
+    "id": "menu-l01",
+    "title": "Cold roast chicken and tarragon",
+    "path": "images/albury-culinary/dated-menus/l01.webp",
+    "kind": "culinary",
+    "description": "Chicken, new potatoes, Little Gem and house mustard dressing · Late summer",
+    "visible_details": "Slices of pale roast chicken fan across the front of a white plate. Halved new potatoes sit at the back left and two Little Gem halves stand upright on the right. Dressing and chopped herbs run across the cut meat.",
+    "dish_id": "L01",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l02",
+    "title": "White beans and roast vegetables",
+    "path": "images/albury-culinary/dated-menus/l02.webp",
+    "kind": "culinary",
+    "description": "White beans, peppers, ripe tomatoes and basil on grilled sourdough · Late summer",
+    "visible_details": "White beans, browned vegetable strips, red pieces and small green leaves are heaped on thick toast.",
+    "dish_id": "L02",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l03",
+    "title": "Crab on toast",
+    "path": "images/albury-culinary/dated-menus/l03.webp",
+    "kind": "culinary",
+    "description": "Crab, lemon mayonnaise and cucumber on sourdough · Late summer",
+    "visible_details": "A pale flaked topping covers an open slice of toast, with thin, curled ribbons of cucumber piled on top.",
+    "dish_id": "L03",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l04",
+    "title": "Roast beef sandwich",
+    "path": "images/albury-culinary/dated-menus/l04.webp",
+    "kind": "culinary",
+    "description": "Roast beef, horseradish and watercress on a seeded roll · Late summer",
+    "visible_details": "A thick seeded roll parts to show folded pink beef, dark greens and a pale spread.",
+    "dish_id": "L04",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l05",
+    "title": "Albury club sandwich",
+    "path": "images/albury-culinary/dated-menus/l05.webp",
+    "kind": "culinary",
+    "description": "Roast chicken, bacon, tomato, tarragon mayonnaise and cucumber pickles on Bethan’s toast · Late summer",
+    "visible_details": "Toasted triangles are stacked to expose alternating layers of meat, leaves and tomato. Sliced pickles overlap at the front.",
+    "dish_id": "L05",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l06",
+    "title": "Smoked trout and beetroot",
+    "path": "images/albury-culinary/dated-menus/l06.webp",
+    "kind": "culinary",
+    "description": "Smoked trout, orange-and-coriander beetroot, horseradish cream and seeded bread · Late summer",
+    "visible_details": "Orange flakes of fish are grouped beside dark beetroot, citrus, a white dollop and two slices of brown bread.",
+    "dish_id": "L06",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l07",
+    "title": "Soft herb omelette",
+    "path": "images/albury-culinary/dated-menus/l07.webp",
+    "kind": "culinary",
+    "description": "Chive and tarragon omelette, Little Gem and buttered bread · Late summer",
+    "visible_details": "A folded yellow omelette speckled with herbs fills the near half of the plate, with buttered bread and lettuce behind.",
+    "dish_id": "L07",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l08",
+    "title": "Cold roast pork and mustard",
+    "path": "images/albury-culinary/dated-menus/l08.webp",
+    "kind": "culinary",
+    "description": "Cold pork, mustard, cucumber and mustard-dressed cabbage · Late summer",
+    "visible_details": "Pork slices overlap at the front. The shredded salad, cucumber rounds and small spoonful of mustard are separate.",
+    "dish_id": "L08",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l09",
+    "title": "Ham and Comté roll",
+    "path": "images/albury-culinary/dated-menus/l09.webp",
+    "kind": "culinary",
+    "description": "Baked ham, Comté and house-pickled cucumber in a buttered baguette · Late summer",
+    "visible_details": "A long crusty roll is split to reveal folded pink ham, pale slabs of cheese and overlapping pickle rounds.",
+    "dish_id": "L09",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l10",
+    "title": "Welsh rarebit",
+    "path": "images/albury-culinary/dated-menus/l10.webp",
+    "kind": "culinary",
+    "description": "Welsh rarebit with ripe tomatoes and a green salad · Late summer",
+    "visible_details": "A thick slice under a blistered golden topping, with red tomato wedges and mixed leaves gathered at one end.",
+    "dish_id": "L10",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l11",
+    "title": "Leek and potato soup",
+    "path": "images/albury-culinary/dated-menus/l11.webp",
+    "kind": "culinary",
+    "description": "Light leek and potato soup with chives and a cheese scone · Late summer",
+    "visible_details": "Pale green soup in a white bowl, herbs concentrated in the middle and a single browned scone alongside.",
+    "dish_id": "L11",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l12",
+    "title": "Savoury tart and leaves",
+    "path": "images/albury-culinary/dated-menus/l12.webp",
+    "kind": "culinary",
+    "description": "Courgette, leek and goat’s cheese tart with dressed leaves · Late summer",
+    "visible_details": "A small round fluted tart with a mottled green filling sits beside a loose handful of dark and green leaves.",
+    "dish_id": "L12",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l13",
+    "title": "Mushrooms on toast",
+    "path": "images/albury-culinary/dated-menus/l13.webp",
+    "kind": "culinary",
+    "description": "Sautéed field mushrooms, a soft egg and parsley on sourdough · Late summer",
+    "visible_details": "A broken yolk runs down the mushrooms on dark toast. Fine herbs and a dusting of white scatter across the top.",
+    "dish_id": "L13",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l14",
+    "title": "Lentil and goat’s curd salad",
+    "path": "images/albury-culinary/dated-menus/l14.webp",
+    "kind": "culinary",
+    "description": "Lentils, grilled courgettes and goat’s curd with herbs · Late summer",
+    "visible_details": "Crumbled white curd and dark lentils sit among seared green discs and chopped leaves in a shallow bowl.",
+    "dish_id": "L14",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l15",
+    "title": "Smoked mackerel and potatoes",
+    "path": "images/albury-culinary/dated-menus/l15.webp",
+    "kind": "culinary",
+    "description": "Smoked mackerel, warm new potatoes, chives and cucumber pickles · Late summer",
+    "visible_details": "Strips of silver-skinned fish lie in front of small herb-dressed potatoes and cucumber slices.",
+    "dish_id": "L15",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l16",
+    "title": "Prawns and lemon mayonnaise",
+    "path": "images/albury-culinary/dated-menus/l16.webp",
+    "kind": "culinary",
+    "description": "Prawns, lemon mayonnaise, celery and Little Gem on toast · Late summer",
+    "visible_details": "Pale pink prawns cover a bed of curled lettuce on an open piece of toast.",
+    "dish_id": "L16",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l17",
+    "title": "Roast lamb on sourdough",
+    "path": "images/albury-culinary/dated-menus/l17.webp",
+    "kind": "culinary",
+    "description": "Cold roast lamb, diced tomatoes and mint mustard dressing on sourdough · Late summer",
+    "visible_details": "Slices of pink-centred lamb on an irregular piece of toast carry a bright diced red and green topping.",
+    "dish_id": "L17",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l18",
+    "title": "Chicken and barley broth",
+    "path": "images/albury-culinary/dated-menus/l18.webp",
+    "kind": "culinary",
+    "description": "Light chicken and barley broth with peas and herbs · Late summer",
+    "visible_details": "Strands of pale chicken, grains, peas and herbs break the surface of a light broth in a deep bowl.",
+    "dish_id": "L18",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l19",
+    "title": "Potato frittata",
+    "path": "images/albury-culinary/dated-menus/l19.webp",
+    "kind": "culinary",
+    "description": "Potato, runner bean and herb frittata with tomatoes · Late summer",
+    "visible_details": "A thick wedge shows layers of potato and green herbs. Roasted tomato halves crowd the cut edge.",
+    "dish_id": "L19",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l20",
+    "title": "Cottage pie",
+    "path": "images/albury-culinary/dated-menus/l20.webp",
+    "kind": "culinary",
+    "description": "Small beef cottage pie with dressed summer cabbage · Late summer",
+    "visible_details": "A small ceramic baking dish has a browned ridged top and dark filling showing at the edge, with shredded greens alongside.",
+    "dish_id": "L20",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l21",
+    "title": "Hot smoked fish chowder",
+    "path": "images/albury-culinary/dated-menus/l21.webp",
+    "kind": "culinary",
+    "description": "Smoked haddock, sweetcorn and new potato chowder · Late summer",
+    "visible_details": "Pale chunks of fish, yellow kernels and chopped herbs are visible in a milky broth.",
+    "dish_id": "L21",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l22",
+    "title": "Roast chicken and greens on focaccia",
+    "path": "images/albury-culinary/dated-menus/l22.webp",
+    "kind": "culinary",
+    "description": "Warm roast chicken, tomato and rocket on focaccia · Late summer",
+    "visible_details": "A thick, herb-dotted focaccia square encloses sliced chicken and green and red layers.",
+    "dish_id": "L22",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l23",
+    "title": "Cheese and dressed winter leaves",
+    "path": "images/albury-culinary/dated-menus/l23.webp",
+    "kind": "culinary",
+    "description": "Comté, ripe pear, celery and hazelnuts with buttered bread · Late summer",
+    "visible_details": "Wedges of cheese and sliced pear fan out in front of two pieces of toast and a dark leafy salad.",
+    "dish_id": "L23",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-l24",
+    "title": "Crab cakes",
+    "path": "images/albury-culinary/dated-menus/l24.webp",
+    "kind": "culinary",
+    "description": "Crab and sweetcorn cakes, lemon mayonnaise and shredded lettuce · Late summer",
+    "visible_details": "Two round, coarse-crumbed cakes sit in front of shredded lettuce, a wedge of lemon and a small pot of pale sauce.",
+    "dish_id": "L24",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d01",
+    "title": "Roast hake",
+    "path": "images/albury-culinary/dated-menus/d01.webp",
+    "kind": "culinary",
+    "description": "Hake with mussel and cider sauce, runner beans and courgettes · Late summer",
+    "visible_details": "A browned fillet rests among opened dark shells with green beans and courgette slices at the back.",
+    "dish_id": "D01",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d02",
+    "title": "Roast duck breast",
+    "path": "images/albury-culinary/dated-menus/d02.webp",
+    "kind": "culinary",
+    "description": "Duck breast with sour cherry sauce, wilted chard and crisp potatoes · Late summer",
+    "visible_details": "Sliced duck sits in glossy dark red sauce dotted with fruit, with golden potatoes and dark greens behind.",
+    "dish_id": "D02",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d03",
+    "title": "Lamb rump",
+    "path": "images/albury-culinary/dated-menus/d03.webp",
+    "kind": "culinary",
+    "description": "Lamb rump with rosemary jus, white beans and roast tomatoes · Late summer",
+    "visible_details": "Pink slices of lamb sit on a pool of brown juices beside white beans and a cluster of roasted tomatoes.",
+    "dish_id": "D03",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d04",
+    "title": "Rabbit tagliatelle",
+    "path": "images/albury-culinary/dated-menus/d04.webp",
+    "kind": "culinary",
+    "description": "Tagliatelle with slow-cooked rabbit, white wine and thyme; green salad · Late summer",
+    "visible_details": "Fine shreds of meat cling to a loose mound of pale ribbon pasta. The mixed leaves occupy one side of the plate.",
+    "dish_id": "D04",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d05",
+    "title": "Roast turbot",
+    "path": "images/albury-culinary/dated-menus/d05.webp",
+    "kind": "culinary",
+    "description": "Roast turbot with chive beurre blanc and fine beans · Late summer",
+    "visible_details": "A thick golden fillet sits in pale herb-speckled sauce, with green beans lined up along its far edge.",
+    "dish_id": "D05",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d06",
+    "title": "Pork chops",
+    "path": "images/albury-culinary/dated-menus/d06.webp",
+    "kind": "culinary",
+    "description": "Grilled pork chops with roast peaches, mustard, charred hispi and potatoes · Late summer",
+    "visible_details": "A grilled chop with dark cross-hatching sits between roasted wedges, potatoes and a mound of grainy mustard.",
+    "dish_id": "D06",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d07",
+    "title": "Sea bass",
+    "path": "images/albury-culinary/dated-menus/d07.webp",
+    "kind": "culinary",
+    "description": "Sea bass with shellfish sauce, braised fennel and new potatoes · Late summer",
+    "visible_details": "A silver-skinned fillet is laid horizontally across a light sauce, with pale vegetable wedges and small potatoes behind.",
+    "dish_id": "D07",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d08",
+    "title": "Tarragon chicken fricassée",
+    "path": "images/albury-culinary/dated-menus/d08.webp",
+    "kind": "culinary",
+    "description": "Chicken fricassée with tarragon, peas, mushrooms and rice · Late summer",
+    "visible_details": "A creamy herb-flecked chicken mixture and a separate mound of white rice meet in the middle of a shallow bowl.",
+    "dish_id": "D08",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d09",
+    "title": "Steak frites",
+    "path": "images/albury-culinary/dated-menus/d09.webp",
+    "kind": "culinary",
+    "description": "Steak frites, Béarnaise and watercress · Late summer",
+    "visible_details": "Sliced pink steak fans around a sauce pot. Frites are stacked to one side and a small bunch of leaves sits behind.",
+    "dish_id": "D09",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d10",
+    "title": "Roast brill",
+    "path": "images/albury-culinary/dated-menus/d10.webp",
+    "kind": "culinary",
+    "description": "Roast brill with mussels, sweetcorn and chive butter · Late summer",
+    "visible_details": "A white fillet sits over bright yellow kernels and opened dark shells in a shallow bowl.",
+    "dish_id": "D10",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d11",
+    "title": "Herbed lamb and aubergine",
+    "path": "images/albury-culinary/dated-menus/d11.webp",
+    "kind": "culinary",
+    "description": "Roasted aubergines with herbed lamb, pine nuts, tomatoes and yoghurt · Late summer",
+    "visible_details": "Two aubergine halves are covered with browned mince, white crumbles, herbs and small red pieces.",
+    "dish_id": "D11",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d12",
+    "title": "Cider chicken",
+    "path": "images/albury-culinary/dated-menus/d12.webp",
+    "kind": "culinary",
+    "description": "Chicken with cider, bacon and shallots, summer cabbage and new potatoes · Late summer",
+    "visible_details": "Golden chicken skin sits above a light brown sauce with pale wedges, shredded greens and small potatoes.",
+    "dish_id": "D12",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d13",
+    "title": "Beef shin",
+    "path": "images/albury-culinary/dated-menus/d13.webp",
+    "kind": "culinary",
+    "description": "Red wine beef shin with mushrooms, soft polenta and green beans · Late summer",
+    "visible_details": "Dark glazed pieces of beef sit between yellow mash and neatly grouped green beans.",
+    "dish_id": "D13",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d14",
+    "title": "Pan-roast plaice",
+    "path": "images/albury-culinary/dated-menus/d14.webp",
+    "kind": "culinary",
+    "description": "Plaice with brown butter and capers, runner beans and crushed potatoes · Late summer",
+    "visible_details": "A long thin golden fillet is dotted with herbs and butter, with crushed potatoes and flat green pods alongside.",
+    "dish_id": "D14",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d15",
+    "title": "Roast guinea fowl",
+    "path": "images/albury-culinary/dated-menus/d15.webp",
+    "kind": "culinary",
+    "description": "Roast guinea fowl with thyme, bread sauce and fine beans · Late summer",
+    "visible_details": "A browned portion of bird sits over pale grains with green beans running across the back of the plate.",
+    "dish_id": "D15",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d16",
+    "title": "Mushroom pappardelle",
+    "path": "images/albury-culinary/dated-menus/d16.webp",
+    "kind": "culinary",
+    "description": "Pappardelle with field mushrooms, thyme and aged Parmesan · Late summer",
+    "visible_details": "Broad curled ribbons of pasta fold around dark mushroom pieces beneath fine grated cheese.",
+    "dish_id": "D16",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d17",
+    "title": "Venison with red wine jus",
+    "path": "images/albury-culinary/dated-menus/d17.webp",
+    "kind": "culinary",
+    "description": "Venison loin with blackberry jus, cannellini beans and wilted chard · Late summer",
+    "visible_details": "Rosy slices lie in a dark red pool beside pale beans and a pile of dark greens with red stems.",
+    "dish_id": "D17",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d18",
+    "title": "Individual beef and ale pies",
+    "path": "images/albury-culinary/dated-menus/d18.webp",
+    "kind": "culinary",
+    "description": "Beef and ale pies with garden peas and buttered carrots · Late summer",
+    "visible_details": "A high individual pie with a glossy scored lid is served with separate piles of peas and carrots.",
+    "dish_id": "D18",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d19",
+    "title": "Albury fried chicken",
+    "path": "images/albury-culinary/dated-menus/d19.webp",
+    "kind": "culinary",
+    "description": "Fried chicken, cabbage slaw, hot bread, house ketchup and pickles · Late summer",
+    "visible_details": "Craggy golden pieces of fried chicken are grouped with slaw, a roll and two small pots of pickles and red sauce.",
+    "dish_id": "D19",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d20",
+    "title": "Roast cod",
+    "path": "images/albury-culinary/dated-menus/d20.webp",
+    "kind": "culinary",
+    "description": "Roast cod with tomato and shellfish broth, fennel and new potatoes · Late summer",
+    "visible_details": "A deep piece of fish with a browned top sits among dark shells and pale vegetables in red-gold broth.",
+    "dish_id": "D20",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d21",
+    "title": "Sunday roast chicken",
+    "path": "images/albury-culinary/dated-menus/d21.webp",
+    "kind": "culinary",
+    "description": "Roast chicken with tarragon and shallots, roast potatoes, buttered greens and gravy · Late summer",
+    "visible_details": "Slices of roast meat and a browned joint are surrounded by gravy, crisp potatoes and curly greens.",
+    "dish_id": "D21",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d22",
+    "title": "Roast sirloin",
+    "path": "images/albury-culinary/dated-menus/d22.webp",
+    "kind": "culinary",
+    "description": "Roast sirloin, Yorkshire pudding, roast potatoes, greens and gravy · Late summer",
+    "visible_details": "A large puffed Yorkshire pudding sits above slices of pink beef, roast potatoes, greens and gravy.",
+    "dish_id": "D22",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d23",
+    "title": "Roast pork loin",
+    "path": "images/albury-culinary/dated-menus/d23.webp",
+    "kind": "culinary",
+    "description": "Roast pork loin with crackling, buttered greens, roast potatoes and apple sauce · Late summer",
+    "visible_details": "Thick pork slices have a dark crackling edge. A small white pot sits beside the roast potatoes and greens.",
+    "dish_id": "D23",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d24",
+    "title": "Slow-roast lamb",
+    "path": "images/albury-culinary/dated-menus/d24.webp",
+    "kind": "culinary",
+    "description": "Roast lamb with garlic, anchovy and rosemary, green beans and roast potatoes · Late summer",
+    "visible_details": "Soft strands of browned lamb spread into the gravy below green beans and sharply edged roast potatoes.",
+    "dish_id": "D24",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d25",
+    "title": "Roast leg of duck",
+    "path": "images/albury-culinary/dated-menus/d25.webp",
+    "kind": "culinary",
+    "description": "Roast duck legs with thyme, new potatoes, green beans and a light jus · Late summer",
+    "visible_details": "A browned duck leg with the bone pointing up sits in dark juices with small potatoes and green beans.",
+    "dish_id": "D25",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d26",
+    "title": "Roast halibut",
+    "path": "images/albury-culinary/dated-menus/d26.webp",
+    "kind": "culinary",
+    "description": "Halibut with lemon butter, buttered runner beans and new potatoes · Late summer",
+    "visible_details": "A pale golden fish portion in yellow herb butter, with overlapping lemon slices, potatoes and broad greens.",
+    "dish_id": "D26",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d27",
+    "title": "Braised lamb shanks",
+    "path": "images/albury-culinary/dated-menus/d27.webp",
+    "kind": "culinary",
+    "description": "Braised lamb shanks with rosemary, white beans and fine beans · Late summer",
+    "visible_details": "A bone projects above the glazed shank. White beans sit in the surrounding sauce, with green beans along one side.",
+    "dish_id": "D27",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d28",
+    "title": "Savoury supper tart",
+    "path": "images/albury-culinary/dated-menus/d28.webp",
+    "kind": "culinary",
+    "description": "Courgette and leek tart, dressed leaves and cheese · Late summer",
+    "visible_details": "A fluted individual tart has overlapping pale rounds across its golden top and dressed leaves at one side.",
+    "dish_id": "D28",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d29",
+    "title": "Chicken soup and bread",
+    "path": "images/albury-culinary/dated-menus/d29.webp",
+    "kind": "culinary",
+    "description": "Chicken, rice, lemon and parsley soup with buttered bread · Late summer",
+    "visible_details": "Diced vegetables and shredded chicken show through clear broth. A thick buttered slice leans against the bowl.",
+    "dish_id": "D29",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d30",
+    "title": "Cheese toast and house pickles",
+    "path": "images/albury-culinary/dated-menus/d30.webp",
+    "kind": "culinary",
+    "description": "Gruyère toasties, house cucumber pickles and green salad · Late summer",
+    "visible_details": "Two triangular cheese toasts overlap beside a ramekin of sliced pickles and a handful of dressed leaves.",
+    "dish_id": "D30",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d31",
+    "title": "Vegetable gratin",
+    "path": "images/albury-culinary/dated-menus/d31.webp",
+    "kind": "culinary",
+    "description": "Aubergine, tomato and white bean gratin with dressed leaves · Late summer",
+    "visible_details": "A golden, crumb-topped rectangle rests on tomato-coated beans with a green salad alongside.",
+    "dish_id": "D31",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-d32",
+    "title": "Braised chicken and polenta",
+    "path": "images/albury-culinary/dated-menus/d32.webp",
+    "kind": "culinary",
+    "description": "Chicken thighs with tomatoes, garlic and olives, with soft polenta · Late summer",
+    "visible_details": "Browned pieces of chicken sit in a red sauce with dark olives beside a smooth bank of yellow polenta.",
+    "dish_id": "D32",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v01",
+    "title": "White bean and roast vegetable tartine",
+    "path": "images/albury-culinary/dated-menus/v01.webp",
+    "kind": "culinary",
+    "description": "White beans, grilled courgettes and basil on olive-oil sourdough · Late summer",
+    "visible_details": "A thick open slice of bread carries pale beans and strips of grilled courgette, with small basil leaves on top.",
+    "dish_id": "V01",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v02",
+    "title": "Lentils and sharp mustard dressing",
+    "path": "images/albury-culinary/dated-menus/v02.webp",
+    "kind": "culinary",
+    "description": "Warm lentils, beetroot, cucumber and mustard-herb dressing · Late summer",
+    "visible_details": "Dark lentils are mixed with beetroot, diced cucumber and leaves, with visible specks of mustard dressing.",
+    "dish_id": "V02",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v03",
+    "title": "Butter bean and tomato stew",
+    "path": "images/albury-culinary/dated-menus/v03.webp",
+    "kind": "culinary",
+    "description": "Butter beans with slow-cooked tomatoes, roast peppers and basil · Late summer",
+    "visible_details": "Large white beans, softened tomato and basil leaves fill a shallow bowl with a vivid red sauce.",
+    "dish_id": "V03",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v04",
+    "title": "Chickpea and vegetable soup",
+    "path": "images/albury-culinary/dated-menus/v04.webp",
+    "kind": "culinary",
+    "description": "Chickpeas, courgettes and herbs in vegetable broth · Late summer",
+    "visible_details": "Whole chickpeas, carrot cubes and green vegetables show through a light golden broth.",
+    "dish_id": "V04",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v05",
+    "title": "Mushroom ragù with polenta",
+    "path": "images/albury-culinary/dated-menus/v05.webp",
+    "kind": "culinary",
+    "description": "Garlic and thyme mushroom ragù with olive-oil polenta and greens · Late summer",
+    "visible_details": "A dark mushroom mixture lies across a pool of yellow polenta with wilted greens piled to one side.",
+    "dish_id": "V05",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v06",
+    "title": "Baked potato with beans and pickles",
+    "path": "images/albury-culinary/dated-menus/v06.webp",
+    "kind": "culinary",
+    "description": "Baked potato with herbed cannellini beans and cucumber pickles · Late summer",
+    "visible_details": "A split jacket potato spills its bean filling onto the plate beside overlapping pickle slices.",
+    "dish_id": "V06",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v07",
+    "title": "Stuffed aubergines",
+    "path": "images/albury-culinary/dated-menus/v07.webp",
+    "kind": "culinary",
+    "description": "Aubergines with tomato, pine nuts and herbed lentils · Late summer",
+    "visible_details": "Two lengthwise aubergine halves have dark skins and a finely diced red, yellow and green filling.",
+    "dish_id": "V07",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v08",
+    "title": "Vegetable pithivier",
+    "path": "images/albury-culinary/dated-menus/v08.webp",
+    "kind": "culinary",
+    "description": "Chard, mushroom and white bean pithivier with shallot jus · Late summer",
+    "visible_details": "Curved scoring radiates over a domed golden pastry. A missing wedge exposes the dark filling and gravy.",
+    "dish_id": "V08",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v09",
+    "title": "White bean cassoulet",
+    "path": "images/albury-culinary/dated-menus/v09.webp",
+    "kind": "culinary",
+    "description": "Summer white bean cassoulet with tomatoes and a crisp herb crumb · Late summer",
+    "visible_details": "A white handled baking dish holds red-sauced beans beneath a rough toasted breadcrumb crust.",
+    "dish_id": "V09",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v10",
+    "title": "Chickpea and herb fritters",
+    "path": "images/albury-culinary/dated-menus/v10.webp",
+    "kind": "culinary",
+    "description": "Chickpea and herb fritters with tomatoes and lemon tahini · Late summer",
+    "visible_details": "Small herb-flecked rounds are striped with pale dressing beside halved red and yellow tomatoes.",
+    "dish_id": "V10",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v11",
+    "title": "Potato and roast vegetable galette",
+    "path": "images/albury-culinary/dated-menus/v11.webp",
+    "kind": "culinary",
+    "description": "Potato and tomato galette with dressed green leaves · Late summer",
+    "visible_details": "A flat golden round with overlapping potato slices and red pieces sits beside a loose green salad.",
+    "dish_id": "V11",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-v12",
+    "title": "Mushroom and lentil pie",
+    "path": "images/albury-culinary/dated-menus/v12.webp",
+    "kind": "culinary",
+    "description": "Mushroom, lentil and sweetcorn pie with greens · Late summer",
+    "visible_details": "A square cap of puff pastry is pulled back over dark lentils and diced vegetables, with curly greens behind.",
+    "dish_id": "V12",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud01",
+    "title": "Bethan’s lemon tart",
+    "path": "images/albury-culinary/dated-menus/pud01.webp",
+    "kind": "culinary",
+    "description": "Lemon tart with raspberries · Late summer",
+    "visible_details": "A neat triangular wedge with smooth yellow filling and a fluted crust has a cluster of fresh raspberries at the wide end.",
+    "dish_id": "PUD01",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud02",
+    "title": "Almond and fruit tart",
+    "path": "images/albury-culinary/dated-menus/pud02.webp",
+    "kind": "culinary",
+    "description": "Apricot and almond tart with crème fraîche · Late summer",
+    "visible_details": "A wedge with a burnished flaked-almond top and amber fruit is served with a spoonful of thick white cream.",
+    "dish_id": "PUD02",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud03",
+    "title": "Fruit crumble",
+    "path": "images/albury-culinary/dated-menus/pud03.webp",
+    "kind": "culinary",
+    "description": "Plum crumble and custard · Late summer",
+    "visible_details": "A craggy golden topping breaks over dark red fruit, with custard poured along one side.",
+    "dish_id": "PUD03",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud04",
+    "title": "Chocolate mousse",
+    "path": "images/albury-culinary/dated-menus/pud04.webp",
+    "kind": "culinary",
+    "description": "Chocolate mousse with raspberries · Late summer",
+    "visible_details": "Chocolate mousse is spooned into a low glass coupe, with three raspberries on the ridged surface.",
+    "dish_id": "PUD04",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud05",
+    "title": "Fruit and ice cream",
+    "path": "images/albury-culinary/dated-menus/pud05.webp",
+    "kind": "culinary",
+    "description": "Blackberries and vanilla ice cream · Late summer",
+    "visible_details": "Two pale scoops sit among glossy dark berries in a white fluted dish.",
+    "dish_id": "PUD05",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud06",
+    "title": "Almond pudding",
+    "path": "images/albury-culinary/dated-menus/pud06.webp",
+    "kind": "culinary",
+    "description": "Raspberry and almond pudding · Late summer",
+    "visible_details": "A small domed sponge is flecked with red fruit, topped with sliced almonds and surrounded by red sauce.",
+    "dish_id": "PUD06",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud07",
+    "title": "Fruit pavlova",
+    "path": "images/albury-culinary/dated-menus/pud07.webp",
+    "kind": "culinary",
+    "description": "Peach and raspberry pavlova · Late summer",
+    "visible_details": "Broken white meringue forms a high rim around cream, orange fruit wedges and raspberries.",
+    "dish_id": "PUD07",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud08",
+    "title": "Fruit and custard tart",
+    "path": "images/albury-culinary/dated-menus/pud08.webp",
+    "kind": "culinary",
+    "description": "Greengage custard tart · Late summer",
+    "visible_details": "A whole round tart with a sharply fluted edge and pale fruit halves set into the custard.",
+    "dish_id": "PUD08",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud09",
+    "title": "Bread-and-butter pudding",
+    "path": "images/albury-culinary/dated-menus/pud09.webp",
+    "kind": "culinary",
+    "description": "Apricot brioche pudding · Late summer",
+    "visible_details": "Overlapping slices rise above an oval baking dish, their crusts dark and their tops glossy gold.",
+    "dish_id": "PUD09",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud10",
+    "title": "Baked fruit",
+    "path": "images/albury-culinary/dated-menus/pud10.webp",
+    "kind": "culinary",
+    "description": "Roast peaches and cultured cream · Late summer",
+    "visible_details": "Two caramelised fruit halves sit cut side up beside a smooth spoonful of white cream.",
+    "dish_id": "PUD10",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud11",
+    "title": "Warm sponge pudding",
+    "path": "images/albury-culinary/dated-menus/pud11.webp",
+    "kind": "culinary",
+    "description": "Blackberry sponge and custard · Late summer",
+    "visible_details": "A thick square of sponge has a seam of dark berries and a cap of custard running onto the plate.",
+    "dish_id": "PUD11",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-pud12",
+    "title": "Chocolate and pear pudding",
+    "path": "images/albury-culinary/dated-menus/pud12.webp",
+    "kind": "culinary",
+    "description": "Warm chocolate sponge and berries · Late summer",
+    "visible_details": "A dark individual pudding with pale fruit pieces is surrounded and topped with red and blue berries.",
+    "dish_id": "PUD12",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s01",
+    "title": "Roast chicken on toast",
+    "path": "images/albury-culinary/dated-menus/s01.webp",
+    "kind": "culinary",
+    "description": "Roast chicken and cucumber on toast · Late summer",
+    "visible_details": "Shredded chicken and thin cucumber rounds cover an open piece of brown toast.",
+    "dish_id": "S01",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s02",
+    "title": "Eggs and toast",
+    "path": "images/albury-culinary/dated-menus/s02.webp",
+    "kind": "culinary",
+    "description": "Soft-boiled eggs with buttered sourdough · Late summer",
+    "visible_details": "Two eggs stand in white cups with their orange yolks exposed. Buttered toast fills the foreground.",
+    "dish_id": "S02",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s03",
+    "title": "Cheddar and house pickles",
+    "path": "images/albury-culinary/dated-menus/s03.webp",
+    "kind": "culinary",
+    "description": "Cheddar, cucumber pickles and oatcakes · Late summer",
+    "visible_details": "Thick yellow cheese slices, round oatcakes and a small white pot of sliced pickles are arranged separately.",
+    "dish_id": "S03",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s04",
+    "title": "Smoked fish toast",
+    "path": "images/albury-culinary/dated-menus/s04.webp",
+    "kind": "culinary",
+    "description": "Smoked trout, cucumber and horseradish on toast · Late summer",
+    "visible_details": "Flakes of pink fish and overlapping cucumber rounds sit along a thick open slice of bread.",
+    "dish_id": "S04",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s05",
+    "title": "Small ham roll",
+    "path": "images/albury-culinary/dated-menus/s05.webp",
+    "kind": "culinary",
+    "description": "Ham and cucumber on a buttered roll · Late summer",
+    "visible_details": "A soft pale roll is split around folded ham, green cucumber rounds and a light spread.",
+    "dish_id": "S05",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s06",
+    "title": "House sausage roll",
+    "path": "images/albury-culinary/dated-menus/s06.webp",
+    "kind": "culinary",
+    "description": "Small warm sausage roll with house ketchup · Late summer",
+    "visible_details": "A short cylinder of scored golden pastry exposes the coarse filling at one end. A red sauce is served in a ramekin.",
+    "dish_id": "S06",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s07",
+    "title": "Bean dip and crudités",
+    "path": "images/albury-culinary/dated-menus/s07.webp",
+    "kind": "culinary",
+    "description": "White bean dip, cucumber and radishes · Late summer",
+    "visible_details": "A swirl of pale dip in a small bowl sits beside cucumber batons and trimmed red radishes.",
+    "dish_id": "S07",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s08",
+    "title": "Soup in a mug",
+    "path": "images/albury-culinary/dated-menus/s08.webp",
+    "kind": "culinary",
+    "description": "A mug of tomato and basil soup · Late summer",
+    "visible_details": "A cream mug is filled nearly to the rim with smooth orange-red soup and a small green herb garnish.",
+    "dish_id": "S08",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s09",
+    "title": "Butter shortbread",
+    "path": "images/albury-culinary/dated-menus/s09.webp",
+    "kind": "culinary",
+    "description": "Bethan’s butter shortbread · Late summer",
+    "visible_details": "Three thick pale oblong biscuits overlap, with small fork holes along their upper faces.",
+    "dish_id": "S09",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s10",
+    "title": "Lemon madeleines",
+    "path": "images/albury-culinary/dated-menus/s10.webp",
+    "kind": "culinary",
+    "description": "Warm lemon madeleines · Late summer",
+    "visible_details": "Four plump shell-shaped cakes sit with their ridges uppermost and a light dusting over the golden surface.",
+    "dish_id": "S10",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s11",
+    "title": "Chocolate brownies",
+    "path": "images/albury-culinary/dated-menus/s11.webp",
+    "kind": "culinary",
+    "description": "Bethan’s dark chocolate brownies · Late summer",
+    "visible_details": "Rough-cut brownie squares are piled at angles, with broken crumbs scattered around the stack.",
+    "dish_id": "S11",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s12",
+    "title": "Financiers",
+    "path": "images/albury-culinary/dated-menus/s12.webp",
+    "kind": "culinary",
+    "description": "Pistachio and orange financiers · Late summer",
+    "visible_details": "Four small rectangular cakes have dark edges and chopped green nuts scattered over the tops.",
+    "dish_id": "S12",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s13",
+    "title": "Yoghurt and fruit",
+    "path": "images/albury-culinary/dated-menus/s13.webp",
+    "kind": "culinary",
+    "description": "Yoghurt, peaches and oat granola · Late summer",
+    "visible_details": "Curved slices of yellow fruit and a strip of toasted grains cross the white yoghurt.",
+    "dish_id": "S13",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s14",
+    "title": "Fruit, nuts and dark chocolate",
+    "path": "images/albury-culinary/dated-menus/s14.webp",
+    "kind": "culinary",
+    "description": "Peaches or berries, almonds and dark chocolate · Late summer",
+    "visible_details": "Wedges of orange and red fruit share a bowl with dark chocolate chunks and pale nuts.",
+    "dish_id": "S14",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s15",
+    "title": "House sablés",
+    "path": "images/albury-culinary/dated-menus/s15.webp",
+    "kind": "culinary",
+    "description": "Dark chocolate and sea-salt sablés · Late summer",
+    "visible_details": "A loose circle of dark round biscuits, their tops flecked with white crystals.",
+    "dish_id": "S15",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "menu-s16",
+    "title": "Seasonal cake",
+    "path": "images/albury-culinary/dated-menus/s16.webp",
+    "kind": "culinary",
+    "description": "Lemon and verbena loaf cake · Late summer",
+    "visible_details": "A single slice lies in front of a glazed loaf. The pale icing runs down the sides with fine green flecks across the top.",
+    "dish_id": "S16",
+    "photo_season": "Late summer"
+  },
+  {
+    "id": "images.albury.culinary.cordial.blackberry",
+    "title": "Blackberry & Apple Cordial",
+    "path": "images/albury-culinary/cordial-blackberry.webp",
+    "kind": "pantry",
+    "description": "Autumn seasonal cordial; recipe and packaging reference. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "A tall ruby drink full of ice with the capped dark bottle, a cut apple and a bowl of blackberries on the sill."
+  },
+  {
+    "id": "images.albury.culinary.cordial.blackcurrant",
+    "title": "Blackcurrant & Bay Cordial",
+    "path": "images/albury-culinary/cordial-blackcurrant.webp",
+    "kind": "pantry",
+    "description": "P33 · Core cordial; kept chilled. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "Deep red over ice, with loose dark berries and a long green leaf beside the glass and bottle."
+  },
+  {
+    "id": "images.albury.culinary.cordial.elderflower",
+    "title": "Elderflower & Lemon Cordial",
+    "path": "images/albury-culinary/cordial-elderflower.webp",
+    "kind": "pantry",
+    "description": "P31 · Core cordial; kept chilled. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "A lemon curl runs down the clear iced glass. Small white flower heads and a halved lemon flank the pale bottle."
+  },
+  {
+    "id": "images.albury.culinary.cordial.raspberry",
+    "title": "Raspberry & Lemon Verbena Cordial",
+    "path": "images/albury-culinary/cordial-raspberry.webp",
+    "kind": "pantry",
+    "description": "P32 · Core cordial; kept chilled. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "A cloudy blush drink is paired with a much deeper red bottle. Raspberries and narrow green leaves lie to the left."
+  },
+  {
+    "id": "images.albury.culinary.cordial.rhubarb",
+    "title": "Rhubarb & Orange Cordial",
+    "path": "images/albury-culinary/cordial-rhubarb.webp",
+    "kind": "pantry",
+    "description": "Spring seasonal cordial; recipe and packaging reference. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "A curl of orange hangs in the pale pink drink between raw rhubarb stalks and the coral bottle."
+  },
+  {
+    "id": "images.albury.produce.opening.range.01.breakfast.preserves",
+    "title": "Breakfast Preserves",
+    "path": "images/albury-produce/opening-range/01-breakfast-preserves.webp",
+    "kind": "pantry",
+    "description": "P01–P03 · Seville marmalade, strawberry and vanilla confiture, and raspberry confiture. Opening breakfast preserves; the marmalade comes from the January reserve.",
+    "visible_details": "Three black-lidded jars in a row on stone, amber orange on the left and two shades of red beside it."
+  },
+  {
+    "id": "images.albury.produce.opening.range.02.summer.fruit",
+    "title": "Summer Fruit Preserves",
+    "path": "images/albury-produce/opening-range/02-summer-fruit.webp",
+    "kind": "pantry",
+    "description": "P04–P06 · Apricot and vanilla, bourbon and black cherry, and blackcurrant preserves. Hatfield Original is credited on the cherry label.",
+    "visible_details": "A bright orange jar and two much darker red jars stand shoulder to shoulder by the window."
+  },
+  {
+    "id": "images.albury.produce.opening.range.03.curd.and.compote",
+    "title": "Curd & Compote",
+    "path": "images/albury-produce/opening-range/03-curd-and-compote.webp",
+    "kind": "pantry",
+    "description": "P07–P08 · Lemon and verbena curd and peach and vanilla compote. Fresh chilled preparations for breakfast and pastry, labelled Keep Refrigerated.",
+    "visible_details": "A pair of squat jars, one opaque yellow and one amber with visible pieces of fruit."
+  },
+  {
+    "id": "images.albury.produce.opening.range.04.table.condiments",
+    "title": "Table Condiments",
+    "path": "images/albury-produce/opening-range/04-table-condiments.webp",
+    "kind": "pantry",
+    "description": "P09–P10 · Moutarde de la maison and tomato ketchup with red-wine vinegar. A mustard jar and practical sauce bottle for everyday table service.",
+    "visible_details": "A wide mustard jar stands beside a taller red sauce bottle with matching dark labels."
+  },
+  {
+    "id": "images.albury.produce.opening.range.05.pickles",
+    "title": "Cornichons, Shallots & Red Onions",
+    "path": "images/albury-produce/opening-range/05-pickles.webp",
+    "kind": "pantry",
+    "description": "P11, P12, P15 · Cornichons with tarragon, shallots in herb vinegar and quick-pickled red onions. The onion preparation remains chilled.",
+    "visible_details": "Three straight-sided jars show green cornichons, pale whole onions and bright pink rings through the glass."
+  },
+  {
+    "id": "images.albury.produce.opening.range.06.savoury.pantry",
+    "title": "Savoury Pantry",
+    "path": "images/albury-produce/opening-range/06-savoury-pantry.webp",
+    "kind": "pantry",
+    "description": "P13–P14, P16–P17 · Onion confit, tomato and Espelette confit, beetroot with orange and coriander, and courgette with mustard seed. Stored according to each preparation; the beetroot is chilled.",
+    "visible_details": "A row of four jars shows brown, red, deep purple and yellow-green contents."
+  },
+  {
+    "id": "images.albury.produce.opening.range.07.breakfast.and.savoury.baking",
+    "title": "Granola, Crackers & Savoury Sablés",
+    "path": "images/albury-produce/opening-range/07-breakfast-and-savoury-baking.webp",
+    "kind": "pantry",
+    "description": "P18–P20 · Oat, almond and seed granola, seeded rye crackers, and Parmesan and black-pepper sablés. Dry storage jars sized for their contents.",
+    "visible_details": "Two tall jars of loose granola and upright crackers stand beside a short jar of stacked rounds."
+  },
+  {
+    "id": "images.albury.produce.opening.range.08.biscuits.and.bar.snacks",
+    "title": "Biscuits & Bar Snacks",
+    "path": "images/albury-produce/opening-range/08-biscuits-and-bar-snacks.webp",
+    "kind": "pantry",
+    "description": "P21–P24 · Butter shortbread, dark-chocolate and sea-salt sablés, rosemary and smoked-salt almonds, and lime-leaf and chilli cashews. Regular baking and bar-snack batches.",
+    "visible_details": "Four tall jars progress from pale biscuits through dark biscuits to brown and pale golden nuts."
+  },
+  {
+    "id": "images.albury.produce.opening.range.09.bar.preparations",
+    "title": "Cocktail Cherries, Syrup & Cordials",
+    "path": "images/albury-produce/opening-range/09-bar-preparations.webp",
+    "kind": "pantry",
+    "description": "P25–P28 · Cocktail cherries, vanilla syrup, ginger and lemongrass cordial, and passion-fruit and lime cordial. House bar preparations; both cordials are kept refrigerated. The cordials are specified by Crispin Vale and made by Rafael’s kitchen to his specifications.",
+    "visible_details": "A low jar of cherries stands to the left of three slim gold-capped bottles in amber, straw and orange."
+  },
+  {
+    "id": "images.albury.produce.opening.range.10.house.ice.creams",
+    "title": "House Ice Creams",
+    "path": "images/albury-produce/opening-range/10-house-ice-creams-three-flavours.webp",
+    "kind": "pantry",
+    "description": "P29, P30, P38 · Vanilla-bean, dark-chocolate, and cherry and bourbon swirl ice creams in labelled freezer tubs. Hatfield Original is credited on the cherry and bourbon label. Shown open for the photograph; stored covered and frozen.",
+    "visible_details": "Three open black tubs reveal pale vanilla, deep chocolate and white ice cream streaked with dark red."
+  },
+  {
+    "id": "images.albury.produce.opening.range.11.house.sauces",
+    "title": "House Sauces",
+    "path": "images/albury-produce/opening-range/11-house-sauces.webp",
+    "kind": "pantry",
+    "description": "P34–P37 · Albury brown sauce, Espelette chilli sauce, salted caramel sauce and chocolate fudge sauce. The two savoury sauces are in practical sauce bottles like the ketchup; the two sweet sauces are in jars. All carry the charcoal and muted-gold pantry label with the architectural house mark and Rafael Bellocq's name.",
+    "visible_details": "Two tall narrow bottles in brown and red stand next to two shorter jars in caramel and chocolate shades."
+  },
+  {
+    "id": "images.albury.produce.individual.p01",
+    "title": "Seville bitter-orange marmalade",
+    "path": "images/albury-produce/individual/p01.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Breakfast, toast and selected gifts",
+    "visible_details": "Amber orange with visible shreds of peel along the foot of the jar. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P01"
+  },
+  {
+    "id": "images.albury.produce.individual.p02",
+    "title": "Strawberry and vanilla confiture",
+    "path": "images/albury-produce/individual/p02.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Breakfast, yoghurt and pastry",
+    "visible_details": "Glossy deep red preserve with small pieces of fruit at the shoulder. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P02"
+  },
+  {
+    "id": "images.albury.produce.individual.p03",
+    "title": "Raspberry confiture",
+    "path": "images/albury-produce/individual/p03.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Breakfast, cakes and afternoon tea",
+    "visible_details": "Bright crimson fruit with seeds visible beneath the label. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P03"
+  },
+  {
+    "id": "images.albury.produce.individual.p04",
+    "title": "Apricot and vanilla preserve",
+    "path": "images/albury-produce/individual/p04.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Breakfast and pastry glazing",
+    "visible_details": "Translucent orange with irregular soft pieces visible through the base. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P04"
+  },
+  {
+    "id": "images.albury.produce.individual.p05",
+    "title": "Bourbon and black cherry confiture",
+    "path": "images/albury-produce/individual/p05.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Cheese, breakfast and gifts; Hatfield bourbon remains credited as an ingredient",
+    "visible_details": "Very dark garnet fruit packed close to the lid. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P05"
+  },
+  {
+    "id": "images.albury.produce.individual.p06",
+    "title": "Blackcurrant preserve",
+    "path": "images/albury-produce/individual/p06.webp",
+    "kind": "pantry",
+    "description": "fruit preserves. Toast, yoghurt and cake filling",
+    "visible_details": "Dense purple-black preserve with a narrow red edge where the light passes through it. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P06"
+  },
+  {
+    "id": "images.albury.produce.individual.p07",
+    "title": "Lemon and verbena curd",
+    "path": "images/albury-produce/individual/p07.webp",
+    "kind": "pantry",
+    "description": "chilled curds and compotes. Breakfast, tartlets and sponge cakes",
+    "visible_details": "Smooth opaque lemon-yellow curd in a straight-sided jar. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P07"
+  },
+  {
+    "id": "images.albury.produce.individual.p08",
+    "title": "Peach and vanilla compote",
+    "path": "images/albury-produce/individual/p08.webp",
+    "kind": "pantry",
+    "description": "chilled curds and compotes. Yoghurt, pancakes and desserts",
+    "visible_details": "Soft golden-orange chunks are visible above and below the label. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P08"
+  },
+  {
+    "id": "images.albury.produce.individual.p09",
+    "title": "Moutarde de la maison",
+    "path": "images/albury-produce/individual/p09.webp",
+    "kind": "pantry",
+    "description": "table condiments. Table condiment, sandwiches and dressings",
+    "visible_details": "A low broad jar with dark mustard seeds suspended in the yellow mixture. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P09"
+  },
+  {
+    "id": "images.albury.produce.individual.p10",
+    "title": "Albury tomato ketchup",
+    "path": "images/albury-produce/individual/p10.webp",
+    "kind": "pantry",
+    "description": "table condiments. Breakfast, burgers, croquettes and late suppers",
+    "visible_details": "A tall narrow-necked bottle with a black cap and smooth brick-red contents. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P10"
+  },
+  {
+    "id": "images.albury.produce.individual.p11",
+    "title": "Cornichons with tarragon",
+    "path": "images/albury-produce/individual/p11.webp",
+    "kind": "pantry",
+    "description": "pickles and savoury preserves. Sandwiches, charcuterie and drinks snacks",
+    "visible_details": "Small whole green pickles lie at different angles in clear brine. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P11"
+  },
+  {
+    "id": "images.albury.produce.individual.p12",
+    "title": "Shallots in thyme-and-tarragon vinegar",
+    "path": "images/albury-produce/individual/p12.webp",
+    "kind": "pantry",
+    "description": "pickles and savoury preserves. Cheese, cold meats and salads",
+    "visible_details": "Pale whole shallots show through amber liquid around the label. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P12"
+  },
+  {
+    "id": "images.albury.produce.individual.p13",
+    "title": "Confit d'oignons",
+    "path": "images/albury-produce/individual/p13.webp",
+    "kind": "pantry",
+    "description": "savoury confits. Cheese, pâté, sandwiches and savoury pastry",
+    "visible_details": "Dark caramel-brown strands fill the glass up to its shoulders. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P13"
+  },
+  {
+    "id": "images.albury.produce.individual.p14",
+    "title": "Tomato and Espelette confit",
+    "path": "images/albury-produce/individual/p14.webp",
+    "kind": "pantry",
+    "description": "savoury confits. Eggs, grilled fish, vegetables and tartines",
+    "visible_details": "Bright red pieces and a fine orange film gather against the glass. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P14"
+  },
+  {
+    "id": "images.albury.produce.individual.p15",
+    "title": "Quick-pickled red onions",
+    "path": "images/albury-produce/individual/p15.webp",
+    "kind": "pantry",
+    "description": "pickles and savoury preserves. Tacos, grilled meats, salads and sandwiches",
+    "visible_details": "Fine curling rings stand out in intense pink liquid. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P15"
+  },
+  {
+    "id": "images.albury.produce.individual.p16",
+    "title": "Beetroot with orange and coriander",
+    "path": "images/albury-produce/individual/p16.webp",
+    "kind": "pantry",
+    "description": "pickles and savoury preserves. Lunch salads, smoked fish and cold tables",
+    "visible_details": "Deep wine-red beetroot fills the jar with little space between pieces. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P16"
+  },
+  {
+    "id": "images.albury.produce.individual.p17",
+    "title": "Courgette and mustard-seed pickle",
+    "path": "images/albury-produce/individual/p17.webp",
+    "kind": "pantry",
+    "description": "pickles and savoury preserves. Sandwiches, cheese and picnic food",
+    "visible_details": "Pale green-edged slices overlap in yellow liquid flecked with mustard seed. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P17"
+  },
+  {
+    "id": "images.albury.produce.individual.p18",
+    "title": "Toasted oat, almond and seed granola",
+    "path": "images/albury-produce/individual/p18.webp",
+    "kind": "pantry",
+    "description": "breakfast pantry. Breakfast and guest-pantry breakfast provision",
+    "visible_details": "A tall square-shouldered jar of loose golden clusters, pale oats and dark seeds. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P18"
+  },
+  {
+    "id": "images.albury.produce.individual.p19",
+    "title": "Seeded rye crackers",
+    "path": "images/albury-produce/individual/p19.webp",
+    "kind": "pantry",
+    "description": "crackers and savoury baking. Cheese, pâté and savoury snacks",
+    "visible_details": "Thin brown crackers stand on edge, their seeded faces and layered edges visible through the glass. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P19"
+  },
+  {
+    "id": "images.albury.produce.individual.p20",
+    "title": "Parmesan and black-pepper sablés",
+    "path": "images/albury-produce/individual/p20.webp",
+    "kind": "pantry",
+    "description": "crackers and savoury baking. Drinks, studio breaks and small gifts",
+    "visible_details": "A short jar holds golden rounds with pepper flecks, some facing out at the shoulder. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P20"
+  },
+  {
+    "id": "images.albury.produce.individual.p21",
+    "title": "Butter shortbread",
+    "path": "images/albury-produce/individual/p21.webp",
+    "kind": "pantry",
+    "description": "biscuits. Coffee, bedrooms on arrival and take-home food",
+    "visible_details": "Pale rectangular fingers stand vertically, their short ends aligned along the base. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P21"
+  },
+  {
+    "id": "images.albury.produce.individual.p22",
+    "title": "Dark chocolate and sea-salt sablés",
+    "path": "images/albury-produce/individual/p22.webp",
+    "kind": "pantry",
+    "description": "biscuits. Coffee, late evenings and take-home food",
+    "visible_details": "Dark round biscuits stack behind the label, with loose white flecks visible on their edges. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P22"
+  },
+  {
+    "id": "images.albury.produce.individual.p23",
+    "title": "Rosemary and smoked-salt almonds",
+    "path": "images/albury-produce/individual/p23.webp",
+    "kind": "pantry",
+    "description": "bar snacks. Bar and rec-room service",
+    "visible_details": "Whole reddish-brown almonds show through a tall wide jar above and below the label. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P23"
+  },
+  {
+    "id": "images.albury.produce.individual.p24",
+    "title": "Lime-leaf and chilli cashews",
+    "path": "images/albury-produce/individual/p24.webp",
+    "kind": "pantry",
+    "description": "bar snacks. Bar and informal gatherings",
+    "visible_details": "Pale curved cashews with toasted edges are packed into a tall clear jar. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P24"
+  },
+  {
+    "id": "images.albury.produce.individual.p25",
+    "title": "Cocktail cherries",
+    "path": "images/albury-produce/individual/p25.webp",
+    "kind": "pantry",
+    "description": "bar garnish. Bar garnish; separate from black-cherry confiture",
+    "visible_details": "A squat jar of glossy dark red cherries in nearly black syrup. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P25"
+  },
+  {
+    "id": "images.albury.produce.individual.p26",
+    "title": "Vanilla syrup",
+    "path": "images/albury-produce/individual/p26.webp",
+    "kind": "pantry",
+    "description": "syrup. Mixed drinks, milkshakes and desserts",
+    "visible_details": "Clear amber syrup in a small round-shouldered bottle. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P26"
+  },
+  {
+    "id": "images.albury.produce.individual.p27",
+    "title": "Ginger and lemongrass cordial",
+    "path": "images/albury-produce/individual/p27.webp",
+    "kind": "pantry",
+    "description": "cordial. Alcohol-free drinks and cocktail components",
+    "visible_details": "A translucent pale straw cordial, slightly cloudy at the bottom. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P27"
+  },
+  {
+    "id": "images.albury.produce.individual.p28",
+    "title": "Passion-fruit and lime cordial",
+    "path": "images/albury-produce/individual/p28.webp",
+    "kind": "pantry",
+    "description": "cordial. Alcohol-free drinks and cocktail components",
+    "visible_details": "A saturated golden-yellow liquid in a clear short-necked bottle. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P28"
+  },
+  {
+    "id": "images.albury.produce.individual.p29",
+    "title": "Vanilla-bean ice cream",
+    "path": "images/albury-produce/individual/p29.webp",
+    "kind": "pantry",
+    "description": "ice cream. Affogato, fruit, tarts and late-night bowls",
+    "visible_details": "An open black tub with pale scooped ridges and tiny dark flecks. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P29"
+  },
+  {
+    "id": "images.albury.produce.individual.p30",
+    "title": "Dark-chocolate ice cream",
+    "path": "images/albury-produce/individual/p30.webp",
+    "kind": "pantry",
+    "description": "ice cream. Desserts and informal late-night service",
+    "visible_details": "An open tub of deep brown ice cream with rough folds across the surface. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P30"
+  },
+  {
+    "id": "images.albury.produce.individual.p31",
+    "title": "Elderflower and lemon cordial",
+    "path": "images/albury-produce/individual/p31.webp",
+    "kind": "pantry",
+    "description": "cordial. Floral, light afternoon drinks and sparkling-water service",
+    "visible_details": "Light honey-coloured liquid with a clear band at the neck. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P31"
+  },
+  {
+    "id": "images.albury.produce.individual.p32",
+    "title": "Raspberry and lemon verbena cordial",
+    "path": "images/albury-produce/individual/p32.webp",
+    "kind": "pantry",
+    "description": "cordial. Fragrant berry drinks, terrace lunches and alcohol-free aperitifs",
+    "visible_details": "Clear raspberry-red liquid, brightest at the foot of the bottle. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P32"
+  },
+  {
+    "id": "images.albury.produce.individual.p33",
+    "title": "Blackcurrant and bay cordial",
+    "path": "images/albury-produce/individual/p33.webp",
+    "kind": "pantry",
+    "description": "cordial. Deeper fruit drinks alongside food and bar service",
+    "visible_details": "Dark purple cordial with a red glint at the shoulder. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P33"
+  },
+  {
+    "id": "images.albury.produce.individual.p34",
+    "title": "Albury brown sauce",
+    "path": "images/albury-produce/individual/p34.webp",
+    "kind": "pantry",
+    "description": "house sauces. Bacon and sausage sandwiches, cooked breakfasts, pies and late suppers; the partner to the ketchup",
+    "visible_details": "A narrow brown sauce bottle with a dark cap and a clear neck. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P34"
+  },
+  {
+    "id": "images.albury.produce.individual.p35",
+    "title": "Espelette chilli sauce",
+    "path": "images/albury-produce/individual/p35.webp",
+    "kind": "pantry",
+    "description": "house sauces. Eggs, sandwiches, grilled meat and anything that wants heat",
+    "visible_details": "Scarlet-orange sauce fills a tall black-capped bottle just into its neck. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P35"
+  },
+  {
+    "id": "images.albury.produce.individual.p36",
+    "title": "Salted caramel sauce",
+    "path": "images/albury-produce/individual/p36.webp",
+    "kind": "pantry",
+    "description": "house sauces. Pancakes, yoghurt, ice cream and late-night spoons",
+    "visible_details": "Smooth copper-brown sauce in a wide low jar. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P36"
+  },
+  {
+    "id": "images.albury.produce.individual.p37",
+    "title": "Chocolate fudge sauce",
+    "path": "images/albury-produce/individual/p37.webp",
+    "kind": "pantry",
+    "description": "house sauces. Ice cream, pancakes, fruit and late evenings",
+    "visible_details": "Glossy dark brown sauce shows around the edges of a nearly black label. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P37"
+  },
+  {
+    "id": "images.albury.produce.individual.p38",
+    "title": "Cherry and bourbon swirl ice cream",
+    "path": "images/albury-produce/individual/p38.webp",
+    "kind": "pantry",
+    "description": "ice cream. Vanilla-bean base swirled with P05 bourbon and black cherry confiture, Hatfield bourbon credited; late-night bowls and desserts",
+    "visible_details": "A strong purple-red spiral cuts across the pale surface of the open tub. The dark label has gold lettering and the house emblem.",
+    "pantry_id": "P38"
+  },
+  {
+    "id": "images.albury.produce.individual.seasonal.rhubarb.orange.cordial",
+    "title": "Rhubarb and orange cordial",
+    "path": "images/albury-produce/individual/seasonal-rhubarb-orange-cordial.webp",
+    "kind": "pantry",
+    "description": "cordial. ",
+    "visible_details": "A translucent warm coral cordial with a slightly deeper pink base. The bottle has a gold cap and pale Albury label."
+  },
+  {
+    "id": "images.albury.produce.individual.seasonal.blackberry.apple.cordial",
+    "title": "Blackberry and apple cordial",
+    "path": "images/albury-produce/individual/seasonal-blackberry-apple-cordial.webp",
+    "kind": "pantry",
+    "description": "cordial. ",
+    "visible_details": "Very dark berry-purple liquid with a narrow ruby edge at the neck. The bottle has a gold cap and pale Albury label."
+  },
+  {
+    "id": "images.albury.produce.individual.p39",
+    "title": "White peach and thyme cordial",
+    "path": "images/albury-produce/individual/p39.webp",
+    "kind": "pantry",
+    "description": "cordial. Chilled still or sparkling water, summer aperitifs and cocktails",
+    "visible_details": "A pale peach tint in a clear bottle with rounded shoulders. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P39"
+  },
+  {
+    "id": "images.albury.produce.individual.p40",
+    "title": "Pink grapefruit and rosemary cordial",
+    "path": "images/albury-produce/individual/p40.webp",
+    "kind": "pantry",
+    "description": "cordial. Chilled sparkling water, aperitifs and cocktails",
+    "visible_details": "Pink-orange liquid catches the light along one side of the glass. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P40"
+  },
+  {
+    "id": "images.albury.produce.individual.p41",
+    "title": "Pear and green cardamom cordial",
+    "path": "images/albury-produce/individual/p41.webp",
+    "kind": "pantry",
+    "description": "cordial. Still or sparkling water, tea-based zero-proof drinks and cocktails",
+    "visible_details": "A light straw-green cordial in a small transparent bottle. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P41"
+  },
+  {
+    "id": "images.albury.produce.individual.p42",
+    "title": "Demerara syrup",
+    "path": "images/albury-produce/individual/p42.webp",
+    "kind": "pantry",
+    "description": "syrup. Old Fashioneds, iced coffee and alcohol-free bar drinks",
+    "visible_details": "A deep clear amber syrup with dark gold edges. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P42"
+  },
+  {
+    "id": "images.albury.produce.opening.range.12.house.drinks",
+    "title": "New House Cordials & Syrup",
+    "path": "images/albury-produce/opening-range/12-house-drinks.webp",
+    "kind": "pantry",
+    "description": "P39–P42 · White peach and thyme, pink grapefruit and rosemary, and pear and green cardamom cordials, plus demerara syrup. Short clear Albury drinks bottles with gold caps and ivory/bottle-green front labels; Crispin specifies the drinks and Rafael’s kitchen makes them.",
+    "visible_details": "Four cream-labelled bottles in a straight row, pale peach, pink, pale gold and amber from left to right."
+  },
+  {
+    "id": "images.albury.produce.individual.p43",
+    "title": "Sorrento lemon cordial",
+    "path": "images/albury-produce/individual/p43.webp",
+    "kind": "pantry",
+    "description": "cordial. Lemon soda, long gin or vodka drinks and alcohol-free aperitifs",
+    "visible_details": "A very pale cloudy lemon cordial, almost clear at the shoulder. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P43"
+  },
+  {
+    "id": "images.albury.produce.individual.p44",
+    "title": "Blood orange cordial",
+    "path": "images/albury-produce/individual/p44.webp",
+    "kind": "pantry",
+    "description": "cordial. Blood-orange soda, spritz-style drinks and citrus aperitifs",
+    "visible_details": "A vivid red-orange drink in a small round-shouldered bottle. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P44"
+  },
+  {
+    "id": "images.albury.produce.individual.p45",
+    "title": "Lime cordial",
+    "path": "images/albury-produce/individual/p45.webp",
+    "kind": "pantry",
+    "description": "cordial. Lime and soda, Gimlet-style cocktails and long drinks",
+    "visible_details": "An almost colourless liquid with a faint green-yellow cast. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P45"
+  },
+  {
+    "id": "images.albury.produce.individual.p46",
+    "title": "Sweet orange cordial",
+    "path": "images/albury-produce/individual/p46.webp",
+    "kind": "pantry",
+    "description": "cordial. Orange soda, breakfast or terrace drinks and alcohol-free aperitifs",
+    "visible_details": "A strong golden-orange liquid with a bright transparent band at the base. The bottle has a gold cap and pale Albury label.",
+    "pantry_id": "P46"
+  },
+  {
+    "id": "images.albury.house.items.travel.39.guest.drinkware.gifts.full.colour",
+    "title": "Travel Cup & Reusable Bottle Gifts",
+    "path": "images/albury-house-items/travel/39-guest-drinkware-gifts-full-colour.webp",
+    "kind": "hospitality",
+    "description": "Fresh personal gift stock: an Albury travel coffee cup and reusable bottle, offered separately or together. A guest keeps the gifted items and their box; loaned household drinkware remains with the house.",
+    "visible_details": "A green travel cup and tall navy bottle stand beside a burgundy-lined fitted box and small card."
+  },
+  {
+    "id": "images.albury.house.items.travel.39.guest.drinkware.gifts.white.led",
+    "title": "Travel Cup & Reusable Bottle Gifts — white-led",
+    "path": "images/albury-house-items/travel/39-guest-drinkware-gifts-white-led.webp",
+    "kind": "hospitality",
+    "description": "Fresh personal gift stock: an Albury travel coffee cup and reusable bottle, offered separately or together. A guest keeps the gifted items and their box; loaned household drinkware remains with the house.",
+    "visible_details": "The same two vessel shapes in white sit beside an ivory fitted case and card, on dark stone."
+  },
+  {
+    "id": "images.albury.house.items.travel.40.guest.stationery.pack.full.colour",
+    "title": "Guest Stationery Pack",
+    "path": "images/albury-house-items/travel/40-guest-stationery-pack-full-colour.webp",
+    "kind": "hospitality",
+    "description": "A complete take-home folio: A5 and pocket notebooks, pen, pencil, writing paper, envelopes, correspondence cards, two postcards and bookmark. The folio belongs to the guest; the room correspondence folder stays.",
+    "visible_details": "Burgundy, forest-green and navy leather pieces appear alongside pale writing cards and a gold pen."
+  },
+  {
+    "id": "images.albury.house.items.travel.40.guest.stationery.pack.white.led",
+    "title": "Guest Stationery Pack — white-led",
+    "path": "images/albury-house-items/travel/40-guest-stationery-pack-white-led.webp",
+    "kind": "hospitality",
+    "description": "A complete take-home folio: A5 and pocket notebooks, pen, pencil, writing paper, envelopes, correspondence cards, two postcards and bookmark. The folio belongs to the guest; the room correspondence folder stays.",
+    "visible_details": "An open cream folio, pale notebook, envelopes and matching small cards are laid out across the dark tabletop."
+  },
+  {
+    "id": "images.albury.house.items.travel.41.selected.house.gifts.full.colour",
+    "title": "Selected House Gifts",
+    "path": "images/albury-house-items/travel/41-selected-house-gifts-full-colour.webp",
+    "kind": "hospitality",
+    "description": "Fresh boxed candle, mug, coaster set, larger notebook and waffle robe available as thoughtful selected gifts. This is a choice of gifts, not a compulsory bundle or used room equipment.",
+    "visible_details": "A dark green garment tied with ivory ribbon, a green mug, burgundy book and small cases share a wooden table."
+  },
+  {
+    "id": "images.albury.house.items.travel.41.selected.house.gifts.white.led",
+    "title": "Selected House Gifts — white-led",
+    "path": "images/albury-house-items/travel/41-selected-house-gifts-white-led.webp",
+    "kind": "hospitality",
+    "description": "Fresh boxed candle, mug, coaster set, larger notebook and waffle robe available as thoughtful selected gifts. This is a choice of gifts, not a compulsory bundle or used room equipment.",
+    "visible_details": "A white belted garment is folded beside cream drinkware, stationery and a small square box."
+  },
+  {
+    "id": "images.albury.house.items.travel.42.take.home.food.hamper.full.colour",
+    "title": "Take-Home Food Hamper",
+    "path": "images/albury-house-items/travel/42-take-home-food-hamper-full-colour.webp",
+    "kind": "hospitality",
+    "description": "An example take-home food hamper: Seville marmalade, Hatfield bourbon and black cherry confiture, house mustard, rye crackers, shortbread and rosemary almonds. This gift basket and its contents belong to the recipient; selection and food handling suit the journey.",
+    "visible_details": "A wicker case with a dark green lined lid holds five dark-labelled jars and a card tucked at the side."
+  },
+  {
+    "id": "images.albury.house.items.travel.42.take.home.food.hamper.white.led",
+    "title": "Take-Home Food Hamper — white-led",
+    "path": "images/albury-house-items/travel/42-take-home-food-hamper-white-led.webp",
+    "kind": "hospitality",
+    "description": "An example take-home food hamper: Seville marmalade, Hatfield bourbon and black cherry confiture, house mustard, rye crackers, shortbread and rosemary almonds. This gift basket and its contents belong to the recipient; selection and food handling suit the journey.",
+    "visible_details": "The jars are set against ivory lining in a wicker case beside a lamp and stacked dark books."
+  },
+  {
+    "id": "images.albury.house.items.travel.43.arrival.welcome.hamper.full.colour",
+    "title": "Overnight Arrival Hamper",
+    "path": "images/albury-house-items/travel/43-arrival-welcome-hamper-full-colour.webp",
+    "kind": "hospitality",
+    "description": "Overnight welcome: Limestone Springs still and sparkling water in their original blue packaging; shortbread, chocolate sablés, rosemary almonds and seasonal fruit, with a complete guest stationery pack alongside. Food, drinks and stationery are for the guest; the lined wicker basket stays with the room.",
+    "visible_details": "Two tall water bottles stand behind small jars and red fruit. Dark stationery is arranged separately beside the bed."
+  },
+  {
+    "id": "images.albury.house.items.travel.43.arrival.welcome.hamper.white.led",
+    "title": "Overnight Arrival Hamper — white-led",
+    "path": "images/albury-house-items/travel/43-arrival-welcome-hamper-white-led.webp",
+    "kind": "hospitality",
+    "description": "Overnight welcome: Limestone Springs still and sparkling water in their original blue packaging; shortbread, chocolate sablés, rosemary almonds and seasonal fruit, with a complete guest stationery pack alongside. Food, drinks and stationery are for the guest; the lined wicker basket stays with the room.",
+    "visible_details": "An ivory-lined wicker case holds water, small jars and fruit, with a matching pale writing set alongside."
+  },
+  {
+    "id": "images.albury.gifts.sweet",
+    "title": "Four-Jar Sweet Hamper",
+    "path": "images/albury-gifts/albury-four-jar-sweet-hamper.webp",
+    "kind": "hospitality",
+    "description": "Exactly four select sweet jars in a compact natural-wicker hamper, with bottle-green linen, oxblood binding, brown leather straps and a gold house mark inside the lid. An ivory FROM ALBURY card carries Alex’s message when established.",
+    "visible_details": "Four jars in two rows sit in a small green-lined wicker case. Orange and deep red preserves show around the labels."
+  },
+  {
+    "id": "images.albury.gifts.savoury",
+    "title": "Four-Jar Savoury Hamper",
+    "path": "images/albury-gifts/albury-four-jar-savoury-hamper.webp",
+    "kind": "hospitality",
+    "description": "Exactly four select savoury jars in a compact natural-wicker hamper, with bottle-green linen, oxblood binding, brown leather straps and a gold house mark inside the lid. Fitted protective glass compartments and an ivory FROM ALBURY card.",
+    "visible_details": "Four dark-labelled jars sit in two rows beneath a green lid. A folded card is tucked over the right edge."
+  },
+  {
+    "id": "images.albury.gifts.biscuits",
+    "title": "Bethan’s Biscuit Tin",
+    "path": "images/albury-gifts/albury-bethan-biscuit-tin.webp",
+    "kind": "hospitality",
+    "description": "Fresh shallow rectangular metal tin in satin bottle green, with a fine gold border and architectural house mark on the removable ALBURY / BETHAN’S BISCUITS lid. Parchment-lined single layer of Bethan’s selected biscuits, separate from the shared guest-lounge tin.",
+    "visible_details": "Four sections of a low green tin hold pale fingers, dark rounds, golden biscuits and jam-centred rounds. The lid stands alongside."
+  },
+  {
+    "id": "images.albury.gifts.quiet-evening",
+    "title": "The Quiet Evening — House Candle and Biscuit Tin",
+    "path": "images/albury-gifts/albury-house-candle-and-biscuit-tin.webp",
+    "kind": "hospitality",
+    "description": "Bottle-green rigid presentation box with one fresh boxed house-scent candle in its established matte charcoal ceramic vessel and one Bethan’s single-layer biscuit tin. No new fragrance is assigned.",
+    "visible_details": "A dark green presentation box holds a candle in a fitted compartment and a separate open assortment of biscuits."
+  },
+  {
+    "id": "images.albury.gifts.breakfast",
+    "title": "The Breakfast Parcel",
+    "path": "images/albury-gifts/albury-breakfast-parcel.webp",
+    "kind": "hospitality",
+    "description": "Bottle-green rigid presentation box with exactly two preserve jars, one jar of house toasted-oat, almond and seed granola and one fresh Albury ceramic mug. Pictured mug is bottle green with an ivory interior and gold house mark.",
+    "visible_details": "A green mug, tall jar of granola and two shorter jars fit inside a cream-lined green box."
+  },
+  {
+    "id": "images.albury.gifts.cordial-pair",
+    "title": "The Cordial Pair",
+    "path": "images/albury-gifts/albury-cordial-pair-gift.webp",
+    "kind": "hospitality",
+    "description": "Bottle-green fitted presentation box with two alcohol-free cordial bottles, two fresh etched highball tumblers, two house coasters, an ivory serving card and Alex’s note. Dedicated sealed gift batches can travel by ordinary courier or post without cold packing.",
+    "visible_details": "Two small red and peach bottles share a fitted case with green and burgundy pieces and two small square items.",
+    "url": "https://albury-house.vercel.app/images/albury-gifts/albury-cordial-pair-gift.webp?v=2"
+  }
+]

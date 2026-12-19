@@ -23,8 +23,8 @@ async function post(body: unknown) {
 test("MCP advertises the complete read-only Albury toolset", async () => {
   const response = await post({ jsonrpc: "2.0", id: 1, method: "tools/list", params: {} });
   const names = response.result.tools.map((tool: { name: string }) => tool.name);
-  assert.equal(names.length, 32);
-  for (const name of ["list_special_menus", "get_special_menu", "get_room", "list_household_staff", "get_menu_for_date", "list_pantry_items", "list_signature_bakes", "list_cordial_serves", "get_image", "get_events_for_date", "list_outdoor_areas", "get_outdoor_area", "get_forecast"]) assert.ok(names.includes(name), name);
+  assert.equal(names.length, 39);
+  for (const name of ["get_room_visual_description","get_room_perspective","get_visual_transition","get_alex_visual_description","get_working_scene","get_food_visual_description","get_visual_scene", "list_special_menus", "get_special_menu", "get_room", "list_household_staff", "get_menu_for_date", "list_pantry_items", "list_signature_bakes", "list_cordial_serves", "get_image", "get_events_for_date", "list_outdoor_areas", "get_outdoor_area", "get_forecast"]) assert.ok(names.includes(name), name);
 });
 
 test("MCP counts seven floors and exposes the garden separately", async () => {
@@ -187,4 +187,52 @@ test("MCP resolves each service landing to its requested floor", async () => {
   const ambiguous = await call({room_id:"rear-service-landing"});
   assert.equal(ambiguous.isError,true);
   assert.match(JSON.stringify(ambiguous),/Ambiguous room/);
+});
+
+test("visual tools return independent references and the real story-date menu",async()=>{
+  const query = async(name:string,args:Record<string,unknown>)=>(await post({jsonrpc:"2.0",id:name,method:"tools/call",params:{name,arguments:args}})).result;
+  const call=async(name:string,args:Record<string,unknown>)=>{
+    const r=await query(name,args);
+    assert.ok(!r.isError,JSON.stringify(r).slice(0,300));
+    return r.structuredContent;
+  };
+  const club=await call("get_room_visual_description",{room_id:"bar-games-room",configuration:"speakeasy",detail:"full"});
+  assert.equal(club.photo_count,5);
+  assert.equal(club.perspectives.length,5);
+  assert.match(club.perspectives[0].description,/Eighteen oxblood/);
+  assert.ok(!JSON.stringify(club).includes("club-night"));
+  const reverse=await call("get_room_perspective",{room_id:"bar-games-room",perspective:"from the stage"});
+  assert.match(reverse.description,/brass handles/);
+  const route=await call("get_visual_transition",{from_room_id:"new-main-stair-hall",to_room_id:"bar-games-room"});
+  assert.equal(route.steps[0].room_id,"club-lobby");
+  assert.match(route.steps[0].note,/enclosed/);
+  const invalid=await query("get_room_visual_description",{room_id:"rear-service-landing"});
+  assert.ok(invalid.isError);
+  const alex=await call("get_alex_visual_description",{location:"principal-kitchen-breakfast-room",query:"Rafael",detail:"full"});
+  assert.equal(alex.total,2);
+  assert.ok(alex.items.some((p:{image_id:string})=>p.image_id==="alex.kitchen-pass-with-rafael"));
+  const work=await call("get_working_scene",{room_id:"principal-kitchen-breakfast-room",activity:"morning-prep"});
+  assert.equal(work.items[0].staff.length,4);
+  const dish=await call("get_food_visual_description",{dish_id:"L01",date:"2025-12-19",detail:"full"});
+  assert.equal(dish.items[0].matches_photo_season,false);
+  assert.equal(dish.items[0].photo_season,"Late summer");
+  assert.match(dish.items[0].seasonal_versions.Winter,/endive/);
+  const scene=await call("get_visual_scene",{room_id:"principal-kitchen-breakfast-room",date:"2025-08-14",time:"08:30",characters:["alex","rafael-bellocq"],include:["architecture","working_activity","character_references","food","lighting"]});
+  assert.ok(scene.architecture.photo_count>=10);
+  assert.equal(scene.food.meal_filter,"Breakfast");
+  assert.match(scene.food.breakfast,/Bethan/);
+  assert.equal(scene.food.kitchen_lead,"Rafael Bellocq");
+  assert.equal(scene.working_activity[0].activity,"morning-prep");
+  assert.ok(scene.character_references.photographs.length);
+  assert.ok(scene.lighting.observations.length);
+  for (const [kind,total] of [["alex",70],["work",19]] as const) {
+    const found=await call("search_images",{kind,limit:1});
+    assert.equal(found.total,total);
+    const photo=await call("get_image",{image:found.items[0].id,include_data:false});
+    assert.ok(photo.visible_details.length>25);
+  }
+  const future=await call("get_visual_scene",{room_id:"bar-games-room",date:"2028-12-01",include:["food","lighting"]});
+  assert.equal(future.food.calendar_covered,false);
+  assert.equal(future.lighting.weather,null);
+  assert.ok(!future.architecture);
 });

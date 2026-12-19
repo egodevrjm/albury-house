@@ -1,0 +1,30 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { statSync,readFileSync } from "node:fs";
+import { visualImages } from "../lib/visual-images.js";
+import { getImage } from "../lib/albury-data.js";
+import { roomVisual, foodVisual, alexVisual, workingScene,transition } from "../lib/visuals.js";
+test("every visual reference resolves to the authored description and packaged image",()=>{
+  assert.equal(new Set(visualImages.map(v=>v.id)).size,307);
+  assert.equal(new Set(visualImages.map(v=>v.path)).size,307);
+  assert.equal(alexVisual({}).total,70);
+  assert.equal(workingScene({}).total,19);
+  assert.equal(foodVisual({}).total,218);
+  assert.equal(visualImages.filter(v=>v.dish_id).length,96);
+  assert.equal(visualImages.filter(v=>v.pantry_id).length,46);
+  const gallery=readFileSync("alex-around-albury/index.html","utf8");
+  for(const row of visualImages){
+    assert.ok(statSync(row.path).size>0,row.path);
+    assert.ok(row.visible_details.length>=25,row.id);
+    if(row.kind==="alex")assert.ok(gallery.includes(row.path.slice("alex-around-albury/".length)));
+    const img=getImage(row.id);
+    assert.equal(img?.visible_details,row.visible_details,row.id);
+    if(row.room_id)assert.ok(roomVisual({room_id:row.room_id,floor_id:row.floor_id}).photo_count>0);
+  }
+  const photos=JSON.parse(readFileSync("site/data/public/tour-photographs.json","utf8"));
+  for(const p of photos){
+    const room=roomVisual({room_id:p.room_id,floor_id:p.floor_id,configuration:p.configuration,detail:"full"});
+    assert.ok(room.perspectives.some(v=>v.image_id===p.image_id),p.image_id);
+  }
+  assert.equal(transition({from_room_id:"new-main-stair-hall",to_room_id:"25-metre-lap-pool"}).route_documented,false);
+});
