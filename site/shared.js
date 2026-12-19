@@ -65,8 +65,8 @@ const house=navigation.house;
 const bar=document.createElement('div');bar.className='albury-bar';
 const sectionGroup=(name,items,kind)=>`<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
 bar.innerHTML=`<a class="albury-wordmark" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${navigation.primary.map(link).join('')}<details class="albury-house-menu${house.includes(activeId)?' is-current':''}"><summary>The house</summary><div class="albury-house-links">${house.map(link).join('')}</div></details>${sectionGroup('Food &amp; Drink',navigation.food,'food')}${sectionGroup('Your stay',navigation.stay,'stay')}${navigation.services.map(link).join('')}</nav>
-<details class="albury-house-menu albury-story-date"><summary><span>Story date</span> <time></time></summary>
-<div class="albury-date-panel"><label>Choose the story date<input type="date" required></label><button type="button">Return to opening day</button></div></details>`;
+<details class="albury-house-menu albury-story-date"><summary><span>Date</span> <time></time></summary>
+<div class="albury-date-panel"><label>Choose a date<input type="date" required></label><button type="button">Reset date</button></div></details>`;
 if(inArchive) for(const link of bar.querySelectorAll('a[href]')) {
   link.href = new URL(link.getAttribute('href'),location.origin + '/').href;
 }
@@ -105,7 +105,7 @@ document.addEventListener('click',event=>{
 
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=menus.find(menu=>menu.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(toggle.getAttribute('aria-expanded')==='true'){toggle.click();toggle.focus()}});
 function updateCurrent(){
-  const staySection=page==='ALBURY_CULINARY_MENU.html'&&['#hospitality','#team','#service'].includes(location.hash);
+  const staySection=(activeId==='house-guide' && /^#(?:privacy|keeps|late|photographs|staff(?:-|$))/.test(location.hash)) || page==='ALBURY_CULINARY_MENU.html'&&['#hospitality','#team','#service'].includes(location.hash);
   const foodCollection=page==='ALBURY_HOUSE_COLLECTIONS.html'&&/^#(?:produce|baking)(?:\/|$)/.test(location.hash);
   bar.querySelector('[data-nav-group="food"]').classList.toggle('is-current',foodCollection||page==='ALBURY_GIFTS.html'||(!staySection&&(activeId==='kitchen'||current?.id==='weekly-menus'||page==='ALBURY_PANTRY_ITEMS.html')));
   bar.querySelector('[data-nav-group="stay"]').classList.toggle('is-current',staySection||page==='ALBURY_GIFTS.html');

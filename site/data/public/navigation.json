@@ -14,7 +14,6 @@
     "alex-around-albury",
     "cedars",
     "house-collections",
-    "house-style",
     "house-at-work"
   ],
   "services": [
@@ -55,7 +54,7 @@
   "stay": [
     {
       "label": "Guest welcome",
-      "href": "ALBURY_CULINARY_MENU.html#hospitality"
+      "href": "ALBURY_HOUSE_GUIDE.html#privacy"
     },
     {
       "label": "Gifts from Albury",

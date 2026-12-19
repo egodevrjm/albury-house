@@ -1,57 +1,97 @@
-(() => {
-  'use strict';
-  const staff = window.ALBURY_CONTENT?.staff;
-  if (!staff) throw new Error('Albury staff content is unavailable. Run site/build_content.py.');
-  const esc = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[character]);
-  const legacyIds = {'ottilie-marchant':'staff-ottilie','kit-peverell':'staff-kit'};
-  const initials = name => name.replace(/[“”]/g, '').split(/\s+/).map(part => part[0]).slice(0, 2).join('');
-  const personCard = person => {
-    const portrait = person.image
-      ? `<img class="staff-photo" src="${esc(person.image)}" alt="${esc(person.imageAlt || `Portrait of ${person.name}`)}" loading="lazy" decoding="async">`
-      : `<div class="staff-initials" aria-label="Portrait not yet available">${esc(initials(person.name))}</div>`;
-    const details = [person.ageAtStoryOpen, person.gender, person.pronouns].filter(value => value !== null && value !== '').join(' · ');
-    const profile = [person.description, person.career ? `<span class="staff-career">${esc(person.career)}</span>` : ''].join('');
-    return `<article class="staff-card" id="${esc(legacyIds[person.id] || `staff-${person.id}`)}" data-staff-id="${esc(person.id)}">${portrait}<div class="staff-card-body"><span class="staff-name">${esc(person.name)}</span><span class="staff-role">${esc(person.role)}</span><span class="staff-remit">${esc(person.remit)}</span><details class="staff-profile"><summary>About</summary><strong>${esc(details)}</strong>${profile}</details></div></article>`;
-  };
-  const partnerCard = partner => `<article class="staff-partner" data-partner-id="${esc(partner.id)}"><span class="staff-name">${esc(partner.name)}</span><span class="staff-role">${esc(partner.type)}</span><span class="staff-remit">${esc(partner.remit)}</span></article>`;
-  const departmentOrder = [...new Set(staff.people.map(person => person.department))];
-  const directory = document.querySelector('.staff-directory');
-  directory.innerHTML = `<div class="staff-tools"><label>Find a person<input id="staff-search" type="search" placeholder="Name, role or department"></label><label>Department<select id="staff-department"><option value="all">All departments</option>${departmentOrder.map(department => `<option value="${esc(department)}">${esc(department)}</option>`).join('')}</select></label><p id="staff-count" role="status"></p></div><div id="staff-groups">${departmentOrder.map(department => `<section class="staff-group" data-department="${esc(department)}"><h3 class="staff-group-title">${esc(department)}</h3><div class="staff-rows">${staff.people.filter(person => person.department === department).map(personCard).join('')}</div></section>`).join('')}</div>`;
-  const partnerDirectory = document.querySelector('#external-partner-directory');
-  if (partnerDirectory) partnerDirectory.innerHTML = staff.servicePartners.map(partnerCard).join('');
-
-  const sections = [...document.querySelectorAll('[data-guide-section]')];
-  const groups = [...document.querySelectorAll('.staff-group')];
-  const department = document.querySelector('#staff-department');
-  const search = document.querySelector('#staff-search');
-  function filter() {
-    let count = 0;
-    const query = search.value.trim().toLocaleLowerCase();
-    groups.forEach(group => {
-      let matches = 0;
-      group.querySelectorAll('.staff-card').forEach(card => {
-        card.hidden = (department.value !== 'all' && department.value !== group.dataset.department) || !(`${card.textContent} ${group.dataset.department}`).toLocaleLowerCase().includes(query);
-        if (!card.hidden) { matches += 1; count += 1; }
-      });
-      group.hidden = matches === 0;
-    });
-    document.querySelector('#staff-count').textContent = count ? `${count} people shown` : 'No matching staff. Try another name or department.';
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const {people,servicePartners}=window.ALBURY_CONTENT.staff;
+const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').trim();
+const h=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
+const aliases={'ottilie-marchant':'ottilie','kit-peverell':'kit'};
+const staffId=id=>'staff-'+(aliases[id]||id);
+const select=$('#staff-department'), query=$('#staff-search');
+const departments=[...new Set(people.map(p=>p.department))];
+departments.forEach(d=>select.add(new Option(d,d)));
+const localPortraits=new Map(all('.staff-directory img[data-person]').map(img=>[img.dataset.person,img.getAttribute('src')]));
+const viewer=document.createElement('dialog');
+viewer.className='portrait-viewer';
+viewer.setAttribute('aria-labelledby','portrait-name');
+viewer.innerHTML='<button autofocus type="button">Close</button><img alt=""><h3 id="portrait-name"></h3><p></p>';
+document.body.append(viewer);
+viewer.querySelector('button').onclick=()=>viewer.close();
+viewer.onclick=e=>{if(e.target===viewer && (e.clientX<viewer.getBoundingClientRect().left||e.clientX>viewer.getBoundingClientRect().right||e.clientY<viewer.getBoundingClientRect().top||e.clientY>viewer.getBoundingClientRect().bottom))viewer.close()};
+$('.staff-directory').addEventListener('click',e=>{
+ const button=e.target.closest('.portrait');
+ if(!button)return;
+ const record=people.find(p=>p.id===button.closest('.staff-card').dataset.staffId);
+ const img=viewer.querySelector('img');
+ img.src=button.querySelector('img').src;
+ img.alt=record.imageAlt||record.name;
+ viewer.querySelector('h3').textContent=record.name;
+ viewer.querySelector('p').textContent=record.role;
+ viewer.showModal()
+});
+$('.staff-directory').innerHTML=departments.map(d=>`<section class="team"><h3>${h(d)}</h3><div class="directory-list">${people.filter(p=>p.department===d).map(p=>`<div class="staff-card" tabindex="-1" id="${staffId(p.id)}" data-staff-id="${h(p.id)}">${p.image?`<button type="button" class="portrait" aria-label="Enlarge portrait of ${h(p.name)}"><img loading="lazy" alt="${h(p.imageAlt||p.name)}" src="${h(localPortraits.get(p.id)||p.image)}"></button>`:''}<div><h4>${h(p.name)}</h4><b>${h(p.role)}${p.employmentType==='scheduled specialist'?' · Visiting specialist':''}</b><p>${h(p.remit)}</p></div></div>`).join('')}</div></section>`).join('');
+$('#external-partner-directory').innerHTML=servicePartners.map(p=>`<section data-partner-id="${h(p.id)}"><h3>${h(p.name)}</h3><b>${h(p.type)}</b><p>${h(p.remit)}</p></section>`).join('');
+function filter(){
+ let count=0;
+ for(const group of all('.team')){
+  const d=group.querySelector('h3').textContent;let hits=0;
+  for(const card of group.querySelectorAll('.staff-card')){
+   card.hidden=!!((select.value&&select.value!==d)||!clean(card.textContent+' '+d).includes(clean(query.value)));
+   if(!card.hidden)hits++;
   }
-  function render() {
-    let id = decodeURIComponent(location.hash.replace(/^#\/?(?:guide\/)?/, '')) || 'overview';
-    id = id.replace(/^guide-/, '');
-    let person = document.getElementById(id);
-    if (!person && id.startsWith('staff-')) person = document.querySelector(`[data-staff-id="${CSS.escape(id.slice(6))}"]`);
-    if (person?.closest('#guide-staff')) id = 'staff';
-    if (!sections.some(section => section.dataset.guideSection === id)) id = 'overview';
-    sections.forEach(section => { section.hidden = section.dataset.guideSection !== id; });
-    document.querySelectorAll('.guide-tabs a').forEach(link => link.setAttribute('aria-current', link.hash === `#${id}` ? 'page' : 'false'));
-    document.title = `${id === 'overview' ? 'House guide' : document.querySelector(`#guide-${id} h2`).textContent} — Albury`;
-    if (person?.classList.contains('staff-card')) person.scrollIntoView();
-  }
-  search.addEventListener('input', filter);
-  department.addEventListener('change', filter);
-  window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
-  filter();
-  render();
+  group.hidden=!hits;count+=hits;
+ }
+ $('#staff-count').textContent=count?count+' of '+people.length+' people':'No matches. Try another name or department.';
+}
+select.onchange=query.oninput=filter;filter();
+const input=$('#find'),box=$('#results'), index=[];
+function add(name,href,terms=''){index.push({name,href,key:clean(name+' '+terms)})}
+const terms={privacy:'guest welcome overnight toiletries dressing gown robe slippers towel',operations:'lift steps stairs directions accessibility',work:'deliveries staff mews work',culinary:'kitchen dinner catering allergies food lunch',garden:'garden cedars suite arch',building:'house history design architecture',floors:'room tour level plan',style:'mark palette brand stationery printing logo colour colors',staff:'directory team help'};
+for(const tab of all('.guide-tabs a')){
+ const slug=tab.hash.slice(1);add(tab.textContent,tab.hash,terms[slug]||'');
+ for(const row of all('#guide-'+slug+' .entries section')){
+   if(!row.id)row.id=slug+'-'+index.length;
+   add(row.querySelector('h3').textContent,'#'+row.id,row.textContent);
+ }
+}
+for(const a of all('.levels h3 a,.style-jump a'))add(a.textContent,a.getAttribute('href'),a.closest('.levels section')?.textContent||'');
+for(const a of all('.paths a,.entries a:not([href^="#"])'))add(a.textContent.replace('↗','').trim(),a.getAttribute('href'));
+for(const p of people)add(p.name+' · '+p.role,'#'+staffId(p.id),p.department+' '+p.remit);
+for(const [i,p] of servicePartners.entries()){
+ const row=all('[data-partner-id]')[i];row.id='partner-'+p.id;add(p.name,'#'+row.id,p.type+' '+p.remit)
+}
+const close=()=>{box.hidden=true;input.value=''};
+input.oninput=()=>{
+ const s=clean(input.value);box.hidden=!s;if(!s)return;
+ const rank=o=>{const label=clean(o.name), parts=label.split(/\W+/);
+ if(terms[o.href.slice(1)]?.split(' ').includes(s))return 0;
+ return label===s?0:label.startsWith(s)?1:parts.some(v=>v===s||v===s+'s')?2:terms[o.href.slice(1)]?.split(' ').includes(s)?3:o.key.split(/\W+/).includes(s)?4:5};
+ const found=index.filter(o=>s.split(/\s+/).every(w=>o.key.includes(w))).sort((a,b)=>rank(a)-rank(b));
+ box.innerHTML=found.length?found.slice(0,14).map(o=>`<a href="${h(o.href)}">${h(o.name)}</a>`).join(''):'<p>No match. Try a person’s name or a room.</p>';
+};
+input.onkeydown=e=>{if(!box.hidden&&['Enter','ArrowDown'].includes(e.key)){e.preventDefault();const a=box.querySelector('a');if(a)e.key==='Enter'?a.click():a.focus()}};
+document.addEventListener('focusin',e=>{if(!e.target.closest('.finder'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden){close();input.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.finder')||e.target.closest('#results a'))close()});
+function route(){
+ if(location.hash==='#guide-content'){ $('#guide-content').focus();return; }
+ let key=location.hash.replace(/^#\/?(?:guide\/)?/,'').replace(/^guide-/,'');
+ try{key=decodeURIComponent(key)}catch{key='overview'}
+ key=({'house-style':'style','hospitality':'privacy','welcome':'privacy','your-stay':'privacy','content':'overview'})[key]||key;
+ if(key.startsWith('staff-'))key=staffId(key.slice(6));
+ const target=document.getElementById(key);
+ const section=target?.closest('[data-guide-section]')||document.getElementById('guide-'+key)||$('#guide-overview');
+ const chapter=section.dataset.guideSection;
+ if(!chapter)return;
+ close();
+ all('[data-guide-section]').forEach(el=>el.hidden=el!==section);
+ all('.guide-tabs a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+chapter?'page':'false'));
+ const title=section.querySelector('h1,h2');document.title=title.textContent+' — Albury';
+ if(target?.classList.contains('staff-card')){query.value=select.value='';filter()}
+ if(target&&section.contains(target)){
+  target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({block:'start'});
+ }else{if(location.hash)title.focus({preventScroll:true});window.scrollTo(0,0)}
+}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const link=e.target.closest('a');if(link&&link.getAttribute('href')===location.hash&&location.hash)route()});
+route()
 })();
