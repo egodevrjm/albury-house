@@ -602,7 +602,7 @@ export function searchImages(input: { query?: string; kind?: string; offset?: nu
 }
 
 export function getImage(idOrPath: string) {
-  return currentCatalogue().images.find((item) => item.id === idOrPath || item.path === idOrPath || normalize(item.title) === normalize(idOrPath));
+  return tourPhotos.find(p => p.id === idOrPath || p.path === idOrPath || normalize(p.title) === normalize(idOrPath)) ?? currentCatalogue().images.find((item) => item.id === idOrPath || item.path === idOrPath || normalize(item.title) === normalize(idOrPath));
 }
 
 export function eventsForDate(date: string, category?: string) {
@@ -638,10 +638,10 @@ export function getDateContext(date: string) {
   return { date, menu: getMenuForDate(date), events: eventsForDate(date), weather: weatherByDate.has(date) ? getForecast(date) : null, weatherCoverage: { ...weather.coverage }, isStoryOpeningDate: date === STORY_DATE };
 }
 
-export function searchAlbury(input: { query: string; domains?: string[]; limit?: number }) {
+export function searchAlbury(input: { query: string; domains?: string[]; limit?: number }, roomSource: Dict[] = currentCatalogue().rooms) {
   const domains = new Set(input.domains?.length ? input.domains : ["rooms", "staff", "partners", "pantry", "collections", "food", "hospitality", "events"]);
   const records: Dict[] = [];
-  if (domains.has("rooms")) records.push(...currentCatalogue().rooms.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, artworks: item.artworks })));
+  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
@@ -655,3 +655,86 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
 
 export const testOnly = { menuPosition, allRooms: builtInCatalogue.rooms, allCollectionItems: builtInCatalogue.items,
   allImages: builtInCatalogue.images, events };
+
+// Keep the editor's source catalogue intact. The public MCP follows the curated
+// room tour and retains the separate guest house catalogue and its suite data.
+type TourPhoto = Dict & {
+  access: string; configuration?: unknown;
+  image_id: string; path: string; view: string; view_slug: string; visible_details: string;
+  floor_id: string; room_id: string; room_name: string; room_note: string; tour_url: string;
+};
+const tourPhotos = (requireJson("../site/data/public/tour-photographs.json") as TourPhoto[]).map(p => ({
+  ...p, id: p.image_id, kind: "room", title: p.view, description: p.visible_details, url: imageUrl(p.path),
+}));
+const tourIds = new Set(tourPhotos.map(p => p.id));
+const byRoom = new Map<string, typeof tourPhotos>();
+for (const p of tourPhotos) {
+  const key = p.floor_id + "/" + p.room_id;
+  byRoom.set(key, [...(byRoom.get(key) ?? []), p]);
+}
+
+export function searchPublishedImages(input: { query?: string; kind?: string; tour_only?: boolean; offset?: number; limit?: number }) {
+  const catalogue = currentCatalogue();
+  const guestPaths = new Set(catalogue.rooms.filter(r => r.sectionId === "cedars").flatMap(r => r.views.map(v => v.path)));
+  const images: Dict[] = input.tour_only ? tourPhotos : [
+    ...tourPhotos,
+    ...catalogue.images.filter(i => !tourIds.has(String(i.id)) && (i.kind !== "room" || guestPaths.has(i.path))),
+  ];
+  return paginate(images.filter(i => (!input.kind || input.kind === i.kind) && matches(i, input.query)), input.offset, input.limit);
+}
+
+function publicRooms() {
+  const catalogue = currentCatalogue();
+  const rooms: Dict[] = [];
+  for (const [key, photos] of byRoom) {
+    const p = photos[0]!;
+    const original = catalogue.rooms.find(r => r.sectionId === p.floor_id && r.localId === p.room_id);
+    const section = catalogue.sections.find(f => f.id === p.floor_id);
+    const outdoor = p.floor_id === "exterior";
+    const views = photos.map(v => ({
+      image_id: v.id, title: v.view, description: v.visible_details, path: v.path, imageUrl: v.url,
+      viewSlug: v.view_slug, tour_url: v.tour_url, access: v.access, configuration: v.configuration,
+    }));
+    rooms.push({
+      id: p.room_id, localId: p.room_id, sectionId: p.floor_id, sectionName: section?.name,
+      kind: section?.kind, floorId: outdoor ? null : p.floor_id, outdoorAreaId: outdoor ? p.floor_id : null,
+      ...original, name: p.room_name, description: p.room_note, access: p.access, views,
+      tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/" + key, viewCount: views.length,
+    });
+  }
+  return [...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[];
+}
+
+export function publishedRoom(id: string, floorId?: string) {
+  const original = getRoom(id, floorId);
+  if (original?.sectionId === "cedars") return original;
+  const selected = publicRooms().find(r => original ? original.id === r.id :
+    (!floorId || floorId === r.sectionId) && (r.id === id || r.sectionId + "/" + String(r.localId) === id || normalize(r.name) === normalize(id)));
+  return selected ? { ...original, ...selected } : original;
+}
+
+export function publishedRooms(input: Parameters<typeof listRooms>[0]) {
+  const id = input.outdoorAreaId ?? input.floorId;
+  const section = id && currentCatalogue().sections.find(f => matchesSection(f, id));
+  const rooms = publicRooms().filter(r => (!id || (section && section.id === r.sectionId)) && matches(r, input.query));
+  return paginate(rooms.map(({views, ...room}) => ({...room, primaryImage:(views as Dict[])[0]})), input.offset, input.limit);
+}
+
+export function publishedSection(section: Dict | undefined) {
+  if (!section || section.id === "cedars") return section;
+  const rooms = publicRooms().filter(r => r.sectionId === section.id);
+  return { ...section, uniqueRooms: rooms.length, views: rooms.reduce((n,r) => n + Number(r.viewCount),0),
+    ...(section.rooms ? { rooms } : {}) };
+}
+
+export function publishedSummary() {
+  const summary = getSummary();
+  const rooms = publicRooms();
+  return { ...summary, totals: { ...summary.totals, rooms: rooms.length,
+    roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
+    houseTourPhotographs: tourPhotos.length, images: searchPublishedImages({limit:1}).total } };
+}
+
+export function searchPublishedAlbury(input: Parameters<typeof searchAlbury>[0]) {
+  return searchAlbury(input, publicRooms());
+}

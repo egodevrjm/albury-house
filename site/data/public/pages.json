@@ -17,9 +17,14 @@
       "href": "ALBURY_HOUSE_TOUR.html"
     },
     {
+      "id": "alex-around-albury",
+      "label": "Alex around Albury",
+      "href": "alex-around-albury/"
+    },
+    {
       "id": "cedars",
       "label": "The Cedars",
-      "href": "ALBURY_HOUSE_TOUR.html#/cedars"
+      "href": "ALBURY_CEDARS_TOUR.html#/cedars"
     },
     {
       "id": "house-collections",

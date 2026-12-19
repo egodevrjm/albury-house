@@ -18,9 +18,10 @@ import {
   getMenuRange,
   getPantryItem,
   getPartner,
-  getRoom,
+  publishedRoom as getRoom,
+  publishedSection,
   getStaffMember,
-  getSummary,
+  publishedSummary as getSummary,
   listAvailableFood,
   listSignatureBakes,
   listCordialServes,
@@ -32,10 +33,10 @@ import {
   listOutdoorAreas,
   listPantry,
   listPartners,
-  listRooms,
+  publishedRooms as listRooms,
   listStaff,
-  searchAlbury,
-  searchImages,
+  searchPublishedAlbury as searchAlbury,
+  searchPublishedImages as searchImages,
   withPublishedRoomCatalogue,
 } from "../lib/albury-data.js";
 
@@ -75,13 +76,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
     title: "List Albury floors",
     description: "List only Albury's seven internal floors, including both basements. Each has its chosen name and physical level. Exterior & Garden is one separate outdoor area; use list_outdoor_areas for it.",
     inputSchema: z.object({}), annotations: readOnly,
-  }, async () => catalogueGuarded(() => ({ floors: listFloors() })));
+  }, async () => catalogueGuarded(() => ({ floors: listFloors().map(publishedSection) })));
 
   server.registerTool("get_floor", {
     title: "Get an Albury floor",
     description: "Return one of the seven internal floors, its chosen name, physical level, plan, rooms and any floor-plan documents. Accepts stable IDs, current names and legacy names. For Exterior & Garden use get_outdoor_area.",
     inputSchema: z.object({ floor_id: z.string().min(1) }), annotations: readOnly,
-  }, async ({ floor_id }) => catalogueGuarded(() => getFloor(floor_id) ?? (() => {
+  }, async ({ floor_id }) => catalogueGuarded(() => publishedSection(getFloor(floor_id)) ?? (() => {
     if (getOutdoorArea(floor_id)) throw new Error("Exterior & Garden is an outdoor area, not a floor. Use get_outdoor_area.");
     throw new Error(`No Albury floor found for ${floor_id}.`);
   })()));
@@ -90,13 +91,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
     title: "List Albury outdoor areas",
     description: "Return the single Exterior & Garden area covering the frontage, arrival, mews, terraces, garden and the approach to The Cedars. For the guest house interiors use list_rooms with floor_id cedars. This is not an internal floor.",
     inputSchema: z.object({}), annotations: readOnly,
-  }, async () => catalogueGuarded(() => ({ outdoorAreas: listOutdoorAreas() })));
+  }, async () => catalogueGuarded(() => ({ outdoorAreas: listOutdoorAreas().map(publishedSection) })));
 
   server.registerTool("get_outdoor_area", {
     title: "Get Albury outdoor area",
     description: "Return Exterior & Garden with its plans, outdoor spaces and image views. Accepts exterior, garden and the current area name; the old exterior and garden sections are combined.",
     inputSchema: z.object({ area_id: z.string().min(1) }), annotations: readOnly,
-  }, async ({ area_id }) => catalogueGuarded(() => getOutdoorArea(area_id) ?? (() => { throw new Error(`No Albury outdoor area found for ${area_id}.`); })()));
+  }, async ({ area_id }) => catalogueGuarded(() => publishedSection(getOutdoorArea(area_id)) ?? (() => { throw new Error(`No Albury outdoor area found for ${area_id}.`); })()));
 
   server.registerTool("list_rooms", {
     title: "List Albury rooms",
@@ -225,13 +226,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("search_images", {
     title: "Search Albury images",
-    description: "Search house, room, staff, culinary, pantry, hospitality and collection images. Returns stable metadata and directly viewable public WebP/SVG URLs.",
-    inputSchema: z.object({ query: z.string().optional(), kind: z.enum(["asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
+    description: "Search house, room, staff, culinary, pantry, hospitality and collection images. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
+    inputSchema: z.object({ query: z.string().optional(), tour_only: z.boolean().optional(), kind: z.enum(["asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
   }, async (input) => catalogueGuarded(() => searchImages(input)));
 
   server.registerTool("get_image", {
     title: "Get an Albury image",
-    description: "Fetch one image by stable image ID, deployed path or exact title. By default the image is returned inline for visual inspection; set include_data false for metadata and URL only.",
+    description: "Fetch one image by stable image ID, deployed path or exact title. By default the image is returned inline for visual inspection; set include_data false for the individual written description and URL without image bytes.",
     inputSchema: z.object({ image: z.string().min(1), include_data: z.boolean().default(true) }), annotations: readOnly,
   }, async ({ image, include_data }) => {
     const record = await withPublishedRoomCatalogue(() => getImage(image));
@@ -282,6 +283,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 }, {
   serverInfo: { name: "Albury House MCP", version: "1.1.0" },
   instructions: [
+    "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
     "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and authored daily London weather.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",
     "Use get_forecast with the story date for weather; never substitute the computer date or invent values outside its coverage. Treat returned records as the closed-world Albury reference and do not invent absent room, staff, menu, pantry or partner details.",
