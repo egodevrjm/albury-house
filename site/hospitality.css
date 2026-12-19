@@ -1,0 +1,74 @@
+/* Shared typography and spacing for the household handbook. */
+.hospitality,.house-table,.weekly-table,.register{margin:0;background:#f8f5ee;color:#203b2e}
+.house-book,.house-table .kitchen-main,.register .kitchen-main,.weekly-table .kitchen-main{width:100%;max-width:1312px;margin:auto;padding:0 4% 48px;box-sizing:border-box}
+.register .kitchen-main,.weekly-table .kitchen-main{padding-top:44px}
+.house-book *,.house-book *:before,.house-book *:after{box-sizing:border-box}
+.house-book,.house-table .kitchen-main{font:16px/1.58 system-ui,sans-serif}
+.house-book :is(h1,h2,h3),.house-table .kitchen-main :is(h1,h2,h3){font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.13}
+.book-hero h1,.house-table .book-hero h1{font-size:clamp(46px,5.25vw,74px);margin:12px 0 19px}
+.house-book h2,.house-table .book-part h2{font-size:clamp(31px,3.4vw,46px);margin:10px 0 26px}
+.house-book h3,.house-table .book-cols h3{font-size:clamp(23px,2.1vw,29px);margin:0 0 10px;color:#203b2e}
+.house-book p,.book-cols p{margin:0 0 16px;max-width:68ch;color:#35453c}
+.house-book p+h3{margin-top:27px}
+.house-book a,.house-table .book-hero a,.house-links a,.house-table .book-cols a{color:#642d36;text-underline-offset:4px;text-decoration-color:#b8a38e}
+.house-book a:hover,.house-links a:hover{text-decoration-color:currentColor}
+.hospitality :focus-visible{outline:3px solid #916528;outline-offset:4px}
+.house-book section,.house-book details{scroll-margin-top:22px}
+.house-book .folio,.house-table .folio{font:600 11px/1.6 system-ui,sans-serif;letter-spacing:.155em;text-transform:uppercase;margin:0 0 10px;color:#743942}
+.house-book .lead,.house-table .lead{font:clamp(19px,1.65vw,23px)/1.45 Georgia,serif;margin:0 0 24px;color:#203b2e}
+.book-nav,.kitchen-tabs.book-nav{display:flex;align-items:center;gap:10px 27px;flex-wrap:wrap;border:0;border-bottom:1px solid #cfc8b9;margin:0 0 42px;padding:20px 0 17px;font:14px/1.5 system-ui,sans-serif}
+.book-nav a,.kitchen-tabs.book-nav a{display:inline-block;text-decoration:none;color:#203b2e;min-height:0;padding:5px 0;border-bottom:2px solid transparent}
+.book-nav a:hover,.kitchen-tabs.book-nav a[aria-current=page],.book-nav a[aria-current=page]{border-color:#8c6732;color:#642d36}
+.book-hero,.book-pair,.book-cols{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,68px)}
+.book-hero{grid-template-columns:1fr 1.32fr;align-items:center;margin-bottom:54px}
+.book-hero.food-lead{grid-template-columns:1.07fr 1fr}
+.book-hero>*,.book-pair>*,.book-cols>*{min-width:0}
+.book-hero figure,.book-pair figure,.house-book figure{margin:0}
+.book-hero img,.book-pair img,.house-book figure img{width:100%;display:block;height:auto}
+.book-hero figcaption,.book-pair figcaption,.house-book figcaption{font:12px/1.6 system-ui,sans-serif;color:#565d52;padding:9px 0 0}
+.house-links{margin-top:24px}
+.house-links a{display:flex;justify-content:space-between;align-items:center;gap:14px;border-top:1px solid #cbc6b7;color:#203b2e;text-decoration:none;padding:13px 0;font:500 16px/1.45 system-ui,sans-serif}
+.house-links a span{font:20px Georgia;color:#835f31}
+.house-links a:hover{color:#642d36;background:#f3eee1}
+.book-part{border-top:1px solid #bdb8a9;padding-top:37px;margin-top:50px}
+.book-cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:4%}
+.book-detail{border:0;border-top:1px solid #cfc8b9;margin:0;padding:0 0 2px}
+.book-pair+.book-detail{margin-top:28px}
+.book-detail summary{cursor:pointer;font:22px/1.35 Georgia,serif;color:#642d36;padding:18px 0}
+.book-detail[open]{padding-bottom:18px}
+.welcome-set{margin-top:24px}
+.host-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:32px 0}
+.host-grid a.host{display:flex;align-items:center;gap:18px;color:#203b2e;text-decoration:none}
+.host-grid a.host:hover strong{text-decoration:underline;text-underline-offset:4px}
+.host img{width:clamp(80px,8vw,115px);height:auto;flex-shrink:0}
+.host strong{font:22px/1.2 Georgia,serif;display:block}
+.host span{font:14px/1.45 system-ui,sans-serif;display:block;margin-top:7px;color:#642d36}
+#service-form{padding:clamp(18px,2.8vw,42px);background:#eee9dd}
+#service-form label,.lookup{display:block;margin:0 0 15px;font:500 14px/1.5 system-ui,sans-serif}
+#service-form :is(input,select,textarea),.lookup input{display:block;width:100%;margin-top:6px;padding:11px 13px;border:1px solid #b5ad9b;color:#203b2e;background:#fffdf9;border-radius:0;font:16px/1.5 system-ui,sans-serif}
+.lookup input{max-width:540px}
+#service-form button{cursor:pointer;border:1px solid #203b2e;background:#203b2e;color:#fffdf9;font:15px system-ui;padding:12px 18px}
+#service-form button[type=reset]{background:none;color:#203b2e}
+#brief-output{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.6 Georgia;background:#fffdf9;padding:17px}
+#recipient{font-weight:500;color:#642d36}
+.house-book .table-wrap{overflow:auto}
+.house-book table{width:100%;border-collapse:collapse;font-size:15px}
+.house-book :is(td,th){text-align:left;vertical-align:top;border-bottom:1px solid #cbc6b7;padding:12px 15px 12px 0}
+.house-book td:first-child{width:38%}
+.at-table{margin:15px 0 13px}
+.at-table div{display:grid;grid-template-columns:94px minmax(0,1fr);gap:10px;border-top:1px solid #cfc8b9;padding:14px 0}
+.at-table dt{font:20px/1.35 Georgia,serif;color:#642d36}
+.at-table dd{margin:0;color:#35453c}
+.inline-paths{display:flex;flex-wrap:wrap;gap:12px 28px}
+.house-table .kitchen-main .table-date-heading{background:none;color:#203b2e;border-bottom:1px solid #bdb8a9;padding:0 0 24px}
+.house-table .table-date-controls button,.house-table .table-date-controls input{color:#203b2e;border:1px solid #b5ad9b;background:#fffdf9}
+.house-table .table-date-controls button:disabled{opacity:.48}
+.house-table .kitchen-main .meal-photo img{object-fit:contain;aspect-ratio:auto}
+.house-table .kitchen-main .drinks-page,.house-table .day-menu,.house-table .dish-repertoire-grid{font:17px/1.5 Georgia,serif}
+.house-table .kitchen-main [hidden],.register [hidden]{display:none!important}
+.hospitality .albury-footer,.house-table .albury-footer{width:92%}
+@media(max-width:960px){.host-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.book-hero,.book-hero.food-lead{grid-template-columns:1fr 1fr;gap:26px}.at-table div{display:block}.at-table dt{margin-bottom:6px}}
+@media(max-width:760px){.book-hero,.book-hero.food-lead,.book-pair,.book-cols{grid-template-columns:1fr;gap:26px}.book-nav,.kitchen-tabs.book-nav{gap:4px 17px;margin-bottom:27px;padding:12px 0}.book-hero{margin-bottom:30px}.book-part{margin-top:30px;padding-top:26px}.host-grid{grid-template-columns:1fr;gap:21px}.host img{width:86px}.house-book,.house-table .kitchen-main{padding-inline:5%}.book-detail summary{font-size:20px}.house-table .book-hero h1{font-size:44px}.book-pair figure{max-width:100%}.book-cols>div+div{border-top:1px solid #d7d1c4;padding-top:20px}.house-book #service figure{display:none}.book-nav a,.kitchen-tabs.book-nav a{font-size:13px}.house-table .table-date-heading h2{font-size:32px}}
+@media print{.book-nav,.lookup,#service-form,.inline-paths,.albury-bar{display:none!important}.book-hero,.book-cols,.book-pair{break-inside:avoid}body.hospitality,body.house-table{background:white}}
+#service-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.house-book .host-grid a{min-width:0}.host strong{overflow-wrap:anywhere}.house-table .book-nav a{white-space:nowrap}.house-table .dish-card[hidden]{display:none}

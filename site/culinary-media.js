@@ -16,7 +16,7 @@ window.AlburyMedia = (() => {
   };
   const gallery = ids => ids.map(id => photo(id)).join('');
   const dishes = () => `<section class="culinary-gallery"><h3>From our summer table</h3><p class="muted">A few plates from the repertoire. The selected day’s menu is listed above.</p><div class="photo-grid">${gallery(culinary.mediaGroups.summerTable)}</div></section>`;
-  const baking = () => `<section class="culinary-gallery" id="bethans-baking"><h3>From Bethan’s oven</h3><p class="muted">Bread, morning pastries and cakes from Bethan Pritchard’s repertoire, under Rafael’s culinary direction. Baking follows the household and the day’s service; ask the team what is ready.</p><div class="photo-grid">${gallery(culinary.mediaGroups.bethanBaking)}</div><p><a href="ALBURY_HOUSE_COLLECTIONS.html#baking">Explore Bethan’s baking →</a></p></section>`;
+  const baking = () => `<section class="culinary-gallery" id="bethans-baking"><h3>From Bethan’s oven</h3><p class="muted">Bethan Pritchard makes the bread, morning pastries and cakes. Ask the team what’s just come out of the oven.</p><div class="photo-grid">${gallery(culinary.mediaGroups.bethanBaking)}</div><p><a href="ALBURY_HOUSE_COLLECTIONS.html#baking">Explore Bethan’s baking →</a></p></section>`;
   const available = () => `<div class="available-gallery">${culinary.availableFood.map(item => {
     const media = record(item.mediaId);
     return `<article class="available-card" id="${esc(item.id)}">

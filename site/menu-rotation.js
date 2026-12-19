@@ -90,13 +90,13 @@ window.AlburyMenus = (() => {
     <label>Menu date <input id="menu-date" type="date" value="${api.date}" ${api.dateLimits()} required></label>
     <button type="button" data-menu-shift="-7" ${api.canShift(-7) ? "" : "disabled"}>← Previous week</button>
     <button type="button" data-menu-shift="7" ${api.canShift(7) ? "" : "disabled"}>Next week →</button>
-    <button type="button" id="menu-reset">Opening week</button>${api.specialPicker()}</div>
+    <button type="button" id="menu-reset">Reset date</button>${api.specialPicker()}</div>
     <p class="muted">${api.coverageNote()}</p>${api.specialId ? `<p class="muted">${esc(specials.find(item => item.id === api.specialId).notes)}</p>` : ""}`;
   api.specialCatalogue = () => `<h2>Occasion menus</h2><p>Choose one above for the selected date. The team confirms any arrangements.</p>${specials.map(item => `<details class="special-menu"><summary>${esc(item.name)} · ${esc(item.meal)}</summary><p>${esc(item.notes)}</p><dl>${courses.filter(([key]) => item.menu[key]).map(([key,label]) => `<div><dt>${esc(label)}</dt><dd>${esc(item.menu[key])}</dd></div>`).join("")}</dl></details>`).join("")}`;
   api.repertoire = () => {
     const groups = {};
     for (const dish of Object.values(data.dishes)) (groups[dish.category] ??= []).push(dish);
-    return `<section><h2>House dishes</h2><p class="intro">Photographs show the late-summer plating. Open a dish for the autumn and winter versions.</p>
+    return `<section><h2>House dishes</h2><p class="intro">Look up a dish or ingredient. The photographs show late-summer plating. Open Seasonal versions to see what changes in autumn and winter.</p><label class="lookup">Search the dishes<input id="dish-query" type="search" placeholder="Try hake, tarragon or pears"></label><p role="status" id="dish-count"></p>
       <nav class="dish-category-links" aria-label="Dish categories">${Object.keys(groups).map(group => `<a href="#repertoire" data-dish-group="${esc(group)}">${esc(group)}</a>`).join("")}</nav>
       ${Object.entries(groups).map(([group, dishes]) => `<section class="dish-repertoire-section" data-dish-section="${esc(group)}">
         <h3>${esc(group)}</h3><div class="dish-repertoire-grid">${dishes.map(dish => `<article class="panel dish-card">
@@ -111,6 +111,24 @@ window.AlburyMenus = (() => {
   });
   api.bind = render => {
     renderPage = render;
+    const search = document.querySelector('#dish-query');
+    if(search){
+      search.oninput=()=>{
+        const terms=search.value.toLowerCase().trim().split(/\s+/);
+        let n=0;
+        document.querySelectorAll('[data-dish-section]').forEach(section=>{
+          let hits=0;
+          section.querySelectorAll('.dish-card').forEach(card=>{
+            const words=(section.dataset.dishSection+' '+card.textContent).toLowerCase();
+            card.hidden=!terms.every(word=>words.includes(word));if(!card.hidden)hits++;
+          });
+          section.hidden=!hits;n+=hits;
+          document.querySelectorAll('[data-dish-group]').forEach(a=>{if(a.dataset.dishGroup===section.dataset.dishSection)a.hidden=!hits});
+        });
+        document.querySelector('#dish-count').textContent=n?n+' of '+Object.keys(data.dishes).length+' dishes':'No matches. Try a different ingredient.';
+      };
+      search.oninput();
+    }
     const update = () => {
       story?.set(api.date);
       const url = new URL(location.href);

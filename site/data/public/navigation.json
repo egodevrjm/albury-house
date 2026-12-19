@@ -27,12 +27,16 @@
   },
   "food": [
     {
-      "label": "Food & Drink overview",
+      "label": "Food & Drink",
       "href": "ALBURY_CULINARY_MENU.html#food"
     },
     {
-      "label": "Menus & house dishes",
+      "label": "Today’s menu",
       "href": "ALBURY_CULINARY_MENU.html#menus"
+    },
+    {
+      "label": "Weekly menus",
+      "href": "ALBURY_WEEKLY_MENUS.html"
     },
     {
       "label": "Between meals",
@@ -47,18 +51,22 @@
       "href": "ALBURY_CULINARY_MENU.html#pantry"
     },
     {
-      "label": "Gifts from Albury",
+      "label": "Four-jar hampers",
       "href": "ALBURY_GIFTS.html#hampers"
     }
   ],
   "stay": [
     {
-      "label": "Guest welcome",
-      "href": "ALBURY_HOUSE_GUIDE.html#privacy"
+      "label": "Your stay",
+      "href": "ALBURY_YOUR_STAY.html"
     },
     {
-      "label": "Gifts from Albury",
-      "href": "ALBURY_GIFTS.html"
+      "label": "In your room",
+      "href": "ALBURY_YOUR_STAY.html#room"
+    },
+    {
+      "label": "Getting around",
+      "href": "ALBURY_HOUSE_GUIDE.html#operations"
     },
     {
       "label": "The household team",
@@ -66,7 +74,11 @@
     },
     {
       "label": "Arrange something",
-      "href": "ALBURY_CULINARY_MENU.html#service"
+      "href": "ALBURY_YOUR_STAY.html#service"
+    },
+    {
+      "label": "Gifts from Albury",
+      "href": "ALBURY_GIFTS.html"
     }
   ]
 }

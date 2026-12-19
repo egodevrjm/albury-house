@@ -4,7 +4,7 @@
     document.querySelector("#weekly-controls").innerHTML = AlburyMenus.controls();
     document.querySelector("#menu-week").innerHTML = AlburyMenus.week().map(([day,theme,meals,daily],i) => `
       <section class="day" id="${day.toLowerCase()}" aria-labelledby="title-${i+1}"${daily.date===AlburyMenus.date?' aria-current="date"':''}>
-        <div class="day-title"><div><h2 id="title-${i+1}">${day} · ${AlburyMenus.label(daily.date)}</h2>
+        <div class="day-title"><div><h2 id="title-${i+1}"><a href="ALBURY_CULINARY_MENU.html?date=${daily.date}${daily.date===AlburyMenus.date&&AlburyMenus.specialId?'&amp;special_menu_id='+encodeURIComponent(AlburyMenus.specialId):''}#today">${day} · ${AlburyMenus.label(daily.date)}</a></h2>
         <p>${esc(daily.lead ?? theme)}</p></div></div>
         ${meals.length ? `<div class="meals">${meals.map(([meal,courses,row])=>`
           <article class="meal"><h3>${meal}</h3>${AlburyMenus.photo(row,meal.toLowerCase())}

@@ -48,8 +48,10 @@ test("all food destinations are discoverable and gifts have one destination", ()
   for (const route of ["food", "menus", "available", "drinks", "pantry"]) {
     assert.ok(destinations.has("ALBURY_CULINARY_MENU.html#" + route));
   }
-  const foodGift = navigation.food.find((entry: { label: string }) => entry.label === "Gifts from Albury");
+  const foodGift = navigation.food.find((entry: { label: string }) => entry.label === "Four-jar hampers");
   const stayGift = navigation.stay.find((entry: { label: string }) => entry.label === "Gifts from Albury");
+  assert.equal(foodGift.href, "ALBURY_GIFTS.html#hampers");
+  assert.equal(stayGift.href, "ALBURY_GIFTS.html");
   assert.equal(new URL(foodGift.href, "https://albury-house.vercel.app").pathname, "/" + stayGift.href);
   assert.equal(story.date, "2025-08-11");
   assert.match(source("ALBURY_KITCHEN_LIBRARY.html"), /id="weekly-menu"[\s\S]*#today/);
@@ -107,4 +109,17 @@ test("welcome weather and London events update without changing pages", async ()
   welcome.story.set("2025-12-25");
   assert.match(welcome.element("#welcome-weather").innerHTML, /25 Dec/);
   assert.match(welcome.element("#welcome-events").innerHTML, /Coming up from 25 Dec 2025/);
+});
+
+test("guest tasks stay connected to the directory, the selected date and the welcome photographs", () => {
+  const { story } = browser("/ALBURY_CULINARY_MENU.html?date=2025-12-19", new Map());
+  const page = source("ALBURY_YOUR_STAY.html");
+  assert.match(page, /id="service-form"[^>]*>[\s\S]*?<fieldset disabled>/);
+  assert.match(page, /ALBURY_HOUSE_GUIDE.html#staff-crispin-vale/);
+  assert.match(page, /ALBURY_CULINARY_MENU.html#today/);
+  const targets = new Set(navigation.stay.map((entry: { href: string }) => entry.href));
+  for (const suffix of ["", "#room", "#service"]) assert.ok(targets.has("ALBURY_YOUR_STAY.html" + suffix));
+  assert.equal(story.link("ALBURY_YOUR_STAY.html?request=late#service"), "https://albury-house.vercel.app/ALBURY_YOUR_STAY.html?request=late&date=2025-12-19#service");
+  assert.equal((page.match(/<img [^>]*src="images\/albury-house-items\/travel\//g) ?? []).length, 12);
+  assert.doesNotMatch(source("ALBURY_KITCHEN_LIBRARY.html"), /Retrieval For Play|\.md\b|forty-two|story date/i);
 });

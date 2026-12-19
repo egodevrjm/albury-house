@@ -73,7 +73,7 @@
     },
     {
       "id": "kitchen-library",
-      "label": "Kitchen library",
+      "label": "Kitchen notes",
       "href": "ALBURY_KITCHEN_LIBRARY.html"
     },
     {
@@ -85,6 +85,16 @@
       "id": "gifts",
       "label": "Gifts from Albury",
       "href": "ALBURY_GIFTS.html"
+    },
+    {
+      "id": "your-stay",
+      "label": "Your stay",
+      "href": "ALBURY_YOUR_STAY.html"
+    },
+    {
+      "id": "pantry",
+      "label": "Pantry register",
+      "href": "ALBURY_PANTRY_ITEMS.html"
     }
   ]
 }
