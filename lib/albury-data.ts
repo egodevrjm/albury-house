@@ -301,7 +301,7 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
   // Keep the original IDs and kind for previously catalogued hamper and tin files.
   return [...records.values()].map(record => {
     const guest = guestByPath.get(record.path);
-    return guest ? { ...guest, ...record, visible_details: guest.visible_details } : record;
+    return guest ? { ...guest, ...record, guest_image_id: guest.image_id, visible_details: guest.visible_details } : record;
   });
 }
 
