@@ -26,7 +26,7 @@
     const inCalendar=date>='2025-08-01'&&date<='2026-07-31';
     const scope=dayView?' on '+storyDateLabel():month.value==='all'?' in the year':' in '+monthName(month.value);
     visible=events.filter(e=>(dayView?inCalendar&&matchesDate(e,date):month.value==='all'||overlaps(e,month.value))&&(category.value==='all'||e.category===category.value)&&[e.title,e.location,e.description,e.category].join(' ').toLocaleLowerCase().includes(q));
-    document.querySelector('#event-story-date').textContent='On the story date · '+storyDateLabel();
+    document.querySelector('#event-story-date').textContent='What’s on · '+storyDateLabel();
     const emptyNote=dayView&&!inCalendar ? 'The London calendar covers August 2025 to July 2026.'
       : dayView ? 'Browse the month or the full year for more events.' : 'Try another month, interest or search term.';
     let last='';
@@ -45,6 +45,7 @@
       if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);
     }
     history.replaceState(history.state,'',url);
+    if(window.dispatchEvent)window.dispatchEvent(new Event('albury:calendar-view'));
   }
   AlburyCSV.load('site/data/london-events.csv',window.ALBURY_EVENTS_CSV).then(({text,source})=>{
     events=AlburyCSV.parse(text).sort((a,b)=>a.start_date.localeCompare(b.start_date)||a.title.localeCompare(b.title));
@@ -52,13 +53,13 @@
     for(const e of events){if(!e.id||ids.has(e.id)||!e.title||!e.category||!/^https:\/\//.test(e.source_url)||![e.start_date,e.end_date].every(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(Date.parse(d))&&new Date(d+'T00:00:00Z').toISOString().slice(0,10)===d)||e.end_date<e.start_date||e.start_date>'2026-07-31'||e.end_date<'2025-08-01')throw new Error('Invalid or duplicate calendar entry: '+e.id);ids.add(e.id);}
     month.insertAdjacentHTML('beforeend',months.map(m=>`<option value="${m}">${monthName(m)}</option>`).join(''));
     category.insertAdjacentHTML('beforeend',[...new Set(events.map(e=>e.category))].sort().map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join(''));
-    document.querySelector('#month-rail').innerHTML='<button type="button" data-month="story">Story date</button><button type="button" data-month="all">Full year</button>'+months.map(m=>`<button type="button" data-month="${m}">${monthName(m).split(' ')[0]} <span>${events.filter(e=>overlaps(e,m)).length}</span></button>`).join('');
+    document.querySelector('#month-rail').innerHTML='<button type="button" data-month="story">What’s on</button><button type="button" data-month="all">Full year</button>'+months.map(m=>`<button type="button" data-month="${m}">${monthName(m).split(' ')[0]} <span>${events.filter(e=>overlaps(e,m)).length}</span></button>`).join('');
     const params=new URLSearchParams(location.search);month.value=[...months,'all','story'].includes(params.get('month'))?params.get('month'):params.has('q')?'all':'story';category.value=[...category.options].some(o=>o.value===params.get('category'))?params.get('category'):'all';search.value=params.get('q')||'';
     month.onchange=category.onchange=render;search.oninput=render;
     story?.subscribe(()=>{month.value='story';render();});
     document.querySelectorAll('[data-month]').forEach(b=>b.onclick=()=>{month.value=b.dataset.month;render();});
     document.querySelector('#events-download').onclick=()=>exportEvents(visible);
-    if(source==='fallback')document.querySelector('.calendar-note').insertAdjacentHTML('afterbegin','<p>The latest CSV could not be reached; showing the bundled research edition.</p>');
+    if(source==='fallback')document.querySelector('.calendar-note').insertAdjacentHTML('afterbegin','<p>Showing the saved calendar.</p>');
     render();
   }).catch(error=>{content.textContent='The calendar could not be loaded: '+error.message;document.querySelector('#events-download').disabled=true;});
 })();

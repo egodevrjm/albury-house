@@ -45,14 +45,20 @@ test("all food destinations are discoverable and gifts have one destination", ()
   const { context, story } = browser("/ALBURY_WELCOME.html", new Map());
   assert.deepEqual(JSON.parse(JSON.stringify(context.ALBURY_CONTENT.navigation)), navigation);
   const destinations = new Set(navigation.food.map((entry: { href: string }) => entry.href));
-  for (const route of ["food", "menus", "available", "drinks", "pantry"]) {
+  for (const route of ["menus", "available", "drinks", "pantry", "baking"]) {
     assert.ok(destinations.has("ALBURY_CULINARY_MENU.html#" + route));
   }
   const foodGift = navigation.food.find((entry: { label: string }) => entry.label === "Four-jar hampers");
   const stayGift = navigation.stay.find((entry: { label: string }) => entry.label === "Gifts from Albury");
-  assert.equal(foodGift.href, "ALBURY_GIFTS.html#hampers");
+  assert.equal(foodGift, undefined);
   assert.equal(stayGift.href, "ALBURY_GIFTS.html");
-  assert.equal(new URL(foodGift.href, "https://albury-house.vercel.app").pathname, "/" + stayGift.href);
+  assert.ok(![...destinations].some(href=>String(href).startsWith("ALBURY_GIFTS.html")));
+  assert.deepEqual(navigation.house, ["house-guide","room-tour","cedars","art","alex-around-albury","house-at-work"]);
+  assert.equal(navigation.primary.length + navigation.services.length,0);
+  assert.deepEqual(navigation.london.map((item: {label:string})=>item.label),["What’s on","Calendar","Weather"]);
+  assert.match(source("ALBURY_ART.html"), /data-collection="art"/);
+  assert.ok(source("ALBURY_HOUSE_TOUR.html").includes("ALBURY_WALK.html#/raised-ground"));
+  assert.ok(source("ALBURY_HOUSE_GUIDE.html").includes("ALBURY_WALK.html#/raised-ground"));
   assert.equal(story.date, "2025-08-11");
   assert.match(source("ALBURY_KITCHEN_LIBRARY.html"), /id="weekly-menu"[\s\S]*#today/);
 });
@@ -118,7 +124,7 @@ test("guest tasks stay connected to the directory, the selected date and the wel
   assert.match(page, /ALBURY_HOUSE_GUIDE.html#staff-crispin-vale/);
   assert.match(page, /ALBURY_CULINARY_MENU.html#today/);
   const targets = new Set(navigation.stay.map((entry: { href: string }) => entry.href));
-  for (const suffix of ["", "#room", "#service"]) assert.ok(targets.has("ALBURY_YOUR_STAY.html" + suffix));
+  for (const suffix of ["#room", "#service"]) assert.ok(targets.has("ALBURY_YOUR_STAY.html" + suffix));
   assert.equal(story.link("ALBURY_YOUR_STAY.html?request=late#service"), "https://albury-house.vercel.app/ALBURY_YOUR_STAY.html?request=late&date=2025-12-19#service");
   for (const slug of ["arrival","desk","kit","night","departure"]) assert.ok(page.includes("images/albury/guest-collection/" + slug + ".webp"));
   assert.doesNotMatch(page, /complete-bedroom-welcome|primary-guest-bedroom-welcome/);

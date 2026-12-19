@@ -17,7 +17,7 @@
       if(['High','Low'].some(k=>Math.abs(+r[k+'_C']*1.8+32-r[k+'_F'])>.11))throw Error('Celsius and Fahrenheit temperatures must agree.');
     }
     rows.sort((a,b)=>a.Date.localeCompare(b.Date));
-    if(!seen.has(opening))throw Error('Include the story opening date, 11 August 2025.');
+    if(!seen.has(opening))throw Error('The default date is unavailable.');
     for(let i=1;i<rows.length;i++)if(Date.parse(rows[i].Date)-Date.parse(rows[i-1].Date)!==dayMS)throw Error('Weather dates must be consecutive.');
     return rows;
   }
@@ -56,16 +56,16 @@
           widget.innerHTML='<div>'+unavailable()+'<a class="weather-more" href="'+url(date)+'">Open the weather page →</a></div>';
           return;
         }
-        widget.innerHTML=`<div><h2>London, ${dateLabel(date,true)}</h2><div class="weather-reading">${icon(r.Condition)}<span class="weather-temperature">${esc(r.High_C)}°</span><div>${esc(r.Condition)}<br><small>High ${esc(r.High_C)}° · Low ${esc(r.Low_C)}°C</small></div></div><p>${esc(r.Precip_mm)} mm precipitation · ${esc(r.Precip_Chance_pct)}% chance · Wind ${esc(r.Wind_mph)} mph</p><small>Story weather · fictional daily outlook${source==='fallback'?' · saved forecast':''}</small><br><a class="weather-more" href="${url(date)}">Full forecast &amp; choose a date →</a></div>${forecast(rows.slice(index+1,index+4))}`;
+        widget.innerHTML=`<div><h2>London, ${dateLabel(date,true)}</h2><div class="weather-reading">${icon(r.Condition)}<span class="weather-temperature">${esc(r.High_C)}°</span><div>${esc(r.Condition)}<br><small>High ${esc(r.High_C)}° · Low ${esc(r.Low_C)}°C</small></div></div><p>${esc(r.Precip_mm)} mm precipitation · ${esc(r.Precip_Chance_pct)}% chance · Wind ${esc(r.Wind_mph)} mph</p><small>Illustrative outlook${source==='fallback'?' · saved forecast':''}</small><br><a class="weather-more" href="${url(date)}">Full forecast &amp; choose a date →</a></div>${forecast(rows.slice(index+1,index+4))}`;
         return;
       }
       input.value=date;input.min=first;input.max=last;
       document.querySelector('#weather-previous').disabled=date<=first;
       document.querySelector('#weather-next').disabled=date>=last;
-      status.textContent=source==='fallback'?'The latest CSV could not be reached; showing the saved weather.':'';
+      status.textContent=source==='fallback'?'Showing the saved outlook.':'';
       document.title=dateLabel(date,true)+' · Weather — Albury';
       if(!r){ content.innerHTML='<section>'+unavailable()+'</section>'; return; }
-      content.innerHTML=`<section class="weather-day"><div><h2>${dateLabel(date)}</h2><div class="weather-reading">${icon(r.Condition)}<span class="weather-temperature">${esc(r.High_C)}°C</span></div><p class="weather-condition">${esc(r.Condition)} · daytime high</p><p class="weather-fahrenheit">High ${esc(r.High_F)}°F · Low ${esc(r.Low_F)}°F</p><dl class="weather-metrics"><div><dt>Daily low</dt><dd>${esc(r.Low_C)}°C</dd></div><div><dt>Precipitation</dt><dd>${esc(r.Precip_mm)} mm</dd></div><div><dt>Wind</dt><dd>${esc(r.Wind_mph)} mph</dd></div></dl></div><aside class="weather-note"><h3>Precipitation outlook</h3><p><strong class="weather-chance">${esc(r.Precip_Chance_pct)}%</strong> chance of precipitation</p><p>${esc(r.Precip_mm)} mm total for the day.</p></aside></section><section class="weather-outlook"><h2>${Math.min(7,rows.length-index)}-day outlook</h2>${forecast(rows.slice(index,index+7))}${rows.length-index<7?'<p class="muted">The weather file ends on '+dateLabel(rows.at(-1).Date)+'.</p>':''}</section>`;
+      content.innerHTML=`<section class="weather-day"><div><h2>${dateLabel(date)}</h2><div class="weather-reading">${icon(r.Condition)}<span class="weather-temperature">${esc(r.High_C)}°C</span></div><p class="weather-condition">${esc(r.Condition)} · daytime high</p><p class="weather-fahrenheit">High ${esc(r.High_F)}°F · Low ${esc(r.Low_F)}°F</p><dl class="weather-metrics"><div><dt>Daily low</dt><dd>${esc(r.Low_C)}°C</dd></div><div><dt>Precipitation</dt><dd>${esc(r.Precip_mm)} mm</dd></div><div><dt>Wind</dt><dd>${esc(r.Wind_mph)} mph</dd></div></dl></div><aside class="weather-note"><h3>Precipitation outlook</h3><p><strong class="weather-chance">${esc(r.Precip_Chance_pct)}%</strong> chance of precipitation</p><p>${esc(r.Precip_mm)} mm total for the day.</p></aside></section><section class="weather-outlook"><h2>${Math.min(7,rows.length-index)}-day outlook</h2>${forecast(rows.slice(index,index+7))}${rows.length-index<7?'<p class="muted">The last available date is '+dateLabel(rows.at(-1).Date)+'.</p>':''}</section>`;
     }
     function setDate(value){
       if(!validDate(value)){ input.value=date;return; }
@@ -87,5 +87,5 @@
     }
     story?.subscribe(value=>{date=value;render();});
     render();
-  }).catch(error=>{const target=content||widget;target.innerHTML='<p>Weather could not be loaded: '+esc(error.message)+'</p><p><a href="site/data/weather.csv">View the weather CSV</a></p>';});
+  }).catch(error=>{const target=content||widget;target.innerHTML='<p>The outlook is temporarily unavailable.</p>';});
 })();

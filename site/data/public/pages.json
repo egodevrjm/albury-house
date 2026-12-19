@@ -27,6 +27,11 @@
       "href": "ALBURY_CEDARS_TOUR.html#/cedars"
     },
     {
+      "id": "art",
+      "label": "Art at Albury",
+      "href": "ALBURY_ART.html"
+    },
+    {
       "id": "house-collections",
       "label": "House collections",
       "href": "ALBURY_HOUSE_COLLECTIONS.html"
@@ -78,7 +83,7 @@
     },
     {
       "id": "walk-albury",
-      "label": "Walk Albury",
+      "label": "Interactive floor plans",
       "href": "ALBURY_WALK.html"
     },
     {

@@ -4,38 +4,30 @@
     "label": "ALBURY",
     "href": "ALBURY_WELCOME.html"
   },
-  "primary": [
-    "welcome"
-  ],
+  "primary": [],
   "house": [
     "house-guide",
-    "walk-albury",
     "room-tour",
-    "alex-around-albury",
     "cedars",
-    "house-collections",
+    "art",
+    "alex-around-albury",
     "house-at-work"
   ],
-  "services": [
-    "london-calendar",
-    "weather"
-  ],
+  "services": [],
   "activePageAliases": {
     "kitchen-library": "kitchen",
     "limestone-springs": "kitchen",
-    "hatfield": "kitchen"
+    "hatfield": "kitchen",
+    "walk-albury": "room-tour",
+    "house-style": "house-guide"
   },
   "food": [
-    {
-      "label": "Food & Drink",
-      "href": "ALBURY_CULINARY_MENU.html#food"
-    },
     {
       "label": "Today’s menu",
       "href": "ALBURY_CULINARY_MENU.html#menus"
     },
     {
-      "label": "Weekly menus",
+      "label": "This week",
       "href": "ALBURY_WEEKLY_MENUS.html"
     },
     {
@@ -47,26 +39,18 @@
       "href": "ALBURY_CULINARY_MENU.html#drinks"
     },
     {
-      "label": "Pantry & Bethan’s baking",
+      "label": "The pantry",
       "href": "ALBURY_CULINARY_MENU.html#pantry"
     },
     {
-      "label": "Four-jar hampers",
-      "href": "ALBURY_GIFTS.html#hampers"
+      "label": "Bethan’s baking",
+      "href": "ALBURY_CULINARY_MENU.html#baking"
     }
   ],
   "stay": [
     {
-      "label": "Your stay",
-      "href": "ALBURY_YOUR_STAY.html"
-    },
-    {
       "label": "In your room",
       "href": "ALBURY_YOUR_STAY.html#room"
-    },
-    {
-      "label": "The guest collection",
-      "href": "ALBURY_GUEST_COLLECTION.html"
     },
     {
       "label": "Getting around",
@@ -81,8 +65,26 @@
       "href": "ALBURY_YOUR_STAY.html#service"
     },
     {
+      "label": "The guest collection",
+      "href": "ALBURY_GUEST_COLLECTION.html"
+    },
+    {
       "label": "Gifts from Albury",
       "href": "ALBURY_GIFTS.html"
+    }
+  ],
+  "london": [
+    {
+      "label": "What’s on",
+      "href": "ALBURY_LONDON_CALENDAR.html"
+    },
+    {
+      "label": "Calendar",
+      "href": "ALBURY_LONDON_CALENDAR.html?month=all"
+    },
+    {
+      "label": "Weather",
+      "href": "ALBURY_WEATHER.html"
     }
   ]
 }

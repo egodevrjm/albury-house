@@ -60,11 +60,12 @@ const pages=new Map(content.pages.pages.map(item=>[item.id,item]));
 const current=[...pages.values()].find(item=>item.href.split('#')[0]===page);
 const navigation=content.navigation;
 const activeId=navigation.activePageAliases[current?.id]||current?.id;
-const link=id=>{const item=pages.get(id);if(!item)return'';return `<a href="${item.href}"${activeId===id?' aria-current="page"':''}>${item.label}</a>`};
-const house=navigation.house;
+const house=navigation.house.map(id=>pages.get(id));
+const groups=[['stay','Your stay',navigation.stay],['food','Food & Drink',navigation.food],
+  ['house','The house',house],['london','London',navigation.london]];
 const bar=document.createElement('div');bar.className='albury-bar';
-const sectionGroup=(name,items,kind)=>`<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
-bar.innerHTML=`<a class="albury-wordmark" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${navigation.primary.map(link).join('')}<details class="albury-house-menu${house.includes(activeId)?' is-current':''}"><summary>The house</summary><div class="albury-house-links">${house.map(link).join('')}</div></details>${sectionGroup('Food &amp; Drink',navigation.food,'food')}${sectionGroup('Your stay',navigation.stay,'stay')}${navigation.services.map(link).join('')}</nav>
+const sectionGroup=([kind,name,items])=>`<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
+bar.innerHTML=`<a class="albury-wordmark" aria-label="Albury home" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${groups.map(sectionGroup).join('')}</nav>
 <details class="albury-house-menu albury-story-date"><summary><span>Date</span> <time></time></summary>
 <div class="albury-date-panel"><label>Choose a date<input type="date" required></label><button type="button">Reset date</button></div></details>`;
 if(inArchive) for(const link of bar.querySelectorAll('a[href]')) {
@@ -74,7 +75,14 @@ document.body.prepend(bar);
 const toggle=bar.querySelector('.albury-menu-toggle'), globalLinks=bar.querySelector('nav'), menus=[...bar.querySelectorAll('details')];
 toggle.onclick=()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));globalLinks.classList.toggle('is-open',open);if(!open)menus.forEach(menu=>menu.open=false)};
 menus.forEach(menu=>menu.addEventListener('toggle',()=>{if(menu.open)menus.filter(other=>other!==menu).forEach(other=>other.open=false)}));
-document.addEventListener('click',event=>{menus.forEach(menu=>{if(!menu.contains(event.target))menu.open=false})});
+function collapseMenu(){
+  globalLinks.classList.remove('is-open');
+  toggle.setAttribute('aria-expanded','false');
+}
+document.addEventListener('click',event=>{
+  menus.forEach(menu=>{if(!menu.contains(event.target))menu.open=false});
+  if(!globalLinks.contains(event.target)&&!toggle.contains(event.target))collapseMenu();
+});
 const dateMenu=bar.querySelector('.albury-story-date');
 const dateInput=dateMenu.querySelector('input');
 const dateLabel=dateMenu.querySelector('time');
@@ -104,21 +112,49 @@ document.addEventListener('click',event=>{
 },true);
 
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=menus.find(menu=>menu.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(toggle.getAttribute('aria-expanded')==='true'){toggle.click();toggle.focus()}});
+// Resolve a single primary section even when a shortcut opens a different page.
+function currentDestination(){
+  const hash=location.hash.replace(/^#\/?(?:guide\/|collections\/)?/,'').replace(/^guide-/,'');
+  const {stay,food,london}=navigation;
+  if(activeId==='your-stay')return ['stay',stay.find(i=>i.href===page+'#'+hash)];
+  if(activeId==='house-guide'){
+    if(/^staff(?:-|$)/.test(hash))return ['stay',stay.find(i=>i.href.endsWith('#staff'))];
+    if(hash==='operations')return ['stay',stay.find(i=>i.href.endsWith('#operations'))];
+  }
+  if(activeId==='guest-collection'||activeId==='gifts')return ['stay',stay.find(i=>i.href===page)];
+  if(activeId==='london-calendar'){
+    const month=new URLSearchParams(location.search).get('month');
+    return ['london',london[month&&month!=='story'?1:0]];
+  }
+  if(activeId==='weather')return ['london',london.find(i=>i.href===page)];
+  if(activeId==='weekly-menus')return ['food',food.find(i=>i.href===page)];
+  if(activeId==='house-collections'){
+    if(/^art(?:\/|$)/.test(hash))return ['house',pages.get('art')];
+    if(/^(produce|baking)(?:\/|$)/.test(hash))return ['food',food.find(i=>i.href.endsWith(hash.startsWith('produce')?'#pantry':'#baking'))];
+    return ['house'];
+  }
+  if(activeId==='pantry')return ['food',food.find(i=>i.href.endsWith('#pantry'))];
+  if(activeId==='kitchen')return ['food',food.find(i=>i.href===page+'#'+(hash==='today'?'menus':hash))];
+  if(page==='THE_CEDARS.html')return ['house',pages.get('cedars')];
+  if(navigation.house.includes(activeId))return ['house',pages.get(activeId)];
+  return [];
+}
 function updateCurrent(){
-  const hamper = page==='ALBURY_GIFTS.html' && location.hash==='#hampers';
-  const staySection=activeId==='guest-collection'||activeId==='your-stay'||(page==='ALBURY_GIFTS.html'&&!hamper)||
-    (activeId==='house-guide'&&/^#(?:privacy|keeps|late|photographs|operations|staff(?:-|$))/.test(location.hash));
-  const foodCollection=page==='ALBURY_HOUSE_COLLECTIONS.html'&&/^#(?:produce|baking)(?:\/|$)/.test(location.hash);
-  bar.querySelector('[data-nav-group="food"]').classList.toggle('is-current',foodCollection||hamper||['kitchen','weekly-menus','pantry'].includes(activeId));
-  bar.querySelector('[data-nav-group="stay"]').classList.toggle('is-current',staySection);
-  bar.querySelectorAll('[data-nav-group] a').forEach(a=>{
-    const target=new URL(a.href);
-    const selected=target.pathname===location.pathname&&(activeId==='guest-collection'||target.hash===(page==='ALBURY_CULINARY_MENU.html'?(!location.hash?'#food':location.hash==='#today'?'#menus':location.hash):location.hash));
-    if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
-  });
+  const [kind,entry]=currentDestination();
+  for(const menu of globalLinks.querySelectorAll('[data-nav-group]')){
+    const active=menu.dataset.navGroup===kind;
+    menu.classList.toggle('is-current',active);
+    for(const a of menu.querySelectorAll('a')){
+      if(active&&entry&&a.href===storyDate.link(new URL(entry.href,inArchive?location.origin+'/':location.href).href))a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    }
+  }
+  if(activeId==='welcome')bar.querySelector('.albury-wordmark').setAttribute('aria-current','page');
 }
 updateCurrent();window.addEventListener('hashchange',updateCurrent);
-bar.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menus.forEach(menu=>menu.open=false);globalLinks.classList.remove('is-open');toggle.setAttribute('aria-expanded','false')}));
+window.addEventListener('popstate',updateCurrent);
+window.addEventListener('albury:calendar-view',updateCurrent);
+bar.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menus.forEach(menu=>menu.open=false);collapseMenu()}));
 
 if(current?.id==='room-tour'||current?.id==='cedars'){document.body.classList.add('with-site-bar');new ResizeObserver(()=>document.body.style.setProperty('--site-bar-height',bar.offsetHeight+'px')).observe(bar)}
 })();
