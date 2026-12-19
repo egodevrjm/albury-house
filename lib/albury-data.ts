@@ -618,7 +618,10 @@ export function getGuestProvision(kind?: string) {
     ? item.code === code : matches(item, kind) || (code === "ROBES" && matches(item, "robe"))) : undefined;
   for (const provision of provisions) {
     const current = guestPieces.find(item => item.provision_id === provision.id && String(provision.id).startsWith("gift-"));
-    if (current) Object.assign(provision, { path: current.path, imageUrl: current.url, page: current.page, registerCode: current.code, visible_details: current.visible_details });
+    // Retain the fulfilment record and its versioned photograph for existing clients.
+    if (current) Object.assign(provision, { registerCode: current.code, currentPresentation: {
+      title: current.title, path: current.path, imageUrl: current.url, page: current.page, visible_details: current.visible_details,
+    } });
   }
   return { principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs, register,
     guestRegister: { collection_id: "guest-register", count: guestPieces.length, page: PUBLIC_BASE_URL + "/ALBURY_GUEST_COLLECTION.html" } };
