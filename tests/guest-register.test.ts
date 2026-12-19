@@ -17,6 +17,9 @@ test('each guest item and gift has a unique online portrait, description and sta
    assert.equal(getCollectionItem(row.code)?.id,row.id);
    assert.equal(searchPublishedImages({query:row.image_id}).total,1,row.image_id);
  }
+ assert.equal(getGuestProvision('G01').register?.length,1);
+ assert.equal(getGuestProvision('F10').register?.length,1);
+ assert.equal(getGuestProvision('gift-breakfast-parcel').provisions[0]?.registerCode,'F05');
  assert.equal(getGuestProvision('G01').register?.[0]?.title,'Bedroom robe');
  assert.equal(getGuestProvision('F01').register?.[0]?.title,'The dressing gown case');
 });

@@ -613,7 +613,13 @@ export function getCollectionItem(id: string) {
 export function getGuestProvision(kind?: string) {
   const provisions = hospitality.collections.filter((item) => !kind || normalize(item.id).includes(normalize(kind)) || matches(item, kind)).map((item) => ({ ...withImage(item), whiteImageUrl: imageUrl(item.whitePath) }));
   const photographs = guestPhotos.filter(photo => matches(photo, kind));
-  const register = kind ? guestPieces.filter(item => matches(item, kind) || item.code === kind.toUpperCase()) : undefined;
+  const code = kind?.trim().toUpperCase();
+  const register = code ? guestPieces.filter(item => /^[GF]\d{2}$/.test(code)
+    ? item.code === code : matches(item, kind) || (code === "ROBES" && matches(item, "robe"))) : undefined;
+  for (const provision of provisions) {
+    const current = guestPieces.find(item => item.provision_id === provision.id && String(provision.id).startsWith("gift-"));
+    if (current) Object.assign(provision, { path: current.path, imageUrl: current.url, page: current.page, registerCode: current.code, visible_details: current.visible_details });
+  }
   return { principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs, register,
     guestRegister: { collection_id: "guest-register", count: guestPieces.length, page: PUBLIC_BASE_URL + "/ALBURY_GUEST_COLLECTION.html" } };
 }

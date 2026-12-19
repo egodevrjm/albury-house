@@ -4,11 +4,11 @@
  const [prev,close,next]=dlg.querySelectorAll('button');
  let visible=cards,active=null,origin=null;
  const normal=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
- const words=cards.map(c=>normal([c.innerText||c.textContent,c.textContent,c.dataset.place,c.dataset.search,c.id].join(' ')));
+ const words=cards.map(c=>normal([c.querySelector('h3').textContent,c.querySelector('span').textContent,c.querySelector('.piece-use').textContent,c.querySelector('.piece-notes p:last-of-type').textContent,c.dataset.place,c.dataset.search,c.id].join(' ')));
  function apply(){
    const terms=normal(filter.value).split(' ').map(w=>w.replace(/(robe|gown|towel|case|mug|hamper|candle|notebook|bottle|comb|cup|coaster|gift|pouch|mask|plate|pen|glass|flannel)s$/,'$1'));
    visible=cards.filter((c,i)=>{
-     c.hidden=!!((place.value && c.dataset.place!==place.value)||(use.value&&c.dataset.use!==use.value)||!terms.every(t=>words[i].includes(t)));
+     c.hidden=!!((place.value && c.dataset.place!==place.value)||(use.value&&c.dataset.use!==use.value)||(/^[gf]\d{2}$/.test(normal(filter.value))?c.id.toLowerCase()!==normal(filter.value):!terms.every(t=>words[i].includes(t))));
      return !c.hidden;
    });
    q('#piece-count').textContent=visible.length+(visible.length===1?' entry':' entries');
