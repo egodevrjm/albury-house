@@ -121,6 +121,11 @@ const culinary = culinarySource as unknown as {
   asOf: string;
 };
 const guestCollection = requireJson("../site/data/public/guest-collection.json") as Collection;
+const guestRegister = requireJson("../site/data/public/guest-register.json") as Collection;
+const guestPieces: Dict[] = guestRegister.rooms.map(item => ({
+  ...item, kind: "collection", url: imageUrl(item.path), page: `${PUBLIC_BASE_URL}/${item.page}`,
+}));
+const piecesByPath = new Map(guestPieces.map(piece => [piece.path, piece]));
 const guestPhotos: Dict[] = guestCollection.rooms.map(item => ({
   ...item, kind: "collection", url: imageUrl(item.path),
   page: `${PUBLIC_BASE_URL}/${item.page}`,
@@ -300,6 +305,8 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
   }
   // Keep the original IDs and kind for previously catalogued hamper and tin files.
   return [...records.values()].map(record => {
+    const piece = piecesByPath.get(record.path);
+    if (piece) record = { ...piece, ...record, register_id: piece.image_id, visible_details: piece.visible_details };
     const guest = guestByPath.get(record.path);
     return guest ? { ...guest, ...record, guest_image_id: guest.image_id, visible_details: guest.visible_details } : record;
   });
@@ -309,7 +316,7 @@ function buildCatalogue(sections: TourSection[], collections: Collection[]) {
   const rooms = roomGroups(sections, collections);
   const food = createFoodCatalogue(collections, baseCollections);
   const publicCollections = collections.map(collection => food.collections.find(item => item.id === collection.id) ?? collection);
-  publicCollections.unshift(guestCollection);
+  publicCollections.unshift(guestCollection, guestRegister);
   const items = collectionItems(publicCollections);
   return { sections, rooms, collections: publicCollections, items, food, images: imageRecords(rooms, items, food) };
 }
@@ -600,13 +607,15 @@ export function listCollectionItems(input: { collectionId?: string; query?: stri
 }
 
 export function getCollectionItem(id: string) {
-  return currentCatalogue().items.find((item) => item.id === id || item.legacyId === id || normalize(item.title) === normalize(id));
+  return currentCatalogue().items.find((item) => item.code === id.toUpperCase() || item.id === id || item.legacyId === id || normalize(item.title) === normalize(id));
 }
 
 export function getGuestProvision(kind?: string) {
   const provisions = hospitality.collections.filter((item) => !kind || normalize(item.id).includes(normalize(kind)) || matches(item, kind)).map((item) => ({ ...withImage(item), whiteImageUrl: imageUrl(item.whitePath) }));
   const photographs = guestPhotos.filter(photo => matches(photo, kind));
-  return { principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs };
+  const register = kind ? guestPieces.filter(item => matches(item, kind) || item.code === kind.toUpperCase()) : undefined;
+  return { principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs, register,
+    guestRegister: { collection_id: "guest-register", count: guestPieces.length, page: PUBLIC_BASE_URL + "/ALBURY_GUEST_COLLECTION.html" } };
 }
 
 export function searchImages(input: { query?: string; kind?: string; offset?: number; limit?: number }) {
@@ -617,6 +626,8 @@ export function searchImages(input: { query?: string; kind?: string; offset?: nu
 export function getImage(idOrPath: string): Dict | undefined {
   const exact = (p: Dict) => p.id === idOrPath || p.path === idOrPath;
   const titled = (p: Dict) => normalize(p.title) === normalize(idOrPath);
+  const entry = guestPieces.find(piece => piece.image_id === idOrPath || piece.code === idOrPath.toUpperCase());
+  if (entry) return entry;
   const guest = guestPhotos.find(photo => photo.image_id === idOrPath);
   if (guest) return guest;
   const catalogue = currentCatalogue().images;

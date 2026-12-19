@@ -261,7 +261,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_collection_items", {
     title: "List Albury collection items",
-    description: "Use collection_id guest-collection for the current 18 guest photographs and descriptions. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
+    description: "Use guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
     inputSchema: z.object({ collection_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
   }, async ({ collection_id, ...input }) => catalogueGuarded(() => listCollectionItems({ collectionId: collection_id, ...input })));
 
@@ -273,7 +273,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_guest_provision", {
     title: "Get Albury guest provision",
-    description: "Return the current guest collection photographs and their visible details, arrival, departure and gift provision, including the six personal courier/post gifts, contents, ownership, packing, gift-batch storage and image links. These are available formats, not established dispatches or retail offers.",
+    description: "Use kind with a guest register code (G01 for the bedroom robe, F01 for the gift case), name or material to retrieve individual records. Use list_collection_items with guest-register to browse. Return the guest collection photographs, arrival, departure and gift provision, including the six established courier/post gifts, contents, ownership, packing, gift-batch storage and image links. These are available formats, not established dispatches or retail offers.",
     inputSchema: z.object({ kind: z.string().optional().describe("Filter photographs by room, object or stable ID such as albury.guest.desk. Other terms include arrival, food hamper, stationery, drinkware, selected gifts, sent gifts, cordial pair or breakfast parcel. Use sent gifts for all six sendable formats.") }), annotations: readOnly,
   }, async ({ kind }) => guarded(() => getGuestProvision(kind)));
 

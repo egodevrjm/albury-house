@@ -1,0 +1,43 @@
+.house-book .register-head,.house-book #photographs{margin:clamp(32px,5vw,70px) 0 32px}
+.house-book h1{font:400 clamp(44px,5.4vw,78px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:8px 0 18px}
+.house-book .lead{font:clamp(20px,2vw,26px)/1.38 Georgia,serif;max-width:55ch}
+.register-filters:not([hidden]){display:grid;grid-template-columns:2fr 1fr 1fr auto;align-items:end;gap:16px;border-block:1px solid #cfc5b4;padding:20px 0}
+.register-filters label{display:grid;gap:6px;min-width:0;font-size:14px}
+.register-filters :is(input,select,button),.piece-controls button{border:1px solid #aca596;border-radius:0;background:#fffdf8;color:#203b2e;padding:10px 12px;font:16px system-ui;min-width:0;width:100%;min-height:46px}
+.register-filters button,.piece-controls button{background:#203b2e;color:white;border:0;cursor:pointer;padding-inline:19px}
+.reg-info,.piece-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;font:14px system-ui}
+.pieces,.gift-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px;margin-bottom:38px}
+.piece,.gift-grid article,.house-book section,#photographs{scroll-margin-top:90px}
+.piece-link,.house-book .piece-link:hover{display:block;text-decoration:none}
+.piece-link:hover h3{text-decoration:underline;text-underline-offset:5px}
+.piece-link img,.gift-image img,.case-hero img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.piece-link span,#piece-body span{display:block;font:600 11px/1.5 system-ui;letter-spacing:.11em;text-transform:uppercase;color:#704438;margin:15px 0 5px}
+.house-book .piece h3{margin:4px 0 5px;font-size:clamp(21px,2vw,27px)}
+.house-book .piece-use,#piece-body .piece-use{font:14px system-ui;color:#625e51;margin:0 0 6px}
+.guest-ready .piece .piece-notes{display:none}
+.refs{display:flex;flex-wrap:wrap;gap:8px 16px;font:14px/1.6 system-ui}
+.refs a,#piece-body a{color:#642d36;text-underline-offset:4px;text-decoration-color:#b8a38e}
+.refs small{font-size:11px;letter-spacing:.08em}
+#piece-detail{border:0;padding:0;max-width:880px;width:93vw;max-height:90dvh;background:#f8f5ee;color:#203b2e}
+#piece-detail::backdrop{background:#0d211bc9}
+#piece-body{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+#piece-body>img{display:block;width:100%}
+#piece-body>div{padding:20px 32px;font:16px/1.5 system-ui}
+#piece-body h3{margin:8px 0;font:36px/1.08 Georgia,serif}
+#piece-body span{margin:0}
+.piece-controls{padding:12px;background:#203b2e;position:sticky;bottom:0}
+.piece-controls button{border:1px solid #b7ac93;font-size:14px;padding:8px}
+.piece-controls button:disabled{opacity:.4}
+body:has(#piece-detail[open]){overflow:hidden}
+.case-hero,.send-gift{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;padding:clamp(24px,5vw,72px) 0}
+.gift-chapter,.send-gift{border-top:1px solid #c6bcab;padding-top:38px;margin-top:56px}
+.gift-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:46px 32px}
+.gift-grid:has(>article:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.gift-grid article:target{outline:1px solid #ad9062;outline-offset:9px}
+.house-book .gift-grid .folio{margin:20px 0 8px}
+.house-book .gift-grid h3{margin:0 0 13px;font-size:clamp(27px,2.45vw,36px)}
+.house-book .gift-note{font-size:14px;border-top:1px solid #d3c9b9;padding-top:12px;color:#59594f}
+.gift-grid .ask{flex-basis:100%;margin-top:6px;font-weight:600}
+.gift-grid article:is(#F08,#F09,#F10) img{object-fit:contain;background:#eee6d8;aspect-ratio:3/2}
+@media(max-width:950px){.pieces{grid-template-columns:repeat(3,minmax(0,1fr))}.gift-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.register-filters:not([hidden]){grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.pieces{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.case-hero,.send-gift,.gift-grid,.gift-grid:has(>article:nth-child(2):last-child),#piece-body{display:block}.gift-grid article{margin:36px 0}.case-hero img{margin-top:24px}.register-filters:not([hidden]){gap:12px}.register-filters label:first-child,.register-filters button{grid-column:1/-1}.register-filters :is(input,select){padding:8px}#piece-body>img{max-height:38dvh;object-fit:contain;background:#efe7da}#piece-body>div{padding:20px}#piece-body h3{font-size:28px}.piece-controls{gap:6px}.piece-controls button{padding:6px;font-size:13px}.house-book .piece h3{font-size:20px}.piece-link span{font-size:10px;letter-spacing:.04em}}
