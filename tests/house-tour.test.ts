@@ -17,7 +17,8 @@ test("the eight tour chapters and MCP share 250 individually described images", 
       assert.ok(page.includes(String(photo.path)) && statSync(String(photo.path)).size > 0);
       assert.ok(routes.includes(JSON.stringify(new URL(link).hash.slice(2))));
       const room = publishedRoom(String(photo.room_id),String(photo.floor_id)) as Record<string, unknown>;
-      assert.ok((room.views as {image_id:string}[]).some(v => v.image_id === id), id);
+      assert.ok(((room.tourPhotographs ?? room.views) as {image_id:string}[]).some(v => v.image_id === id), id);
+      if (photo.room_id === "bar-games-room") assert.equal(room.tourPhotographCount, 9);
       ids.add(id); links.add(link); floors.add(String(photo.floor_id));
     }
   }

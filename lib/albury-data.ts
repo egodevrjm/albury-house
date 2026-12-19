@@ -710,6 +710,12 @@ export function publishedRoom(id: string, floorId?: string) {
   if (original?.sectionId === "cedars") return original;
   const selected = publicRooms().find(r => original ? original.id === r.id :
     (!floorId || floorId === r.sectionId) && (r.id === id || r.sectionId + "/" + String(r.localId) === id || normalize(r.name) === normalize(id)));
+  // The seven canonical Club Alex views are used by configuration selectors.
+  // A separate tour series includes the extra rehearsal and detail photographs.
+  if (original?.localId === "bar-games-room" && selected) {
+    return { ...original, tour_url: selected.tour_url, tourPhotographs: selected.views,
+      tourPhotographCount: selected.viewCount, tourNote: selected.description };
+  }
   return selected ? { ...original, ...selected } : original;
 }
 
