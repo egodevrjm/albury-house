@@ -95,6 +95,11 @@
       "id": "pantry",
       "label": "Pantry register",
       "href": "ALBURY_PANTRY_ITEMS.html"
+    },
+    {
+      "id": "guest-collection",
+      "label": "The guest collection",
+      "href": "ALBURY_GUEST_COLLECTION.html"
     }
   ]
 }

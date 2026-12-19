@@ -120,6 +120,7 @@ test("guest tasks stay connected to the directory, the selected date and the wel
   const targets = new Set(navigation.stay.map((entry: { href: string }) => entry.href));
   for (const suffix of ["", "#room", "#service"]) assert.ok(targets.has("ALBURY_YOUR_STAY.html" + suffix));
   assert.equal(story.link("ALBURY_YOUR_STAY.html?request=late#service"), "https://albury-house.vercel.app/ALBURY_YOUR_STAY.html?request=late&date=2025-12-19#service");
-  assert.equal((page.match(/<img [^>]*src="images\/albury-house-items\/travel\//g) ?? []).length, 12);
+  for (const slug of ["arrival","desk","kit","night","departure"]) assert.ok(page.includes("images/albury/guest-collection/" + slug + ".webp"));
+  assert.doesNotMatch(page, /complete-bedroom-welcome|primary-guest-bedroom-welcome/);
   assert.doesNotMatch(source("ALBURY_KITCHEN_LIBRARY.html"), /Retrieval For Play|\.md\b|forty-two|story date/i);
 });

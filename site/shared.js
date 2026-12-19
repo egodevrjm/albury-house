@@ -2,7 +2,7 @@ window.AlburyStoryDate = (() => {
   const opening = window.ALBURY_CONTENT?.house?.storyDate ?? '2025-08-11';
   const key = 'albury-story-date';
   const datePages = new Set(['ALBURY_WELCOME.html', 'ALBURY_CULINARY_MENU.html', 'ALBURY_WEEKLY_MENUS.html',
-    'ALBURY_WEATHER.html', 'ALBURY_LONDON_CALENDAR.html', 'ALBURY_YOUR_STAY.html', 'ALBURY_GIFTS.html', 'ALBURY_KITCHEN_LIBRARY.html', 'ALBURY_PANTRY_ITEMS.html']);
+    'ALBURY_WEATHER.html', 'ALBURY_LONDON_CALENDAR.html', 'ALBURY_GUEST_COLLECTION.html', 'ALBURY_YOUR_STAY.html', 'ALBURY_GIFTS.html', 'ALBURY_KITCHEN_LIBRARY.html', 'ALBURY_PANTRY_ITEMS.html']);
   const subscribers = new Set();
   const valid = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) &&
     new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) === value;
@@ -106,14 +106,14 @@ document.addEventListener('click',event=>{
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=menus.find(menu=>menu.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(toggle.getAttribute('aria-expanded')==='true'){toggle.click();toggle.focus()}});
 function updateCurrent(){
   const hamper = page==='ALBURY_GIFTS.html' && location.hash==='#hampers';
-  const staySection=activeId==='your-stay'||(page==='ALBURY_GIFTS.html'&&!hamper)||
+  const staySection=activeId==='guest-collection'||activeId==='your-stay'||(page==='ALBURY_GIFTS.html'&&!hamper)||
     (activeId==='house-guide'&&/^#(?:privacy|keeps|late|photographs|operations|staff(?:-|$))/.test(location.hash));
   const foodCollection=page==='ALBURY_HOUSE_COLLECTIONS.html'&&/^#(?:produce|baking)(?:\/|$)/.test(location.hash);
   bar.querySelector('[data-nav-group="food"]').classList.toggle('is-current',foodCollection||hamper||['kitchen','weekly-menus','pantry'].includes(activeId));
   bar.querySelector('[data-nav-group="stay"]').classList.toggle('is-current',staySection);
   bar.querySelectorAll('[data-nav-group] a').forEach(a=>{
     const target=new URL(a.href);
-    const selected=target.pathname===location.pathname&&target.hash===(page==='ALBURY_CULINARY_MENU.html'?(!location.hash?'#food':location.hash==='#today'?'#menus':location.hash):location.hash);
+    const selected=target.pathname===location.pathname&&(activeId==='guest-collection'||target.hash===(page==='ALBURY_CULINARY_MENU.html'?(!location.hash?'#food':location.hash==='#today'?'#menus':location.hash):location.hash));
     if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
   });
 }
