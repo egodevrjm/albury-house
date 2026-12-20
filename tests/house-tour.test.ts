@@ -3,7 +3,7 @@ import { readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import { getImage, publishedRoom, searchPublishedImages } from "../lib/albury-data.js";
 
-test("the eight tour chapters and MCP share 255 individually described images", () => {
+test("the eight tour destinations and MCP share 255 individually described images", () => {
   const page = readFileSync("ALBURY_HOUSE_TOUR.html", "utf8");
   const routes = readFileSync("site/house-tour.js", "utf8");
   const ids = new Set<string>(), links = new Set<string>(), floors = new Set<string>();
@@ -23,4 +23,20 @@ test("the eight tour chapters and MCP share 255 individually described images", 
     }
   }
   assert.deepEqual([ids.size, links.size, floors.size], [255,255,8]);
+});
+
+test("the six house tour chapters group the two basements and both suite floors", () => {
+  const html = readFileSync("ALBURY_HOUSE_TOUR.html", "utf8");
+  const floors = (nav: string) => Array.from(nav.matchAll(/data-floor="([^"]+)"/g), m => m[1]);
+  const sections = Array.from(html.matchAll(/<nav class="(chapters|levels)"[^>]*>([\s\S]*?)<\/nav>/g), m => floors(m[2]));
+  assert.deepEqual(sections, [
+    ["outside", "club", "ground", "studio", "second", "apartment"],
+    ["club", "spa"], ["second", "dorm"]
+  ]);
+  const order = Array.from(html.matchAll(/<main id="([^"]+)"/g), m => m[1]);
+  const links = Array.from(html.matchAll(/class="tour-next">.*?data-floor="([^"]+)"/g), m => m[1]);
+  assert.deepEqual(links, [...order.slice(1), order[0]]);
+  const rooms = Array.from(html.matchAll(/<details id="([^"]+)"/g), m => m[1]);
+  assert.ok(rooms.length > 0);
+  for (const id of rooms) assert.ok(html.includes('id="text-' + id + '"'), id);
 });
