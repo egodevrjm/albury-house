@@ -7,7 +7,7 @@ const fetchData=async name=>{
   if(!response.ok)throw Error(name);
   return response.json();
 };
-function anchor(title,href){const a=document.createElement('a');a.textContent=title;a.href=href;return a}
+function anchor(title,href){const a=document.createElement('a');a.textContent=title;a.href=window.AlburyStoryDate?.link(href)||href;return a}
 const search=$('find'),filter=$('filter');
 if(search){
   const output=$('results'),more=$('more'),count=$('count');
@@ -39,12 +39,23 @@ if(search){
     }
     count.textContent=n?n+(n===1?' entry':' entries'):'Nothing found. Try another word.';
   }
-  const update=()=>{limit=30;draw()};
+  const update=()=>{
+    if(output){
+      const url=new URL(location.href);
+      for(const [param,value] of [['q',search.value],['in',filter.value]]){
+        if(value)url.searchParams.set(param,value);else url.searchParams.delete(param);
+      }
+      try{history.replaceState(history.state,'',url)}catch{}
+    }
+    limit=30;draw()
+  };
   search.oninput=filter.onchange=update;
   $('clear').onclick=()=>{search.value=filter.value='';update();search.focus()};
   if(output){
     more.onclick=()=>{limit+=30;draw()};
     search.value=new URLSearchParams(location.search).get('q')||'';
+    filter.value=new URLSearchParams(location.search).get('in')||'';
+    window.AlburyStoryDate.subscribe(draw);
     count.textContent='Loading…';
     fetchData('find').then(rows=>{index=rows.map(r=>[...r,clean(r.join(' '))]);draw()}).catch(()=>{count.textContent='Search unavailable. Please reload.'});
   }else{

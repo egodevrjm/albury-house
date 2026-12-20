@@ -21,10 +21,10 @@ body.life{margin:0;background:#f7f4ed;color:#203b2e;font:16px/1.6 system-ui,sans
 .date-note a{margin-right:12px}
 .life .finder{display:grid;grid-template-columns:2fr 1fr auto auto;gap:20px;align-items:end;border-block:1px solid #c6bda9;margin:34px 0;padding:22px 0}
 .life .finder label{display:grid;gap:6px;min-width:0}
-.life input,.life select,.life button{border:1px solid #bfb7a5;background:#fffdf7;padding:11px 14px;color:#203b2e;font:16px/1.4 system-ui;border-radius:0;cursor:pointer}
-.life input,.life select{min-width:0;width:100%;height:47px}
-.life input{cursor:text}
-.life button:not(.enlarge){background:#203b2e;color:white;border-color:#203b2e}
+.life main input,.life main select,.life main button{border:1px solid #bfb7a5;background:#fffdf7;padding:11px 14px;color:#203b2e;font:16px/1.4 system-ui;border-radius:0;cursor:pointer}
+.life main input,.life main select{min-width:0;width:100%;height:47px}
+.life main input{cursor:text}
+.life main button:not(.enlarge){background:#203b2e;color:white;border-color:#203b2e}
 #count{font:14px/1.4 system-ui;align-self:end;padding-bottom:13px}
 .life .shelf{margin:52px 0}
 .life .shelf h2{font:normal clamp(30px,3.4vw,50px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:0 0 24px}
@@ -53,3 +53,12 @@ body.life{margin:0;background:#f7f4ed;color:#203b2e;font:16px/1.6 system-ui,sans
 @media(max-width:930px){.shelf-grid,#results,.today-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead{grid-template-columns:1fr 1fr}.life .finder{grid-template-columns:2fr 1fr auto;gap:12px}#count{grid-column:1/-1;padding:0}}
 @media(max-width:720px){.lead{display:flex;flex-direction:column-reverse}.lead>div{width:100%}.lead>a{min-height:0;aspect-ratio:1.65}.lead.today{margin-top:16px}.life .finder{grid-template-columns:1fr auto}.life .finder label:first-child{grid-column:1/-1}.today-grid a{padding:15px 0}.life .shelf{margin:34px 0}}
 @media(max-width:560px){.shelf-grid,#results{grid-template-columns:minmax(0,1fr);gap:24px}.today-grid{gap:0 12px}.today-grid h2{font-size:21px}.today-grid .kicker{letter-spacing:.07em;font-size:10px}.life .crumb{font-size:10px;gap:8px}.life footer{padding:0 18px}}
+
+/* The portrait belongs to the lot. Each numbered bottle retains its own link. */
+.life .bottle{display:grid;grid-template-columns:clamp(78px,11vw,146px) 1fr;align-items:start;gap:clamp(12px,2vw,25px);padding-top:20px;border-top:1px solid #cabfa9}
+.life .bottle .enlarge img{aspect-ratio:331/504;object-fit:contain;background:#201b13}
+.life .shelf-grid:has(.bottle){grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.life .bottle .caption{min-width:0}
+.life .bottle h3{font-size:clamp(20px,1.8vw,27px)}
+.life .bottle .kicker{letter-spacing:.085em}
+.life dialog:has(img[src*="life/cellar-"]){width:min(92vw,520px)}

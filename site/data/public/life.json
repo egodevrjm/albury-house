@@ -1085,7 +1085,11 @@
         "setting": "Before lunch",
         "description": "A bright, brisk alternative with crab on toast or smoked trout.",
         "page": "ALBURY_CELLAR.html#W02",
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.w02",
+        "path": "images/life/cellar-W02.webp",
+        "visible_details": "Illustration of English sparkling. Gold foil runs down the neck of a dark sparkling wine bottle to a pale rectangular label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-w03",
@@ -1165,7 +1169,11 @@
         "setting": "France",
         "description": "A chilled bottle to share over the tomato salad while the chicken rests.",
         "page": "ALBURY_CELLAR.html#W10",
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.w10",
+        "path": "images/life/cellar-W10.webp",
+        "visible_details": "Illustration of Terrace rosé. Pale peach rosé in clear glass with a blush capsule and a fine shoreline drawing. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-w11",
@@ -1292,7 +1300,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c01",
+        "path": "images/life/cellar-C01.webp",
+        "visible_details": "Illustration of Domaine de la Romanée-Conti Romanée-Conti 1990. Wine-red foil, a small curved neck ticket and a wide cream label low on dark Burgundy glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c02",
@@ -1308,7 +1320,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c02",
+        "path": "images/life/cellar-C02.webp",
+        "visible_details": "Illustration of DRC La Tâche 1990. A worn claret capsule and pale oval neck slip above the broad La Tâche label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c03",
@@ -1324,7 +1340,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c02",
+        "path": "images/life/cellar-C02.webp",
+        "visible_details": "Illustration of DRC La Tâche 1990. A worn claret capsule and pale oval neck slip above the broad La Tâche label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c04",
@@ -1340,7 +1360,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c04",
+        "path": "images/life/cellar-C04.webp",
+        "visible_details": "Illustration of DRC Richebourg 1999. A narrow highlight follows the sloping shoulder down to the black Richebourg lettering. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c05",
@@ -1356,7 +1380,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c05",
+        "path": "images/life/cellar-C05.webp",
+        "visible_details": "Illustration of Henri Jayer Richebourg 1985. A small cream date ticket and heraldic shield on an ivory label beneath dull red wax. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c06",
@@ -1372,7 +1400,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c06",
+        "path": "images/life/cellar-C06.webp",
+        "visible_details": "Illustration of Henri Jayer Vosne-Romanée Cros Parantoux 1988. A red cap, an oval neck label and two closely set lines beneath a small crest. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c07",
@@ -1388,7 +1420,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c07",
+        "path": "images/life/cellar-C07.webp",
+        "visible_details": "Illustration of Georges Roumier Musigny 1990. A Gothic red initial at the left of the Musigny label and a boxed date at its foot. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c08",
@@ -1404,7 +1440,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c08",
+        "path": "images/life/cellar-C08.webp",
+        "visible_details": "Illustration of DRC Montrachet 1978. Pale gold foil and olive glass above a clean rectangular Montrachet label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c09",
@@ -1420,7 +1460,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c09",
+        "path": "images/life/cellar-C09.webp",
+        "visible_details": "Illustration of Pétrus 1982. Rounded shoulders and a mottled cream label with red Pétrus lettering and a red seal. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c10",
@@ -1436,7 +1480,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c09",
+        "path": "images/life/cellar-C09.webp",
+        "visible_details": "Illustration of Pétrus 1982. Rounded shoulders and a mottled cream label with red Pétrus lettering and a red seal. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c11",
@@ -1452,7 +1500,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c09",
+        "path": "images/life/cellar-C09.webp",
+        "visible_details": "Illustration of Pétrus 1982. Rounded shoulders and a mottled cream label with red Pétrus lettering and a red seal. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c12",
@@ -1468,7 +1520,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c12",
+        "path": "images/life/cellar-C12.webp",
+        "visible_details": "Illustration of Pétrus 1990. A bright line catches the right shoulder above a red seal on parchment. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c13",
@@ -1484,7 +1540,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c12",
+        "path": "images/life/cellar-C12.webp",
+        "visible_details": "Illustration of Pétrus 1990. A bright line catches the right shoulder above a red seal on parchment. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c14",
@@ -1500,7 +1560,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c12",
+        "path": "images/life/cellar-C12.webp",
+        "visible_details": "Illustration of Pétrus 1990. A bright line catches the right shoulder above a red seal on parchment. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c15",
@@ -1516,7 +1580,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c15",
+        "path": "images/life/cellar-C15.webp",
+        "visible_details": "Illustration of Cheval Blanc 1947. A dusty dark bottle with a long, time-stained label and two medallions. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c16",
@@ -1532,7 +1600,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c16",
+        "path": "images/life/cellar-C16.webp",
+        "visible_details": "Illustration of Mouton Rothschild 1945. A narrow copper capsule and an unusually tall illustrated label in faded black ink. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c17",
@@ -1548,7 +1620,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c18",
@@ -1564,7 +1640,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c19",
@@ -1580,7 +1660,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c20",
@@ -1596,7 +1680,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 4,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c21",
@@ -1612,7 +1700,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 5,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c22",
@@ -1628,7 +1720,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 6,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c17",
+        "path": "images/life/cellar-C17.webp",
+        "visible_details": "Illustration of Lafite Rothschild 1982. A château engraving surrounded by fine black type beneath a red and white neck band. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c23",
@@ -1644,7 +1740,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c23",
+        "path": "images/life/cellar-C23.webp",
+        "visible_details": "Illustration of Lafite Rothschild 2003. A brighter, broad cream label with a château and trees on nearly opaque glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c24",
@@ -1660,7 +1760,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c24",
+        "path": "images/life/cellar-C24.webp",
+        "visible_details": "Illustration of Latour 2003. A single tower on a small ivory rectangle and a thin burgundy capsule. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c25",
@@ -1676,7 +1780,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c25",
+        "path": "images/life/cellar-C25.webp",
+        "visible_details": "Illustration of Latour 1982. A broad dark bottle with a red-brown cap and a solitary tower above the château name. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c26",
@@ -1692,7 +1800,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c26",
+        "path": "images/life/cellar-C26.webp",
+        "visible_details": "Illustration of Château d’Yquem 1921. Deep amber wine, a worn ochre capsule and a yellowed paper label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c27",
@@ -1708,7 +1820,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c28",
@@ -1724,7 +1840,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c29",
@@ -1740,7 +1860,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c30",
@@ -1756,7 +1880,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 4,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c31",
@@ -1772,7 +1900,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 5,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c32",
@@ -1788,7 +1920,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 6,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c27",
+        "path": "images/life/cellar-C27.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. Honey-gold wine in clear glass with a bright yellow foil cap and a fine gold border. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c33",
@@ -1804,7 +1940,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c33",
+        "path": "images/life/cellar-C33.webp",
+        "visible_details": "Illustration of Château d’Yquem 2001. A broad clear magnum with a deep punt, a yellow capsule and gold liquid. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c34",
@@ -1820,7 +1960,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c34",
+        "path": "images/life/cellar-C34.webp",
+        "visible_details": "Illustration of Paul Jaboulet Aîné Hermitage La Chapelle 1961. A worn triangular neck label over a crest, with the vineyard name in flowing script. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c35",
@@ -1836,7 +1980,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c35",
+        "path": "images/life/cellar-C35.webp",
+        "visible_details": "Illustration of Château Rayas 1990. Dust on the tall sloping shoulders and a red inscription under a fine crest. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c36",
@@ -1852,7 +2000,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c37",
@@ -1868,7 +2020,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c38",
@@ -1884,7 +2040,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c39",
@@ -1900,7 +2060,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 4,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c40",
@@ -1916,7 +2080,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 5,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c41",
@@ -1932,7 +2100,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 6,
         "lot_quantity": 6,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c36",
+        "path": "images/life/cellar-C36.webp",
+        "visible_details": "Illustration of Krug Clos du Mesnil 1996. A full gold foil neck and a small, square landscape engraving on green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c42",
@@ -1948,7 +2120,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c42",
+        "path": "images/life/cellar-C42.webp",
+        "visible_details": "Illustration of Krug Clos d’Ambonnay 1998. Dark bronze foil with a gold crest over a pale rectangular Krug label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c43",
@@ -1964,7 +2140,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c42",
+        "path": "images/life/cellar-C42.webp",
+        "visible_details": "Illustration of Krug Clos d’Ambonnay 1998. Dark bronze foil with a gold crest over a pale rectangular Krug label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c44",
@@ -1980,7 +2160,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c42",
+        "path": "images/life/cellar-C42.webp",
+        "visible_details": "Illustration of Krug Clos d’Ambonnay 1998. Dark bronze foil with a gold crest over a pale rectangular Krug label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c45",
@@ -1996,7 +2180,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c45",
+        "path": "images/life/cellar-C45.webp",
+        "visible_details": "Illustration of Salon 1996. An oversized gold S against a black label, with a slim dark green neck. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c46",
@@ -2012,7 +2200,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c45",
+        "path": "images/life/cellar-C45.webp",
+        "visible_details": "Illustration of Salon 1996. An oversized gold S against a black label, with a slim dark green neck. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c47",
@@ -2028,7 +2220,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c47",
+        "path": "images/life/cellar-C47.webp",
+        "visible_details": "Illustration of Heidsieck & Co Monopole Goût Américain 1907. Encrusted foil, a circular shoulder seal and a heavily marked cream label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c48",
@@ -2044,7 +2240,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c48",
+        "path": "images/life/cellar-C48.webp",
+        "visible_details": "Illustration of Louis Roederer Cristal Millennium Cuvée 1990. Clear glass, a gold-wrapped neck and a large gilded monogram over pale amber wine. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c49",
@@ -2060,7 +2260,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c49",
+        "path": "images/life/cellar-C49.webp",
+        "visible_details": "Illustration of Giacomo Conterno Monfortino Riserva 1978. A tan neck wrap and a faded engraved scene above black Monfortino lettering. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c50",
@@ -2076,7 +2280,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c50",
+        "path": "images/life/cellar-C50.webp",
+        "visible_details": "Illustration of Giacomo Conterno Monfortino Riserva 1990. An arched white date strip above an illustrated ochre Barolo label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c51",
@@ -2092,7 +2300,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c51",
+        "path": "images/life/cellar-C51.webp",
+        "visible_details": "Illustration of Bartolo Mascarello Barolo 1990. A dark Burgundy-shaped bottle with a small red shield and sloping black script. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c52",
@@ -2108,7 +2320,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c52",
+        "path": "images/life/cellar-C52.webp",
+        "visible_details": "Illustration of Vega Sicilia Único 1962. A broad pale Vega-Sicilia label with a small coat of arms high on the paper. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c53",
@@ -2124,7 +2340,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c53",
+        "path": "images/life/cellar-C53.webp",
+        "visible_details": "Illustration of Vega Sicilia Único 1968. A slightly mottled cream Único label below a short length of exposed green glass. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c54",
@@ -2140,7 +2360,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c54",
+        "path": "images/life/cellar-C54.webp",
+        "visible_details": "Illustration of Egon Müller Scharzhofberger Riesling Trockenbeerenauslese 2003. A very tall, slender green bottle with an ivory cap and a small landscape engraving. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c55",
@@ -2156,7 +2380,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c55",
+        "path": "images/life/cellar-C55.webp",
+        "visible_details": "Illustration of Royal Tokaji Essencia 2003. Amber liquid in a narrow clear bottle with gold foil and fine cursive lettering. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c56",
@@ -2172,7 +2400,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c56",
+        "path": "images/life/cellar-C56.webp",
+        "visible_details": "Illustration of Quinta do Noval Nacional 1963. A deep black port bottle with a white neck seal and a small square cream label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c57",
@@ -2188,7 +2420,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c56",
+        "path": "images/life/cellar-C56.webp",
+        "visible_details": "Illustration of Quinta do Noval Nacional 1963. A deep black port bottle with a white neck seal and a small square cream label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c58",
@@ -2204,7 +2440,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c58",
+        "path": "images/life/cellar-C58.webp",
+        "visible_details": "Illustration of Quinta do Noval Nacional 2003. A black capsule with a pale seal above a label printed in dark red and black. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c59",
@@ -2220,7 +2460,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 2,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c58",
+        "path": "images/life/cellar-C58.webp",
+        "visible_details": "Illustration of Quinta do Noval Nacional 2003. A black capsule with a pale seal above a label printed in dark red and black. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c60",
@@ -2236,7 +2480,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c60",
+        "path": "images/life/cellar-C60.webp",
+        "visible_details": "Illustration of Taylor 1945. A dusty shoulder and a brown-stained label with Taylor in widely spaced capitals. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c61",
@@ -2252,7 +2500,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 2,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c60",
+        "path": "images/life/cellar-C60.webp",
+        "visible_details": "Illustration of Taylor 1945. A dusty shoulder and a brown-stained label with Taylor in widely spaced capitals. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c62",
@@ -2268,7 +2520,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 3,
         "lot_quantity": 3,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c60",
+        "path": "images/life/cellar-C60.webp",
+        "visible_details": "Illustration of Taylor 1945. A dusty shoulder and a brown-stained label with Taylor in widely spaced capitals. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c63",
@@ -2284,7 +2540,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c63",
+        "path": "images/life/cellar-C63.webp",
+        "visible_details": "Illustration of H. M. Borges Terrantez 1862. A small red cap above a patched, buff paper label with large serif type. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c64",
@@ -2300,7 +2560,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c64",
+        "path": "images/life/cellar-C64.webp",
+        "visible_details": "Illustration of Blandy’s Bual 1863. A blackened neck and torn brown paper with the Madeira name in heavy black type. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c65",
@@ -2316,7 +2580,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c65",
+        "path": "images/life/cellar-C65.webp",
+        "visible_details": "Illustration of D’Oliveiras Verdelho 1850. Pale stencilled letters across the dark body, with a small paper slip at the neck. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c66",
@@ -2332,7 +2600,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c66",
+        "path": "images/life/cellar-C66.webp",
+        "visible_details": "Illustration of The Macallan 25 Year Old Anniversary Malt 1957. A gold screw cap and a tall bordered cream label over dark amber malt. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c67",
@@ -2348,7 +2620,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c67",
+        "path": "images/life/cellar-C67.webp",
+        "visible_details": "Illustration of Black Bowmore 1964 · First edition. A tall black label edged in gold, set against deep mahogany spirit. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c68",
@@ -2364,7 +2640,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c68",
+        "path": "images/life/cellar-C68.webp",
+        "visible_details": "Illustration of Springbank Local Barley 1966. A gold cap, round shoulders and a warm buff label with black script. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c69",
@@ -2380,7 +2660,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c69",
+        "path": "images/life/cellar-C69.webp",
+        "visible_details": "Illustration of Karuizawa 1960 · 52 years. Vertical black characters on an ivory label under a dark waxed neck. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c70",
@@ -2396,7 +2680,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c70",
+        "path": "images/life/cellar-C70.webp",
+        "visible_details": "Illustration of Harewood Rum 1780. A squat, broad-shouldered rum bottle with a thick neck and ragged ochre paper. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c71",
@@ -2412,7 +2700,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c71",
+        "path": "images/life/cellar-C71.webp",
+        "visible_details": "Illustration of Chartreuse Jaune · Tarragona 1960s. Bright yellow-green liqueur with a copper capsule and a thin border around the label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c72",
@@ -2428,7 +2720,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c72",
+        "path": "images/life/cellar-C72.webp",
+        "visible_details": "Illustration of Grande Champagne Cognac · Pre-phylloxera. A long tapered neck above amber spirit and an engraved vineyard scene. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c73",
@@ -2444,7 +2740,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c73",
+        "path": "images/life/cellar-C73.webp",
+        "visible_details": "Illustration of Armagnac · Late nineteenth century. A short, wide antique bottle with a wax seal and a small torn handwritten label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c74",
@@ -2460,7 +2760,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c74",
+        "path": "images/life/cellar-C74.webp",
+        "visible_details": "Illustration of Screaming Eagle 1992. A bright red foil cap and a tiny framed eagle on an almost black bottle. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c75",
@@ -2476,7 +2780,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c75",
+        "path": "images/life/cellar-C75.webp",
+        "visible_details": "Illustration of Heitz Martha’s Vineyard 1974. Red-brown foil and Gothic lettering above a vineyard engraving on aged paper. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c76",
@@ -2492,7 +2800,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c76",
+        "path": "images/life/cellar-C76.webp",
+        "visible_details": "Illustration of Very Very Old Fitzgerald 12 Year. A squat clear bottle with a gold neck wrap, a small age medallion and a scalloped label. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c77",
@@ -2508,7 +2820,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c77",
+        "path": "images/life/cellar-C77.webp",
+        "visible_details": "Illustration of Very Old Fitzgerald Bottled-in-Bond. A broad square base and cream calligraphy label under a long, pale excise strip. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       },
       {
         "id": "life-c78",
@@ -2524,7 +2840,11 @@
         "release": "Only on Alex’s instruction",
         "unit": 1,
         "lot_quantity": 1,
-        "status": "register"
+        "status": "register",
+        "image_id": "albury.life.cellar.c78",
+        "path": "images/life/cellar-C78.webp",
+        "visible_details": "Illustration of Pappy Van Winkle 20 Year · Early release. An oval portrait on a red and ivory label, with bourbon visible above the paper. Refer to the ledger for the exact label and vintage.",
+        "illustration": true
       }
     ]
   },

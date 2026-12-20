@@ -57,3 +57,9 @@ Bethan’s seven signature bakes and all eight cordial cocktail/alcohol-free pai
 ## Personal gifts sent from Albury
 
 `ALBURY_GIFTS.html` shows six personal courier/post formats. `get_guest_provision({"kind":"sent gifts"})` returns their contents, ownership, packing, storage and photographs. `search_albury` includes the `hospitality` domain; `search_images` exposes their stable image IDs as hospitality images. Dedicated sealed cordial gift batches are validated for ambient storage unopened and refrigerated after opening; fresh service stock retains its refrigeration rules. No dispatch or public retail offer is established.
+
+## Today at Albury
+
+Edit the twelve house guides in `site/data/public/life.json`, then run `node scripts/build-life.cjs` from the repository root to rebuild their HTML, the search page and its index. Run this again after changing indexed collections, the tour, staff, dishes or London listings. The numbered cellar entries share one illustrative portrait per lot. The ledger supplies names, quantities, vintages and bottle formats.
+
+The welcome page, `get_house_day` and `get_date_context` use `site/data/public/house-days.json`. Each date points to guide codes for suggestions, with a typical service pattern. The pattern does not confirm attendance. Never infer a booking from a suggested film, record, menu or activity. Keep private diaries and duty rosters out of the published files.
