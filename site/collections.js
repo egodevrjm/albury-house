@@ -53,8 +53,8 @@
     document.body.prepend(banner);
   }
   const floors=new Map([['raised-ground','Raised Ground'],['exterior','Garden'],['upper-basement','Club Alex'],
-    ['lower-basement','Lower Ground'],['music-nobile','Studio Albury'],['second-floor','Guest Suites'],
-    ['third-floor','The Dorm'],['top-floor','Alex’s apartment'],['cedars','The Cedars']]);
+    ['lower-basement','Lower Ground'],['music-nobile','Studio Albury'],['second-floor','The Literary Suites'],
+    ['third-floor','The Vinyl Suites'],['top-floor','Alex’s apartment'],['cedars','The Cedars']]);
   if(artOnly)categories=categories.filter(c=>c.id==='art');
   const groups=[];
   const slug=item=>item.viewSlug??(item.path ? item.path.split('/').pop().replace(/\.[^.]+$/,'') : item.id);

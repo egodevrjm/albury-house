@@ -43,8 +43,8 @@ test("named internal floors are distinct from the combined outdoor area", () => 
     ["Club Alex", "Upper Basement"],
     ["Raised Ground", "Raised Ground"],
     ["Music Nobile", "First Floor"],
-    ["Principal guest suites", "Second Floor"],
-    ["The Dorm", "Third Floor"],
+    ["The Literary Suites", "Second Floor"],
+    ["The Vinyl Suites", "Third Floor"],
     ["Alex's Apartment", "Top Floor"],
   ]);
   assert.equal(getFloor("Music Nobile")?.name, "Music Nobile");
@@ -228,7 +228,11 @@ test("the published figures distinguish the room, the club footprint and the who
 });
 
 test("guest floor names, individual suites and bathrooms tell the same story", () => {
-  const dorm = getFloor("The Dorm")!;
+  const dorm = getFloor("The Vinyl Suites")!;
+  assert.equal(getFloor("The Dorm")!.id,dorm.id);
+  assert.equal(getFloor("Principal Guest Suites")!.name,"The Literary Suites");
+  assert.equal(getRoom("The Hangout")!.id, "friends-salon");
+  assert.equal(getRoom("Guest Pantry","The Vinyl Suites")!.name,"The Hangout pantry");
   const suites = dorm.rooms.filter(r => /^guest-room-(four|five|six|seven|eight)$/.test(r.id));
   assert.equal(suites.length, 5);
   assert.match(getRoom("friends-floor-landing")!.description, /five private luxury suites/i);

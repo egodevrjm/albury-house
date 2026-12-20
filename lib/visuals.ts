@@ -1,5 +1,5 @@
 import { createRequire } from "node:module";
-import { PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
+import { referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
 import { visualImages, type Visual } from "./visual-images.js";
 
 const read = createRequire(import.meta.url);
@@ -16,16 +16,17 @@ type Detail = "brief"|"standard"|"full";
 type Request = {room_id:string;floor_id?:string;configuration?:string;detail?:Detail};
 type Filter = {detail?:Detail; query?:string; image_id?:string; offset?:number; limit?:number};
 type RecordData = Record<string,unknown>;
-const guidance = "Photographs are separate reference moments. They do not establish current people, clothing, actions or service.";
+const guidance = referenceUse;
 const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
 function resolve(name:string, floor?:string){
+  if(floor) floor=guestFloorId(floor);
   if(floor) floor=({"lower ground":"lower-basement","lower basement":"lower-basement","b2":"lower-basement","club alex":"upper-basement","upper basement":"upper-basement","b1":"upper-basement"} as Record<string,string>)[key(floor)]??floor;
   const pieces=name.split("/");
   if (pieces.length>1) {
     if (floor && floor!==pieces[0]) throw Error("Conflicting floor identifiers.");
     floor=pieces[0];name=pieces[1];
   }
-  const id=aliases[key(name)]??name;
+  const id=aliases[key(name)]??guestRoomId(name);
   const list=tour.filter(p=>(!floor||floor===p.floor_id)&&[p.room_id,p.room_name,...(Array.isArray(p.room_aliases)?p.room_aliases:[])].some(v=>key(v)===key(id)));
   if (!list.length) throw Error("No tour photographs for "+name+". Use a room_id from list_rooms and its floor_id.");
   if(new Set(list.map(p=>p.floor_id+"/"+p.room_id)).size!==1) throw Error("Ambiguous room. Specify floor_id or floor/room.");
@@ -45,7 +46,7 @@ function views(p:Photo, config?:string) {
   return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
 }
 const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.visible_details,tour_url:p.tour_url});
-const roomKey=(p:Photo)=>({room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access});
+const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access});
 const club = {
   orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
   fixed_features:"A 36 × 16 ft stage, the floor-level mahogany Welmar at its east wing, the east-wall limestone counter with six bottle-green stools, the 13 ft oxblood banquette opposite the stage and the games area remain in place.",
@@ -62,7 +63,7 @@ export function roomVisual(input:Request){
   return {...roomKey(p),configuration:config,room_note:p.room_note,photo_count:list.length,
     ...(config && detail!=="brief"?{layout:club,setup:config==="quartet"?list[0].visible_details:setup?.description}:{}),
     ...(detail==="full"?{dimensions:r?.dimensions??undefined,ceiling:r?.ceilingHeight??undefined,artworks:r?.artworks,connections:neighbours(p)}:{}),
-    perspectives:chosen.map(ref),other_image_ids:list.slice(chosen.length).map(v=>v.image_id),reference_use:guidance};
+    perspectives:chosen.map(ref),other_image_ids:list.slice(chosen.length).map(v=>v.image_id)};
 }
 export function perspective(input: Request & {perspective?:string;image_id?:string}) {
   const p=resolve(input.room_id,input.floor_id);
@@ -158,7 +159,7 @@ function locationSet(kind:"alex"|"work",input:LocationFilter){
  const p=location?resolve(location,input.floor_id):undefined;
  const mode=input.configuration?configuration(p??resolve("bar-games-room"),input.configuration):undefined;
  return visualImages.filter(v=>v.kind===kind&&(!p||v.room_id===p.room_id&&v.floor_id===p.floor_id)
-   &&(!input.floor_id||input.floor_id===v.floor_id)&&(!mode||mode===v.configuration));
+   &&(!input.floor_id||guestFloorId(input.floor_id)===v.floor_id)&&(!mode||mode===v.configuration));
 }
 export function alexVisual(input:LocationFilter & {group?:string}){
  return select(locationSet("alex",input).filter(v=>!input.group||v.groups?.some(g=>key(g)===key(input.group!))),input);
@@ -239,7 +240,7 @@ export function scene(input:Scene){
  }
  const alex=()=>sorted(locationSet("alex",ctx)).filter(v=>!chars.length||chars.some(c=>["alex","alex wilson"].includes(key(c)))||rank(v)>0);
  const work=()=>sorted(locationSet("work",{...ctx,configuration:undefined})).filter(v=>!input.activity||matches(input.activity,v.activity+" "+v.title));
- return {...roomKey(p),date:input.date,time:input.time,configuration:config,reference_use:guidance,
+ return {...roomKey(p),date:input.date,time:input.time,configuration:config,
    architecture:wants("architecture")?roomVisual(input):undefined,
    character_references:wants("character_references")?{requested,photographs:select(alex(),ctx).items}:undefined,
    working_activity:wants("working_activity")?select(work(),ctx).items:undefined,

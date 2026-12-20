@@ -121,7 +121,7 @@
     "access": "private",
     "view": "The Steinway at dusk",
     "visible_details": "The open score sits beneath Philip Taaffe’s orange and black painting. Two controllers lie below the recessed screen. Headphones, glasses and playing cards are spread across the black stone table inside the curve of the sofa.",
-    "room_note": "Alex keeps his 2025 Steinway upright here. The large screen and games console face the sofas. The two arcade machines are downstairs in The Dorm.",
+    "room_note": "Alex’s 2025 Steinway upright stands in the lounge. A large screen and games console face the sofas. The two arcade cabinets are in The Hangout on the third floor.",
     "view_slug": "06-private-lounge-current",
     "path": "images/albury/tour-20261219/top-floor/005.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/private-lounge/06-private-lounge-current"
@@ -141,7 +141,7 @@
     "access": "private",
     "view": "Three doors off the lobby",
     "visible_details": "On the left, the first opening reveals the foot of the bed and the second frames a white bath. A landscape hangs between the doorways. The runner ends just short of the wardrobe with a brass rail beyond.",
-    "room_note": "The bedroom, bathroom and dressing room each open off this lobby. Someone can reach the wardrobe without crossing the bedroom.",
+    "room_note": "Three separate doors lead from this lobby to the bedroom, bathroom and dressing room.",
     "view_slug": "private-suite-lobby",
     "source_room_id": "alexs-bedroom",
     "path": "images/albury/tour-20261219/top-floor/006.webp",
@@ -222,7 +222,7 @@
     "access": "private",
     "view": "The mirror and the fitting floor",
     "visible_details": "Daylight from the skylight falls across the glass top of the black marble island. Folded red and green knitwear and white trainers flank the illuminated mirror. A leather bench and steamer stand on the left, with three brass rails on the right.",
-    "room_note": "The fittings take place beside the long mirror. Alex keeps the watches and jewellery he wears regularly under glass in the marble island. The rarest pieces are in the library’s inner store.",
+    "room_note": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store.",
     "view_slug": "dressing-with-island",
     "path": "images/albury/tour-20261219/top-floor/010.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/dressing-with-island"
@@ -242,7 +242,7 @@
     "access": "private",
     "view": "The everyday watches",
     "visible_details": "A pale vein crosses the black marble rim of the island. Through the glass, watches and rings sit in individual suede compartments. The open lobby door is visible beyond the counter.",
-    "room_note": "The fittings take place beside the long mirror. Alex keeps the watches and jewellery he wears regularly under glass in the marble island. The rarest pieces are in the library’s inner store.",
+    "room_note": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store.",
     "view_slug": "everyday-watches",
     "path": "images/albury/tour-20261219/top-floor/011.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/everyday-watches"
@@ -260,9 +260,9 @@
     ],
     "section": "Clothes and collections",
     "access": "private",
-    "view": "The next fitting",
+    "view": "Jacket and clothes rail",
     "visible_details": "Frankie Doran checks a dark jacket while Malik Thompson handles a rail of shirts and tailoring. The watch island stands between the camera and the mirror, leaving the floor clear beside the rails.",
-    "room_note": "The fittings take place beside the long mirror. Alex keeps the watches and jewellery he wears regularly under glass in the marble island. The rarest pieces are in the library’s inner store.",
+    "room_note": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store.",
     "view_slug": "fitting-by-island",
     "subject": "Frankie Doran and Malik Thompson",
     "path": "images/albury/tour-20261219/top-floor/012.webp",
@@ -346,7 +346,7 @@
     "access": "staff only",
     "view": "The back stair and goods lift",
     "visible_details": "The bronze lift stands beside a window overlooking brick chimneys. A stair rail ends under the sill. An open cupboard of white linen faces a trolley and a row of pale garments.",
-    "room_note": "Housekeeping and wardrobe staff use this separate landing at the south-east corner. The rail can wait here while the fitting room is in use.",
+    "room_note": "The separate housekeeping and wardrobe landing is at the south-east corner, with space for a clothes rail.",
     "view_slug": "09-private-service-landing",
     "path": "images/albury/tour-20261219/top-floor/016.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/private-service-landing/09-private-service-landing"
@@ -366,7 +366,7 @@
     "access": "staff only",
     "view": "From the goods lift",
     "visible_details": "Looking back from the lift, pale shirts hang close to the camera on the left. The open linen cupboard is on the right. Beyond the rail, the open door gives a glimpse of the oak floor in the passage.",
-    "room_note": "Housekeeping and wardrobe staff use this separate landing at the south-east corner. The rail can wait here while the fitting room is in use.",
+    "room_note": "The separate housekeeping and wardrobe landing is at the south-east corner, with space for a clothes rail.",
     "view_slug": "from-goods-lift",
     "path": "images/albury/tour-20261219/top-floor/017.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/private-service-landing/from-goods-lift"
@@ -386,7 +386,7 @@
     "access": "private",
     "view": "Through the sliding doors",
     "visible_details": "The desk stands clear of the wide opening, with the chair between it and two dormer windows. The Yamaha and speakers are on the left beside the fireplace. Two guitars stand against the wall on the right.",
-    "room_note": "The full-size Yamaha CP4 Stage has been with Alex since he was fifteen. The 1937 Martin D-28 lives in this room. For the Bechstein grand and a full recording session he goes down three floors to Studio Albury.",
+    "room_note": "The writing room holds Alex’s 1937 Martin D-28 and the full-size Yamaha CP4 Stage he has owned since he was fifteen. The Bechstein grand is three floors below in Studio Albury.",
     "view_slug": "writing-room-from-gallery",
     "path": "images/albury/tour-20261219/top-floor/018.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/study-writing-room/writing-room-from-gallery"
@@ -406,7 +406,7 @@
     "access": "private",
     "view": "A rough demo at 2.13 am",
     "visible_details": "The windows are dark. A lamp picks out the laptop, a microphone and a pair of headphones on the desk. The keyboard is still set up beside the fireplace and the guitars are within reach of the chair.",
-    "room_note": "The full-size Yamaha CP4 Stage has been with Alex since he was fifteen. The 1937 Martin D-28 lives in this room. For the Bechstein grand and a full recording session he goes down three floors to Studio Albury.",
+    "room_note": "The writing room holds Alex’s 1937 Martin D-28 and the full-size Yamaha CP4 Stage he has owned since he was fifteen. The Bechstein grand is three floors below in Studio Albury.",
     "view_slug": "14-rough-demo-0213",
     "path": "images/albury/tour-20261219/top-floor/019.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/study-writing-room/14-rough-demo-0213"
@@ -717,7 +717,7 @@
     "access": "private",
     "view": "Cutting back the border",
     "visible_details": "Clem Frobisher kneels beside the lawn, secateurs in hand, cutting back spent flowers. Behind him Alice Hargreaves stoops over a green wheelbarrow on the narrow path. The rest of the lawn is clear.",
-    "room_note": "The central lawn measures 68 by 65 feet. For a seated dinner, a temporary 48 by 52 foot marquee accommodates about a hundred guests. The terrace stays in use alongside it.",
+    "room_note": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace.",
     "view_slug": "along-the-garden-border",
     "subject": "Clem Frobisher and Alice Hargreaves",
     "path": "images/albury/tour-20261219/exterior/034.webp",
@@ -738,7 +738,7 @@
     "access": "private",
     "view": "Dinner on the lawn",
     "visible_details": "Beyond the terrace, a peaked transparent marquee fills the centre of the lawn. The aisle between the dinner tables lines up with the terrace steps. Lounge seating remains on the left and the outdoor table on the right.",
-    "room_note": "The central lawn measures 68 by 65 feet. For a seated dinner, a temporary 48 by 52 foot marquee accommodates about a hundred guests. The terrace stays in use alongside it.",
+    "room_note": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace.",
     "view_slug": "12-marquee-event-configuration",
     "path": "images/albury/tour-20261219/exterior/035.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/12-marquee-event-configuration"
@@ -1058,7 +1058,7 @@
     ],
     "section": "From the stair to the pool",
     "access": "house guests",
-    "view": "Before the first swim",
+    "view": "At the pool edge",
     "visible_details": "Leander Shaw kneels at the edge of the pool with a black case on the stone beside him. He holds the cap in one hand and dips a clear sample vial into the water with the other. A small ring of ripples spreads from his fingers.",
     "room_note": "The pool runs east to west across the north end of the lower basement. Along the south side, the deck gives access to the arrival gallery, hydration lounge and changing rooms. All the light here is artificial.",
     "view_slug": "before-the-first-swim",
@@ -1079,7 +1079,7 @@
     ],
     "section": "From the stair to the pool",
     "access": "house guests",
-    "view": "Morning laps",
+    "view": "The swimmer",
     "visible_details": "A swimmer’s arm clears the surface just to the right of the black line. The wake breaks up the reflections of the ceiling panels. On the left, wet footprints lead past the nearest lounger, where a towel hangs over the edge.",
     "room_note": "The pool runs east to west across the north end of the lower basement. Along the south side, the deck gives access to the arrival gallery, hydration lounge and changing rooms. All the light here is artificial.",
     "view_slug": "13-morning-laps",
@@ -1101,7 +1101,7 @@
     "access": "house guests",
     "view": "Two doors off the deck",
     "visible_details": "Three lit shelves of towels divide the two oak doors. The left door stands ajar, just far enough to see a robe, a run of lockers and the rounded end of a bench. The right door is closed.",
-    "room_note": "Each room has its own rainfall shower, WC, bench, grooming counter and illuminated lockers. Guests can shower and change before going back through the gallery to the lift.",
+    "room_note": "Each changing room has a rainfall shower, WC, bench, grooming counter and illuminated lockers. The gallery connects the suite to the passenger lift.",
     "view_slug": "two-entrances",
     "path": "images/albury/tour-20261219/lower-basement/052.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/pool-changing-suite/two-entrances"
@@ -1121,7 +1121,7 @@
     "access": "house guests",
     "view": "The first changing room",
     "visible_details": "A long upholstered bench fills the centre of the room. White robes hang in lit lockers on the left, opposite a mirrored grooming counter. A square shower head hangs behind bronze-framed glass beside the closed WC door.",
-    "room_note": "Each room has its own rainfall shower, WC, bench, grooming counter and illuminated lockers. Guests can shower and change before going back through the gallery to the lift.",
+    "room_note": "Each changing room has a rainfall shower, WC, bench, grooming counter and illuminated lockers. The gallery connects the suite to the passenger lift.",
     "view_slug": "09-pool-changing-shower-suite",
     "path": "images/albury/tour-20261219/lower-basement/053.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/pool-changing-suite/09-pool-changing-shower-suite"
@@ -1141,7 +1141,7 @@
     "access": "house guests",
     "view": "The second changing room",
     "visible_details": "The basin and mirror are on the left here, with dark bottles on a tray and folded towels below. A ribbed glass panel screens the shower. The door to the separate WC is ajar between the shower and the open robe locker.",
-    "room_note": "Each room has its own rainfall shower, WC, bench, grooming counter and illuminated lockers. Guests can shower and change before going back through the gallery to the lift.",
+    "room_note": "Each changing room has a rainfall shower, WC, bench, grooming counter and illuminated lockers. The gallery connects the suite to the passenger lift.",
     "view_slug": "second-changing-room",
     "path": "images/albury/tour-20261219/lower-basement/054.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/pool-changing-suite/second-changing-room"
@@ -1161,7 +1161,7 @@
     "access": "house guests",
     "view": "The training floor",
     "visible_details": "A weighted sled stands on a marked strip between a curved treadmill and a stationary bike. Beyond the open black floor, timber lifting platforms break up the row of racks. A dark screen hangs above a set of resistance bands.",
-    "room_note": "The gym occupies the west side of the training floor. After his run, Alex works here with a coach before swimming. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
+    "room_note": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
     "view_slug": "03-professional-gym",
     "path": "images/albury/tour-20261219/lower-basement/055.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/professional-gym/03-professional-gym"
@@ -1181,7 +1181,7 @@
     "access": "house guests",
     "view": "Along the strength wall",
     "visible_details": "Two timber platforms project from the black racks. A loose plate rests at the front of the nearer one. Further along, the mirrors reflect the dumbbells, benches and framed photographs of boxers.",
-    "room_note": "The gym occupies the west side of the training floor. After his run, Alex works here with a coach before swimming. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
+    "room_note": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
     "view_slug": "professional-gym-closer-perspective",
     "path": "images/albury/tour-20261219/lower-basement/056.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/professional-gym/professional-gym-closer-perspective"
@@ -1201,7 +1201,7 @@
     "access": "house guests",
     "view": "A coached session",
     "visible_details": "A lifter sits low in a squat with the loaded bar across his shoulders. His coach stands to one side looking down at a tablet. A bottle and a dark bag lie on the sled strip in the foreground.",
-    "room_note": "The gym occupies the west side of the training floor. After his run, Alex works here with a coach before swimming. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
+    "room_note": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
     "view_slug": "14-training-session",
     "path": "images/albury/tour-20261219/lower-basement/057.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/professional-gym/14-training-session"
@@ -1221,7 +1221,7 @@
     "access": "house guests",
     "view": "From the mats to the loungers",
     "visible_details": "Low rails flank the black mat on the left, with an exercise ball and hand weights beyond. A pair of pale loungers sits against the illuminated planted wall. The dark compression chairs face into the room from the right.",
-    "room_note": "Between the gym and the thermal rooms, there is space to stretch on the mats, use the compression boots or rest on a heated lounger.",
+    "room_note": "The lounge between the gym and thermal rooms has mats, compression boots and heated loungers.",
     "view_slug": "07-recovery-mobility-lounge",
     "path": "images/albury/tour-20261219/lower-basement/058.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/recovery-mobility-lounge/07-recovery-mobility-lounge"
@@ -1466,7 +1466,7 @@
     "access": "household and authorised staff",
     "view": "The inspection table",
     "visible_details": "A stone-topped table runs between glass-fronted wine cabinets on the left and amber-lit spirits on the right. A bottle lies in its cradle beside a ledger and a wooden case. More cases fill the square compartments at the back.",
-    "room_note": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. Hosted tastings take place one floor above in Club Alex.",
+    "room_note": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. The tasting room is one floor above in Club Alex.",
     "view_slug": "10-reserve-wine-bourbon-cellar",
     "path": "images/albury/tour-20261219/lower-basement/070.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/reserve-wine-spirits-cellar/10-reserve-wine-bourbon-cellar"
@@ -1486,7 +1486,7 @@
     "access": "household and authorised staff",
     "view": "The Hatfield reserve",
     "visible_details": "A lock joins the bronze-framed glass doors of the inner vault. Rows of matching dark bottles stand beneath a fitted case. To the left, upright Champagne bottles interrupt the horizontal wine racks. The open view across the table takes in the cradle and closed ledger.",
-    "room_note": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. Hosted tastings take place one floor above in Club Alex.",
+    "room_note": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. The tasting room is one floor above in Club Alex.",
     "view_slug": "10a-secure-trophy-reserve-detail",
     "path": "images/albury/tour-20261219/lower-basement/071.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/reserve-wine-spirits-cellar/10a-secure-trophy-reserve-detail"
@@ -1586,7 +1586,7 @@
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
-    "view": "Before the band arrives",
+    "view": "Instruments on stage",
     "visible_details": "A red Nord stands to the right of the drum kit. Guitars, amps and microphones occupy the other half of the platform, with wedges along the front. The piano and its framed press photograph are beyond the stage to the right.",
     "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "live-music",
@@ -1602,7 +1602,7 @@
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
-    "view": "A pause in rehearsal",
+    "view": "String quartet",
     "visible_details": "Four players turn towards one another with their bows down. Two violins and a viola rest against their players’ shoulders and laps. The cellist has folded his arms over the instrument. Four black music stands follow the shallow curve of the chairs.",
     "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "quartet-rehearsal",
@@ -1819,7 +1819,7 @@
     "access": "house guests",
     "view": "Off the guest corridor",
     "visible_details": "A broad green door opens onto a level stone floor. A wall-hung basin and mirror are on the left. Beside the WC on the right are a raised support rail and a red cord with two triangular handles. The centre is clear.",
-    "room_note": "Guests reach this room directly from the corridor without going through the shared vanity.",
+    "room_note": "The accessible WC has a separate entrance directly off the corridor.",
     "view_slug": "corridor-door",
     "path": "images/albury/tour-20261219/upper-basement/092.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/accessible-wc/corridor-door"
@@ -1925,7 +1925,7 @@
     "floor_name": "Club Alex",
     "section": "Behind the scenes",
     "access": "staff only",
-    "view": "Before dessert",
+    "view": "The pastry station",
     "visible_details": "A pastry cook leans over a line of white plates at the island. Small portions of dessert and bright fruit are set out beside a mixing bowl. The combi ovens are directly behind him.",
     "room_note": "The event kitchen is also called the service kitchen. It serves the bar and larger dinners. One door opens to the bartender’s aisle and the other to the service corridor. Staff have a small kitchen of their own beside the staff room.",
     "view_slug": "before-dessert",
@@ -1990,7 +1990,7 @@
     "access": "staff only",
     "view": "Unloading under the garden",
     "visible_details": "The back doors of a white van stand open under the low ceiling. A man wheels two crates towards glazed doors. Parked cars occupy bays to the left, leaving a clear strip of floor for unloading.",
-    "room_note": "The screened ramp leads under the garden from the mews. Deliveries unload beside receiving, clear of the parking bays.",
+    "room_note": "The screened ramp leads under the garden from the mews to the loading area beside receiving, clear of the parking bays.",
     "view_slug": "07-mews-garage-loading-court",
     "path": "images/albury/tour-20261219/upper-basement/101.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/mews-garage-loading-court/07-mews-garage-loading-court"
@@ -2005,7 +2005,7 @@
     "access": "staff only",
     "view": "The mews vestibule",
     "visible_details": "Daylight reaches the desk through the glazed door. Two monitors and a bank of keys hang behind the counter. A short upholstered bench sits opposite the inner door.",
-    "room_note": "Arrivals from the mews check in here. The service route reaches the back stair and goods lift without crossing the club.",
+    "room_note": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift.",
     "view_slug": "08-security-mews-vestibule",
     "path": "images/albury/tour-20261219/upper-basement/102.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/08-security-mews-vestibule"
@@ -2020,7 +2020,7 @@
     "access": "staff only",
     "view": "At the night desk",
     "visible_details": "The glass behind the desk has gone dark. A man in a navy jacket writes under a brass lamp, a mug beside the open book. The two monitors remain lit on the wall behind him.",
-    "room_note": "Arrivals from the mews check in here. The service route reaches the back stair and goods lift without crossing the club.",
+    "room_note": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift.",
     "view_slug": "night-desk",
     "path": "images/albury/tour-20261219/upper-basement/103.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk"
@@ -2035,7 +2035,7 @@
     "access": "staff only",
     "view": "From receiving to the corridor",
     "visible_details": "A porter pushes two wooden crates towards open double doors. Flowers stand in buckets by the deep sink, with covered garments on a rail opposite folded tables and a black flight case.",
-    "room_note": "The workstations sit around the edges of the room so trolleys can turn and pass through the double doors.",
+    "room_note": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
     "view_slug": "09-delivery-staging",
     "path": "images/albury/tour-20261219/upper-basement/104.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/09-delivery-staging"
@@ -2050,7 +2050,7 @@
     "access": "staff only",
     "view": "Checking a delivery",
     "visible_details": "A man lifts the cloth off a wooden crate to inspect the leaves underneath. A delivery sheet lies on the trolley. The flower buckets and garment rail are behind him.",
-    "room_note": "The workstations sit around the edges of the room so trolleys can turn and pass through the double doors.",
+    "room_note": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
     "view_slug": "checking-the-delivery",
     "path": "images/albury/tour-20261219/upper-basement/105.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery"
@@ -2108,7 +2108,7 @@
     "floor_name": "Club Alex",
     "section": "The working house",
     "access": "staff only",
-    "view": "Between shifts",
+    "view": "The oak table",
     "visible_details": "Black chairs line a long oak table beneath three black pendants. There is a kettle at the sink and a small sofa at the far end. A row of dark lockers runs towards the changing rooms.",
     "room_note": "The staff room has its own tea point. The small kitchen is through the adjoining door.",
     "view_slug": "11-staff-room-changing",
@@ -2140,7 +2140,7 @@
     "access": "staff only",
     "view": "The staff kitchen",
     "visible_details": "Two mugs sit beside the kettle on the pale L-shaped worktop. A microwave fits on the open shelf above a small hob. Through the door the same black chairs, oak table and three pendant lights are visible in the staff room.",
-    "room_note": "Staff can make a hot meal here while the event kitchen is serving the club.",
+    "room_note": "The small kitchen beside the staff room has its own hob and microwave. The event kitchen is separate.",
     "view_slug": "staff-kitchen",
     "path": "images/albury/tour-20261219/upper-basement/111.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/staff-kitchen/staff-kitchen"
@@ -2185,7 +2185,7 @@
     "access": "staff only",
     "view": "Housekeeping store",
     "visible_details": "Folded white linen fills shelves on the left and at the far end. Two covered carts wait beneath the back shelves. Upright cleaning equipment and a small sink occupy the right wall.",
-    "room_note": "The housekeeping team collects clean stock here before going up to the rooms.",
+    "room_note": "Clean household supplies are stored here beside the service route to the upper floors.",
     "view_slug": "12a-housekeeping-store",
     "path": "images/albury/tour-20261219/upper-basement/114.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/housekeeping-store/12a-housekeeping-store"
@@ -2360,7 +2360,7 @@
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
-    "view": "After dinner",
+    "view": "The open score at night",
     "visible_details": "The windows have gone dark. An open score catches the light above the keys. The lamp on the record shelf is still on, and a tray of glasses sits between the sofa and the two chairs.",
     "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
     "view_slug": "20-music-room-after-dinner",
@@ -2377,7 +2377,7 @@
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
-    "view": "Before a house recital",
+    "view": "Recital seating",
     "visible_details": "Two blocks of bentwood chairs face the open Steinway. The aisle between them leads straight to the piano bench. The cello and guitars have stayed in the bay, with a score open on the piano.",
     "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
     "view_slug": "music-room-closer-perspective",
@@ -2396,7 +2396,7 @@
     "access": "house guests",
     "view": "Between the two sofas",
     "visible_details": "An aubergine sofa curves round a low red table. Over the marble fireplace on the left are Robert Motherwell’s two dark forms. Wifredo Lam’s figures hang nearer the windows. Across the room, a white line twists through the greens of the Cecily Brown.",
-    "room_note": "The drawing room occupies the western end of the street frontage. For a party, the doors can stay open to the hall.",
+    "room_note": "The drawing room occupies the western end of the street frontage. Its doors open into the hall.",
     "view_slug": "09-formal-drawing-room",
     "path": "images/albury/tour-20261219/raised-ground/127.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/09-formal-drawing-room"
@@ -2411,7 +2411,7 @@
     "access": "house guests",
     "view": "From the windows",
     "visible_details": "The open panelled doors give a view across the hall. The green sofa is on the left from here, the fireplace on the right. A large wood-fired jar stands on a black plinth just inside the doors.",
-    "room_note": "The drawing room occupies the western end of the street frontage. For a party, the doors can stay open to the hall.",
+    "room_note": "The drawing room occupies the western end of the street frontage. Its doors open into the hall.",
     "view_slug": "formal-drawing-room-closer-perspective",
     "path": "images/albury/tour-20261219/raised-ground/128.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/formal-drawing-room-closer-perspective"
@@ -2456,7 +2456,7 @@
     "access": "house guests",
     "view": "The coat room",
     "visible_details": "A line of wooden hangers runs above a dark upholstered bench. Two doorways beyond the umbrellas open into separate red-walled WCs with lit mirrors and stone basins.",
-    "room_note": "The coat room and two guest WCs sit between the salon and dining room. Guests can leave their coats and use either WC on this floor.",
+    "room_note": "The coat room and two guest WCs sit between the salon and dining room.",
     "view_slug": "09-guest-cloakroom-powder",
     "path": "images/albury/tour-20261219/raised-ground/131.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-cloakroom-powder-rooms/09-guest-cloakroom-powder"
@@ -2471,7 +2471,7 @@
     "access": "house guests",
     "view": "The accessible WC",
     "visible_details": "The wider doorway opens onto a clear stretch of pale floor. There’s space beneath the wall-mounted basin, with a folding support rail beside the WC and a red cord reaching almost to the floor.",
-    "room_note": "The coat room and two guest WCs sit between the salon and dining room. Guests can leave their coats and use either WC on this floor.",
+    "room_note": "The coat room and two guest WCs sit between the salon and dining room.",
     "view_slug": "accessible-wc",
     "path": "images/albury/tour-20261219/raised-ground/132.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-cloakroom-powder-rooms/accessible-wc"
@@ -2486,7 +2486,7 @@
     "access": "house guests",
     "view": "Breakfast by the garden",
     "visible_details": "An oval table and eight olive chairs sit under a single shaded light by the black-framed garden doors. A broad strip of stone floor separates the chairs from the working end of the kitchen.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "05-breakfast-bay",
     "path": "images/albury/tour-20261219/raised-ground/133.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/05-breakfast-bay"
@@ -2501,7 +2501,7 @@
     "access": "house guests",
     "view": "The length of the kitchen",
     "visible_details": "The stone island runs towards the garden beneath three black pendants. To the left, a long run of green cupboards takes in the range and tall ovens. Both sides of the island are clear of stools.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "06-kitchen-breakfast-room",
     "path": "images/albury/tour-20261219/raised-ground/134.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-kitchen-breakfast-room"
@@ -2516,7 +2516,7 @@
     "access": "house guests",
     "view": "Two at work",
     "visible_details": "Rafael Bellocq works at the range on the left while Tolly Venn preps vegetables on the other side of the island. The breakfast table is visible in the daylight beyond them.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "18-kitchen-breakfast-in-use",
     "path": "images/albury/tour-20261219/raised-ground/135.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/18-kitchen-breakfast-in-use"
@@ -2531,7 +2531,7 @@
     "access": "house guests",
     "view": "Morning prep",
     "visible_details": "Rafael trims beans at the near end of the island. Tolly has two pans on the range. Behind them, one person is at the tall cupboards and another works at the back counter.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "morning-prep",
     "path": "images/albury/tour-20261219/raised-ground/136.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep"
@@ -2546,7 +2546,7 @@
     "access": "house guests",
     "view": "From the breakfast end",
     "visible_details": "The island’s solid stone end fills the middle of the frame. A tap rises just above it. From this direction the ovens are on the right, opposite two lit shelves of crockery.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "01-reverse-overview",
     "path": "images/albury/tour-20261219/raised-ground/137.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/01-reverse-overview"
@@ -2561,7 +2561,7 @@
     "access": "house guests",
     "view": "Inside the dry pantry",
     "visible_details": "Jars, tins and wicker baskets line both sides of a narrow aisle. Open boxes sit on the stone counter to the right. A glazed drinks fridge fits below the cupboard at the end.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "principal-kitchen-stocked-pantry",
     "path": "images/albury/tour-20261219/raised-ground/138.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/principal-kitchen-stocked-pantry"
@@ -2576,7 +2576,7 @@
     "access": "house guests",
     "view": "The cooking wall",
     "visible_details": "A black range with brass controls sits under a broad dark hood. Light falls across the stone splashback, the pot filler and the boards propped on the left.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "02-cooking-wall-close-up",
     "path": "images/albury/tour-20261219/raised-ground/139.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/02-cooking-wall-close-up"
@@ -2591,7 +2591,7 @@
     "access": "house guests",
     "view": "Inside the island",
     "visible_details": "A shallow tool drawer and a narrow pull-out filled with jars stand open below a chopping board. Further along the worktop, a brass tap marks the prep sink.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "03-island-working-storage",
     "path": "images/albury/tour-20261219/raised-ground/140.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/03-island-working-storage"
@@ -2606,7 +2606,7 @@
     "access": "house guests",
     "view": "The bank of ovens",
     "visible_details": "Four black glass oven fronts form a square in the green joinery. Tall refrigeration doors stand beside them. A second lit counter is visible in the recess beyond.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "04-appliance-and-prep-zone",
     "path": "images/albury/tour-20261219/raised-ground/141.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/04-appliance-and-prep-zone"
@@ -2621,7 +2621,7 @@
     "access": "house guests",
     "view": "The prep counter and pass",
     "visible_details": "Under-cupboard lighting runs along a separate stone counter with a small sink, herbs and stacked plates. A dark opening at the left leads towards the service rooms.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clear space on all four sides. The kitchen team passes food through the butler’s pantry to the dining room.",
+    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
     "view_slug": "06-rear-prep-and-pass",
     "path": "images/albury/tour-20261219/raised-ground/142.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-rear-prep-and-pass"
@@ -2766,7 +2766,7 @@
     "access": "staff only",
     "view": "Between kitchen and dining room",
     "visible_details": "Glasses catch the light on dark shelves over the left counter. White plates stand above the sink on the right. Beyond the open service door the floor changes from dark boards to the dining room rug.",
-    "room_note": "Concealed doors connect the two rooms through the pantry. The goods lift brings extra dishes up from the event kitchen below.",
+    "room_note": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below.",
     "view_slug": "10-butlers-pantry-service-lobby",
     "path": "images/albury/tour-20261219/raised-ground/151.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/10-butlers-pantry-service-lobby"
@@ -2779,9 +2779,9 @@
     "floor_name": "Raised Ground",
     "section": "Service rooms",
     "access": "staff only",
-    "view": "Before dinner",
+    "view": "Glassware at the counter",
     "visible_details": "A man in a white shirt polishes a glass at the right-hand counter. More glasses wait on a tray and another member of staff is visible through the open door.",
-    "room_note": "Concealed doors connect the two rooms through the pantry. The goods lift brings extra dishes up from the event kitchen below.",
+    "room_note": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below.",
     "view_slug": "pantry-service",
     "path": "images/albury/tour-20261219/raised-ground/152.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service"
@@ -2796,7 +2796,7 @@
     "access": "house guests",
     "view": "The garden entrance",
     "visible_details": "Brass hooks run above a long cushioned bench. Baskets sit on the shelf overhead. Boots and an umbrella stand fill the space before the window, opposite a wall of olive cupboards.",
-    "room_note": "The boot room is at the east end of the terrace. Wet coats and boots stay here, clear of the front hall.",
+    "room_note": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots.",
     "view_slug": "11-boot-room",
     "path": "images/albury/tour-20261219/raised-ground/153.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/11-boot-room"
@@ -2811,7 +2811,7 @@
     "access": "house guests",
     "view": "After the rain",
     "visible_details": "A member of staff bends over a pair of muddy boots on the mat beside the bench. A dark coat hangs directly above them.",
-    "room_note": "The boot room is at the east end of the terrace. Wet coats and boots stay here, clear of the front hall.",
+    "room_note": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots.",
     "view_slug": "after-the-rain",
     "path": "images/albury/tour-20261219/raised-ground/154.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain"
@@ -3028,7 +3028,7 @@
     ],
     "section": "The live room",
     "access": "studio session",
-    "view": "Before the first take",
+    "view": "Microphones at the Bechstein",
     "visible_details": "Owen Llewellyn adjusts the boom over the open Bechstein. A second microphone points in from the right. A notebook lies on the buttoned leather stool and a coil of cable sits in an open case on the rug.",
     "room_note": "The 100 × 30 ft live room has a normal ceiling under the guest floor at the west end. Only the eastern half rises through two storeys. Both booths stand inside the room at normal height. Independent glazing sits behind the garden windows.",
     "concert_layout": "For a concert, the team brings the portable risers out of the instrument store and builds a stage along the garden windows. The room seats about 150, or takes 200 standing when cleared.",
@@ -3111,7 +3111,7 @@
     "access": "studio session",
     "view": "The singer’s view",
     "visible_details": "Two round leather stools stand below a suspended microphone, a circular pop shield and a black perforated music stand. Through the glass, the grand and drum riser are in view across the boards.",
-    "room_note": "The booth stands under the guest floor on the No. 30 side. Its sealed window lets the singers watch the players in the live room.",
+    "room_note": "The booth stands under the guest floor on the No. 30 side. Its sealed window overlooks the live room.",
     "parent_room_id": "live-tracking-room",
     "view_slug": "03-vocal-booth",
     "path": "images/albury/tour-20261219/music-nobile/168.webp",
@@ -3131,7 +3131,7 @@
     "access": "studio session",
     "view": "Three-part harmony",
     "visible_details": "Three singers in headphones lean towards a shared microphone. Their shoulders almost touch as they sing from the part on the stand. Vertical strips of timber line the wall behind them.",
-    "room_note": "The booth stands under the guest floor on the No. 30 side. Its sealed window lets the singers watch the players in the live room.",
+    "room_note": "The booth stands under the guest floor on the No. 30 side. Its sealed window overlooks the live room.",
     "parent_room_id": "live-tracking-room",
     "view_slug": "vocal-booth-voices",
     "path": "images/albury/tour-20261219/music-nobile/169.webp",
@@ -3151,7 +3151,7 @@
     "access": "studio session",
     "view": "Four chairs in the round",
     "visible_details": "The chairs and black stands face inwards. Two panes meet at the corner, giving a view of the Bechstein to the left and the drum kit across the room to the right.",
-    "room_note": "This is the larger of the two booths. It has its own normal-height ceiling within the double-height east end. Four players can sit in the round and see one another over their stands.",
+    "room_note": "The larger booth has a normal-height ceiling within the double-height east end. It has space for four seats and music stands in a circle.",
     "parent_room_id": "live-tracking-room",
     "view_slug": "04-instrument-isolation-booth",
     "path": "images/albury/tour-20261219/music-nobile/170.webp",
@@ -3171,7 +3171,7 @@
     "access": "studio session",
     "view": "Through the booth glass",
     "visible_details": "Two violinists, a viola player and a cellist sit under a pair of microphones. Their open parts are close together on black stands. The piano keyboard is reflected in the glass beside the cellist.",
-    "room_note": "This is the larger of the two booths. It has its own normal-height ceiling within the double-height east end. Four players can sit in the round and see one another over their stands.",
+    "room_note": "The larger booth has a normal-height ceiling within the double-height east end. It has space for four seats and music stands in a circle.",
     "parent_room_id": "live-tracking-room",
     "view_slug": "instrument-isolation-booth-strings",
     "path": "images/albury/tour-20261219/music-nobile/171.webp",
@@ -3191,7 +3191,7 @@
     "access": "studio session",
     "view": "Through the control-room glass",
     "visible_details": "Two chairs face the long desk and the live room beyond it. Black monitors stand above the channels. An Ansel Adams print of snowbound mountains hangs above the lamp at the left end of the desk.",
-    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. Behind the engineers, a black leather sofa faces the same way.",
+    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console.",
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "02-control-room",
     "path": "images/albury/tour-20261219/music-nobile/172.webp",
@@ -3211,7 +3211,7 @@
     "access": "studio session",
     "view": "The engineer’s position",
     "visible_details": "A pencil rests on a marked sheet beside the faders. Rows of coloured controls run beneath amber VU meters. Just over the meter bridge, past a black monitor, the open grand is visible through the glass.",
-    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. Behind the engineers, a black leather sofa faces the same way.",
+    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console.",
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-desk",
     "path": "images/albury/tour-20261219/music-nobile/173.webp",
@@ -3231,7 +3231,7 @@
     "access": "studio session",
     "view": "Looking back from the desk",
     "visible_details": "Two monitor backs frame the engineers’ chairs. Beyond them are a black marble table with two cups, a leather sofa and a wall of projecting timber blocks. Racks run underneath the diffuser and along the side wall.",
-    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. Behind the engineers, a black leather sofa faces the same way.",
+    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console.",
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-rev",
     "path": "images/albury/tour-20261219/music-nobile/174.webp",
@@ -3251,7 +3251,7 @@
     "access": "studio session",
     "view": "Owen and Hannah",
     "visible_details": "Owen Llewellyn turns from the faders as Hannah Webb leans over the desk with a pencil and the session sheet. Two waveforms are open on the screen to their right. The Bechstein is visible between them and the speakers.",
-    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. Behind the engineers, a black leather sofa faces the same way.",
+    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console.",
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-staff",
     "path": "images/albury/tour-20261219/music-nobile/175.webp",
@@ -3269,9 +3269,9 @@
     ],
     "section": "The control room",
     "access": "studio session",
-    "view": "Alex after hours",
+    "view": "Alex at the console",
     "visible_details": "Alex sits alone in a white T-shirt and jeans, his head against one hand and the other on the faders. A mug of tea, annotated music and a pencil sit at the edge of the desk. The grand is just visible in the dark live room.",
-    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. Behind the engineers, a black leather sofa faces the same way.",
+    "room_note": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console.",
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-alex",
     "path": "images/albury/tour-20261219/music-nobile/176.webp",
@@ -3291,7 +3291,7 @@
     "access": "session hospitality",
     "view": "The Rec Room in daylight",
     "visible_details": "Street trees shade the windows behind the leather sofa. Two striped chairs face a red lacquer table on a patterned rug. Four Dale Rountree photographs of the American desert at dusk hang in pairs either side of the television. The dining table and bar are on the right.",
-    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. There’s a turntable of its own by the windows, a fitted bar opposite and a dining table big enough for the band and the engineers.",
+    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-rec",
     "path": "images/albury/tour-20261219/music-nobile/177.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-rec"
@@ -3310,7 +3310,7 @@
     "access": "session hospitality",
     "view": "Breakfast at the bar",
     "visible_details": "Toast, marmalade, butter and two china mugs sit on veined green marble. The espresso machine, grinder and stacked white cups fit beneath the hanging glasses. Rust-coloured chairs line the table beside the bar.",
-    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. There’s a turntable of its own by the windows, a fitted bar opposite and a dining table big enough for the band and the engineers.",
+    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-coffee",
     "path": "images/albury/tour-20261219/music-nobile/178.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-coffee"
@@ -3327,9 +3327,9 @@
     ],
     "section": "The Rec Room",
     "access": "session hospitality",
-    "view": "The lunch break",
+    "view": "Five musicians at the table",
     "visible_details": "Five musicians share roast chicken, salad and bread at the oval table. One still has a guitar over his shoulder. Across from him, a singer is following a line on a page of music while the others laugh.",
-    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. There’s a turntable of its own by the windows, a fitted bar opposite and a dining table big enough for the band and the engineers.",
+    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-lunch",
     "path": "images/albury/tour-20261219/music-nobile/179.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-lunch"
@@ -3348,7 +3348,7 @@
     "access": "session hospitality",
     "view": "The turntable by the window",
     "visible_details": "A record is on the walnut turntable beside an open geometric sleeve and a wood-cased loudspeaker. The amplifier and rows of LPs sit on the shelves below. White houses are visible through the trees across the street.",
-    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. There’s a turntable of its own by the windows, a fitted bar opposite and a dining table big enough for the band and the engineers.",
+    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-vinyl",
     "path": "images/albury/tour-20261219/music-nobile/180.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-vinyl"
@@ -3367,7 +3367,7 @@
     "access": "session hospitality",
     "view": "One more side",
     "visible_details": "Three musicians listen by lamplight. One sits on the floor holding a record sleeve, another has pulled a blue throw over her knees and the third leans forwards in a striped chair. The record player is just behind the sofa.",
-    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. There’s a turntable of its own by the windows, a fitted bar opposite and a dining table big enough for the band and the engineers.",
+    "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-play",
     "path": "images/albury/tour-20261219/music-nobile/181.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-play"
@@ -3386,7 +3386,7 @@
     "access": "house guests",
     "view": "Looking towards the house",
     "visible_details": "A pale upholstered bench faces a low cabinet under Lorenzo Battistel’s ochre and gold panel. Two heavy doors stand open towards the stair. The dark passenger lift is beside the opening.",
-    "room_note": "Alex’s guests arrive from the entrance hall. Two acoustic doors separate the house from the studio.",
+    "room_note": "The approach from the entrance hall passes through two acoustic doors between the house and the studio.",
     "view_slug": "07-main-acoustic-lobby",
     "path": "images/albury/tour-20261219/music-nobile/182.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/main-acoustic-lobby/07-main-acoustic-lobby"
@@ -3405,7 +3405,7 @@
     "access": "house guests",
     "view": "From the landing",
     "visible_details": "A polished handrail curves up past the open sound lock. Brass pulls run down the padded doors. Beyond the parquet and pale pendant, the inner doorway frames a wall of timber slats.",
-    "room_note": "Alex’s guests arrive from the entrance hall. Two acoustic doors separate the house from the studio.",
+    "room_note": "The approach from the entrance hall passes through two acoustic doors between the house and the studio.",
     "view_slug": "main-acoustic-lobby-entry",
     "path": "images/albury/tour-20261219/music-nobile/183.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/main-acoustic-lobby/main-acoustic-lobby-entry"
@@ -3424,7 +3424,7 @@
     "access": "session arrivals",
     "view": "The rear sound lock",
     "visible_details": "A ribbed mat protects the stone floor between two heavy timber doors. A case trolley stands against the right wall. The open door on the left gives a glimpse of the back stair.",
-    "room_note": "The back stair and goods lift bring visitors up from the mews without taking them through the house. Cased instruments always travel in the lift. The extra-wide sound lock takes flight cases.",
+    "room_note": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments.",
     "view_slug": "08-rear-acoustic-service-lobby",
     "path": "images/albury/tour-20261219/music-nobile/184.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rear-acoustic-service-lobby/08-rear-acoustic-service-lobby"
@@ -3443,7 +3443,7 @@
     "access": "session arrivals",
     "view": "Loading in",
     "visible_details": "A technician wheels a metal-edged flight case out of the open goods lift. A player steadies an upright cello case beside the door. The folded trolley is parked clear of the route.",
-    "room_note": "The back stair and goods lift bring visitors up from the mews without taking them through the house. Cased instruments always travel in the lift. The extra-wide sound lock takes flight cases.",
+    "room_note": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments.",
     "view_slug": "rear-acoustic-service-lobby-loadin",
     "path": "images/albury/tour-20261219/music-nobile/185.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rear-acoustic-service-lobby/rear-acoustic-service-lobby-loadin"
@@ -3462,7 +3462,7 @@
     "access": "technical staff",
     "view": "Either side of the workbench",
     "visible_details": "Black instrument cases and guitars occupy the left wall. Folded stands line the right beside a trolley. Cable coils sit in open compartments in the end of the stone-topped workbench.",
-    "room_note": "Recording equipment moves into this climate-controlled store for concerts. The portable risers come out to form a stage along the garden windows.",
+    "room_note": "A climate-controlled store holds recording equipment and portable risers. The risers fit along the garden windows in the concert layout.",
     "view_slug": "06-technical-equipment-storage",
     "path": "images/albury/tour-20261219/music-nobile/186.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/technical-instrument-storage/06-technical-equipment-storage"
@@ -3481,7 +3481,7 @@
     "access": "technical staff",
     "view": "The stage between concerts",
     "visible_details": "Flat black decks with aluminium edges are stacked on a wheeled frame. The folded supports travel underneath. Three electric guitars hang beside the cases with loops of cable below.",
-    "room_note": "Recording equipment moves into this climate-controlled store for concerts. The portable risers come out to form a stage along the garden windows.",
+    "room_note": "A climate-controlled store holds recording equipment and portable risers. The risers fit along the garden windows in the concert layout.",
     "view_slug": "technical-instrument-storage-riser",
     "path": "images/albury/tour-20261219/music-nobile/187.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/technical-instrument-storage/technical-instrument-storage-riser"
@@ -3519,7 +3519,7 @@
     "access": "studio visitors",
     "view": "Off the lobby",
     "visible_details": "Coats hang on brass rails in open timber bays. Bags sit on the high shelves, with drawers below the coats. There is a long buttoned bench on the right and an umbrella stand in the corner.",
-    "room_note": "The walk-in cloakroom lies just inside the acoustic entrance. Visiting players can leave bags here for the session.",
+    "room_note": "The walk-in cloakroom with storage for coats and bags lies just inside the acoustic entrance.",
     "view_slug": "11-coat-cupboard",
     "path": "images/albury/tour-20261219/music-nobile/189.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/studio-cloak-room/11-coat-cupboard"
@@ -3538,7 +3538,7 @@
     "access": "studio visitors",
     "view": "Blackened oak and stone",
     "visible_details": "Two slim wall lights flank a tall mirror above a veined stone basin. The brass taps project from the wall. A wall-hung WC sits on the right inside the doorway.",
-    "room_note": "The studio has its own WC so visitors can stay on this floor throughout a session.",
+    "room_note": "A separate WC is located inside the studio’s acoustic doors.",
     "view_slug": "10-studio-wc",
     "path": "images/albury/tour-20261219/music-nobile/190.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/studio-wc/10-studio-wc"
@@ -3557,7 +3557,7 @@
     "access": "housekeeping",
     "view": "The utility sink",
     "visible_details": "A steel sink and drainer run beneath folded towels. A cordless vacuum and long-handled tools hang opposite the cupboards, leaving the route to the dark door clear.",
-    "room_note": "Housekeeping keeps a dedicated set of supplies on the studio floor.",
+    "room_note": "The studio floor has its own housekeeping cupboard and supplies.",
     "view_slug": "12-cleaning-store",
     "path": "images/albury/tour-20261219/music-nobile/191.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/studio-cleaning-store/12-cleaning-store"
@@ -3565,12 +3565,12 @@
   {
     "image_id": "images.albury.second.floor.suite.one.door",
     "room_id": "principal-guest-bedroom",
-    "room_name": "Principal Guest Bedroom",
+    "room_name": "Wilde",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The Wilde door",
     "visible_details": "WILDE is engraved in spaced capitals on a plain brass plate across the upper panels of the walnut door. To the left, a single green carnation stands in a small silver vase on a half-round table.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3590,17 +3590,29 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "suite-one-door",
     "path": "images/albury/tour-20261219/second-floor/192.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-door",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Principal Guest Bedroom",
+      "Wilde",
+      "The Principal Suite",
+      "Suite 1",
+      "Wilde Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.one.bedroom",
     "room_id": "principal-guest-bedroom",
-    "room_name": "Principal Guest Bedroom",
+    "room_name": "Wilde",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The bedroom and drawing room",
     "visible_details": "A broad leather bench runs across the foot of the ivory bed. A large black abstract on cream hangs above the headboard. A bronze sculpture stands between the two sashes. Through the wide opening on the left, the fire is lit beside a cream sofa and two leather chairs.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3620,17 +3632,29 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "suite-one-bedroom",
     "path": "images/albury/tour-20261219/second-floor/193.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-bedroom",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Principal Guest Bedroom",
+      "Wilde",
+      "The Principal Suite",
+      "Suite 1",
+      "Wilde Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.one.sitting.room",
     "room_id": "principal-guest-bedroom",
-    "room_name": "Principal Guest Bedroom",
+    "room_name": "Wilde",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "By the fire",
     "visible_details": "Firelight catches two brown leather chairs beside the marble chimneypiece. There’s a backgammon board, a pair of dice and glasses on the stone coffee table. A brass lamp lights the writing desk behind the sofa.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3650,17 +3674,29 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "suite-one-sitting-room",
     "path": "images/albury/tour-20261219/second-floor/194.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-sitting-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-sitting-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Principal Guest Bedroom",
+      "Wilde",
+      "The Principal Suite",
+      "Suite 1",
+      "Wilde Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.03.principal.guest.dressing.current",
     "room_id": "principal-guest-dressing",
-    "room_name": "Principal Guest Dressing",
+    "room_name": "Wilde dressing room",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The dressing room",
     "visible_details": "Dark fitted wardrobes turn the corner behind a stone-topped packing island. A brown holdall sits on the upholstered bench. There’s a silver case by the full-length mirror and a patterned runner leading to the window.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3680,17 +3716,22 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "03-principal-guest-dressing-current",
     "path": "images/albury/tour-20261219/second-floor/195.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-dressing/03-principal-guest-dressing-current"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-dressing/03-principal-guest-dressing-current",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.04.principal.guest.bathroom.current",
     "room_id": "principal-guest-bathroom",
-    "room_name": "Principal Guest Bathroom",
+    "room_name": "Wilde bathroom",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The pale stone bathroom",
     "visible_details": "A white freestanding bath sits across two frosted windows. A long double vanity runs down the left wall beneath a pair of mirrors. On the right, a clear glass screen separates the walk-in shower from the bath.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3710,17 +3751,22 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "04-principal-guest-bathroom-current",
     "path": "images/albury/tour-20261219/second-floor/196.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bathroom/04-principal-guest-bathroom-current"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bathroom/04-principal-guest-bathroom-current",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.one.book",
     "room_id": "principal-guest-bedroom",
-    "room_name": "Principal Guest Bedroom",
+    "room_name": "Wilde",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The Importance of Being Earnest",
     "visible_details": "A lilac cloth volume with small gilt flowers rests on burgundy velvet under sloping glass. The engraved plate on the walnut base gives the title, Oscar Wilde’s name and the year 1899. A green carnation lies beside the case. The drawing room fire is lit behind it.",
-    "room_note": "Wilde is named for Oscar Wilde. The pocket doors slide back far enough to see the fire from bed. With them closed, a guest can have friends up for a drink in the drawing room while their partner sleeps. There’s a writing desk by the windows and a television concealed in the joinery. Off the bedroom, the dressing room has space to unpack for a month and leads through to the bath and separate walk-in shower.",
+    "room_note": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
     "suite": "Wilde",
     "room_number": 1,
     "named_for": "Oscar Wilde",
@@ -3740,17 +3786,29 @@
     "collection_note": "Antoni Tàpies, Black Forms on Cream, hangs over the bed.",
     "view_slug": "suite-one-book",
     "path": "images/albury/tour-20261219/second-floor/197.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-book"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/principal-guest-bedroom/suite-one-book",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Principal Guest Bedroom",
+      "Wilde",
+      "The Principal Suite",
+      "Suite 1",
+      "Wilde Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.door",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The Woolf door",
     "visible_details": "A small shell is engraved above WOOLF on the brass plate. Leaf shadows cross the dark panels. A blue botanical print hangs above the end of a pale upholstered bench on the right.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3770,17 +3828,29 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-door",
     "path": "images/albury/tour-20261219/second-floor/198.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-door",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Two",
+      "Woolf",
+      "Suite Two",
+      "Suite 2",
+      "Woolf Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.bedroom",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The four-poster",
     "visible_details": "Slender black posts frame the bed against blue-grey panelling. A striped bench sits at the foot of the bed. Beyond a dark looped sculpture, open glass doors reveal two mustard armchairs, shelves full of books and a writing desk.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3800,17 +3870,29 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-bedroom",
     "path": "images/albury/tour-20261219/second-floor/199.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-bedroom",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Two",
+      "Woolf",
+      "Suite Two",
+      "Suite 2",
+      "Woolf Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.sitting.room",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The library",
     "visible_details": "Deep blue bookcases flank the marble fireplace and line the opposite wall. Two mustard velvet chairs face a round patterned footstool. A pale drawing hangs above the wooden desk between two sash windows.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3830,17 +3912,29 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-sitting-room",
     "path": "images/albury/tour-20261219/second-floor/200.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-sitting-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-sitting-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Two",
+      "Woolf",
+      "Suite Two",
+      "Suite 2",
+      "Woolf Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.dressing.room",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The dressing table",
     "visible_details": "One blue wardrobe stands open, with shirts and jackets hanging above oak drawers. A striped ottoman faces a three-part mirror and a small yellow stool. Through the open door a bronze towel rail is visible.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3860,17 +3954,29 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-dressing-room",
     "path": "images/albury/tour-20261219/second-floor/201.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-dressing-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-dressing-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Two",
+      "Woolf",
+      "Suite Two",
+      "Suite 2",
+      "Woolf Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.bathroom",
     "room_id": "guest-bathroom-two",
-    "room_name": "Guest Bathroom Two",
+    "room_name": "Woolf bathroom",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The limestone bathroom",
     "visible_details": "Water runs from a bronze floor tap into an oval stone bath under the left window. A low bench sits beneath the second window beside a separate glass-screened rain shower. A blue stool stands by a floating dark oak vanity.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3890,17 +3996,22 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-bathroom",
     "path": "images/albury/tour-20261219/second-floor/202.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bathroom-two/suite-two-bathroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bathroom-two/suite-two-bathroom",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.two.book",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "A Room of One’s Own",
     "visible_details": "An open book rests on a dark blue cradle inside a brass-edged glass case in the blue bookcase. The right-hand page reads A Room of One’s Own and Virginia Woolf. A mustard armchair is visible by the window on the left.",
-    "room_note": "Woolf is named for Virginia Woolf. Glazed doors open from the blue-grey bedroom into a library. The desk between the windows gets the morning light. Two deep armchairs face each other across a footstool, close enough to the fire for someone to sit up reading after the bedroom lights go out. There’s a fitted dressing room and a limestone bathroom with a freestanding bath and separate walk-in shower.",
+    "room_note": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
     "suite": "Woolf",
     "room_number": 2,
     "named_for": "Virginia Woolf",
@@ -3920,17 +4031,29 @@
     "collection_note": "Clara Montfort’s Pencil and Wash Drawing hangs between the library windows.",
     "view_slug": "suite-two-book",
     "path": "images/albury/tour-20261219/second-floor/203.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-book"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/suite-two-book",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Two",
+      "Woolf",
+      "Suite Two",
+      "Suite 2",
+      "Woolf Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.door",
     "room_id": "guest-bedroom-three",
-    "room_name": "Guest Bedroom Three",
+    "room_name": "Wodehouse",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The Wodehouse door",
     "visible_details": "A quill sits above WODEHOUSE on the brass plate. Sunlight from a window on the left falls across the threshold. A brown jug of orange dahlias stands on a narrow table to the right.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -3950,17 +4073,29 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-door",
     "path": "images/albury/tour-20261219/second-floor/204.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-door",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Three",
+      "Wodehouse",
+      "Suite Three",
+      "Suite 3",
+      "Wodehouse Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.bedroom",
     "room_id": "guest-bedroom-three",
-    "room_name": "Guest Bedroom Three",
+    "room_name": "Wodehouse",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The suzani",
     "visible_details": "Large embroidered roundels cover the wall above a walnut bed dressed in cream and tobacco. Sunlight catches the curved ends of a low wooden bench. Open walnut doors frame a round table, a rust-coloured sofa and a dark landscape over the fireplace.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -3980,17 +4115,29 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-bedroom",
     "path": "images/albury/tour-20261219/second-floor/205.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-bedroom",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Three",
+      "Wodehouse",
+      "Suite Three",
+      "Suite 3",
+      "Wodehouse Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.sitting.room",
     "room_id": "guest-bedroom-three",
-    "room_name": "Guest Bedroom Three",
+    "room_name": "Wodehouse",
     "floor_id": "second-floor",
     "access": "guest suite",
-    "view": "Breakfast by the windows",
+    "view": "The table by the windows",
     "visible_details": "Four chairs surround a walnut table set for two with coffee and fruit. Behind it, a curved rust sofa sits beneath the window. A thin band of orange divides the dark sky and land in the painting over the fireplace.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -4010,17 +4157,29 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-sitting-room",
     "path": "images/albury/tour-20261219/second-floor/206.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-sitting-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-sitting-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Three",
+      "Wodehouse",
+      "Suite Three",
+      "Suite 3",
+      "Wodehouse Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.dressing.room",
     "room_id": "guest-bedroom-three",
-    "room_name": "Guest Bedroom Three",
+    "room_name": "Wodehouse",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The walnut dressing room",
     "visible_details": "An open jewellery drawer projects from a run of walnut cupboards. An oval mirror hangs over a leather bench opposite. A pair of spectacles rests on a book by a folded shawl.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -4040,17 +4199,29 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-dressing-room",
     "path": "images/albury/tour-20261219/second-floor/207.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-dressing-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-dressing-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Three",
+      "Wodehouse",
+      "Suite Three",
+      "Suite 3",
+      "Wodehouse Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.bathroom",
     "room_id": "guest-bathroom-three",
-    "room_name": "Guest Bathroom Three",
+    "room_name": "Wodehouse bathroom",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The deep bath",
     "visible_details": "A deep bath is set into a ledge of veined grey stone beneath a sash window. Alongside it is a separate glass-fronted rain shower. Two mirrors and ribbed wall lights hang over a double walnut vanity. There’s a book on a red stool by the door.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -4070,17 +4241,22 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-bathroom",
     "path": "images/albury/tour-20261219/second-floor/208.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bathroom-three/suite-three-bathroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bathroom-three/suite-three-bathroom",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.suite.three.book",
     "room_id": "guest-bedroom-three",
-    "room_name": "Guest Bedroom Three",
+    "room_name": "Wodehouse",
     "floor_id": "second-floor",
     "access": "guest suite",
     "view": "The Code of the Woosters",
     "visible_details": "The green cloth cover faces out through the glass, with the title and P. G. Wodehouse’s name printed in black. A silver cow creamer stands to the left of the walnut plinth. The rust sofa curves round the window in the background.",
-    "room_note": "Wodehouse is named for P. G. Wodehouse. Four people can sit down to breakfast here. There’s a curved sofa by the windows and a fire at the other end of the table. The walnut doors close across the bedroom, where the embroidery above the bed picks up the russet of the sofa. Beyond the dressing area, the bathroom has a deep built-in bath and a separate walk-in shower.",
+    "room_note": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
     "suite": "Wodehouse",
     "room_number": 3,
     "named_for": "P. G. Wodehouse",
@@ -4100,7 +4276,19 @@
     "collection_note": "A nineteenth-century Bukhara suzani hangs above the bed. Iain Farquharson’s Teal Landscape with a Rust Horizon hangs over the sitting room fire.",
     "view_slug": "suite-three-book",
     "path": "images/albury/tour-20261219/second-floor/209.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-book"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-three/suite-three-book",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ],
+    "room_aliases": [
+      "Guest Bedroom Three",
+      "Wodehouse",
+      "Suite Three",
+      "Suite 3",
+      "Wodehouse Suite"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.01.landing.current",
@@ -4110,10 +4298,15 @@
     "access": "guest landing",
     "view": "The main stair",
     "visible_details": "Amber and smoked glass pendants hang at different heights through the open stairwell. The oak handrail curves round the landing. On the right, a pale bench sits beneath a painting along the parquet gallery.",
-    "room_note": "The oak handrail continues up to the Dorm. Three private entrances open off this gallery. The double-height east half of the live room rises beside the guest suites. The west half sits beneath them. There is no access to the studio from this gallery.",
+    "room_note": "The Literary Suites are three principal guest suites with separate entrances off this gallery. The oak handrail continues to the third floor. The east half of Studio Albury’s live room rises beside the gallery and the west half lies beneath the suites. There is no studio entrance here.",
     "view_slug": "01-landing-current",
     "path": "images/albury/tour-20261219/second-floor/210.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/second-floor-landing/01-landing-current"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/second-floor-landing/01-landing-current",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.09.landing.powder.room",
@@ -4123,11 +4316,16 @@
     "access": "guest landing",
     "view": "Clay plaster and stone",
     "visible_details": "Two wall lights flank a round-cornered mirror on a clay-red wall. A rough pale stone basin sits on a dark cabinet. A small framed oval hangs to the left.",
-    "room_note": "Guests visiting for a drink can use the powder room off the gallery without going through any of the suites.",
+    "room_note": "The powder room opens directly off the gallery, outside the three suites.",
     "collection_note": "Noor Haddad’s Brown Oval on White hangs beside the basin.",
     "view_slug": "09-landing-powder-room",
     "path": "images/albury/tour-20261219/second-floor/211.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/landing-powder-room/09-landing-powder-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/landing-powder-room/09-landing-powder-room",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.10.satellite.pantry.linen",
@@ -4137,10 +4335,15 @@
     "access": "staff only",
     "view": "At the pantry window",
     "visible_details": "Dusty blue and bottle-green caddies stand on a dark counter with cups and a brass tap. Folded towels fill open shelves opposite. A narrow window looks towards a brick façade.",
-    "room_note": "Housekeeping keeps the linen needed for the day beside the tea service. The main laundry is in the upper basement.",
+    "room_note": "The floor’s linen cupboard sits beside the tea service. The main laundry is in the upper basement.",
     "view_slug": "10-satellite-pantry-linen",
     "path": "images/albury/tour-20261219/second-floor/212.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/satellite-pantry-linen/10-satellite-pantry-linen"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/satellite-pantry-linen/10-satellite-pantry-linen",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.second.floor.11.rear.service.landing",
@@ -4150,63 +4353,88 @@
     "access": "staff only",
     "view": "The lift arrival",
     "visible_details": "A small linen trolley stands outside the dark lift doors. A rail of covered clothes is on the right. Daylight falls across the parquet from the window beside the back stair.",
-    "room_note": "The back stair and goods lift bring linen, garment bags and breakfast trays up to the floor. The guest stair stays clear.",
+    "room_note": "The back stair and goods lift open onto a separate service landing on the second floor.",
     "view_slug": "11-rear-service-landing",
     "path": "images/albury/tour-20261219/second-floor/213.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/rear-service-landing/11-rear-service-landing"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/second-floor/rear-service-landing/11-rear-service-landing",
+    "floor_name": "The Literary Suites",
+    "floor_aliases": [
+      "Second Floor",
+      "Literary Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.07.friends.salon",
     "room_id": "friends-salon",
-    "room_name": "Friends’ Salon",
+    "room_name": "The Hangout",
     "floor_id": "third-floor",
     "access": "guest side",
     "view": "The lounge at dusk",
     "visible_details": "A deep modular sofa wraps round a low table facing a wall-mounted television. Two full-height arcade cabinets stand to the right of the screen. Behind the sofa, a dining table sits under a bright painting by the windows. A brown holdall rests on the floor near the sofa arm.",
-    "room_note": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. The lounge, dining table and guest pantry are all on the suite side of the locked staff door.",
+    "room_note": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
     "view_slug": "07-friends-salon",
     "path": "images/albury/tour-20261219/third-floor/214.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-salon/07-friends-salon"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-salon/07-friends-salon",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.15.friends.floor.at.midnight",
     "room_id": "friends-salon",
-    "room_name": "Friends’ Salon",
+    "room_name": "The Hangout",
     "floor_id": "third-floor",
     "access": "guest side",
     "view": "Football and pizza",
     "visible_details": "Four people sit on the modular sofa facing a football game on the television. Two hold controllers. Open pizza boxes cover the low table. Two more people sit at the dining table by the windows, one stands at the drinks shelves and another plays at an arcade cabinet.",
-    "scene_note": "An example of the salon in use. People and belongings belong to this scene alone.",
-    "room_note": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. The lounge, dining table and guest pantry are all on the suite side of the locked staff door.",
+    "scene_note": "People, food and belongings are specific to this photograph.",
+    "room_note": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
     "view_slug": "15-friends-floor-at-midnight",
     "path": "images/albury/tour-20261219/third-floor/215.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-salon/15-friends-floor-at-midnight"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-salon/15-friends-floor-at-midnight",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "friends-floor-landing",
-    "room_name": "Friends’ Floor Landing",
+    "room_name": "Third-floor landing",
     "floor_id": "third-floor",
     "access": "guest side",
     "image_id": "images.albury.third.floor.landing.bench",
     "view": "The bench above the stair",
     "visible_details": "Amber glass pendants hang through the open stairwell. On the right a leather holdall rests on a rust velvet bench beneath a crowded painting in pink, blue, yellow and orange. Beyond the dark doors, the end of a charcoal sofa is visible by the windows.",
-    "room_note": "The main stair opens onto the guest side of the third floor. The painting above the rust velvet bench is Maja Kowalczyk’s. Alex found it at the Central Saint Martins degree show in 2024.",
+    "room_note": "The main stair opens onto the third-floor landing beside The Hangout and five private luxury suites. The painting above the rust velvet bench is Maja Kowalczyk’s, acquired by Alex at the 2024 Central Saint Martins degree show. An enclosed stair continues to the apartment. Guests stay on the suite side of the locked staff door.",
     "view_slug": "landing-bench",
     "path": "images/albury/tour-20261219/third-floor/216.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-floor-landing/landing-bench"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/friends-floor-landing/landing-bench",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-pantry",
-    "room_name": "Guest Pantry",
+    "room_name": "The Hangout pantry",
     "floor_id": "third-floor",
     "access": "guest side",
     "image_id": "images.albury.third.floor.pantry.salon",
-    "view": "Through to the salon",
-    "visible_details": "Two glass-fronted drinks fridges sit below a pale counter with coloured caddies, a coffee machine and a small sink. Glasses hang under a lit shelf. Through the doorway on the left you can see the back of the dark sofa and the television in the salon.",
-    "room_note": "On the guest side of the secure door, the pantry serves the five suites and the large shared lounge and dining area. Guests help themselves to tea, coffee, water and breakfast here. Rafael’s jars sit beside the biscuit tin and the house caddies.",
+    "view": "From the pantry into The Hangout",
+    "visible_details": "Two glass-fronted drinks fridges sit below a pale counter with coloured caddies, a coffee machine and a small sink. Glasses hang under a lit shelf. Through the doorway on the left you can see the back of the dark sofa and the television in the lounge.",
+    "room_note": "The pantry is part of The Hangout, beside the lounge and dining area on the guest side of the third floor. Two glass-fronted fridges sit below the counter. The coffee machine, tea caddies, small sink and illuminated glassware shelf are beside the lounge doorway.",
     "view_slug": "pantry-salon",
     "path": "images/albury/tour-20261219/third-floor/217.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-pantry/pantry-salon"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-pantry/pantry-salon",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-four",
@@ -4221,16 +4449,20 @@
     "named_for": "Jimi Hendrix",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Iris usually picks Hendrix when staying over. Any guest can take it. If it’s occupied, Iris picks another free suite.",
-    "room_note": "There’s room for two on the curved sofa in Hendrix. Pull the leather chair up to the low table and a third person can reach the record sleeves on the rug. The desk sits between the windows, well clear of the bed. Both the black and oxblood painting above the headboard and the little red panel by the wardrobe are by Callum Rennie.",
-    "collection_note": "Alex chose a UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967. It hangs above the turntable.",
+    "room_note": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+    "collection_note": "A UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967, hangs above the turntable.",
     "view": "The Hendrix door",
     "image_id": "images.albury.third.floor.suite.four.door",
     "visible_details": "HENDRIX curves across the top of the door in orange lettering. Below it Jimi Hendrix plays a cream electric guitar, eyes closed. Bands of plum, orange and pink curl around a setting sun. Poppies and a looping guitar lead fill the bottom of the vinyl.",
     "view_type": "door",
     "view_slug": "suite-four-door",
     "path": "images/albury/tour-20261219/third-floor/218.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-door",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.four.bedroom",
@@ -4240,8 +4472,7 @@
     "access": "guest side",
     "view": "The turntable by the window",
     "visible_details": "A turntable and two small speakers sit above rows of vinyl behind the rust velvet sofa. A checked throw hangs over one arm. Between the two windows, a red lamp lights a lacquered desk. Afternoon sun reaches across the dark wardrobe doors and the painting above the bed.",
-    "stay_preference": "Iris usually picks Hendrix when staying over. Any guest can take it. If it’s occupied, Iris picks another free suite.",
-    "room_note": "There’s room for two on the curved sofa in Hendrix. Pull the leather chair up to the low table and a third person can reach the record sleeves on the rug. The desk sits between the windows, well clear of the bed. Both the black and oxblood painting above the headboard and the little red panel by the wardrobe are by Callum Rennie.",
+    "room_note": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
     "room_number": 4,
     "room_aliases": [
       "Suite Four",
@@ -4250,11 +4481,16 @@
       "Hendrix Suite"
     ],
     "named_for": "Jimi Hendrix",
-    "collection_note": "Alex chose a UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967. It hangs above the turntable.",
+    "collection_note": "A UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967, hangs above the turntable.",
     "view_type": "bedroom",
     "view_slug": "suite-four-bedroom",
     "path": "images/albury/tour-20261219/third-floor/219.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-bedroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.four.sitting",
@@ -4262,10 +4498,9 @@
     "room_name": "Hendrix",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "Choosing the next record",
+    "view": "The leather chair and record shelves",
     "visible_details": "A framed black single hangs above the turntable. From the leather sling chair, the curved sofa sits just in front of the record shelves. An LP sleeve lies on the low stone table beside a tumbler, a candle and a small jug of flowers. A cane-backed chair is pulled up to the desk on the right.",
-    "stay_preference": "Iris usually picks Hendrix when staying over. Any guest can take it. If it’s occupied, Iris picks another free suite.",
-    "room_note": "There’s room for two on the curved sofa in Hendrix. Pull the leather chair up to the low table and a third person can reach the record sleeves on the rug. The desk sits between the windows, well clear of the bed. Both the black and oxblood painting above the headboard and the little red panel by the wardrobe are by Callum Rennie.",
+    "room_note": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
     "room_number": 4,
     "room_aliases": [
       "Suite Four",
@@ -4274,11 +4509,16 @@
       "Hendrix Suite"
     ],
     "named_for": "Jimi Hendrix",
-    "collection_note": "Alex chose a UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967. It hangs above the turntable.",
+    "collection_note": "A UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967, hangs above the turntable.",
     "view_type": "sitting area",
     "view_slug": "suite-four-sitting",
     "path": "images/albury/tour-20261219/third-floor/220.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-sitting"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-sitting",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.four.shower",
@@ -4288,8 +4528,7 @@
     "access": "guest side",
     "view": "Amber glass and terracotta",
     "visible_details": "Two ribbed amber lights flank an oval mirror. A stone basin sits on a speckled terrazzo counter over dark wooden drawers. Behind the glass, reddish tiles line the shower and a strip of light picks out two bottles in a recess.",
-    "stay_preference": "Iris usually picks Hendrix when staying over. Any guest can take it. If it’s occupied, Iris picks another free suite.",
-    "room_note": "There’s room for two on the curved sofa in Hendrix. Pull the leather chair up to the low table and a third person can reach the record sleeves on the rug. The desk sits between the windows, well clear of the bed. Both the black and oxblood painting above the headboard and the little red panel by the wardrobe are by Callum Rennie.",
+    "room_note": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
     "room_number": 4,
     "room_aliases": [
       "Suite Four",
@@ -4298,11 +4537,16 @@
       "Hendrix Suite"
     ],
     "named_for": "Jimi Hendrix",
-    "collection_note": "Alex chose a UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967. It hangs above the turntable.",
+    "collection_note": "A UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967, hangs above the turntable.",
     "view_type": "shower room",
     "view_slug": "suite-four-shower",
     "path": "images/albury/tour-20261219/third-floor/221.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-shower"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-shower",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-four",
@@ -4317,9 +4561,8 @@
     "named_for": "Jimi Hendrix",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Iris usually picks Hendrix when staying over. Any guest can take it. If it’s occupied, Iris picks another free suite.",
-    "room_note": "There’s room for two on the curved sofa in Hendrix. Pull the leather chair up to the low table and a third person can reach the record sleeves on the rug. The desk sits between the windows, well clear of the bed. Both the black and oxblood painting above the headboard and the little red panel by the wardrobe are by Callum Rennie.",
-    "collection_note": "Alex chose a UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967. It hangs above the turntable.",
+    "room_note": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+    "collection_note": "A UK seven-inch pressing of Purple Haze by the Jimi Hendrix Experience, issued by Track Record in 1967, hangs above the turntable.",
     "view": "Purple Haze · 1967",
     "image_id": "images.albury.third.floor.suite.four.memorabilia",
     "visible_details": "A black single sits against a cream mount inside a square wooden frame. A stripe of sunlight catches the grooves. The raised lid of the turntable cuts across the lower right corner.",
@@ -4327,7 +4570,12 @@
     "scene_note": "The image is an illustrative reconstruction. Use the collection note for identification and provenance.",
     "view_slug": "suite-four-memorabilia",
     "path": "images/albury/tour-20261219/third-floor/222.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-memorabilia"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-four/suite-four-memorabilia",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-five",
@@ -4342,16 +4590,20 @@
     "named_for": "Freddie Mercury",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Rocco usually picks Mercury when staying over. Any guest can take it. If it’s occupied, Rocco picks another free suite.",
-    "room_note": "Mercury tends to fill up during a game. Two people can play across the round table while everyone else squeezes onto the curved banquette to offer advice. There’s a separate oak desk beside the bookshelves. Zeynep Arslan’s crossed bands of blue, white and black hang above the bed.",
-    "collection_note": "Alex found a concert ticket from Queen’s show at Wembley Stadium on 12 July 1986. It sits on the blue bookshelf beside the desk.",
+    "room_note": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
+    "collection_note": "A concert ticket from Queen’s show at Wembley Stadium on 12 July 1986 sits on the blue bookshelf beside the desk.",
     "view": "The Mercury door",
     "image_id": "images.albury.third.floor.suite.five.door",
     "visible_details": "MERCURY runs diagonally across a cobalt sky. A gold crown balances on a silver microphone wrapped in a red cape with an ermine trim. Beams of light fan out from a stadium above a checked stage.",
     "view_type": "door",
     "view_slug": "suite-five-door",
     "path": "images/albury/tour-20261219/third-floor/223.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-door",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.five.bedroom",
@@ -4359,10 +4611,9 @@
     "room_name": "Mercury",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "A table for two, with spectators",
+    "view": "The table in the bay",
     "visible_details": "A polished blue table stands in the bay between a striped banquette and two red chairs. An open backgammon board and drinks sit beneath an opal pendant. Across the room, a deep blue bed faces the windows. A blue desk lamp picks up the colour of the shelves beside it.",
-    "stay_preference": "Rocco usually picks Mercury when staying over. Any guest can take it. If it’s occupied, Rocco picks another free suite.",
-    "room_note": "Mercury tends to fill up during a game. Two people can play across the round table while everyone else squeezes onto the curved banquette to offer advice. There’s a separate oak desk beside the bookshelves. Zeynep Arslan’s crossed bands of blue, white and black hang above the bed.",
+    "room_note": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
     "room_number": 5,
     "room_aliases": [
       "Suite Five",
@@ -4371,11 +4622,16 @@
       "Mercury Suite"
     ],
     "named_for": "Freddie Mercury",
-    "collection_note": "Alex found a concert ticket from Queen’s show at Wembley Stadium on 12 July 1986. It sits on the blue bookshelf beside the desk.",
+    "collection_note": "A concert ticket from Queen’s show at Wembley Stadium on 12 July 1986 sits on the blue bookshelf beside the desk.",
     "view_type": "bedroom",
     "view_slug": "suite-five-bedroom",
     "path": "images/albury/tour-20261219/third-floor/224.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-bedroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.five.sitting",
@@ -4383,10 +4639,9 @@
     "room_name": "Mercury",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "From the desk to the game",
+    "view": "From the oak desk",
     "visible_details": "The corner of the writing desk frames the near edge of the table. Red and ivory counters line the points of the board, with dice in the middle. Behind the striped seat, dark blue curtains hang between tall windows.",
-    "stay_preference": "Rocco usually picks Mercury when staying over. Any guest can take it. If it’s occupied, Rocco picks another free suite.",
-    "room_note": "Mercury tends to fill up during a game. Two people can play across the round table while everyone else squeezes onto the curved banquette to offer advice. There’s a separate oak desk beside the bookshelves. Zeynep Arslan’s crossed bands of blue, white and black hang above the bed.",
+    "room_note": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
     "room_number": 5,
     "room_aliases": [
       "Suite Five",
@@ -4395,11 +4650,16 @@
       "Mercury Suite"
     ],
     "named_for": "Freddie Mercury",
-    "collection_note": "Alex found a concert ticket from Queen’s show at Wembley Stadium on 12 July 1986. It sits on the blue bookshelf beside the desk.",
+    "collection_note": "A concert ticket from Queen’s show at Wembley Stadium on 12 July 1986 sits on the blue bookshelf beside the desk.",
     "view_type": "sitting area",
     "view_slug": "suite-five-sitting",
     "path": "images/albury/tour-20261219/third-floor/225.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-sitting"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-sitting",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.five.shower",
@@ -4409,8 +4669,7 @@
     "access": "guest side",
     "view": "Cobalt and white",
     "visible_details": "Blue grout marks out a grid across the white walls. A round blue mirror hangs above a white basin on a deep blue tiled shelf. A bright orange stool sits below the window between the basin and the glass shower screen.",
-    "stay_preference": "Rocco usually picks Mercury when staying over. Any guest can take it. If it’s occupied, Rocco picks another free suite.",
-    "room_note": "Mercury tends to fill up during a game. Two people can play across the round table while everyone else squeezes onto the curved banquette to offer advice. There’s a separate oak desk beside the bookshelves. Zeynep Arslan’s crossed bands of blue, white and black hang above the bed.",
+    "room_note": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
     "room_number": 5,
     "room_aliases": [
       "Suite Five",
@@ -4419,11 +4678,16 @@
       "Mercury Suite"
     ],
     "named_for": "Freddie Mercury",
-    "collection_note": "Alex found a concert ticket from Queen’s show at Wembley Stadium on 12 July 1986. It sits on the blue bookshelf beside the desk.",
+    "collection_note": "A concert ticket from Queen’s show at Wembley Stadium on 12 July 1986 sits on the blue bookshelf beside the desk.",
     "view_type": "shower room",
     "view_slug": "suite-five-shower",
     "path": "images/albury/tour-20261219/third-floor/226.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-shower"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-shower",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-five",
@@ -4438,9 +4702,8 @@
     "named_for": "Freddie Mercury",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Rocco usually picks Mercury when staying over. Any guest can take it. If it’s occupied, Rocco picks another free suite.",
-    "room_note": "Mercury tends to fill up during a game. Two people can play across the round table while everyone else squeezes onto the curved banquette to offer advice. There’s a separate oak desk beside the bookshelves. Zeynep Arslan’s crossed bands of blue, white and black hang above the bed.",
-    "collection_note": "Alex found a concert ticket from Queen’s show at Wembley Stadium on 12 July 1986. It sits on the blue bookshelf beside the desk.",
+    "room_note": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
+    "collection_note": "A concert ticket from Queen’s show at Wembley Stadium on 12 July 1986 sits on the blue bookshelf beside the desk.",
     "view": "Queen at Wembley · 1986",
     "image_id": "images.albury.third.floor.suite.five.memorabilia",
     "visible_details": "A creased cream ticket with a red end sits in a wide mount between a row of books and a trailing plant. The words Queen and Wembley Stadium appear above the date, 12 July 1986.",
@@ -4448,7 +4711,12 @@
     "scene_note": "The image is an illustrative reconstruction. Use the collection note for identification and provenance.",
     "view_slug": "suite-five-memorabilia",
     "path": "images/albury/tour-20261219/third-floor/227.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-memorabilia"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-five/suite-five-memorabilia",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-six",
@@ -4463,16 +4731,20 @@
     "named_for": "Joni Mitchell",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Kaia usually picks Mitchell when staying over. Any guest can take it. If it’s occupied, Kaia picks another free suite.",
-    "room_note": "The window seat in Mitchell runs the width of two sashes. Two friends can stretch out there with coffee and the Sunday papers long after everyone else has gone downstairs. A cane chair pulls up to the desk opposite the bed. The olive disc above the pillows is part of a tufted wool hanging by Orla Meaney.",
-    "collection_note": "Alex picked the Blue songbook that Charles Hansen Music & Books published in 1971. He keeps it within reach on the oak desk.",
+    "room_note": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
+    "collection_note": "The 1971 Blue songbook published by Charles Hansen Music & Books sits on the oak desk.",
     "view": "The Mitchell door",
     "image_id": "images.albury.third.floor.suite.six.door",
     "visible_details": "Beneath sweeping dark green lettering, Joni Mitchell sits among wildflowers playing an acoustic guitar. A road winds up through the hills to a white house. Three birds cross an apricot sky.",
     "view_type": "door",
     "view_slug": "suite-six-door",
     "path": "images/albury/tour-20261219/third-floor/228.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-door",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.six.bedroom",
@@ -4482,8 +4754,7 @@
     "access": "guest side",
     "view": "Across the rug to the window seat",
     "visible_details": "A trailing plant hangs between two windows above a green daybed piled with striped cushions. A cream chair, an olive footstool and a low wicker chair surround a little table on a wool rug. A green glass lamp stands on the desk at the left. A large olive circle fills the hanging over the bed.",
-    "stay_preference": "Kaia usually picks Mitchell when staying over. Any guest can take it. If it’s occupied, Kaia picks another free suite.",
-    "room_note": "The window seat in Mitchell runs the width of two sashes. Two friends can stretch out there with coffee and the Sunday papers long after everyone else has gone downstairs. A cane chair pulls up to the desk opposite the bed. The olive disc above the pillows is part of a tufted wool hanging by Orla Meaney.",
+    "room_note": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
     "room_number": 6,
     "room_aliases": [
       "Suite Six",
@@ -4492,11 +4763,16 @@
       "Mitchell Suite"
     ],
     "named_for": "Joni Mitchell",
-    "collection_note": "Alex picked the Blue songbook that Charles Hansen Music & Books published in 1971. He keeps it within reach on the oak desk.",
+    "collection_note": "The 1971 Blue songbook published by Charles Hansen Music & Books sits on the oak desk.",
     "view_type": "bedroom",
     "view_slug": "suite-six-bedroom",
     "path": "images/albury/tour-20261219/third-floor/229.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-bedroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.six.sitting",
@@ -4506,8 +4782,7 @@
     "access": "guest side",
     "view": "Two mugs by the daybed",
     "visible_details": "An open book lies on the long green cushion beneath the windows. A fringed throw spills over the edge. A pair of mugs and a vase of flowers share the low table. A tall oak cupboard stands between the window and the desk.",
-    "stay_preference": "Kaia usually picks Mitchell when staying over. Any guest can take it. If it’s occupied, Kaia picks another free suite.",
-    "room_note": "The window seat in Mitchell runs the width of two sashes. Two friends can stretch out there with coffee and the Sunday papers long after everyone else has gone downstairs. A cane chair pulls up to the desk opposite the bed. The olive disc above the pillows is part of a tufted wool hanging by Orla Meaney.",
+    "room_note": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
     "room_number": 6,
     "room_aliases": [
       "Suite Six",
@@ -4516,11 +4791,16 @@
       "Mitchell Suite"
     ],
     "named_for": "Joni Mitchell",
-    "collection_note": "Alex picked the Blue songbook that Charles Hansen Music & Books published in 1971. He keeps it within reach on the oak desk.",
+    "collection_note": "The 1971 Blue songbook published by Charles Hansen Music & Books sits on the oak desk.",
     "view_type": "sitting area",
     "view_slug": "suite-six-sitting",
     "path": "images/albury/tour-20261219/third-floor/230.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-sitting"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-sitting",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.six.shower",
@@ -4530,8 +4810,7 @@
     "access": "guest side",
     "view": "Sage and terrazzo",
     "visible_details": "A fern trails over a terrazzo counter flecked with green and pink. The drawer fronts are fluted pale wood. An apricot striped towel hangs between the arched mirror and a glass shower lined with glossy green tiles.",
-    "stay_preference": "Kaia usually picks Mitchell when staying over. Any guest can take it. If it’s occupied, Kaia picks another free suite.",
-    "room_note": "The window seat in Mitchell runs the width of two sashes. Two friends can stretch out there with coffee and the Sunday papers long after everyone else has gone downstairs. A cane chair pulls up to the desk opposite the bed. The olive disc above the pillows is part of a tufted wool hanging by Orla Meaney.",
+    "room_note": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
     "room_number": 6,
     "room_aliases": [
       "Suite Six",
@@ -4540,11 +4819,16 @@
       "Mitchell Suite"
     ],
     "named_for": "Joni Mitchell",
-    "collection_note": "Alex picked the Blue songbook that Charles Hansen Music & Books published in 1971. He keeps it within reach on the oak desk.",
+    "collection_note": "The 1971 Blue songbook published by Charles Hansen Music & Books sits on the oak desk.",
     "view_type": "shower room",
     "view_slug": "suite-six-shower",
     "path": "images/albury/tour-20261219/third-floor/231.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-shower"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-shower",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-six",
@@ -4559,9 +4843,8 @@
     "named_for": "Joni Mitchell",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Kaia usually picks Mitchell when staying over. Any guest can take it. If it’s occupied, Kaia picks another free suite.",
-    "room_note": "The window seat in Mitchell runs the width of two sashes. Two friends can stretch out there with coffee and the Sunday papers long after everyone else has gone downstairs. A cane chair pulls up to the desk opposite the bed. The olive disc above the pillows is part of a tufted wool hanging by Orla Meaney.",
-    "collection_note": "Alex picked the Blue songbook that Charles Hansen Music & Books published in 1971. He keeps it within reach on the oak desk.",
+    "room_note": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
+    "collection_note": "The 1971 Blue songbook published by Charles Hansen Music & Books sits on the oak desk.",
     "view": "Blue · 1971",
     "image_id": "images.albury.third.floor.suite.six.memorabilia",
     "visible_details": "A worn blue songbook lies beside a pencil and a cream mug in the light from the window. The rounded green glass shade hangs just above it. The corners of the cover curl away from the pages.",
@@ -4569,7 +4852,12 @@
     "scene_note": "The image is an illustrative reconstruction. Use the collection note for identification and provenance.",
     "view_slug": "suite-six-memorabilia",
     "path": "images/albury/tour-20261219/third-floor/232.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-memorabilia"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-six/suite-six-memorabilia",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-seven",
@@ -4584,16 +4872,20 @@
     "named_for": "Grace Jones",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Lila usually picks Jones when staying over. Any guest can take it. If it’s occupied, Lila picks another free suite.",
-    "room_note": "Jones is where people end up before a night out. Two can get ready side by side at the long desk while a couple more sit on the pink sofa by the windows. Four of Gwilym Prys’s black-and-white landscapes hang in a row over the burgundy bed.",
-    "collection_note": "Alex chose a 1981 UK Island cassette of Nightclubbing by Grace Jones. It lives among the perfume bottles on the dressing table.",
+    "room_note": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+    "collection_note": "A 1981 UK Island cassette of Nightclubbing by Grace Jones sits on the dressing table.",
     "view": "The Jones door",
     "image_id": "images.albury.third.floor.suite.seven.door",
     "visible_details": "The word JONES spans the top in gold. A gold disc frames Grace Jones’s face. A stepped earring, sharp pink lapels and bands of claret and black follow the angles of the portrait.",
     "view_type": "door",
     "view_slug": "suite-seven-door",
     "path": "images/albury/tour-20261219/third-floor/233.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-door",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.seven.bedroom",
@@ -4601,10 +4893,9 @@
     "room_name": "Jones",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "Before going out",
+    "view": "The pink sofa and mirror",
     "visible_details": "Beyond the upholstered bench at the foot of the bed, a dark jacket lies over the arm of a pink sofa. A pair of silver heels sits on the floor beside it. The light behind a broad, wavy mirror falls across perfume bottles and two plum stools. It’s still blue outside.",
-    "stay_preference": "Lila usually picks Jones when staying over. Any guest can take it. If it’s occupied, Lila picks another free suite.",
-    "room_note": "Jones is where people end up before a night out. Two can get ready side by side at the long desk while a couple more sit on the pink sofa by the windows. Four of Gwilym Prys’s black-and-white landscapes hang in a row over the burgundy bed.",
+    "room_note": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
     "room_number": 7,
     "room_aliases": [
       "Suite Seven",
@@ -4613,11 +4904,16 @@
       "Jones Suite"
     ],
     "named_for": "Grace Jones",
-    "collection_note": "Alex chose a 1981 UK Island cassette of Nightclubbing by Grace Jones. It lives among the perfume bottles on the dressing table.",
+    "collection_note": "A 1981 UK Island cassette of Nightclubbing by Grace Jones sits on the dressing table.",
     "view_type": "bedroom",
     "view_slug": "suite-seven-bedroom",
     "path": "images/albury/tour-20261219/third-floor/234.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-bedroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.seven.sitting",
@@ -4625,10 +4921,9 @@
     "room_name": "Jones",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "Room for two at the mirror",
+    "view": "The dressing mirror",
     "visible_details": "The glowing edge of the mirror curves around a reflection of the headboard and four photographs. Two scalloped stools sit side by side below the lacquered top. A small metallic bag rests beyond the lamp, near the wardrobe.",
-    "stay_preference": "Lila usually picks Jones when staying over. Any guest can take it. If it’s occupied, Lila picks another free suite.",
-    "room_note": "Jones is where people end up before a night out. Two can get ready side by side at the long desk while a couple more sit on the pink sofa by the windows. Four of Gwilym Prys’s black-and-white landscapes hang in a row over the burgundy bed.",
+    "room_note": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
     "room_number": 7,
     "room_aliases": [
       "Suite Seven",
@@ -4637,11 +4932,16 @@
       "Jones Suite"
     ],
     "named_for": "Grace Jones",
-    "collection_note": "Alex chose a 1981 UK Island cassette of Nightclubbing by Grace Jones. It lives among the perfume bottles on the dressing table.",
+    "collection_note": "A 1981 UK Island cassette of Nightclubbing by Grace Jones sits on the dressing table.",
     "view_type": "sitting area",
     "view_slug": "suite-seven-sitting",
     "path": "images/albury/tour-20261219/third-floor/235.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-sitting"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-sitting",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.seven.shower",
@@ -4651,8 +4951,7 @@
     "access": "guest side",
     "view": "Pink tile and claret marble",
     "visible_details": "A slab of red marble streaked with cream sits over a scalloped cabinet. Two long lights flank the arched mirror. The marble continues under the shower screen, where a brass shower head hangs over small pink tiles.",
-    "stay_preference": "Lila usually picks Jones when staying over. Any guest can take it. If it’s occupied, Lila picks another free suite.",
-    "room_note": "Jones is where people end up before a night out. Two can get ready side by side at the long desk while a couple more sit on the pink sofa by the windows. Four of Gwilym Prys’s black-and-white landscapes hang in a row over the burgundy bed.",
+    "room_note": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
     "room_number": 7,
     "room_aliases": [
       "Suite Seven",
@@ -4661,11 +4960,16 @@
       "Jones Suite"
     ],
     "named_for": "Grace Jones",
-    "collection_note": "Alex chose a 1981 UK Island cassette of Nightclubbing by Grace Jones. It lives among the perfume bottles on the dressing table.",
+    "collection_note": "A 1981 UK Island cassette of Nightclubbing by Grace Jones sits on the dressing table.",
     "view_type": "shower room",
     "view_slug": "suite-seven-shower",
     "path": "images/albury/tour-20261219/third-floor/236.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-shower"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-shower",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-seven",
@@ -4680,9 +4984,8 @@
     "named_for": "Grace Jones",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Lila usually picks Jones when staying over. Any guest can take it. If it’s occupied, Lila picks another free suite.",
-    "room_note": "Jones is where people end up before a night out. Two can get ready side by side at the long desk while a couple more sit on the pink sofa by the windows. Four of Gwilym Prys’s black-and-white landscapes hang in a row over the burgundy bed.",
-    "collection_note": "Alex chose a 1981 UK Island cassette of Nightclubbing by Grace Jones. It lives among the perfume bottles on the dressing table.",
+    "room_note": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+    "collection_note": "A 1981 UK Island cassette of Nightclubbing by Grace Jones sits on the dressing table.",
     "view": "Nightclubbing · 1981",
     "image_id": "images.albury.third.floor.suite.seven.memorabilia",
     "visible_details": "A white cassette with red lettering rests in an open clear case. A cut-glass scent bottle stands to the left and an open lipstick lies on the right. Light from the mirror traces a curve across the lacquer.",
@@ -4690,7 +4993,12 @@
     "scene_note": "The image is an illustrative reconstruction. Use the collection note for identification and provenance.",
     "view_slug": "suite-seven-memorabilia",
     "path": "images/albury/tour-20261219/third-floor/237.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-memorabilia"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-seven/suite-seven-memorabilia",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-eight",
@@ -4705,16 +5013,20 @@
     "named_for": "David Bowie",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Apple usually picks Bowie when staying over. Any guest can take it. If it’s occupied, Apple picks another free suite.",
-    "room_note": "The screen in Bowie rolls down opposite the bed. There’s a low sofa at the foot of it, so friends can stay for a film and whoever has the room can watch the credits from under the duvet. A yellow chair tucks under the desk. The pair of curved abstracts above the bed are by Thabo Nkosi.",
-    "collection_note": "For the suite with its own screen, Alex picked a British cinema lobby card from the 1976 release of The Man Who Fell to Earth. It sits on the walnut shelves beside the screen.",
+    "room_note": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
+    "collection_note": "A British cinema lobby card for the 1976 release of The Man Who Fell to Earth sits on the walnut shelves beside the screen.",
     "view": "The Bowie door",
     "image_id": "images.albury.third.floor.suite.eight.door",
     "visible_details": "BOWIE appears in cream above a copper-haired David Bowie in a high striped collar. A keyboard winds past two planets towards a tiny figure standing in a beam of light on a checked floor.",
     "view_type": "door",
     "view_slug": "suite-eight-door",
     "path": "images/albury/tour-20261219/third-floor/238.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-door"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-door",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.eight.bedroom",
@@ -4722,10 +5034,9 @@
     "room_name": "Bowie",
     "floor_id": "third-floor",
     "access": "guest side",
-    "view": "Before the screen comes down",
+    "view": "The sofa and projector",
     "visible_details": "A mustard sofa faces a long walnut cabinet across a black and cream checked rug. A bowl of popcorn sits on the silver side table. Above the bed, a small white projector points towards the rolled screen. A curved yellow desk chair sits just to the left of the windows.",
-    "stay_preference": "Apple usually picks Bowie when staying over. Any guest can take it. If it’s occupied, Apple picks another free suite.",
-    "room_note": "The screen in Bowie rolls down opposite the bed. There’s a low sofa at the foot of it, so friends can stay for a film and whoever has the room can watch the credits from under the duvet. A yellow chair tucks under the desk. The pair of curved abstracts above the bed are by Thabo Nkosi.",
+    "room_note": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
     "room_number": 8,
     "room_aliases": [
       "Suite Eight",
@@ -4734,11 +5045,16 @@
       "Bowie Suite"
     ],
     "named_for": "David Bowie",
-    "collection_note": "For the suite with its own screen, Alex picked a British cinema lobby card from the 1976 release of The Man Who Fell to Earth. It sits on the walnut shelves beside the screen.",
+    "collection_note": "A British cinema lobby card for the 1976 release of The Man Who Fell to Earth sits on the walnut shelves beside the screen.",
     "view_type": "bedroom",
     "view_slug": "suite-eight-bedroom",
     "path": "images/albury/tour-20261219/third-floor/239.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-bedroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-bedroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.eight.sitting",
@@ -4748,8 +5064,7 @@
     "access": "guest side",
     "view": "The view from bed",
     "visible_details": "Over the back of the yellow sofa, a car follows a coastal road at sunset on the lowered screen. Amber lights are still on at either end of the walnut cabinet. To the right, a desk sits under illuminated bookshelves.",
-    "stay_preference": "Apple usually picks Bowie when staying over. Any guest can take it. If it’s occupied, Apple picks another free suite.",
-    "room_note": "The screen in Bowie rolls down opposite the bed. There’s a low sofa at the foot of it, so friends can stay for a film and whoever has the room can watch the credits from under the duvet. A yellow chair tucks under the desk. The pair of curved abstracts above the bed are by Thabo Nkosi.",
+    "room_note": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
     "room_number": 8,
     "room_aliases": [
       "Suite Eight",
@@ -4758,11 +5073,16 @@
       "Bowie Suite"
     ],
     "named_for": "David Bowie",
-    "collection_note": "For the suite with its own screen, Alex picked a British cinema lobby card from the 1976 release of The Man Who Fell to Earth. It sits on the walnut shelves beside the screen.",
+    "collection_note": "A British cinema lobby card for the 1976 release of The Man Who Fell to Earth sits on the walnut shelves beside the screen.",
     "view_type": "sitting area",
     "view_slug": "suite-eight-sitting",
     "path": "images/albury/tour-20261219/third-floor/240.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-sitting"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-sitting",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.suite.eight.shower",
@@ -4772,8 +5092,7 @@
     "access": "guest side",
     "view": "The yellow basin",
     "visible_details": "The floor alternates large black and cream squares right through to the shower. A black stripe runs around the tiled walls above a lit yellow recess. Opposite the checked towel, a yellow basin sits on a single wooden drawer.",
-    "stay_preference": "Apple usually picks Bowie when staying over. Any guest can take it. If it’s occupied, Apple picks another free suite.",
-    "room_note": "The screen in Bowie rolls down opposite the bed. There’s a low sofa at the foot of it, so friends can stay for a film and whoever has the room can watch the credits from under the duvet. A yellow chair tucks under the desk. The pair of curved abstracts above the bed are by Thabo Nkosi.",
+    "room_note": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
     "room_number": 8,
     "room_aliases": [
       "Suite Eight",
@@ -4782,11 +5101,16 @@
       "Bowie Suite"
     ],
     "named_for": "David Bowie",
-    "collection_note": "For the suite with its own screen, Alex picked a British cinema lobby card from the 1976 release of The Man Who Fell to Earth. It sits on the walnut shelves beside the screen.",
+    "collection_note": "A British cinema lobby card for the 1976 release of The Man Who Fell to Earth sits on the walnut shelves beside the screen.",
     "view_type": "shower room",
     "view_slug": "suite-eight-shower",
     "path": "images/albury/tour-20261219/third-floor/241.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-shower"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-shower",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "guest-room-eight",
@@ -4801,9 +5125,8 @@
     "named_for": "David Bowie",
     "floor_id": "third-floor",
     "access": "guest side",
-    "stay_preference": "Apple usually picks Bowie when staying over. Any guest can take it. If it’s occupied, Apple picks another free suite.",
-    "room_note": "The screen in Bowie rolls down opposite the bed. There’s a low sofa at the foot of it, so friends can stay for a film and whoever has the room can watch the credits from under the duvet. A yellow chair tucks under the desk. The pair of curved abstracts above the bed are by Thabo Nkosi.",
-    "collection_note": "For the suite with its own screen, Alex picked a British cinema lobby card from the 1976 release of The Man Who Fell to Earth. It sits on the walnut shelves beside the screen.",
+    "room_note": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
+    "collection_note": "A British cinema lobby card for the 1976 release of The Man Who Fell to Earth sits on the walnut shelves beside the screen.",
     "view": "The Man Who Fell to Earth · 1976",
     "image_id": "images.albury.third.floor.suite.eight.memorabilia",
     "visible_details": "A small black frame stands between books and an amber lamp. The card shows a red-haired man in a dark suit against a desert landscape. The film title runs along the pale lower edge.",
@@ -4811,7 +5134,12 @@
     "scene_note": "The image is an illustrative reconstruction. Use the collection note for identification and provenance.",
     "view_slug": "suite-eight-memorabilia",
     "path": "images/albury/tour-20261219/third-floor/242.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-memorabilia"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/guest-room-eight/suite-eight-memorabilia",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.11.service.wc.rear.landing",
@@ -4824,7 +5152,12 @@
     "room_note": "Only staff have a key to the rear half of the floor. The service stair and goods lift open onto the staff landing. Three small on-call bedrooms each have a shower room. The staff WC, Wardrobe Workroom, linen room and luggage store are all reached from this side.",
     "view_slug": "11-service-wc-rear-landing",
     "path": "images/albury/tour-20261219/third-floor/243.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/11-service-wc-rear-landing"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/11-service-wc-rear-landing",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.on.call.1",
@@ -4837,7 +5170,12 @@
     "room_note": "Only staff have a key to the rear half of the floor. The service stair and goods lift open onto the staff landing. Three small on-call bedrooms each have a shower room. The staff WC, Wardrobe Workroom, linen room and luggage store are all reached from this side.",
     "view_slug": "on-call-1",
     "path": "images/albury/tour-20261219/third-floor/244.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-1"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-1",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.on.call.2",
@@ -4850,7 +5188,12 @@
     "room_note": "Only staff have a key to the rear half of the floor. The service stair and goods lift open onto the staff landing. Three small on-call bedrooms each have a shower room. The staff WC, Wardrobe Workroom, linen room and luggage store are all reached from this side.",
     "view_slug": "on-call-2",
     "path": "images/albury/tour-20261219/third-floor/245.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-2"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-2",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "image_id": "images.albury.third.floor.on.call.3",
@@ -4863,7 +5206,12 @@
     "room_note": "Only staff have a key to the rear half of the floor. The service stair and goods lift open onto the staff landing. Three small on-call bedrooms each have a shower room. The staff WC, Wardrobe Workroom, linen room and luggage store are all reached from this side.",
     "view_slug": "on-call-3",
     "path": "images/albury/tour-20261219/third-floor/246.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-3"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/service-wc-rear-landing/on-call-3",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "wardrobe-workroom",
@@ -4873,10 +5221,15 @@
     "image_id": "images.albury.third.floor.wardrobe.workroom",
     "view": "At the cutting table",
     "visible_details": "A navy jacket lies on a padded table beside a tape measure and pincushion. Jackets, shirts and cream garment covers hang on either side of the room. Two chairs face the garden windows at a long desk. A steamer stands beside the sewing machine on the right.",
-    "room_note": "Frankie Doran and her team work here when they’re away from Alex’s dressing room. They keep current clothes and samples on rails, make alterations, organise returns and lay out complete looks to take upstairs. The Fashion Archive is separate. The workroom is on the staff-only side of the floor.",
+    "room_note": "Frankie Doran’s staff-only workroom has garment rails, a cutting table and space for samples, alterations and returns. Alex’s dressing room and the Fashion Archive are separate.",
     "view_slug": "wardrobe-workroom",
     "path": "images/albury/tour-20261219/third-floor/247.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/wardrobe-workroom/wardrobe-workroom"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/wardrobe-workroom/wardrobe-workroom",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "linen-housekeeping-workroom",
@@ -4886,10 +5239,15 @@
     "image_id": "images.albury.third.floor.linen.room",
     "view": "Clean linen",
     "visible_details": "Pale oak shelves turn the corner at the end of a narrow room. Folded sheets and towels fill the shelves above a clear counter. A canvas trolley stands against the plain wall on the right.",
-    "room_note": "Housekeeping brings clean sheets and towels up from the upper-basement laundry in the goods lift. This small staff-only room holds the floor’s supply of fresh linen.",
+    "room_note": "The staff-only linen room holds sheets and towels for this floor. The goods lift connects it to the upper-basement laundry.",
     "view_slug": "linen-room",
     "path": "images/albury/tour-20261219/third-floor/248.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/linen-housekeeping-workroom/linen-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/linen-housekeeping-workroom/linen-room",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   },
   {
     "room_id": "luggage-garment-store",
@@ -4899,9 +5257,14 @@
     "image_id": "images.albury.third.floor.luggage.store",
     "view": "Case shelves",
     "visible_details": "Silver and navy cases lie flat on deep, dark wooden shelves. Two brown leather bags sit above them. A folded luggage rack occupies the bottom shelf at the back, leaving the floor clear inside the door.",
-    "room_note": "Housekeeping stores cases and travel bags here and brings them back to the suites when guests need them. The small luggage store has its own door off the staff-only corridor.",
+    "room_note": "The small luggage store has its own door off the staff-only corridor and shelving for cases and travel bags.",
     "view_slug": "luggage-store",
     "path": "images/albury/tour-20261219/third-floor/249.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/luggage-garment-store/luggage-store"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/third-floor/luggage-garment-store/luggage-store",
+    "floor_name": "The Vinyl Suites",
+    "floor_aliases": [
+      "Third Floor",
+      "Vinyl Suites"
+    ]
   }
 ]

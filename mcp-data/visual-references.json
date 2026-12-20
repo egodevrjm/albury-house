@@ -1042,7 +1042,7 @@
     "room_id": "flower-room",
     "room_name": "Flower room",
     "kind": "work",
-    "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement are ready for the next rooms.",
+    "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement stand on the table.",
     "visible_details": "The stone top is scattered with leaves and clipped ends. She works with the scissors beside a clear vase, with a metal bucket by the window.",
     "staff": [
       {
@@ -1056,13 +1056,13 @@
   {
     "id": "work.tomorrows-rota",
     "activity": "tomorrows-rota",
-    "title": "Tomorrow’s rota",
+    "title": "The office desk",
     "path": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
     "floor_id": "upper-basement",
     "room_id": "staff-office",
     "room_name": "Staff office",
     "kind": "work",
-    "description": "Ottilie Marchant and Louise Baines go over the next day’s rota at the staff office desk.",
+    "description": "Ottilie Marchant and Louise Baines go over a rota at the staff office desk.",
     "visible_details": "One woman leans over the seated woman’s shoulder, pointing at the papers. A second, unoccupied workstation runs along the opposite wall.",
     "staff": [
       {
@@ -1081,7 +1081,7 @@
   {
     "id": "work.the-next-fitting",
     "activity": "the-next-fitting",
-    "title": "The next fitting",
+    "title": "Jacket and clothes rail",
     "path": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
     "floor_id": "top-floor",
     "room_id": "current-season-dressing",
@@ -1126,13 +1126,13 @@
   {
     "id": "work.before-the-first-swim",
     "activity": "before-the-first-swim",
-    "title": "Before the first swim",
+    "title": "At the pool edge",
     "path": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
     "floor_id": "lower-basement",
     "room_id": "25-metre-lap-pool",
     "room_name": "25-metre lap pool",
     "kind": "work",
-    "description": "Leander Shaw takes a routine water sample beside the lap pool before the first swimmer arrives.",
+    "description": "Leander Shaw takes a water sample beside the lap pool.",
     "visible_details": "A man in black kneels with one hand just below the waterline. A small dark case is on the deck near his knee, with empty loungers behind him.",
     "staff": [
       {
@@ -1146,13 +1146,13 @@
   {
     "id": "work.the-engineers-round",
     "activity": "the-engineers-round",
-    "title": "The engineer’s round",
+    "title": "Pool filtration equipment",
     "path": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
     "floor_id": "lower-basement",
     "room_id": "plant-water-systems",
     "room_name": "Plant and water systems",
     "kind": "work",
-    "description": "Martin Keane makes a note beside the pool plant during his routine round.",
+    "description": "Martin Keane makes a note beside the pool plant.",
     "visible_details": "A handheld pad is open beside upright filters and a pipe manifold. The long clear aisle separates the equipment from a bank of dark plant cabinets.",
     "staff": [
       {
@@ -1197,7 +1197,7 @@
     "room_id": "backstage-store-preparation-room",
     "room_name": "Backstage",
     "kind": "work",
-    "description": "Owen Llewellyn checks a microphone case in the backstage store before the band arrives.",
+    "description": "Owen Llewellyn checks a microphone case in the backstage store.",
     "visible_details": "An open foam-lined case sits on the red bench below the mirror. Shelves of cases and equipment line the opposite side of the narrow room.",
     "staff": [
       {
@@ -1217,7 +1217,7 @@
     "room_id": "cinema",
     "room_name": "Cinema and projection booth",
     "kind": "work",
-    "description": "Imogen Straker checks the cinema picture from the rear projection booth before a screening.",
+    "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
     "visible_details": "The operator is seated at the desk on the right, looking through the booth glass. Two tall dark projectors with exposed reels stand behind her.",
     "staff": [
       {
@@ -1257,7 +1257,7 @@
     "room_id": "security-mews-vestibule",
     "room_name": "Security and mews vestibule",
     "kind": "work",
-    "description": "Niall Bracken writes up the overnight log at the mews desk after the last arrival.",
+    "description": "Niall Bracken writes up the overnight log at the mews desk.",
     "visible_details": "A brass desk lamp lights the open ledger. Two camera feeds are visible behind the seated man. The glazed entry is dark.",
     "staff": [
       {
@@ -1335,9 +1335,9 @@
     "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
     "floor_id": "second-floor",
     "room_id": "guest-bedroom-two",
-    "room_name": "Guest Bedroom Two",
+    "room_name": "Woolf",
     "kind": "work",
-    "description": "Amina Yusuf tucks in a fresh sheet in Guest Bedroom Two while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
+    "description": "Amina Yusuf tucks in a fresh sheet in Woolf while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
     "visible_details": "One person bends over the near corner of the bed and another adjusts the pillows. A trolley of folded white linen stands beneath the wall-mounted screen.",
     "staff": [
       {
@@ -1356,13 +1356,13 @@
   {
     "id": "work.before-the-first-take",
     "activity": "before-the-first-take",
-    "title": "Before the first take",
+    "title": "Microphones at the Bechstein",
     "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
     "floor_id": "music-nobile",
     "room_id": "live-tracking-room",
     "room_name": "Studio Albury — Live Room",
     "kind": "work",
-    "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room before a recording session.",
+    "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room.",
     "visible_details": "A standing engineer reaches up to the boom from beside the keyboard. The open equipment case is on the rug by the stool and the high windows light the floor behind.",
     "staff": [
       {
@@ -1376,7 +1376,7 @@
   {
     "id": "work.before-dessert",
     "activity": "before-dessert",
-    "title": "Before dessert",
+    "title": "The pastry station",
     "path": "images/albury-culinary/dessert-service.webp",
     "floor_id": "upper-basement",
     "room_id": "event-kitchen-pantry",
@@ -1390,7 +1390,7 @@
   {
     "id": "work.before-dinner",
     "activity": "before-dinner",
-    "title": "Before dinner",
+    "title": "Glassware at the counter",
     "path": "images/albury-culinary/pantry-service.webp",
     "floor_id": "raised-ground",
     "room_id": "butlers-pantry-dining-service-lobby",
@@ -1404,7 +1404,7 @@
   {
     "id": "work.between-stays",
     "activity": "between-stays",
-    "title": "Between stays",
+    "title": "The linen worktable",
     "path": "images/albury-culinary/laundry-working.webp",
     "floor_id": "upper-basement",
     "room_id": "laundry-garment-care",

@@ -395,7 +395,26 @@ export function getSummary() {
   };
 }
 
+export const referenceUse = "A room record describes space and equipment. Its name and furnishings imply no exclusive activity or guest. Photo details, including people, props and actions, apply only to that frame. Never infer routines, past events, attendance or memories from a reference. Follow the active story and explicit canon for those.";
+
+// Resolve old links without advertising obsolete names to clients.
+export function guestFloorId(id: string) {
+  const name = normalize(id).trim();
+  if (["the dorm", "dorm", "friends' floor", "third floor", "the vinyl suites", "vinyl suites"].includes(name)) return "third-floor";
+  if (["principal guest suites", "second floor", "the literary suites", "literary suites"].includes(name)) return "second-floor";
+  return id;
+}
+const roomNames: Record<string,string> = {
+  "hangout":"friends-salon", "the hangout":"friends-salon", "friends' salon":"friends-salon",
+  "guest pantry":"guest-pantry", "hangout pantry":"guest-pantry", "the hangout pantry":"guest-pantry",
+  "friends' floor landing":"friends-floor-landing"
+};
+export function guestRoomId(name: string) {
+  const key = normalize(name).trim();
+  return Object.hasOwn(roomNames,key) ? roomNames[key] : name;
+}
 function matchesSection(section: Dict, id: string) {
+  id = guestFloorId(id);
   return [section.id, section.name, section.level, ...((section.aliases as string[]) ?? []), ...((section.legacyIds as string[]) ?? [])]
     .filter((value) => typeof value === "string").some((value) => normalize(value) === normalize(id));
 }
@@ -450,6 +469,8 @@ export function listRooms(input: { floorId?: string; outdoorAreaId?: string; que
 }
 
 export function getRoom(id: string, floorId?: string) {
+  if (floorId) floorId = guestFloorId(floorId);
+  id = guestRoomId(id);
   // The guest house is a separate property reached from the garden.
   const neighbour = slug(id.replace(/^(exterior|garden)\//i, ""));
   if (["the-cedars", "cedars", "the-cedars-guest-house", "guest-house", "no-34", "no34", "34-upper-phillimore-gardens", "the-cedars-future-landscape-proposal"].includes(neighbour)) {
@@ -725,6 +746,7 @@ export const testOnly = { menuPosition, allRooms: builtInCatalogue.rooms, allCol
 type TourPhoto = Dict & {
   access: string; configuration?: unknown;
   image_id: string; path: string; view: string; view_slug: string; visible_details: string;
+  room_aliases?: string[];
   floor_id: string; room_id: string; room_name: string; room_note: string; tour_url: string;
 };
 const tourPhotos = (requireJson("../site/data/public/tour-photographs.json") as TourPhoto[]).map(p => ({
@@ -737,6 +759,10 @@ for (const p of tourPhotos) {
   byRoom.set(key, [...(byRoom.get(key) ?? []), p]);
 }
 
+function roomQuery(query?: string) {
+  return query?.replace(/\b(?:the )?dorm\b/gi, "Vinyl Suites").replace(/\bfriends['’] salon\b/gi,"The Hangout");
+}
+
 export function searchPublishedImages(input: { query?: string; kind?: string; tour_only?: boolean; offset?: number; limit?: number }) {
   const catalogue = currentCatalogue();
   const guestPaths = new Set(catalogue.rooms.filter(r => r.sectionId === "cedars").flatMap(r => r.views.map(v => v.path)));
@@ -744,7 +770,13 @@ export function searchPublishedImages(input: { query?: string; kind?: string; to
     ...tourPhotos, ...supplemental,
     ...catalogue.images.filter(i => !tourIds.has(String(i.id)) && (i.kind !== "room" || guestPaths.has(i.path))).map(enrichImage),
   ];
-  return paginate(images.filter(i => (!input.kind || input.kind === i.kind) && matches(i, input.query)), input.offset, input.limit);
+  const query = roomQuery(input.query);
+  // A suite may mention doors in its room note. Only return entrance photographs for door sets.
+  const doorSet = /guest|suites?|literary|vinyl|second|third/i.test(query ?? "") && /^(?:(?:the|albury|house|guest|rooms?|suites?|literary|vinyl|second|third|floor)\s+)+doors?$/i.test(query?.trim() ?? "");
+  const floor = /literary|second/i.test(query ?? "") ? "second-floor" : /vinyl|third/i.test(query ?? "") ? "third-floor" : undefined;
+  return { ...paginate(images.filter(i => (!input.kind || input.kind === i.kind) &&
+    (doorSet ? (i.floor_id === "second-floor" || i.floor_id === "third-floor") && (i.view_type === "suite door" || i.view_type === "door") && (!floor || i.floor_id === floor)
+             : matches(i, query))), input.offset, input.limit), reference_use:referenceUse };
 }
 
 function publicRooms() {
@@ -770,6 +802,10 @@ function publicRooms() {
 }
 
 export function publishedRoom(id: string, floorId?: string) {
+  if (floorId) floorId = guestFloorId(floorId);
+  const alias = tourPhotos.find(p => (!floorId || p.floor_id === floorId) &&
+    p.room_aliases?.some(a => normalize(a) === normalize(id)));
+  if (alias) { id = alias.room_id; floorId = alias.floor_id; }
   const original = getRoom(id, floorId);
   if (original?.sectionId === "cedars") return original;
   const selected = publicRooms().find(r => original ? original.id === r.id :
@@ -786,14 +822,14 @@ export function publishedRoom(id: string, floorId?: string) {
 export function publishedRooms(input: Parameters<typeof listRooms>[0]) {
   const id = input.outdoorAreaId ?? input.floorId;
   const section = id && currentCatalogue().sections.find(f => matchesSection(f, id));
-  const rooms = publicRooms().filter(r => (!id || (section && section.id === r.sectionId)) && matches(r, input.query));
+  const rooms = publicRooms().filter(r => (!id || (section && section.id === r.sectionId)) && matches(r, roomQuery(input.query)));
   return paginate(rooms.map(({views, ...room}) => ({...room, primaryImage:(views as Dict[])[0]})), input.offset, input.limit);
 }
 
 export function publishedSection(section: Dict | undefined) {
   if (!section || section.id === "cedars") return section;
   const rooms = publicRooms().filter(r => r.sectionId === section.id);
-  return { ...section, uniqueRooms: rooms.length, views: rooms.reduce((n,r) => n + Number(r.viewCount),0),
+  return { ...section, reference_use:referenceUse, uniqueRooms: rooms.length, views: rooms.reduce((n,r) => n + Number(r.viewCount),0),
     ...(section.rooms ? { rooms } : {}) };
 }
 
@@ -808,5 +844,5 @@ export function publishedSummary() {
 }
 
 export function searchPublishedAlbury(input: Parameters<typeof searchAlbury>[0]) {
-  return searchAlbury(input, publicRooms());
+  return { ...searchAlbury({...input, query:roomQuery(input.query) ?? input.query}, publicRooms()), reference_use:referenceUse };
 }

@@ -4,6 +4,7 @@ import { z } from "zod";
 import { nodeHandler } from "../lib/node-http.js";
 
 import {
+  referenceUse,
   PUBLIC_BASE_URL,
   eventsForDate,
   getCollectionItem,
@@ -161,13 +162,17 @@ export const mcpWebHandler = createMcpHandler((server) => {
     title: "List Albury rooms",
     description: "List rooms by floor or outdoor area. Use floor_id cedars for the guest house and garden at No. 34. Outdoor records have a section and outdoorAreaId, with floorId null. Multiple photographs of the same space are grouped as views.",
     inputSchema: z.object({ floor_id: z.string().optional(), outdoor_area_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
-  }, async ({ floor_id, outdoor_area_id, ...input }) => catalogueGuarded(() => listRooms({ floorId: floor_id, outdoorAreaId: outdoor_area_id, ...input })));
+  }, async ({ floor_id, outdoor_area_id, ...input }) => catalogueGuarded(() => ({...listRooms({ floorId: floor_id, outdoorAreaId: outdoor_area_id, ...input }), reference_use:referenceUse })));
 
   server.registerTool("get_room", {
     title: "Get an Albury room",
-    description: "Return one room with its floor, description, images and any floor-plan documents. For Club Alex use tourPhotographs for the nine current photographs and views for the seven configuration references. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use room_id cedars-arrival for the front of No. 34 and the aerial view. Use room_id cedars-garden for the guest terrace, lawn, arch, kitchen garden, Rafael and the map. Use suite names such as Magnolia, Mulberry or Hazel directly. Hazel, Rowan and Willow convert to twins. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
+    description: "Return one room with its floor, description, images and any floor-plan documents. Treat views as examples only. Room names impose no guest or activity restrictions. For Club Alex use tourPhotographs for the nine current photographs and views for the seven configuration references. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use room_id cedars-arrival for the front of No. 34 and the aerial view. Use room_id cedars-garden for the guest terrace, lawn, arch, kitchen garden, Rafael and the map. Use suite names such as Magnolia, Mulberry or Hazel directly. Hazel, Rowan and Willow convert to twins. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
     inputSchema: z.object({ room_id: z.string().min(1), floor_id: z.string().optional() }), annotations: readOnly,
-  }, async ({ room_id, floor_id }) => catalogueGuarded(() => getRoom(room_id, floor_id) ?? (() => { throw new Error(`No Albury room found for ${room_id}.`); })()));
+  }, async ({ room_id, floor_id }) => catalogueGuarded(() => {
+    const room = getRoom(room_id, floor_id);
+    if (!room) throw new Error(`No Albury room found for ${room_id}.`);
+    return { ...room, reference_use:referenceUse };
+  }));
 
   server.registerTool("list_household_staff", {
     title: "List Albury household staff",
@@ -284,7 +289,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("search_images", {
     title: "Search Albury images",
-    description: "Search Alex around Albury (alex), house at work (work), house, room, staff, culinary, pantry, hospitality and collection images. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
+    description: "Search Alex around Albury (alex), house at work (work), house, room, staff, culinary, pantry, hospitality and collection images. For shared photos use guest suite doors, Literary Suites doors or Vinyl Suites doors. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
     inputSchema: z.object({ query: z.string().optional(), tour_only: z.boolean().optional(), kind: z.enum(["alex", "work", "asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
   }, async (input) => catalogueGuarded(() => searchImages(input)));
 
@@ -293,7 +298,8 @@ export const mcpWebHandler = createMcpHandler((server) => {
     description: "Fetch one image by stable image ID, deployed path or exact title. By default the image is returned inline for visual inspection; set include_data false for the individual written description and URL without image bytes.",
     inputSchema: z.object({ image: z.string().min(1), include_data: z.boolean().default(true) }), annotations: readOnly,
   }, async ({ image, include_data }) => {
-    const record = await withPublishedRoomCatalogue(() => getImage(image));
+    const imageData = await withPublishedRoomCatalogue(() => getImage(image));
+    const record = imageData && { ...imageData, reference_use:referenceUse } as Record<string,unknown>;
     if (!record) return fail(`No Albury image found for ${image}.`);
     if (!include_data) return ok(record);
     try {
@@ -341,6 +347,9 @@ export const mcpWebHandler = createMcpHandler((server) => {
 }, {
   serverInfo: { name: "Albury House MCP", version: "1.2.0" },
   instructions: [
+    referenceUse,
+    "The Literary Suites (second floor) and The Vinyl Suites (third floor) are private luxury guest accommodation open to any guest. The Hangout is the shared third-floor lounge, dining area and pantry. Names refer to design, never eligibility. Preserve documented access boundaries.",
+    "For photos shared in a chat, retrieve the requested views as text and stay in the chat. Search guest suite doors for the eight main-house doors, Literary Suites doors for three or Vinyl Suites doors for five. Use visible_details for each attachment. A pictured setup establishes no story history.",
     "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
     "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
     "Use list_collection_items with collection_id music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. Film choices, menus and work patterns do not establish story actions.",

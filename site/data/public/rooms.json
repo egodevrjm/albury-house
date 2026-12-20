@@ -69,21 +69,24 @@
           "title": "Professional Gym",
           "description": "A trainer-ready strength, conditioning and cardio room sized for a complete daily programme.",
           "roomName": "Professional Gym",
-          "roomId": "professional-gym"
+          "roomId": "professional-gym",
+          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s."
         },
         {
           "path": "images/albury/lower-basement/new-views/03-professional-gym.webp",
           "title": "Professional Gym — Additional View",
           "description": "Alternative view. A trainer-ready strength, conditioning and cardio room sized for a complete daily programme.",
           "roomName": "Professional Gym",
-          "roomId": "professional-gym"
+          "roomId": "professional-gym",
+          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s."
         },
         {
           "path": "images/albury/lower-basement/14-training-session.webp",
           "title": "Training Session",
           "description": "A resident and strength coach occupy only one rack within the deliberately oversized performance gym, keeping its true lower-basement scale visible.",
           "roomName": "Professional Gym",
-          "roomId": "professional-gym"
+          "roomId": "professional-gym",
+          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s."
         },
         {
           "path": "images/albury/lower-basement/04-sauna.webp",
@@ -132,14 +135,16 @@
           "title": "Recovery & Mobility Lounge",
           "description": "Stretching, compression and heated loungers turn training into a complete cooldown routine.",
           "roomName": "Recovery & Mobility Lounge",
-          "roomId": "recovery-mobility-lounge"
+          "roomId": "recovery-mobility-lounge",
+          "roomDescription": "The lounge between the gym and thermal rooms has mats, compression boots and heated loungers."
         },
         {
           "path": "images/albury/lower-basement/new-views/07-recovery-mobility-lounge.webp",
           "title": "Recovery & Mobility Lounge — Additional View",
           "description": "Alternative view. Stretching, compression and heated loungers turn training into a complete cooldown routine.",
           "roomName": "Recovery & Mobility Lounge",
-          "roomId": "recovery-mobility-lounge"
+          "roomId": "recovery-mobility-lounge",
+          "roomDescription": "The lounge between the gym and thermal rooms has mats, compression boots and heated loungers."
         },
         {
           "path": "images/albury/lower-basement/08-treatment-room.webp",
@@ -160,35 +165,40 @@
           "title": "Pool Changing Suite",
           "description": "Private changing, rainfall showers, illuminated lockers and grooming space keep wet circulation contained.",
           "roomName": "Pool Changing Suite",
-          "roomId": "pool-changing-suite"
+          "roomId": "pool-changing-suite",
+          "roomDescription": "Each changing room has a rainfall shower, WC, bench, grooming counter and illuminated lockers. The gallery connects the suite to the passenger lift."
         },
         {
           "path": "images/albury/lower-basement/new-views/09-pool-changing-shower-suite.webp",
           "title": "Pool Changing Suite — Additional View",
           "description": "Alternative view. Private changing, rainfall showers, illuminated lockers and grooming space keep wet circulation contained.",
           "roomName": "Pool Changing Suite",
-          "roomId": "pool-changing-suite"
+          "roomId": "pool-changing-suite",
+          "roomDescription": "Each changing room has a rainfall shower, WC, bench, grooming counter and illuminated lockers. The gallery connects the suite to the passenger lift."
         },
         {
           "path": "images/albury/lower-basement/10-reserve-wine-bourbon-cellar.webp",
           "title": "Reserve Wine & Spirits Cellar",
           "description": "A sealed, independently conditioned reserve of approximately 1,900 bottles: diverse working and ageworthy wines, 78 individually scheduled trophy bottles and large formats, rare fortified wines and spirits, and 72 Hatfield Alex Wilson 21-Year bottles confined to a separately alarmed inner vault.",
           "roomName": "Reserve Wine & Spirits Cellar",
-          "roomId": "reserve-wine-spirits-cellar"
+          "roomId": "reserve-wine-spirits-cellar",
+          "roomDescription": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. The tasting room is one floor above in Club Alex."
         },
         {
           "path": "images/albury/lower-basement/new-views/10-reserve-wine-bourbon-cellar.webp",
           "title": "Reserve Wine & Spirits Cellar — Additional View",
           "description": "Alternative view. A sealed, independently conditioned reserve of approximately 1,900 bottles: diverse working and ageworthy wines, 78 individually scheduled trophy bottles and large formats, rare fortified wines and spirits, and 72 Hatfield Alex Wilson 21-Year bottles confined to a separately alarmed inner vault.",
           "roomName": "Reserve Wine & Spirits Cellar",
-          "roomId": "reserve-wine-spirits-cellar"
+          "roomId": "reserve-wine-spirits-cellar",
+          "roomDescription": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. The tasting room is one floor above in Club Alex."
         },
         {
           "path": "images/albury/lower-basement/10a-secure-trophy-reserve-detail.webp",
           "title": "Cellar — Trophy Reserve & Hatfield Vault",
           "description": "Rare wine, Champagne and wooden cases remain visibly distinct from the locked inner Hatfield allocation. The stone inspection table, bottle cradle and ledger make this an actively managed archive rather than a branded display room.",
           "roomName": "Reserve Wine & Spirits Cellar",
-          "roomId": "reserve-wine-spirits-cellar"
+          "roomId": "reserve-wine-spirits-cellar",
+          "roomDescription": "Crispin Vale looks after about 1,900 bottles at the opening of the house, including 78 individually scheduled bottles and large formats and 72 bottles of Hatfield Alex Wilson 21-Year in a separately alarmed inner vault. The tasting room is one floor above in Club Alex."
         },
         {
           "path": "images/albury/lower-basement/11-plant-water-systems.webp",
@@ -206,8 +216,8 @@
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
-          "title": "The engineer’s round — House at Work",
-          "description": "Martin Keane makes a note beside the pool plant during his routine round.",
+          "title": "Pool filtration equipment — House at Work",
+          "description": "Martin Keane makes a note beside the pool plant.",
           "roomName": "Plant & Water Systems",
           "roomId": "plant-water-systems",
           "viewSlug": "the-engineers-round"
@@ -235,8 +245,8 @@
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
-          "title": "Before the first swim — House at Work",
-          "description": "Leander Shaw takes a routine water sample beside the lap pool before the first swimmer arrives.",
+          "title": "At the pool edge — House at Work",
+          "description": "Leander Shaw takes a water sample beside the lap pool with a test kit.",
           "roomName": "25-Metre Lap Pool",
           "roomId": "25-metre-lap-pool",
           "viewSlug": "before-the-first-swim"
@@ -246,7 +256,8 @@
           "description": "A trainer-ready strength, conditioning and cardio room sized for a complete daily programme. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/professional-gym-closer-perspective.webp",
           "roomName": "Professional Gym",
-          "roomId": "professional-gym"
+          "roomId": "professional-gym",
+          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s."
         }
       ],
       "level": "Lower Basement",
@@ -267,7 +278,7 @@
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/evening-speakeasy.jpg",
           "title": "Bar & Games Room — Evening Speakeasy",
-          "description": "The Bar & Games Room spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. In speakeasy mode guests use the Wurlitzer’s original selector buttons to play 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening lounge and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode.",
+          "description": "The Bar & Games Room spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening lounge and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
           "roomName": "Bar & Games Room",
           "roomId": "bar-games-room",
           "configurationId": "normal",
@@ -295,7 +306,7 @@
               "id": "live-music",
               "name": "Live music",
               "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
-              "description": "The fixed 36 by 16 ft stage is lit for a band, with live sound through the custom-built Albury Acoustics system. The Welmar stays at floor level beside the stage and the route to backstage is kept clear.",
+              "description": "The fixed 36 by 16 ft stage is lit for a band, with live sound through the custom-built Albury Acoustics system. The Welmar stays at floor level beside the stage and the route to backstage is kept clear. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
               "imageVersion": "20261129-tour-media"
             },
             {
@@ -331,12 +342,13 @@
             "banquetteLengthFt": 13,
             "banquetteSeatsApprox": 5
           },
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The Bar & Games Room spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening lounge and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled."
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
           "title": "Bar & Games Room — From the Stage",
-          "description": "Looking into the room from the stage towards the guest doors and oxblood banquette. The limestone bar and lamp-lit tables carry the light.",
+          "description": "Looking into the room from the stage towards the guest doors and oxblood banquette. The limestone bar and lamp-lit tables carry the light. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
           "roomName": "Bar & Games Room",
           "roomId": "bar-games-room",
           "configurationId": "normal",
@@ -358,7 +370,7 @@
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
           "title": "Bar & Games Room — Stage Set for a Band",
-          "description": "The 36 by 16 ft stage set for a band, with drums, microphone stands and a keyboard. The Welmar upright stays at floor level beside the east wing.",
+          "description": "The 36 by 16 ft stage set for a band, with drums, microphone stands and a keyboard. The Welmar upright stays at floor level beside the east wing. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
           "roomName": "Bar & Games Room",
           "roomId": "bar-games-room",
           "configurationId": "live-music",
@@ -426,7 +438,7 @@
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/games-end.jpg",
           "title": "Bar & Games Room — Games End",
-          "description": "The west games end. Its current layout has a full-size 9 ft billiards table, a 16 ft shuffleboard table, Bally’s Creature from the Black Lagoon and Theatre of Magic pinball machines, and a restored 1956 Wurlitzer 2000 Centennial. This render predates the jukebox installation.",
+          "description": "The west games end. Its current layout has a full-size 9 ft billiards table, a 16 ft shuffleboard table, Bally’s Creature from the Black Lagoon and Theatre of Magic pinball machines, and a restored 1956 Wurlitzer 2000 Centennial. This render predates the jukebox installation. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
           "roomName": "Bar & Games Room",
           "roomId": "bar-games-room",
           "configurationId": "normal",
@@ -458,7 +470,7 @@
         {
           "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
           "title": "Getting the stage ready — House at Work",
-          "description": "Owen Llewellyn checks a microphone case in the backstage store before the band arrives.",
+          "description": "Owen Llewellyn checks a microphone case in the backstage store.",
           "roomName": "Backstage Store / Preparation Room",
           "roomId": "backstage-store-preparation-room",
           "viewSlug": "getting-the-stage-ready"
@@ -606,8 +618,8 @@
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
-          "title": "Tomorrow’s rota — House at Work",
-          "description": "Ottilie Marchant and Louise Baines go over the next day’s rota at the staff office desk.",
+          "title": "The office desk — House at Work",
+          "description": "Ottilie Marchant and Louise Baines go over a rota at the staff office desk.",
           "roomName": "Staff Office",
           "roomId": "staff-office",
           "viewSlug": "tomorrows-rota"
@@ -623,7 +635,8 @@
             "07-mews-garage-loading-court-additional-view",
             "15-mews-service-movement"
           ],
-          "imageVersion": "upper-service-20261130"
+          "imageVersion": "upper-service-20261130",
+          "roomDescription": "The screened ramp leads under the garden from the mews to the loading area beside receiving, clear of the parking bays."
         },
         {
           "path": "images/albury/upper-basement/08-security-mews-vestibule.webp",
@@ -633,15 +646,17 @@
           "roomId": "security-mews-vestibule",
           "legacySlugs": [
             "08-security-mews-vestibule-additional-view"
-          ]
+          ],
+          "roomDescription": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
           "title": "At the night desk — House at Work",
-          "description": "Niall Bracken writes up the overnight log at the mews desk after the last arrival.",
+          "description": "Niall Bracken writes up the overnight log at the mews desk at night.",
           "roomName": "Security & Mews Vestibule",
           "roomId": "security-mews-vestibule",
-          "viewSlug": "night-desk"
+          "viewSlug": "night-desk",
+          "roomDescription": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift."
         },
         {
           "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
@@ -653,7 +668,8 @@
           "legacySlugs": [
             "09-delivery-staging-additional-view"
           ],
-          "imageVersion": "upper-service-20261130"
+          "imageVersion": "upper-service-20261130",
+          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
@@ -661,7 +677,8 @@
           "description": "Kitchen porter Peter Collins checks the delivery in the mews staging room. The produce crates sit on a trolley, clear of the route to the service corridor.",
           "roomName": "Delivery & Staging",
           "roomId": "delivery-staging",
-          "viewSlug": "checking-the-delivery"
+          "viewSlug": "checking-the-delivery",
+          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors."
         },
         {
           "path": "images/albury/upper-basement/10-laundry-garment-care.webp",
@@ -726,7 +743,8 @@
           "roomId": "housekeeping-store",
           "legacySlugs": [
             "12a-housekeeping-store-additional-view"
-          ]
+          ],
+          "roomDescription": "Clean household supplies are stored here beside the service route to the upper floors."
         },
         {
           "path": "images/albury/upper-basement/12b-refuse-recycling-holding.webp",
@@ -739,14 +757,14 @@
           ]
         },
         {
-          "title": "Before dessert — House at Work",
+          "title": "The pastry station — House at Work",
           "description": "Lemon tart and raspberries are plated at the upper-basement service-kitchen island, ready for service.",
           "path": "images/albury-culinary/dessert-service.webp",
           "roomName": "Event Kitchen & Pantry",
           "roomId": "event-kitchen-pantry"
         },
         {
-          "title": "Between stays — House at Work",
+          "title": "The linen worktable — House at Work",
           "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
           "path": "images/albury-culinary/laundry-working.webp",
           "roomName": "Laundry & Garment Care",
@@ -852,7 +870,7 @@
         {
           "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
           "title": "The projection check — House at Work",
-          "description": "Imogen Straker checks the cinema picture from the rear projection booth before a screening.",
+          "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
           "roomName": "Cinema",
           "roomId": "cinema",
           "viewSlug": "the-projection-check"
@@ -992,7 +1010,8 @@
           },
           "eventCapacity": {
             "standing": 45
-          }
+          },
+          "roomDescription": "The drawing room occupies the western end of the street frontage. Its doors open into the hall."
         },
         {
           "path": "images/albury/ground-floor/new-views/09-formal-drawing-room.webp",
@@ -1006,7 +1025,8 @@
           },
           "eventCapacity": {
             "standing": 45
-          }
+          },
+          "roomDescription": "The drawing room occupies the western end of the street frontage. Its doors open into the hall."
         },
         {
           "path": "images/albury/ground-floor/09a-guest-salon-media-room.webp",
@@ -1039,7 +1059,7 @@
         {
           "path": "images/albury/ground-floor/05-music-room-house-grand.webp",
           "title": "Music Room",
-          "description": "The informal social musical heart of the raised ground: the restored house grand is the inherited anchor, with a cello-and-guitar grouping, contemporary modular seating, vinyl and room for friends to gather.",
+          "description": "The restored 1930s Steinway grand from the old No. 30 stands in the Music Room with a cello, guitars, modular seating and a vinyl collection. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing.",
           "roomName": "Music Room",
           "roomId": "music-room",
           "dimensions": {
@@ -1050,12 +1070,13 @@
             "seated": 30,
             "seatedLayout": "recital",
             "standing": 40
-          }
+          },
+          "roomDescription": "The restored 1930s Steinway grand from the old No. 30 stands in the Music Room with a cello, guitars, modular seating and a vinyl collection. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing."
         },
         {
           "path": "images/albury/ground-floor/new-views/05-music-room-house-grand.webp",
           "title": "Music Room — Additional View",
-          "description": "Alternative view. The informal social musical heart of the raised ground: the restored house grand is the inherited anchor, with a cello-and-guitar grouping, contemporary modular seating, vinyl and room for friends to gather.",
+          "description": "Alternative view. The restored 1930s Steinway grand from the old No. 30 stands in the Music Room with a cello, guitars, modular seating and a vinyl collection. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing.",
           "roomName": "Music Room",
           "roomId": "music-room",
           "dimensions": {
@@ -1071,7 +1092,7 @@
         {
           "path": "images/albury/ground-floor/20-music-room-after-dinner.webp",
           "title": "Music Room After Dinner",
-          "description": "Open scores, stools drawn to the house grand, used glasses and a discarded jacket show how an evening naturally gathers around the piano.",
+          "description": "Open scores, stools drawn to the house grand, used glasses and a discarded jacket show how an evening naturally gathers around the piano. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing.",
           "roomName": "Music Room",
           "roomId": "music-room",
           "dimensions": {
@@ -1089,63 +1110,72 @@
           "title": "Principal Kitchen & Breakfast Room",
           "description": "Approximately 900 square feet, Albury’s daily production kitchen is a room-scale professional residential workspace rather than a domestic kitchen enlarged with expensive appliances. The 24-foot working wing has a 22-foot cooking-and-appliance wall and one 15-by-5-foot stool-free island, with visibly clear five-foot aisles on every side. The island provides separated mise-en-place stations, refrigerated drawers, shallow tool storage, a narrow dry-goods pull-out, prep sink, integrated waste and power; the rear wall carries a 180 cm range and full-width extraction, while tall green joinery conceals combi-steam and conventional ovens, warming drawers, full-height refrigeration and freezer storage. The garden-facing breakfast table occupies its own bay six feet beyond the island.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/new-views/06-kitchen-breakfast-room.webp",
           "title": "Principal Kitchen & Breakfast Room — Additional View",
           "description": "Alternative view. Approximately 900 square feet, Albury’s daily production kitchen is a room-scale professional residential workspace rather than a domestic kitchen enlarged with expensive appliances. The 24-foot working wing has a 22-foot cooking-and-appliance wall and one 15-by-5-foot stool-free island, with visibly clear five-foot aisles on every side. The island provides separated mise-en-place stations, refrigerated drawers, shallow tool storage, a narrow dry-goods pull-out, prep sink, integrated waste and power; the rear wall carries a 180 cm range and full-width extraction, while tall green joinery conceals combi-steam and conventional ovens, warming drawers, full-height refrigeration and freezer storage. The garden-facing breakfast table occupies its own bay six feet beyond the island.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/18-kitchen-breakfast-in-use.webp",
           "title": "Principal Kitchen — Brigade in Use",
           "description": "The generous circulation is operational rather than decorative: Rafael stands wholly within the range-side aisle, Tolly works from the island’s open right-hand aisle with both feet on the floor, and Élodie occupies the separate rear prep counter beyond it. No member of the brigade shares or intersects the island footprint. Dean Wilkes handles wash-up, reset and deliveries through the service route; the butler’s pantry receives the pass, and the event kitchen below adds capacity for larger catered service.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/01-reverse-overview.webp",
           "title": "Principal Kitchen — Reverse Overview",
           "description": "Looking back from the breakfast bay confirms the full working volume: the single island remains centred with clear circulation, the long range wall runs opposite it, and the appliance bank, rear prep station and service passage remain distinct rather than collapsing into one crowded wall.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/02-cooking-wall-close-up.webp",
           "title": "Principal Kitchen — Cooking Wall",
           "description": "The 180 cm black range, twin ovens, full-width extraction, brass pot filler and deep landing counters form Rafael’s primary hot line. The island edge remains far enough away to preserve the working aisle for a second cook to pass safely behind him.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/03-island-working-storage.webp",
           "title": "Principal Kitchen — Island Workstation",
           "description": "The stool-free island is a double-sided chef’s workbench rather than a monolithic showpiece: a compact prep sink, uninterrupted mise-en-place surface, refrigerated drawers, shallow tool storage, integrated waste and power, and a slim pull-out for frequently used dry ingredients all sit within its working face.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/04-appliance-and-prep-zone.webp",
           "title": "Principal Kitchen — Appliance & Prep Zone",
           "description": "Paired conventional and combi-steam ovens, warming capacity and full-height refrigeration sit in one tall bank beside the separate rear prep zone, leaving the main floor and island aisles clear.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/06-rear-prep-and-pass.webp",
           "title": "Principal Kitchen — Rear Prep & Pass",
           "description": "The secondary brigade station provides its own handwash sink, ingredient refrigeration, deep storage and an uninterrupted preparation and plating surface aligned with the discreet door to the butler’s pantry.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/05-breakfast-bay.webp",
           "title": "Kitchen Breakfast Bay",
           "description": "The eight-seat garden-facing table belongs to a distinct domestic bay beyond the working room. Six feet of clear floor separates it from the island, while the right-wall credenza keeps breakfast coffee and ceramics out of the professional preparation zones.",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/ground-floor/07-dining-room.webp",
@@ -1228,42 +1258,48 @@
           "title": "Guest Cloakroom & Powder Rooms",
           "description": "A proper event-capable coat room and powder-room antechamber rather than one token WC.",
           "roomName": "Guest Cloakroom & Powder Rooms",
-          "roomId": "guest-cloakroom-powder-rooms"
+          "roomId": "guest-cloakroom-powder-rooms",
+          "roomDescription": "The coat room and two guest WCs sit between the salon and dining room."
         },
         {
           "path": "images/albury/ground-floor/new-views/09-guest-cloakroom-powder.webp",
           "title": "Guest Cloakroom & Powder Rooms — Additional View",
           "description": "Alternative view. A proper event-capable coat room and powder-room antechamber rather than one token WC.",
           "roomName": "Guest Cloakroom & Powder Rooms",
-          "roomId": "guest-cloakroom-powder-rooms"
+          "roomId": "guest-cloakroom-powder-rooms",
+          "roomDescription": "The coat room and two guest WCs sit between the salon and dining room."
         },
         {
           "path": "images/albury/ground-floor/10-butlers-pantry-service-lobby.webp",
           "title": "Butler’s Pantry & Dining Service Lobby",
           "description": "The working link between dining room, daily kitchen, event kitchen and goods lift.",
           "roomName": "Butler’s Pantry & Dining Service Lobby",
-          "roomId": "butlers-pantry-dining-service-lobby"
+          "roomId": "butlers-pantry-dining-service-lobby",
+          "roomDescription": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below."
         },
         {
           "path": "images/albury/ground-floor/new-views/10-butlers-pantry-service-lobby.webp",
           "title": "Butler’s Pantry & Dining Service Lobby — Additional View",
           "description": "Alternative view. The working link between dining room, daily kitchen, event kitchen and goods lift.",
           "roomName": "Butler’s Pantry & Dining Service Lobby",
-          "roomId": "butlers-pantry-dining-service-lobby"
+          "roomId": "butlers-pantry-dining-service-lobby",
+          "roomDescription": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below."
         },
         {
           "path": "images/albury/ground-floor/11-boot-room.webp",
           "title": "Boot Room",
           "description": "A generous olive-green garden-side room for coats, umbrellas, baskets and wet London shoes.",
           "roomName": "Boot Room",
-          "roomId": "boot-room"
+          "roomId": "boot-room",
+          "roomDescription": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots."
         },
         {
           "path": "images/albury/ground-floor/new-views/11-boot-room.webp",
           "title": "Boot Room — Additional View",
           "description": "Alternative view. A generous olive-green garden-side room for coats, umbrellas, baskets and wet London shoes.",
           "roomName": "Boot Room",
-          "roomId": "boot-room"
+          "roomId": "boot-room",
+          "roomDescription": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
@@ -1271,7 +1307,8 @@
           "description": "Callum Reed sets wet boots on the drip tray and hangs an umbrella in the garden-side boot room.",
           "roomName": "Boot Room",
           "roomId": "boot-room",
-          "viewSlug": "after-the-rain"
+          "viewSlug": "after-the-rain",
+          "roomDescription": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots."
         },
         {
           "path": "images/albury/ground-floor/12-flower-room.webp",
@@ -1297,7 +1334,7 @@
         {
           "path": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
           "title": "Stems for the house — House at Work",
-          "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement are ready for the next rooms.",
+          "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement stand on the table.",
           "roomName": "Flower Room",
           "roomId": "flower-room",
           "viewSlug": "stems-for-the-house"
@@ -1331,11 +1368,12 @@
           "roomId": "rear-service-landing"
         },
         {
-          "title": "Before dinner — House at Work",
+          "title": "Glassware at the counter — House at Work",
           "description": "Glasses are polished and a tray assembled in the raised-ground butler’s pantry, close to the dining room.",
           "path": "images/albury-culinary/pantry-service.webp",
           "roomName": "Butler’s Pantry & Dining Service Lobby",
-          "roomId": "butlers-pantry-dining-service-lobby"
+          "roomId": "butlers-pantry-dining-service-lobby",
+          "roomDescription": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below."
         },
         {
           "title": "Entrance / Reception Hall — Approaching the Stair",
@@ -1365,7 +1403,8 @@
           },
           "eventCapacity": {
             "standing": 45
-          }
+          },
+          "roomDescription": "The drawing room occupies the western end of the street frontage. Its doors open into the hall."
         },
         {
           "title": "Guest Salon / Media Room — Closer Perspective",
@@ -1383,7 +1422,7 @@
         },
         {
           "title": "Music Room — Closer Perspective",
-          "description": "The informal social musical heart of the raised ground: the restored house grand is the inherited anchor, with a cello-and-guitar grouping, contemporary modular seating, vinyl and room for friends to gather. A closer perspective of the established arrangement.",
+          "description": "The restored 1930s Steinway grand from the old No. 30 stands in the Music Room with a cello, guitars, modular seating and a vinyl collection. A closer perspective of the established arrangement. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing.",
           "path": "images/albury/guide-expansion/music-room-closer-perspective.webp",
           "roomName": "Music Room",
           "roomId": "music-room",
@@ -1402,7 +1441,8 @@
           "description": "Approximately 900 square feet, Albury’s daily production kitchen is a room-scale professional residential workspace rather than a domestic kitchen enlarged with expensive appliances. The 24-foot working wing has a 22-foot cooking-and-appliance wall and one 15-by-5-foot stool-free island, with visibly clear five-foot aisles on every side. The island provides separated mise-en-place stations, refrigerated drawers, shallow tool storage, a narrow dry-goods pull-out, prep sink, integrated waste and power; the rear wall carries a 180 cm range and full-width extraction, while tall green joinery conceals combi-steam and conventional ovens, warming drawers, full-height refrigeration and freezer storage. The garden-facing breakfast table occupies its own bay six feet beyond the island. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/principal-kitchen-breakfast-room-closer-perspective.webp",
           "roomName": "Principal Kitchen & Breakfast Room",
-          "roomId": "principal-kitchen-breakfast-room"
+          "roomId": "principal-kitchen-breakfast-room",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
@@ -1410,7 +1450,8 @@
           "description": "Rafael Bellocq trims fine beans at the island while Tolly Venn tends two stockpots and a tray of brown shrimp at the range. Bethan Pritchard halves apricots at the pastry bench as Dean Wilkes puts away a crate of lemons.",
           "roomName": "Principal Kitchen & Breakfast Room",
           "roomId": "principal-kitchen-breakfast-room",
-          "viewSlug": "morning-prep"
+          "viewSlug": "morning-prep",
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
         },
         {
           "title": "Dining Room — Closer Perspective",
@@ -1558,8 +1599,8 @@
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
-          "title": "Before the first take — House at Work",
-          "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room before a recording session.",
+          "title": "Microphones at the Bechstein — House at Work",
+          "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room.",
           "roomName": "Studio Albury — Live Room",
           "roomId": "live-tracking-room",
           "viewSlug": "before-the-first-take"
@@ -1567,7 +1608,7 @@
         {
           "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
           "title": "Studio Albury — Control Room",
-          "description": "The full-width analogue console faces the live room through a wide, independently glazed acoustic observation window. The control room is acoustically isolated from the live room and house structure.",
+          "description": "The full-width analogue console faces the live room through a wide, independently glazed acoustic observation window. The control room is acoustically isolated from the live room and house structure. The control-room patchbay has dedicated two-way audio tie-lines to both the Club Alex stage and floor-level piano area in the upper basement, and the raised-ground Music Room. Either space can feed separate microphone and instrument tracks to the recording system. The control room can return live mixes, playback and performer cue or monitor feeds to the selected room, with recording levels and local live sound levels independently controlled.",
           "roomName": "Studio Albury — Control Room",
           "roomId": "control-room",
           "studioName": "Studio Albury",
@@ -1576,7 +1617,8 @@
             "02-control-room-additional-view",
             "control-room-closer-perspective"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The full-width analogue console faces the live room through a wide, independently glazed acoustic observation window. The control room is acoustically isolated from the live room and house structure. The control-room patchbay has dedicated two-way audio tie-lines to both the Club Alex stage and floor-level piano area in the upper basement, and the raised-ground Music Room. Either space can feed separate microphone and instrument tracks to the recording system. The control room can return live mixes, playback and performer cue or monitor feeds to the selected room, with recording levels and local live sound levels independently controlled."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-voice-booth.jpg",
@@ -1593,7 +1635,8 @@
             "03-vocal-booth",
             "03-vocal-booth-additional-view"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The booth stands under the guest floor on the No. 30 side. Its sealed window overlooks the live room."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-string-booth.jpg",
@@ -1610,7 +1653,8 @@
             "04-instrument-isolation-booth",
             "04-instrument-isolation-booth-additional-view"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The larger booth has a normal-height ceiling within the double-height east end. It has space for four seats and music stands in a circle."
         },
         {
           "path": "images/albury/music-nobile/05-machine-room.webp",
@@ -1631,105 +1675,120 @@
           "title": "Technical & Instrument Storage",
           "description": "Climate-controlled cases, microphones, stands and cables remain ready without cluttering the working rooms. The portable concert risers are stored here between shows.",
           "roomName": "Technical & Instrument Storage",
-          "roomId": "technical-instrument-storage"
+          "roomId": "technical-instrument-storage",
+          "roomDescription": "A climate-controlled store holds recording equipment and portable risers. The risers fit along the garden windows in the concert layout."
         },
         {
           "path": "images/albury/music-nobile/new-views/06-technical-equipment-storage.webp",
           "title": "Technical & Instrument Storage — Additional View",
           "description": "Alternative view. Climate-controlled cases, microphones, stands and cables remain ready without cluttering the working rooms. The portable concert risers are stored here between shows.",
           "roomName": "Technical & Instrument Storage",
-          "roomId": "technical-instrument-storage"
+          "roomId": "technical-instrument-storage",
+          "roomDescription": "A climate-controlled store holds recording equipment and portable risers. The risers fit along the garden windows in the concert layout."
         },
         {
           "path": "images/albury/music-nobile/07-main-acoustic-lobby.webp",
           "title": "Main Acoustic Lobby",
           "description": "A double-door sound lock separates the floating studio shell from the new main stair and passenger lift.",
           "roomName": "Main Acoustic Lobby",
-          "roomId": "main-acoustic-lobby"
+          "roomId": "main-acoustic-lobby",
+          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio."
         },
         {
           "path": "images/albury/music-nobile/new-views/07-main-acoustic-lobby.webp",
           "title": "Main Acoustic Lobby — Additional View",
           "description": "Alternative view. A double-door sound lock separates the floating studio shell from the new main stair and passenger lift.",
           "roomName": "Main Acoustic Lobby",
-          "roomId": "main-acoustic-lobby"
+          "roomId": "main-acoustic-lobby",
+          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio."
         },
         {
           "path": "images/albury/music-nobile/08-rear-acoustic-service-lobby.webp",
           "title": "Rear Acoustic Service Lobby",
           "description": "An extra-wide sound lock allows instruments and flight cases to arrive from the goods lift.",
           "roomName": "Rear Acoustic Service Lobby",
-          "roomId": "rear-acoustic-service-lobby"
+          "roomId": "rear-acoustic-service-lobby",
+          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments."
         },
         {
           "path": "images/albury/music-nobile/new-views/08-rear-acoustic-service-lobby.webp",
           "title": "Rear Acoustic Service Lobby — Additional View",
           "description": "Alternative view. An extra-wide sound lock allows instruments and flight cases to arrive from the goods lift.",
           "roomName": "Rear Acoustic Service Lobby",
-          "roomId": "rear-acoustic-service-lobby"
+          "roomId": "rear-acoustic-service-lobby",
+          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments."
         },
         {
           "path": "images/albury/music-nobile/09-rec-room.webp",
           "title": "Rec Room",
           "description": "The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
           "roomName": "Rec Room",
-          "roomId": "rec-room"
+          "roomId": "rec-room",
+          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
         },
         {
           "path": "images/albury/music-nobile/new-views/09-rec-room.webp",
           "title": "Rec Room — Additional View",
           "description": "Alternative view. The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
           "roomName": "Rec Room",
-          "roomId": "rec-room"
+          "roomId": "rec-room",
+          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
         },
         {
           "path": "images/albury/music-nobile/10-studio-wc.webp",
           "title": "Studio WC",
           "description": "A compact blackened-oak and dark-stone room inside the isolated suite.",
           "roomName": "Studio WC",
-          "roomId": "studio-wc"
+          "roomId": "studio-wc",
+          "roomDescription": "A separate WC is located inside the studio’s acoustic doors."
         },
         {
           "path": "images/albury/music-nobile/new-views/10-studio-wc.webp",
           "title": "Studio WC — Additional View",
           "description": "Alternative view. A compact blackened-oak and dark-stone room inside the isolated suite.",
           "roomName": "Studio WC",
-          "roomId": "studio-wc"
+          "roomId": "studio-wc",
+          "roomDescription": "A separate WC is located inside the studio’s acoustic doors."
         },
         {
           "path": "images/albury/music-nobile/11-coat-cupboard.webp",
           "title": "Studio Cloak Room",
           "description": "A proper walk-in coat and luggage room immediately inside the acoustic threshold.",
           "roomName": "Studio Cloak Room",
-          "roomId": "studio-cloak-room"
+          "roomId": "studio-cloak-room",
+          "roomDescription": "The walk-in cloakroom with storage for coats and bags lies just inside the acoustic entrance."
         },
         {
           "path": "images/albury/music-nobile/new-views/11-coat-cupboard.webp",
           "title": "Studio Cloak Room — Additional View",
           "description": "Alternative view. A proper walk-in coat and luggage room immediately inside the acoustic threshold.",
           "roomName": "Studio Cloak Room",
-          "roomId": "studio-cloak-room"
+          "roomId": "studio-cloak-room",
+          "roomDescription": "The walk-in cloakroom with storage for coats and bags lies just inside the acoustic entrance."
         },
         {
           "path": "images/albury/music-nobile/12-cleaning-store.webp",
           "title": "Studio Cleaning Store",
           "description": "A small dedicated support room keeps the working floor immaculate and self-contained.",
           "roomName": "Studio Cleaning Store",
-          "roomId": "studio-cleaning-store"
+          "roomId": "studio-cleaning-store",
+          "roomDescription": "The studio floor has its own housekeeping cupboard and supplies."
         },
         {
           "path": "images/albury/music-nobile/new-views/12-cleaning-store.webp",
           "title": "Studio Cleaning Store — Additional View",
           "description": "Alternative view. A small dedicated support room keeps the working floor immaculate and self-contained.",
           "roomName": "Studio Cleaning Store",
-          "roomId": "studio-cleaning-store"
+          "roomId": "studio-cleaning-store",
+          "roomDescription": "The studio floor has its own housekeeping cupboard and supplies."
         },
         {
           "title": "Rec Room — Closer Perspective",
           "description": "The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/rec-room-closer-perspective.webp",
           "roomName": "Rec Room",
-          "roomId": "rec-room"
+          "roomId": "rec-room",
+          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
         }
       ],
       "level": "First Floor",
@@ -1742,17 +1801,17 @@
     },
     {
       "id": "second-floor",
-      "name": "Principal guest suites",
+      "name": "The Literary Suites",
       "short": "Second Floor",
       "plan": "images/albury/floor-plans/second-floor-2026-11-24.svg",
       "rooms": [
         {
           "path": "images/albury/stair-circulation/2026-11-30/second-floor-landing.jpg",
           "title": "Second-Floor Landing — Cross-Gallery and Stairwell",
-          "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower. The guest-suite cross-gallery meets the oak handrail of the open main stairwell. The friends’ landing is visible above, with the amber and smoked glass pendants continuing through the shared void.",
+          "description": "The Literary Suites are three principal guest suites with separate entrances off this gallery. The oak handrail continues to the third floor. The east half of Studio Albury’s live room rises beside the gallery and the west half lies beneath the suites. There is no studio entrance here.",
           "roomName": "Second-Floor Landing",
           "roomId": "second-floor-landing",
-          "roomDescription": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower. Daylight reaches the broad cross-gallery from both sides.",
+          "roomDescription": "The Literary Suites are three principal guest suites with separate entrances off this gallery. The oak handrail continues to the third floor. The east half of Studio Albury’s live room rises beside the gallery and the west half lies beneath the suites. There is no studio entrance here.",
           "viewSlug": "01-landing-current",
           "legacySlugs": [
             "01-landing-current-additional-view"
@@ -1761,222 +1820,250 @@
         {
           "path": "images/albury/second-floor/02-principal-guest-bedroom-current.webp",
           "title": "Principal Guest Bedroom",
-          "description": "This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury-house-items/travel/45-primary-guest-bedroom-welcome-v2.webp",
           "title": "Principal Guest Bedroom — Complete Welcome",
-          "description": "The complete welcome in the principal guest bedroom: dressing gown, slippers, flannel, towel, socks, personal toiletries and grooming kits, stationery, food, Limestone Springs still and sparkling water, and selected travel drinkware gifts. The same provision shown in the larger second-floor room.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/02-principal-guest-bedroom-current.webp",
           "title": "Principal Guest Bedroom — Additional View",
-          "description": "Alternative view. This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/14-guest-arrival-turn-down.webp",
           "title": "Guest Arrival Turn-Down",
-          "description": "Two attendants prepare flowers, water, robe and bed as a weekender and garment bag arrive, making the senior suite read as a privately hosted room rather than an empty hotel set.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/13-principal-guest-room-turn.webp",
           "title": "Principal Guest Room Turn",
-          "description": "A half-completed bed, discreet trolley, marked linen and welcome tray show the senior suite being prepared as a private-house room rather than a hotel product.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/03-principal-guest-dressing-current.webp",
           "title": "Principal Guest Dressing",
-          "description": "A proper month-long-stay dressing room with fitted wardrobes, packing island and luggage space.",
-          "roomName": "Principal Guest Dressing",
-          "roomId": "principal-guest-dressing"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde dressing room",
+          "roomId": "principal-guest-dressing",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/03-principal-guest-dressing-current.webp",
           "title": "Principal Guest Dressing — Additional View",
-          "description": "Alternative view. A proper month-long-stay dressing room with fitted wardrobes, packing island and luggage space.",
-          "roomName": "Principal Guest Dressing",
-          "roomId": "principal-guest-dressing"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde dressing room",
+          "roomId": "principal-guest-dressing",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/04-principal-guest-bathroom-current.webp",
           "title": "Principal Guest Bathroom",
-          "description": "A broad pale-stone bathroom with bath, walk-in shower and long double vanity.",
-          "roomName": "Principal Guest Bathroom",
-          "roomId": "principal-guest-bathroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde bathroom",
+          "roomId": "principal-guest-bathroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/04-principal-guest-bathroom-current.webp",
           "title": "Principal Guest Bathroom — Additional View",
-          "description": "Alternative view. A broad pale-stone bathroom with bath, walk-in shower and long double vanity.",
-          "roomName": "Principal Guest Bathroom",
-          "roomId": "principal-guest-bathroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde bathroom",
+          "roomId": "principal-guest-bathroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/12-principal-guest-suite-sequence.webp",
           "title": "Principal Guest Suite Sequence",
-          "description": "From the dressing room, the bedroom sitting area and pale-stone bathroom remain legible through offset thresholds, demonstrating a genuine private apartment rather than three unrelated rooms.",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/05-guest-bedroom-2-current.webp",
-          "title": "Guest Bedroom Two",
-          "description": "This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower.",
-          "roomName": "Guest Bedroom Two",
-          "roomId": "guest-bedroom-two"
+          "title": "Woolf",
+          "description": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
+          "roomName": "Woolf",
+          "roomId": "guest-bedroom-two",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/05-guest-bedroom-2-current.webp",
-          "title": "Guest Bedroom Two — Additional View",
-          "description": "Alternative view. This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower.",
-          "roomName": "Guest Bedroom Two",
-          "roomId": "guest-bedroom-two"
+          "title": "Woolf — Additional View",
+          "description": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
+          "roomName": "Woolf",
+          "roomId": "guest-bedroom-two",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/06-guest-bathroom-2-current.webp",
           "title": "Guest Bathroom Two",
-          "description": "The private limestone bathroom for Guest Bedroom Two has a bath and a separate shower, a dark-oak vanity, a bench and bronze fittings.",
-          "roomName": "Guest Bathroom Two",
-          "roomId": "guest-bathroom-two"
+          "description": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
+          "roomName": "Woolf bathroom",
+          "roomId": "guest-bathroom-two",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/06-guest-bathroom-2-current.webp",
           "title": "Guest Bathroom Two — Additional View",
-          "description": "Alternative view. The private limestone bathroom for Guest Bedroom Two has a bath and a separate shower, a dark-oak vanity, a bench and bronze fittings.",
-          "roomName": "Guest Bathroom Two",
-          "roomId": "guest-bathroom-two"
+          "description": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
+          "roomName": "Woolf bathroom",
+          "roomId": "guest-bathroom-two",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/07-guest-bedroom-3-current.webp",
           "title": "Guest Bedroom Three",
-          "description": "This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower.",
-          "roomName": "Guest Bedroom Three",
-          "roomId": "guest-bedroom-three"
+          "description": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
+          "roomName": "Wodehouse",
+          "roomId": "guest-bedroom-three",
+          "roomDescription": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/07-guest-bedroom-3-current.webp",
           "title": "Guest Bedroom Three — Additional View",
-          "description": "Alternative view. This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower.",
-          "roomName": "Guest Bedroom Three",
-          "roomId": "guest-bedroom-three"
+          "description": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
+          "roomName": "Wodehouse",
+          "roomId": "guest-bedroom-three",
+          "roomDescription": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/08-guest-bathroom-3-current.webp",
           "title": "Guest Bathroom Three",
-          "description": "A warm-grey stone ensuite with a deep built-in bath and separate shower.",
-          "roomName": "Guest Bathroom Three",
-          "roomId": "guest-bathroom-three"
+          "description": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
+          "roomName": "Wodehouse bathroom",
+          "roomId": "guest-bathroom-three",
+          "roomDescription": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/new-views/08-guest-bathroom-3-current.webp",
           "title": "Guest Bathroom Three — Additional View",
-          "description": "Alternative view. A warm-grey stone ensuite with a deep built-in bath and separate shower.",
-          "roomName": "Guest Bathroom Three",
-          "roomId": "guest-bathroom-three"
+          "description": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
+          "roomName": "Wodehouse bathroom",
+          "roomId": "guest-bathroom-three",
+          "roomDescription": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower."
         },
         {
           "path": "images/albury/second-floor/09-landing-powder-room.webp",
           "title": "Landing Powder Room",
-          "description": "A clay-red jewel-box powder room serves the landing without sending visitors through a bedroom.",
+          "description": "The powder room opens directly off the gallery, outside the three suites.",
           "roomName": "Landing Powder Room",
-          "roomId": "landing-powder-room"
+          "roomId": "landing-powder-room",
+          "roomDescription": "The powder room opens directly off the gallery, outside the three suites."
         },
         {
           "path": "images/albury/second-floor/new-views/09-landing-powder-room.webp",
           "title": "Landing Powder Room — Additional View",
-          "description": "Alternative view. A clay-red jewel-box powder room serves the landing without sending visitors through a bedroom.",
+          "description": "The powder room opens directly off the gallery, outside the three suites.",
           "roomName": "Landing Powder Room",
-          "roomId": "landing-powder-room"
+          "roomId": "landing-powder-room",
+          "roomDescription": "The powder room opens directly off the gallery, outside the three suites."
         },
         {
           "path": "images/albury/second-floor/10-satellite-pantry-linen.webp",
           "title": "Satellite Pantry & Linen",
-          "description": "The senior guest floor uses the quieter dusty-blue and bottle-green expression of the marked pantry line: caddies, cups, tray, napkins and pantry card remain restrained beside water, tea service and immediate-use linen.",
+          "description": "The floor’s linen cupboard sits beside the tea service. The main laundry is in the upper basement.",
           "roomName": "Satellite Pantry & Linen",
-          "roomId": "satellite-pantry-linen"
+          "roomId": "satellite-pantry-linen",
+          "roomDescription": "The floor’s linen cupboard sits beside the tea service. The main laundry is in the upper basement."
         },
         {
           "path": "images/albury/second-floor/new-views/10-satellite-pantry-linen.webp",
           "title": "Satellite Pantry & Linen — Additional View",
-          "description": "Alternative view. The senior guest floor uses the quieter dusty-blue and bottle-green expression of the marked pantry line: caddies, cups, tray, napkins and pantry card remain restrained beside water, tea service and immediate-use linen.",
+          "description": "The floor’s linen cupboard sits beside the tea service. The main laundry is in the upper basement.",
           "roomName": "Satellite Pantry & Linen",
-          "roomId": "satellite-pantry-linen"
+          "roomId": "satellite-pantry-linen",
+          "roomDescription": "The floor’s linen cupboard sits beside the tea service. The main laundry is in the upper basement."
         },
         {
           "path": "images/albury/second-floor/11-rear-service-landing.webp",
           "title": "Second Floor Rear Service Landing",
-          "description": "On Second Floor: The back stair and goods-lift arrival keeps linen and garment movement out of the guest gallery.",
+          "description": "The back stair and goods lift open onto a separate service landing on the second floor.",
           "roomName": "Second Floor Rear Service Landing",
-          "roomId": "rear-service-landing"
+          "roomId": "rear-service-landing",
+          "roomDescription": "The back stair and goods lift open onto a separate service landing on the second floor."
         },
         {
           "path": "images/albury/second-floor/new-views/11-rear-service-landing.webp",
           "title": "Second Floor Rear Service Landing — Additional View",
-          "description": "The second floor back-stair and goods-lift landing, providing the service route on this floor.",
+          "description": "The back stair and goods lift open onto a separate service landing on the second floor.",
           "roomName": "Second Floor Rear Service Landing",
-          "roomId": "rear-service-landing"
+          "roomId": "rear-service-landing",
+          "roomDescription": "The back stair and goods lift open onto a separate service landing on the second floor."
         },
         {
           "title": "Principal Guest Bedroom — Closer Perspective",
-          "description": "This principal suite is much larger than the suites on the floor above. The bedroom has a full sitting area, writing desk, fireplace and concealed television. A separate dressing room leads to a private bathroom with a bath and walk-in shower. A closer perspective of the established arrangement.",
+          "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
           "path": "images/albury/guide-expansion/principal-guest-bedroom-closer-perspective.webp",
-          "roomName": "Principal Guest Bedroom",
-          "roomId": "principal-guest-bedroom"
+          "roomName": "Wilde",
+          "roomId": "principal-guest-bedroom",
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
         },
         {
-          "title": "Guest Bedroom Two — Closer Perspective",
-          "description": "This blue-grey garden suite is substantially larger than the suites on the floor above. It has a four-poster bed, desk, fireplace and reading chair, and a private bathroom with both a bath and a shower. A closer perspective of the established arrangement.",
+          "title": "Woolf — Closer Perspective",
+          "description": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
           "path": "images/albury/guide-expansion/guest-bedroom-two-closer-perspective.webp",
-          "roomName": "Guest Bedroom Two",
-          "roomId": "guest-bedroom-two"
+          "roomName": "Woolf",
+          "roomId": "guest-bedroom-two",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
           "title": "Fresh linen upstairs — House at Work",
-          "description": "Amina Yusuf tucks in a fresh sheet in Guest Bedroom Two while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
-          "roomName": "Guest Bedroom Two",
+          "description": "Amina Yusuf tucks in a fresh sheet in Woolf while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
+          "roomName": "Woolf",
           "roomId": "guest-bedroom-two",
-          "viewSlug": "fresh-linen-upstairs"
+          "viewSlug": "fresh-linen-upstairs",
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
         },
         {
           "title": "Guest Bedroom Three — Closer Perspective",
-          "description": "This spacious second-floor suite is substantially larger than the suites upstairs. Olive plaster and walnut frame a nineteenth-century Bukhara suzani above the bed. Its private bathroom has a deep built-in bath and a separate shower. A closer perspective of the established arrangement.",
+          "description": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower.",
           "path": "images/albury/guide-expansion/guest-bedroom-three-closer-perspective.webp",
-          "roomName": "Guest Bedroom Three",
-          "roomId": "guest-bedroom-three"
+          "roomName": "Wodehouse",
+          "roomId": "guest-bedroom-three",
+          "roomDescription": "Wodehouse, named for P. G. Wodehouse, is a private luxury guest suite. There is a curved russet sofa by the windows and a table for four beside the fireplace. Walnut doors lead to the bedroom with a suzani above the bed. Beyond the dressing area is a bathroom with a deep built-in bath and separate walk-in shower."
         }
       ],
       "level": "Second Floor",
       "kind": "floor",
       "aliases": [
         "Second Floor",
-        "Principal Guest Suites"
+        "Literary Suites"
       ],
-      "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower."
+      "description": "The Literary Suites are three private luxury guest suites named Wilde, Woolf and Wodehouse. Each has a separate sitting room, a bath and a walk-in shower. The suites occupy the space beside the double-height east end of Studio Albury. The literary theme refers to the décor. Any guest may stay in any available suite."
     },
     {
       "id": "third-floor",
-      "name": "The Dorm",
+      "name": "The Vinyl Suites",
       "short": "Third Floor",
       "plan": "images/albury/floor-plans/third-floor.svg",
       "rooms": [
         {
           "path": "images/albury/stair-circulation/2026-11-30/friends-floor-landing.jpg",
-          "title": "Friends’ Floor Landing — The Highest Open Landing",
-          "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The broad landing leads past the terracotta bench to the Friends’ Salon. An enclosed stair continues to Alex’s apartment.",
-          "roomName": "Friends’ Floor Landing",
+          "title": "Third-floor landing — The Highest Open Landing",
+          "description": "The main stair opens onto the third-floor landing beside The Hangout and five private luxury suites. The painting above the rust velvet bench is Maja Kowalczyk’s, acquired by Alex at the 2024 Central Saint Martins degree show. An enclosed stair continues to the apartment. Guests stay on the suite side of the locked staff door.",
+          "roomName": "Third-floor landing",
           "roomId": "friends-floor-landing",
-          "roomDescription": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift. The main stair opens onto the guest side.",
+          "roomDescription": "The main stair opens onto the third-floor landing beside The Hangout and five private luxury suites. The painting above the rust velvet bench is Maja Kowalczyk’s, acquired by Alex at the 2024 Central Saint Martins degree show. An enclosed stair continues to the apartment. Guests stay on the suite side of the locked staff door.",
           "viewSlug": "01-landing",
           "legacySlugs": [
             "01-landing-additional-view"
@@ -1984,178 +2071,203 @@
         },
         {
           "path": "images/albury/third-floor/02-guest-room-4.webp",
-          "title": "Guest Room Four",
-          "description": "The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "title": "Hendrix",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
           "path": "images/albury/third-floor/new-views/02-guest-room-4.webp",
-          "title": "Guest Room Four — Additional View",
-          "description": "Alternative view. The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "title": "Hendrix — Additional View",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
           "path": "images/albury-house-items/travel/44-complete-bedroom-welcome.webp",
-          "title": "Guest Room Four — Complete Welcome",
-          "description": "The complete overnight welcome laid out in Guest Room Four: dressing gown, slippers, flannel, hand towel, socks, personal bath and grooming kits, stationery, food and Limestone Springs still and sparkling water. This example also includes selected travel cup and reusable bottle gifts.",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "title": "Hendrix — Complete Welcome",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
           "path": "images/albury/third-floor/12-guest-room-4-ensuite.webp",
-          "title": "Guest Room Four — Ensuite",
-          "description": "The suite’s private shower room opens off the rust-accented bedroom and is finished in warm terrazzo.",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "title": "Hendrix — Ensuite",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
           "path": "images/albury/third-floor/new-views/12-guest-room-4-ensuite.webp",
-          "title": "Guest Room Four — Ensuite — Additional View",
-          "description": "Alternative view. The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room.",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "title": "Hendrix — Ensuite — Additional View",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
           "path": "images/albury/third-floor/03-guest-room-5.webp",
-          "title": "Guest Room Five",
-          "description": "Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room.",
-          "roomName": "Guest Room Five",
-          "roomId": "guest-room-five"
+          "title": "Mercury",
+          "description": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
+          "roomName": "Mercury",
+          "roomId": "guest-room-five",
+          "roomDescription": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed."
         },
         {
           "path": "images/albury/third-floor/new-views/03-guest-room-5.webp",
-          "title": "Guest Room Five — Additional View",
-          "description": "Alternative view. Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room.",
-          "roomName": "Guest Room Five",
-          "roomId": "guest-room-five"
+          "title": "Mercury — Additional View",
+          "description": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
+          "roomName": "Mercury",
+          "roomId": "guest-room-five",
+          "roomDescription": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed."
         },
         {
           "path": "images/albury/third-floor/04-guest-room-6.webp",
-          "title": "Guest Room Six",
-          "description": "Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
-          "roomName": "Guest Room Six",
-          "roomId": "guest-room-six"
+          "title": "Mitchell",
+          "description": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
+          "roomName": "Mitchell",
+          "roomId": "guest-room-six",
+          "roomDescription": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney."
         },
         {
           "path": "images/albury/third-floor/new-views/04-guest-room-6.webp",
-          "title": "Guest Room Six — Additional View",
-          "description": "Alternative view. Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room.",
-          "roomName": "Guest Room Six",
-          "roomId": "guest-room-six"
+          "title": "Mitchell — Additional View",
+          "description": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
+          "roomName": "Mitchell",
+          "roomId": "guest-room-six",
+          "roomDescription": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney."
         },
         {
           "path": "images/albury/third-floor/05-guest-room-7.webp",
-          "title": "Guest Room Seven",
-          "description": "This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "title": "Jones",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
           "path": "images/albury/third-floor/new-views/05-guest-room-7.webp",
-          "title": "Guest Room Seven — Additional View",
-          "description": "Alternative view. This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "title": "Jones — Additional View",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
           "path": "images/albury/third-floor/13-guest-room-7-ensuite.webp",
-          "title": "Guest Room Seven — Ensuite",
-          "description": "Warm grey stone, burgundy-veined joinery and flattering light extend the bedroom palette into its private shower room.",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "title": "Jones — Ensuite",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
           "path": "images/albury/third-floor/new-views/13-guest-room-7-ensuite.webp",
-          "title": "Guest Room Seven — Ensuite — Additional View",
-          "description": "Alternative view. This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week.",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "title": "Jones — Ensuite — Additional View",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
           "path": "images/albury/third-floor/14-guest-room-7-fashion-week-configuration.webp",
-          "title": "Guest Room Seven — Fashion-Week Configuration",
-          "description": "A second proper temporary bed, rolling garment rail, steamer and luggage demonstrate the planned fashion-week overflow mode without blocking the ensuite or turning the room into a hotel twin.",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "title": "Jones — Fashion-Week Configuration",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
           "path": "images/albury/third-floor/06-guest-room-8.webp",
-          "title": "Guest Room Eight",
-          "description": "A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room.",
-          "roomName": "Guest Room Eight",
-          "roomId": "guest-room-eight"
+          "title": "Bowie",
+          "description": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
+          "roomName": "Bowie",
+          "roomId": "guest-room-eight",
+          "roomDescription": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi."
         },
         {
           "path": "images/albury/third-floor/new-views/06-guest-room-8.webp",
-          "title": "Guest Room Eight — Additional View",
-          "description": "Alternative view. A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room.",
-          "roomName": "Guest Room Eight",
-          "roomId": "guest-room-eight"
+          "title": "Bowie — Additional View",
+          "description": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
+          "roomName": "Bowie",
+          "roomId": "guest-room-eight",
+          "roomDescription": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi."
         },
         {
           "path": "images/albury/third-floor/07-friends-salon.webp",
-          "title": "Friends’ Salon",
-          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. The lounge, dining table and guest pantry are all on the suite side of the locked staff door.",
-          "roomName": "Friends’ Salon",
-          "roomId": "friends-salon"
+          "title": "The Hangout",
+          "description": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
+          "roomName": "The Hangout",
+          "roomId": "friends-salon",
+          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge."
         },
         {
           "path": "images/albury/third-floor/new-views/07-friends-salon.webp",
-          "title": "Friends’ Salon — Additional View",
-          "description": "Alternative view. At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets.",
-          "roomName": "Friends’ Salon",
-          "roomId": "friends-salon"
+          "title": "The Hangout — Additional View",
+          "description": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
+          "roomName": "The Hangout",
+          "roomId": "friends-salon",
+          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge."
         },
         {
           "path": "images/albury/third-floor/15-friends-floor-at-midnight.webp",
-          "title": "Friends’ Floor at Midnight",
-          "description": "Alex and seven friends use the arcade, console, table and bar at once; pizza boxes, controllers and weekend bags make this the relaxed social floor the plan promises.",
-          "roomName": "Friends’ Salon",
-          "roomId": "friends-salon"
+          "title": "The Hangout at midnight",
+          "description": "In this photograph, eight people are visible across the sofa, table, drinks shelves and arcade cabinets. Pizza boxes and controllers rest on the low table.",
+          "roomName": "The Hangout",
+          "roomId": "friends-salon",
+          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge."
         },
         {
           "path": "images/albury/third-floor/08-guest-pantry.webp",
-          "title": "Guest Pantry",
-          "description": "On the guest side of the secure door, the pantry serves the five suites and the large shared lounge and dining area. Guests help themselves to tea, coffee, water and breakfast here. Rafael’s jars sit beside the biscuit tin and the house caddies.",
-          "roomName": "Guest Pantry",
-          "roomId": "guest-pantry"
+          "title": "The Hangout pantry",
+          "description": "The pantry is part of The Hangout, beside the lounge and dining area on the guest side of the third floor. Two glass-fronted fridges sit below the counter. The coffee machine, tea caddies, small sink and illuminated glassware shelf are beside the lounge doorway.",
+          "roomName": "The Hangout pantry",
+          "roomId": "guest-pantry",
+          "roomDescription": "The pantry is part of The Hangout, beside the lounge and dining area on the guest side of the third floor. Two glass-fronted fridges sit below the counter. The coffee machine, tea caddies, small sink and illuminated glassware shelf are beside the lounge doorway."
         },
         {
           "path": "images/albury/third-floor/new-views/08-guest-pantry.webp",
-          "title": "Guest Pantry — Additional View",
-          "description": "Alternative view. The five suites share this pantry alongside the large lounge and dining area. Guests help themselves to coffee, tea, water and breakfast from the fridge. Rafael’s jars sit beside the biscuit tin and the house caddies in bottle green, oxblood, dusty blue and ochre.",
-          "roomName": "Guest Pantry",
-          "roomId": "guest-pantry"
+          "title": "The Hangout pantry — Additional View",
+          "description": "The pantry is part of The Hangout, beside the lounge and dining area on the guest side of the third floor. Two glass-fronted fridges sit below the counter. The coffee machine, tea caddies, small sink and illuminated glassware shelf are beside the lounge doorway.",
+          "roomName": "The Hangout pantry",
+          "roomId": "guest-pantry",
+          "roomDescription": "The pantry is part of The Hangout, beside the lounge and dining area on the guest side of the third floor. Two glass-fronted fridges sit below the counter. The coffee machine, tea caddies, small sink and illuminated glassware shelf are beside the lounge doorway."
         },
         {
           "path": "images/albury/third-floor/09-linen-housekeeping-workroom.webp",
           "title": "Linen & Housekeeping Workroom",
-          "description": "The linen workroom is in the staff-only rear half of the third floor, behind the secure door. Housekeeping can bring linen up in the goods lift, fold and steam it here and put it away without crossing the guest lounge.",
+          "description": "The staff-only linen room holds sheets and towels for this floor. The goods lift connects it to the upper-basement laundry.",
           "roomName": "Linen & Housekeeping Workroom",
-          "roomId": "linen-housekeeping-workroom"
+          "roomId": "linen-housekeeping-workroom",
+          "roomDescription": "The staff-only linen room holds sheets and towels for this floor. The goods lift connects it to the upper-basement laundry."
         },
         {
           "path": "images/albury/third-floor/new-views/09-linen-housekeeping-workroom.webp",
           "title": "Linen & Housekeeping Workroom — Additional View",
-          "description": "Alternative view. The linen workroom is in the staff-only rear half of the third floor, behind the secure door. Housekeeping can bring linen up in the goods lift, fold and steam it here and put it away without crossing the guest lounge.",
+          "description": "The staff-only linen room holds sheets and towels for this floor. The goods lift connects it to the upper-basement laundry.",
           "roomName": "Linen & Housekeeping Workroom",
-          "roomId": "linen-housekeeping-workroom"
+          "roomId": "linen-housekeeping-workroom",
+          "roomDescription": "The staff-only linen room holds sheets and towels for this floor. The goods lift connects it to the upper-basement laundry."
         },
         {
           "path": "images/albury/third-floor/10-luggage-garment-store.webp",
           "title": "Luggage & Garment Store",
-          "description": "Staff store suitcases, garment bags, hat boxes and packing equipment in the rear staff spine. Only staff have a key to the secure door. Guests ask housekeeping for their luggage.",
+          "description": "The small luggage store has its own door off the staff-only corridor and shelving for cases and travel bags.",
           "roomName": "Luggage & Garment Store",
-          "roomId": "luggage-garment-store"
+          "roomId": "luggage-garment-store",
+          "roomDescription": "The small luggage store has its own door off the staff-only corridor and shelving for cases and travel bags."
         },
         {
           "path": "images/albury/third-floor/new-views/10-luggage-garment-store.webp",
           "title": "Luggage & Garment Store — Additional View",
-          "description": "Alternative view. Staff store suitcases, garment bags, hat boxes and packing equipment in the rear staff spine. Only staff have a key to the secure door. Guests ask housekeeping for their luggage.",
+          "description": "The small luggage store has its own door off the staff-only corridor and shelving for cases and travel bags.",
           "roomName": "Luggage & Garment Store",
-          "roomId": "luggage-garment-store"
+          "roomId": "luggage-garment-store",
+          "roomDescription": "The small luggage store has its own door off the staff-only corridor and shelving for cases and travel bags."
         },
         {
           "path": "images/albury/third-floor/on-call-1.webp",
@@ -2194,55 +2306,61 @@
           "roomId": "service-wc-rear-landing"
         },
         {
-          "title": "Guest Room Four — Closer Perspective",
-          "description": "The rust-accented bedroom of this private luxury suite has a large bed, a desk, a wardrobe and a luggage bench, with plenty of space to sit and read. It has its own terrazzo shower room. A closer perspective of the established arrangement.",
+          "title": "Hendrix — Closer Perspective",
+          "description": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe.",
           "path": "images/albury/guide-expansion/guest-room-four-closer-perspective.webp",
-          "roomName": "Guest Room Four",
-          "roomId": "guest-room-four"
+          "roomName": "Hendrix",
+          "roomId": "guest-room-four",
+          "roomDescription": "Hendrix is a private luxury guest suite with a large bed, a desk between the windows and its own shower room. A curved two-seat sofa and leather chair flank a low table near the turntable. Callum Rennie painted the black and oxblood work over the headboard and the small red panel by the wardrobe."
         },
         {
-          "title": "Guest Room Five — Closer Perspective",
-          "description": "Cobalt and warm oak give this private luxury suite its character. Alongside the large bed and desk there’s room to sit with a friend in private. The suite has its own shower room. A closer perspective of the established arrangement.",
+          "title": "Mercury — Closer Perspective",
+          "description": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed.",
           "path": "images/albury/guide-expansion/guest-room-five-closer-perspective.webp",
-          "roomName": "Guest Room Five",
-          "roomId": "guest-room-five"
+          "roomName": "Mercury",
+          "roomId": "guest-room-five",
+          "roomDescription": "Mercury is a private luxury guest suite with a large bed and its own shower room. A round blue table sits between a curved striped banquette and two red chairs in the bay. An oak desk stands beside the bookshelves. Zeynep Arslan’s Crossed Bands of Blue, White and Black hangs above the bed."
         },
         {
-          "title": "Guest Room Six — Closer Perspective",
-          "description": "Daylight falls across sage walls and blond oak in this private luxury suite. It has a large bed, a desk, ample living space and a private terrazzo shower room. A closer perspective of the established arrangement.",
+          "title": "Mitchell — Closer Perspective",
+          "description": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney.",
           "path": "images/albury/guide-expansion/guest-room-six-closer-perspective.webp",
-          "roomName": "Guest Room Six",
-          "roomId": "guest-room-six"
+          "roomName": "Mitchell",
+          "roomId": "guest-room-six",
+          "roomDescription": "Mitchell is a private luxury guest suite with a large bed and its own shower room. A green window seat runs the width of two sashes. A cane chair stands at the desk opposite the bed. The olive disc above the pillows forms part of a tufted wool hanging by Orla Meaney."
         },
         {
-          "title": "Guest Room Seven — Closer Perspective",
-          "description": "This private luxury suite has a large bed, a desk, a sitting area and its own shower room. Dusty rose and burgundy carry through to the lit vanity, particularly useful during fashion week. A closer perspective of the established arrangement.",
+          "title": "Jones — Closer Perspective",
+          "description": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed.",
           "path": "images/albury/guide-expansion/guest-room-seven-closer-perspective.webp",
-          "roomName": "Guest Room Seven",
-          "roomId": "guest-room-seven"
+          "roomName": "Jones",
+          "roomId": "guest-room-seven",
+          "roomDescription": "Jones is a private luxury guest suite with a large bed, a long desk, a broad mirror and its own shower room. A pink sofa stands by the windows. Four black-and-white landscapes by Gwilym Prys hang in a row above the burgundy bed."
         },
         {
-          "title": "Guest Room Eight — Closer Perspective",
-          "description": "A bright yellow chair stands out against charcoal and walnut in the sitting area of this private luxury suite. There’s a large bed, a desk and a private shower room. A closer perspective of the established arrangement.",
+          "title": "Bowie — Closer Perspective",
+          "description": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi.",
           "path": "images/albury/guide-expansion/guest-room-eight-closer-perspective.webp",
-          "roomName": "Guest Room Eight",
-          "roomId": "guest-room-eight"
+          "roomName": "Bowie",
+          "roomId": "guest-room-eight",
+          "roomDescription": "Bowie is a private luxury guest suite with a large bed, a desk with a yellow chair and its own shower room. A low sofa faces a retractable screen opposite the bed. A projector is mounted above the bed near two curved abstracts by Thabo Nkosi."
         },
         {
-          "title": "Friends’ Salon — Closer Perspective",
-          "description": "At the heart of the five private suites is a large shared lounge and dining area, served by the guest pantry. Friends can stretch out on the modular sofa, play records or eat together at the dining table. There’s a large TV, a games console and two full-size arcade cabinets. A closer perspective of the established arrangement.",
+          "title": "The Hangout — Closer Perspective",
+          "description": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
           "path": "images/albury/guide-expansion/friends-salon-closer-perspective.webp",
-          "roomName": "Friends’ Salon",
-          "roomId": "friends-salon"
+          "roomName": "The Hangout",
+          "roomId": "friends-salon",
+          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge."
         }
       ],
       "level": "Third Floor",
       "kind": "floor",
       "aliases": [
         "Third Floor",
-        "Friends' Floor"
+        "Vinyl Suites"
       ],
-      "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift."
+      "description": "The Vinyl Suites are five private luxury suites named Hendrix, Mercury, Mitchell, Jones and Bowie. Each has a large bed, desk, seating and a private shower room. The names refer to the artwork on the doors. Any guest may stay in any available suite. The Hangout is the shared lounge, dining area and pantry on the guest side. Only staff have a key to the rear half, which contains three en-suite on-call bedrooms, a wardrobe workroom, linen and luggage rooms, a staff WC, the service stair and the goods lift."
     },
     {
       "id": "top-floor",
@@ -2332,7 +2450,8 @@
           "description": "Seen from the fitting mirror, the full-height fitted cupboards continue on either side of the private suite door. Alex’s everyday clothes run along this wall. The leather bench is used for trying on shoes, with the worktop and steamer alongside it.",
           "roomName": "Current-Season Dressing",
           "roomId": "current-season-dressing",
-          "viewSlug": "04-current-season-dressing-additional-view"
+          "viewSlug": "04-current-season-dressing-additional-view",
+          "roomDescription": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store."
         },
         {
           "title": "Current-Season Dressing — Across the Fitting Floor",
@@ -2340,15 +2459,17 @@
           "path": "images/albury/managed/c3d241c8a83dae91e50eefadc7cd1ef0a4cd03ead87a5672b6096dd4511bd17e.webp",
           "roomName": "Current-Season Dressing",
           "roomId": "current-season-dressing",
-          "viewSlug": "current-season-dressing-closer-perspective"
+          "viewSlug": "current-season-dressing-closer-perspective",
+          "roomDescription": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
-          "title": "The next fitting — House at Work",
+          "title": "Jacket and clothes rail — House at Work",
           "description": "Frankie Doran checks a jacket against the rest of an outfit while Malik Thompson rolls another look onto the fitting floor.",
           "roomName": "Current-Season Dressing",
           "roomId": "current-season-dressing",
-          "viewSlug": "the-next-fitting"
+          "viewSlug": "the-next-fitting",
+          "roomDescription": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store."
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-main.webp",
@@ -2405,7 +2526,7 @@
           "title": "Private Gallery — Towards the Lounge",
           "description": "The private gallery opens widely into the lounge. Smoked-oak shelves of books and records finish the end wall. The bedroom suite opens off the opposite side of the gallery.",
           "viewSlug": "gallery-towards-the-lounge",
-          "roomDescription": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
+          "roomDescription": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in The Hangout.",
           "legacySlugs": [
             "06-private-lounge-current-additional-view",
             "private-lounge-closer-perspective"
@@ -2415,10 +2536,11 @@
         {
           "path": "images/albury/top-floor/06-private-lounge-current.webp",
           "title": "Private Lounge",
-          "description": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in the friends’ salon.",
+          "description": "A polished-ebony Steinway upright shares a relaxed room with a large television, current games console and vinyl; the arcade machines belong downstairs in The Hangout.",
           "roomName": "Private Lounge",
           "roomId": "private-lounge",
-          "imageVersion": "20261129-apartment"
+          "imageVersion": "20261129-apartment",
+          "roomDescription": "Alex’s 2025 Steinway upright stands in the lounge. A large screen and games console face the sofas. The two arcade cabinets are in The Hangout on the third floor."
         },
         {
           "roomId": "study-writing-room",
@@ -2445,7 +2567,8 @@
           "legacySlugs": [
             "11-writing-desk-detail"
           ],
-          "imageVersion": "20261129-apartment"
+          "imageVersion": "20261129-apartment",
+          "roomDescription": "The writing room holds Alex’s 1937 Martin D-28 and the full-size Yamaha CP4 Stage he has owned since he was fifteen. The Bechstein grand is three floors below in Studio Albury."
         },
         {
           "path": "images/albury/top-floor/2026-11-29/library-main.webp",
@@ -2486,7 +2609,8 @@
           "description": "The household lift, rear stair, linen cupboards and garment rail support the apartment quietly.",
           "roomName": "Private Service Landing",
           "roomId": "private-service-landing",
-          "imageVersion": "20261129-apartment"
+          "imageVersion": "20261129-apartment",
+          "roomDescription": "The separate housekeeping and wardrobe landing is at the south-east corner, with space for a clothes rail."
         },
         {
           "path": "images/albury/top-floor/new-views/09-private-service-landing.webp",
@@ -2494,7 +2618,8 @@
           "description": "Alternative view. The household lift, rear stair, linen cupboards and garment rail support the apartment quietly.",
           "roomName": "Private Service Landing",
           "roomId": "private-service-landing",
-          "imageVersion": "20261129-apartment"
+          "imageVersion": "20261129-apartment",
+          "roomDescription": "The separate housekeeping and wardrobe landing is at the south-east corner, with space for a clothes rail."
         },
         {
           "roomId": "roof-terrace",
@@ -2547,7 +2672,7 @@
           "roomName": "The Cedars",
           "roomId": "the-cedars",
           "viewSlug": "the-cedars-guest-house",
-          "roomDescription": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine. Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Magnolia, Mulberry, Wisteria, Quince, Damson and Fig each have a fixed super king. Hazel, Rowan and Willow each have a zip-and-link super king that splits into two full-size single beds. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall. Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses. A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season. Plans for shared entrance gates and removal of the remaining garden boundaries are awaiting planning approval and could take years. The garden archway is already open. AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure. Harker Vane kept the sash windows, fireplaces and plaster cornices. Pale ash, celadon, butter yellow and apricot run through the rooms, with stripes, checks and freestanding furniture. Studio Frith designed the full-height matte botanical vinyl on the landing side of each suite door. The name is part of the illustration. The same motif appears on the key fob, writing paper and welcome card. Guests use names throughout the house. Harker Vane furnished the interiors. Each suite has a different artist’s edition.",
+          "roomDescription": "The Cedars is Albury’s nine-suite guest house at 34 Upper Phillimore Gardens, immediately east of Albury. The detached Victorian villa is smaller than Albury and has no basement. It was ready in early July 2025 and had yet to welcome its first guests at the August 2025 story opening. On the model of the cottages at Phoenix Hollow, it gives Rosie and Homer a London base and accommodates musicians recording at Studio Albury, friends’ parents and overflow guests at house parties. On-call staff sleep in Albury’s third-floor staff spine. Upstairs, nine full suites occupy six original bedrooms and three former studies and sitting rooms. Each has a large bed, a private shower room and a desk. Magnolia, Mulberry, Wisteria, Quince, Damson and Fig each have a fixed super king. Hazel, Rowan and Willow each have a zip-and-link super king that splits into two full-size single beds. That gives nine guests a suite each, twelve a bed each with all three set as twins, or up to eighteen guests sharing. Every floor has a self-service kitchen, pantry and lounge. Downstairs, folding doors link the front lounge and garden sitting room. The dining table extends to seat eighteen. There’s a separate breakfast kitchen and a guest cloakroom off the hall. Ottilie Marchant runs The Cedars as part of Albury. Larchfield Residential Services supplies staff under her contract when guests are staying. Greystone’s security cover extends to both houses. A large archway through an existing gap on Albury’s east boundary connects the gardens. Clem Frobisher’s team landscaped the 0.7-acre garden as an extension of Albury’s, with a fenced area around the house for guests. The kitchen garden grows in deep soil and is in its first season. Plans for shared entrance gates and removal of the remaining garden boundaries are awaiting planning approval and could take years. The garden archway is already open. AW Assets bought The Cedars in mid-2024 for £34 million, about £40 million all-in. On Studio Ashby’s recommendation, Chelsea interiors practice Harker Vane redecorated the existing rooms in a clean, modern style. The house retained its original structure. Harker Vane kept the sash windows, fireplaces and plaster cornices. Pale ash, celadon, butter yellow and apricot run through the rooms, with stripes, checks and freestanding furniture. Studio Frith designed the full-height matte botanical vinyl on the landing side of each suite door. The name is part of the illustration. The same motif appears on the key fob, writing paper and welcome card. Harker Vane furnished the interiors. Each suite has a different artist’s edition.",
           "legacySlugs": [
             "06-no34-acquisition-projection",
             "the-cedars-future-landscape-proposal"
@@ -2691,7 +2816,8 @@
           "legacySlugs": [
             "03-looking-back-to-house-current",
             "07-blue-hour-current"
-          ]
+          ],
+          "roomDescription": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace."
         },
         {
           "path": "images/albury/garden/2026-11-24/rear-terrace-bronze-canopy.jpg",
@@ -2758,7 +2884,8 @@
             "standing": 300,
             "standingLayout": "good weather"
           },
-          "viewSlug": "12-marquee-event-configuration"
+          "viewSlug": "12-marquee-event-configuration",
+          "roomDescription": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
@@ -2766,7 +2893,8 @@
           "description": "Clem Frobisher cuts back spent flower heads along the lawn. Alice Hargreaves gathers the cuttings into a wheelbarrow on the stone path.",
           "roomName": "Garden & Lawn",
           "roomId": "garden-lawn",
-          "viewSlug": "along-the-garden-border"
+          "viewSlug": "along-the-garden-border",
+          "roomDescription": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace."
         }
       ],
       "kind": "outdoor",

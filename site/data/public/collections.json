@@ -764,7 +764,7 @@
           "location": {
             "sectionId": "third-floor",
             "roomId": "friends-floor-landing",
-            "roomName": "Friends’ Floor Landing",
+            "roomName": "Third-floor landing",
             "placement": "Above the rust velvet bench."
           },
           "provenance": "Discovered at degree show",
@@ -1205,7 +1205,7 @@
           "location": {
             "sectionId": "third-floor",
             "roomId": "friends-floor-landing",
-            "roomName": "Friends’ Floor Landing",
+            "roomName": "Third-floor landing",
             "placement": ""
           },
           "attribution": "Luca Santangelo (b. 1988, Naples), 2019",
@@ -1295,7 +1295,7 @@
           "location": {
             "sectionId": "third-floor",
             "roomId": "friends-salon",
-            "roomName": "Friends’ Salon",
+            "roomName": "The Hangout",
             "placement": "By the dining table."
           },
           "attribution": "Rafaela Montoya (b. 1991, Medellín; Lysippos studio), 2023",
@@ -1486,7 +1486,7 @@
           "medium": "Screenprint",
           "attribution": "Yinka Ilori, 2024 · Screenprint",
           "tier": "edition",
-          "description": "A single flower in three colours fills a square just forty centimetres across. Guests see it as they put down their bags.",
+          "description": "A single flower in three colours fills a square just forty centimetres across. ",
           "location": {
             "sectionId": "cedars",
             "roomId": "cedars-rowan",
@@ -1507,7 +1507,7 @@
           "medium": "17-colour silkscreen",
           "attribution": "Patricia Leite, 2024 · 17-colour silkscreen",
           "tier": "edition",
-          "description": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall gives guests space to look closely.",
+          "description": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall surrounds the print.",
           "location": {
             "sectionId": "cedars",
             "roomId": "cedars-willow",

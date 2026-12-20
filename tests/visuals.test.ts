@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { statSync,readFileSync } from "node:fs";
 import { visualImages } from "../lib/visual-images.js";
-import { getImage } from "../lib/albury-data.js";
+import { publishedRoom, searchPublishedImages, getImage } from "../lib/albury-data.js";
 import { roomVisual, foodVisual, alexVisual, workingScene,transition } from "../lib/visuals.js";
 test("every visual reference resolves to the authored description and packaged image",()=>{
   assert.equal(new Set(visualImages.map(v=>v.id)).size,307);
@@ -27,4 +27,19 @@ test("every visual reference resolves to the authored description and packaged i
     assert.ok(room.perspectives.some(v=>v.image_id===p.image_id),p.image_id);
   }
   assert.equal(transition({from_room_id:"new-main-stair-hall",to_room_id:"25-metre-lap-pool"}).route_documented,false);
+});
+
+test("suite doors and shared facilities resolve without inherited stories",()=>{
+  for (const [query,total] of [["guest suite doors",8],["Literary Suites doors",3],["Vinyl Suites doors",5]] as const) {
+    const shots=searchPublishedImages({query, tour_only:true});
+    assert.equal(shots.total,total,query);
+    assert.equal(new Set(shots.items.map(p=>p.room_id)).size,total);
+    assert.ok(shots.items.every(p=>p.visible_details && !p.stay_preference));
+  }
+  for(const name of ["Wilde","Woolf","Wodehouse","Hendrix","Mercury","Mitchell","Jones","Bowie","The Hangout","Guest Pantry"]){
+    const room=roomVisual({room_id:name});
+    assert.equal(publishedRoom(name)?.description,room.room_note);
+    assert.match(room.reference_use,/past events/);
+    assert.doesNotMatch(JSON.stringify(room), /tends to fill|usually picks|Sunday papers|where people end up|partner sleeps|the dorm\b/i);
+  }
 });

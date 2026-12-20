@@ -107,31 +107,31 @@
     },
     {
       "id": "second-floor",
-      "name": "Principal guest suites",
+      "name": "The Literary Suites",
       "short": "Second Floor",
       "plan": "images/albury/floor-plans/second-floor-2026-11-24.svg",
       "level": "Second Floor",
       "kind": "floor",
       "aliases": [
         "Second Floor",
-        "Principal Guest Suites"
+        "Literary Suites"
       ],
       "roomCount": 11,
-      "description": "Three principal guest suites share the second floor with the upper volume of Studio Albury’s double-height live room. Each suite is substantially larger than the suites upstairs and has its own bathroom with a bath and a separate shower."
+      "description": "The Literary Suites are three private luxury guest suites named Wilde, Woolf and Wodehouse. Each has a separate sitting room, a bath and a walk-in shower. The suites occupy the space beside the double-height east end of Studio Albury. The literary theme refers to the décor. Any guest may stay in any available suite."
     },
     {
       "id": "third-floor",
-      "name": "The Dorm",
+      "name": "The Vinyl Suites",
       "short": "Third Floor",
       "plan": "images/albury/floor-plans/third-floor.svg",
       "level": "Third Floor",
       "kind": "floor",
       "aliases": [
         "Third Floor",
-        "Friends' Floor"
+        "Vinyl Suites"
       ],
       "roomCount": 11,
-      "description": "The Dorm is the household nickname for the third floor. On the front half, five private luxury suites surround a large shared lounge, dining area and pantry. Each suite has a large bed, a desk, its own shower room and space to live in private. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift."
+      "description": "The Vinyl Suites are five private luxury suites named Hendrix, Mercury, Mitchell, Jones and Bowie. Each has a large bed, desk, seating and a private shower room. The names refer to the artwork on the doors. Any guest may stay in any available suite. The Hangout is the shared lounge, dining area and pantry on the guest side. Only staff have a key to the rear half, which contains three en-suite on-call bedrooms, a wardrobe workroom, linen and luggage rooms, a staff WC, the service stair and the goods lift."
     },
     {
       "id": "top-floor",
@@ -359,7 +359,7 @@
       "separateBeds": 12,
       "sharing": 18
     },
-    "suiteDesign": "Studio Frith designed the full-height matte botanical vinyl on the landing side of each suite door. The name is part of the illustration. The same motif appears on the key fob, writing paper and welcome card. Guests use names throughout the house. Harker Vane furnished the interiors. Each suite has a different artist’s edition.",
+    "suiteDesign": "Studio Frith designed the full-height matte botanical vinyl on the landing side of each suite door. The name is part of the illustration. The same motif appears on the key fob, writing paper and welcome card. Harker Vane furnished the interiors. Each suite has a different artist’s edition.",
     "suiteGuideUrl": "https://albury-house.vercel.app/THE_CEDARS.html",
     "suiteDirectory": [
       {
@@ -561,7 +561,7 @@
           "publisher": "Cristea Roberts Gallery",
           "sourceUrl": "https://cristearoberts.com/viewing-room/86-yinka-ilori-melodious-flower/",
           "placement": "Above the luggage bench",
-          "detail": "A single flower in three colours fills a square just forty centimetres across. Guests see it as they put down their bags."
+          "detail": "A single flower in three colours fills a square just forty centimetres across. "
         },
         "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-rowan",
         "interiorPaths": [
@@ -587,7 +587,7 @@
           "publisher": "Whitechapel Gallery",
           "sourceUrl": "https://shop.whitechapelgallery.org/products/patricia-leite-untitled-2024",
           "placement": "By the window, out of direct sunlight",
-          "detail": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall gives guests space to look closely."
+          "detail": "Seventeen layers of colour translate a pastel drawing into a small print. A generous stretch of blank wall surrounds the print."
         },
         "tourPath": "ALBURY_HOUSE_TOUR.html#/cedars/cedars-willow",
         "interiorPaths": [
