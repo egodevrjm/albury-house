@@ -1,5 +1,14 @@
 (async () => {
   const artOnly=!!document.querySelector('main[data-collection="art"]');
+  // Keep photo and editor permalinks intact. The food indexes live in the kitchen.
+  function foodIndex(){
+    if(artOnly || new URLSearchParams(location.search).has('draft'))return false;
+    const route=new Map([['#baking','ALBURY_CULINARY_MENU.html#baking'],['#produce','ALBURY_CULINARY_MENU.html#pantry'],['#produce/group-photographs','ALBURY_PANTRY_ITEMS.html#group-photographs']]).get(location.hash);
+    if(!route)return false;
+    location.replace(window.AlburyStoryDate.link(route));
+    return true;
+  }
+  if(foodIndex())return;
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   let categories=ALBURY_HOUSE_CATALOGUE.collections;
   const apply=(updates,preview=false)=>{
@@ -61,6 +70,7 @@
     '<a href="#all">All collections</a>'+categories.map(c=>`<a href="#${c.id}">${esc(c.name)}</a>`).join('');
   function route(value,replace=false){history[replace?'replaceState':'pushState'](null,'','#'+value);render();}
   function render(){
+    if(foodIndex())return;
     let parts=decodeURIComponent(location.hash.replace(/^#\/?/,'')).replace(/^collections\//,'').split('/');
     if(parts[0]==='house-items'&&parts[1]){const found=categories.find(c=>c.rooms.some(i=>matchesSlug(i,parts[1])));if(found)parts[0]=found.id;}
     category=categories.some(c=>c.id===parts[0])?parts[0]:'all';
@@ -155,3 +165,4 @@
   dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
   search.addEventListener('input',render);window.addEventListener('hashchange',render);window.addEventListener('popstate',render);render();
 })();
+

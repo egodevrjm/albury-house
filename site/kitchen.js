@@ -71,35 +71,16 @@ function foodOverview(){
  <div><h3>Between meals</h3><p>Find today’s snacks, something after a swim or a late supper.</p><a href="#available">What can I have? ↗</a></div>
  <div><h3>Drinks &amp; bar</h3><p>Choose a house cordial, see how it’s served with or without alcohol, or browse the cellar.</p><a href="#drinks">Find a drink ↗</a></div>
  <div><h3>Friends coming over?</h3><p>Tell Crispin who’s coming and when. Discuss allergies and dietary needs with the team directly.</p><a href="ALBURY_YOUR_STAY.html?request=dinner#service">Prepare a note ↗</a></div></div></section>
- <section class="book-part"><h2>From the kitchen</h2><div class="house-links">
- <a href="#repertoire">Look up a house dish <span>↗</span></a>
- <a href="#pantry">Pantry, bread and baking <span>↗</span></a>
- <a href="ALBURY_KITCHEN_LIBRARY.html">Kitchen notes and sample menus <span>↗</span></a>
- <a href="#team">Meet the kitchen and service team <span>↗</span></a>
- <a href="ALBURY_GIFTS.html#hampers">Choose a hamper <span>↗</span></a></div></section>`;
+ <section class="book-part"><h2>From the kitchen</h2><div class="kitchen-plates"><a href="#pantry"><img loading="lazy" src="images/albury-produce/opening-range/01-breakfast-preserves.webp" alt=""><span>The pantry ↗</span></a><a href="#baking"><img loading="lazy" src="images/albury-culinary/bethan-morning-pastries.webp" alt=""><span>Bethan’s baking ↗</span></a><a href="ALBURY_GIFTS.html#hampers"><img loading="lazy" src="images/albury-gifts/albury-four-jar-sweet-hamper.webp" alt=""><span>Four-jar hampers ↗</span></a></div><div class="inline-paths"><a href="#repertoire">House dishes ↗</a><a href="ALBURY_KITCHEN_LIBRARY.html">Kitchen notes ↗</a><a href="#team">Meet the team ↗</a></div></section>`;
 }
 function weekLink(){return 'ALBURY_WEEKLY_MENUS.html?date='+AlburyMenus.date+(AlburyMenus.specialId?'&amp;special_menu_id='+encodeURIComponent(AlburyMenus.specialId):'')}
-function pantryDestinations(){
- const items=window.ALBURY_FOOD_CATALOGUE.pantry;
- const number=items.filter(p=>/^P\d+$/.test(p.id)).length,season=items.filter(p=>p.season).length;
- return `<section><p class="folio">Rafael Bellocq &amp; Bethan Pritchard</p><h2>The pantry</h2>
- <div class="book-pair"><figure><a href="ALBURY_PANTRY_ITEMS.html"><img src="images/albury-produce/opening-range/01-breakfast-preserves.webp" alt="Seville marmalade, strawberry and vanilla confiture and raspberry confiture"></a><figcaption>Three preserves for the breakfast table</figcaption></figure>
- <div><h3>The house pantry</h3><p>The register contains ${number} numbered preparations and ${season} seasonal recipes. Check with the kitchen for what’s ready today.</p>
- <div class="house-links"><a href="ALBURY_PANTRY_ITEMS.html">Search all the jars and bottles <span>↗</span></a><a href="ALBURY_HOUSE_COLLECTIONS.html#produce/group-photographs">See the collections <span>↗</span></a><a href="ALBURY_GIFTS.html#hampers">Choose four jars for a hamper <span>↗</span></a><a href="#drinks">Cordials and drinks <span>↗</span></a></div></div></div>
- <p><a href="#baking">From Bethan’s oven · bread, biscuits and cakes →</a></p></section>`
-}
-function baking(){
- return `<section><p class="folio">Bethan Pritchard</p><h2>Bethan’s baking</h2>
- ${AlburyMedia.baking()}${AlburyMedia.signatureBakes()}
- <p><a href="#pantry">Preserves from the pantry →</a> &nbsp; <a href="ALBURY_GIFTS.html">Send a biscuit tin →</a></p></section>`
-}
 function team(){
  const ids=[...new Set([...culinary.featuredTeam,...culinary.serviceRoster])];
  return `<section><h2>Kitchen and house service</h2><p class="intro">Rafael runs the kitchen and Crispin looks after the table and drinks. Bethan leads pastry and preserving. Select a name for details, or ask the household who’s on duty.</p>
  <div class="host-grid">${ids.map(id=>peopleById[id]).filter(Boolean).map(p=>`<a class="host" href="ALBURY_HOUSE_GUIDE.html#staff-${p.id}"><img src="${esc(p.image)}" alt="${esc(p.imageAlt||p.name)}" loading="lazy"><div><strong>${esc(p.name)}</strong><span>${esc(p.role)}</span></div></a>`).join('')}</div>
  <p><a href="ALBURY_HOUSE_GUIDE.html#staff">Full household directory ↗</a> &nbsp; <a href="ALBURY_HOUSE_AT_WORK.html">The house at work ↗</a></p></section>`
 }
-const sections={food:foodOverview,today,menus:today,repertoire:()=>AlburyMenus.repertoire(),pantry:pantryDestinations,baking,available:betweenMeals,drinks:()=>AlburyDrinks.render()+'<p class="food-reference-links"><a href="ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room">See the Club Alex bar ↗</a></p>',team}
+const sections={food:foodOverview,today,menus:today,repertoire:()=>AlburyMenus.repertoire(),pantry:null,baking:null,available:betweenMeals,drinks:()=>AlburyDrinks.render()+'<p class="food-reference-links"><a href="ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room">See the Club Alex bar ↗</a></p>',team}
 const oldRoutes={hospitality:'ALBURY_YOUR_STAY.html#room','guest-hospitality':'ALBURY_YOUR_STAY.html#room',service:'ALBURY_YOUR_STAY.html#service','summer-party-gift-pack':'ALBURY_KITCHEN_LIBRARY.html#summer-party-gift-pack','pantry-gallery':'ALBURY_PANTRY_ITEMS.html','culinary-programme':'ALBURY_KITCHEN_LIBRARY.html#pantry-gallery'}
 function render(){
  const key=location.hash.slice(1)||'food';
@@ -107,7 +88,8 @@ function render(){
  if(jump){location.replace(window.AlburyStoryDate?.link(jump)||jump);return}
  const id=Object.hasOwn(sections,key)?key:'food';
  content.dataset.section=id;
- content.innerHTML=sections[id]();
+ if(id==='baking'||id==='pantry')window.AlburyShelves.mount(content,id);
+ else content.innerHTML=sections[id]();
  document.querySelectorAll('.kitchen-tabs a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+(id==='menus'?'today':id)?'page':'false'));
  document.title=({food:'Food & Drink',menus:'Today’s menu',today:'Today’s menu',repertoire:'House dishes',pantry:'The pantry',baking:'Bethan’s baking',available:'Between meals',drinks:'Drinks & bar',team:'Kitchen and service team'}[id])+' — Albury';
  AlburyMenus.bind(render);
