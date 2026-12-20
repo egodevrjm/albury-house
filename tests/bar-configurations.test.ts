@@ -17,7 +17,7 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   const result = JSON.parse(payload).result;
   assert.ok(!result.isError, JSON.stringify(result));
   const room = result.structuredContent;
-  assert.equal(room.name, 'Bar & Games Room');
+  assert.equal(room.name, 'The Prince’s Head');
   assert.equal(room.floorName, 'Club Alex');
   assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub', 'projection']);
   assert.equal(room.defaultConfigurationId, 'normal');
