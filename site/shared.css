@@ -28,3 +28,8 @@
   .albury-bar .albury-date-panel{right:50%;transform:translateX(50%)}
 }
 @media(max-width:360px){.albury-bar{gap:6px;padding-inline:10px}.albury-bar .albury-wordmark{font-size:21px}}
+
+.albury-bar .albury-find{display:flex;align-items:center;justify-content:center;min-width:30px;color:inherit;height:40px}.albury-find svg{display:block;width:21px;height:21px}
+@media(min-width:1051px) and (max-width:1230px){.albury-bar{padding-inline:18px;gap:11px}.albury-bar .albury-links{gap:14px}.albury-bar .albury-wordmark{font-size:26px}}
+@media(max-width:1050px){.albury-bar .albury-find{order:1;margin-left:auto}.albury-bar .albury-story-date{margin-left:0}.albury-bar .albury-menu-toggle{margin:0}}
+@media(max-width:500px){.albury-bar{gap:6px;padding-inline:10px}.albury-bar .albury-wordmark{font-size:20px}.albury-bar .albury-menu-toggle{font-size:12px;padding:7px}.albury-bar .albury-story-date summary{font-size:11px}.albury-bar .albury-story-date summary span{display:none}.albury-bar .albury-story-date summary{display:flex;gap:2px}.albury-bar .albury-date-panel{right:-45px;transform:none}}

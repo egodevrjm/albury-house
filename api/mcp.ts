@@ -7,7 +7,7 @@ import {
   PUBLIC_BASE_URL,
   eventsForDate,
   getCollectionItem,
-  getDateContext,
+  getDateContext, getHouseDay,
   getFloor,
   getForecast,
   getOutdoorArea,
@@ -63,6 +63,11 @@ export const mcpWebHandler = createMcpHandler((server) => {
   const roomFields={room_id:identifier,floor_id:optionalText,configuration:optionalText,detail};
   const locationFields={room_id:optionalText,location:optionalText,floor_id:optionalText};
   const lookup={query:optionalText,image_id:optionalText,offset:z.number().int().nonnegative().default(0),limit:z.number().int().min(1).max(20).optional(),detail};
+
+  server.registerTool("get_house_day", {
+    title:"Today at Albury", description:"Get the usual household cover, dinner pairings, record choices, cinema suggestion and garden note for a date. These are ideas, never bookings or evidence of attendance.",
+    inputSchema:z.object({date:isoDate}),annotations:readOnly,
+  },async ({date})=>guarded(()=>getHouseDay(date)));
 
   server.registerTool("get_room_visual_description", {
     title: "Room visual description",
@@ -202,7 +207,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_menu_for_date", {
     title: "Get the menu for a date",
-    description: "Look up the authoritative Albury menu for a story date in the same dated calendar as the website. Covers 11 August 2025 through 10 February 2026, with vegan options, snacks, photographs and host notes. A result with covered false has no scheduled meals. Supply special_menu_id only when an occasion menu is requested.",
+    description: "Look up the authoritative Albury menu for a story date in the same dated calendar as the website. Covers 11 August 2025 through 31 December 2026, with vegan options, snacks, photographs and host notes. A result with covered false has no scheduled meals. Supply special_menu_id only when an occasion menu is requested.",
     inputSchema: z.object({ date: isoDate.describe("Exact story date in YYYY-MM-DD form, for example 2025-08-20."), special_menu_id: z.string().min(1).optional() }), annotations: readOnly,
   }, async ({ date, special_menu_id }) => guarded(() => getMenuForDate(date, special_menu_id)));
 
@@ -255,19 +260,19 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_collection_categories", {
     title: "List Albury collection categories",
-    description: "List the art, pantry, baking, guest-room, travel, table and service collections with item counts and any collection images.",
+    description: "List the music, studio, cellar, cinema, spa, club, garden, library, entertaining, neighbourhood, runs, household, art, pantry, baking, guest-room, travel, table and service collections with item counts and any collection images.",
     inputSchema: z.object({}), annotations: readOnly,
   }, async () => catalogueGuarded(() => ({ collections: listCollectionCategories() })));
 
   server.registerTool("list_collection_items", {
     title: "List Albury collection items",
-    description: "Use guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
+    description: "Use music for instruments and vinyl, cellar for wine or spirits, and guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
     inputSchema: z.object({ collection_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
   }, async ({ collection_id, ...input }) => catalogueGuarded(() => listCollectionItems({ collectionId: collection_id, ...input })));
 
   server.registerTool("get_collection_item", {
     title: "Get an Albury collection item",
-    description: "Fetch one collection item by stable ID or exact title, including an artwork’s opening location or an image URL where available.",
+    description: "Fetch one collection item by code (M05, C01), stable ID or exact title, including an artwork’s opening location or an image URL where available.",
     inputSchema: z.object({ item: z.string().min(1) }), annotations: readOnly,
   }, async ({ item }) => catalogueGuarded(() => getCollectionItem(item) ?? (() => { throw new Error(`No Albury collection item found for ${item}.`); })()));
 
@@ -324,7 +329,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_forecast", {
     title: "Get Albury weather for a date",
-    description: "Return the authored London story weather for one date: condition, high/low temperatures in Celsius and Fahrenheit, daily precipitation in mm, precipitation chance as a percentage and wind speed in mph. Coverage: 2025-08-01 through 2026-08-31 inclusive. Dates outside the dataset return an error. This is fictional story weather, not live or historical observations.",
+    description: "Return the authored London story weather for one date: condition, high/low temperatures in Celsius and Fahrenheit, daily precipitation in mm, precipitation chance as a percentage and wind speed in mph. Coverage: 2025-08-01 through 2026-12-31 inclusive. Dates outside the dataset return an error. This is fictional story weather, not live or historical observations.",
     inputSchema: z.object({ date: isoDate.describe("Story date in YYYY-MM-DD format, e.g. 2025-08-11.") }), annotations: readOnly,
   }, async ({ date }) => guarded(() => getForecast(date)));
 
@@ -338,6 +343,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
   instructions: [
     "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
     "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
+    "Use list_collection_items with collection_id music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. Film choices, menus and work patterns do not establish story actions.",
     "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and authored daily London weather.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",
     "Use get_forecast with the story date for weather; never substitute the computer date or invent values outside its coverage. Treat returned records as the closed-world Albury reference and do not invent absent room, staff, menu, pantry or partner details.",

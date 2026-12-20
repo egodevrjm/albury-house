@@ -2,7 +2,7 @@
 'use strict';
 const form=document.getElementById('service-form');
 const kind=form.elements.kind, result=document.getElementById('brief-result'), output=document.getElementById('brief-output'), status=document.getElementById('copy-status');
-const hints={dinner:'Speak to Crispin about the table and the kitchen about the menu.',late:'Give the night team your expected return time.',journey:'Tell the kitchen when you’re leaving and how long you’ll be travelling.',studio:'Agree a break time with Owen or Hannah. The kitchen serves the food in the Rec Room.',drinks:'Start with Crispin. Louise can help with larger gatherings.',room:'Ask the housekeeping team about your room.',gift:'Crispin coordinates gifts with Rafael and Bethan.'};
+const hints={film:'Tell the team the film, preferred start time, format and any subtitle needs. Confirm the copy and the booth.',spa:'Ask about the practitioner, time, kit and changing arrangements.',car:'Tell Kit the departure time, passenger count and luggage. Confirm your destination directly.',dinner:'Speak to Crispin about the table and the kitchen about the menu.',late:'Give the night team your expected return time.',journey:'Tell the kitchen when you’re leaving and how long you’ll be travelling.',studio:'Agree a break time with Owen or Hannah. The kitchen serves the food in the Rec Room.',drinks:'Start with Crispin. Louise can help with larger gatherings.',room:'Ask the housekeeping team about your room.',gift:'Crispin coordinates gifts with Rafael and Bethan.'};
 function clearNote(){result.hidden=true;output.textContent='';status.textContent=''}
 function select(value){
  if(Object.hasOwn(hints,value))kind.value=value;

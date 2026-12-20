@@ -102,7 +102,7 @@ window.AlburyMenus = (() => {
         <h3>${esc(group)}</h3><div class="dish-repertoire-grid">${dishes.map(dish => `<article class="panel dish-card">
           ${api.photo({image: dish.path, imageAlt: dish.imageAlt}, dish.name, false)}
           <h4>${esc(dish.name)}</h4><p>${esc(dish.versions["Late summer"])}</p>
-          <details><summary>Seasonal versions</summary><dl><dt>Autumn</dt><dd>${esc(dish.versions.Autumn)}</dd><dt>Winter</dt><dd>${esc(dish.versions.Winter)}</dd></dl><p>${esc(dish.notes)}</p></details></article>`).join("")}</div></section>`).join("")}</section>`;
+          <details><summary>Seasonal versions</summary><dl><dt>Spring</dt><dd>${esc(dish.versions.Spring)}</dd><dt>Summer</dt><dd>${esc(dish.versions.Summer)}</dd><dt>Autumn</dt><dd>${esc(dish.versions.Autumn)}</dd><dt>Winter</dt><dd>${esc(dish.versions.Winter)}</dd></dl><p>${esc(dish.notes)}</p></details></article>`).join("")}</div></section>`).join("")}</section>`;
   };
   story?.subscribe(date => {
     if (date === api.date) return;

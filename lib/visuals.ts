@@ -19,6 +19,7 @@ type RecordData = Record<string,unknown>;
 const guidance = "Photographs are separate reference moments. They do not establish current people, clothing, actions or service.";
 const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
 function resolve(name:string, floor?:string){
+  if(floor) floor=({"lower ground":"lower-basement","lower basement":"lower-basement","b2":"lower-basement","club alex":"upper-basement","upper basement":"upper-basement","b1":"upper-basement"} as Record<string,string>)[key(floor)]??floor;
   const pieces=name.split("/");
   if (pieces.length>1) {
     if (floor && floor!==pieces[0]) throw Error("Conflicting floor identifiers.");

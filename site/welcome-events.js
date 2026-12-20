@@ -9,7 +9,7 @@
  const rows=AlburyCSV.parse(text);
  if(rows.some(e=>!e.title||!valid(e.start_date)||!valid(e.end_date)||e.end_date<e.start_date))throw Error('Invalid event data.');
  function render(date=story?.date ?? (valid(requested)?requested:'2025-08-11')){
- const ongoing=rows.filter(e=>e.start_date<=date&&e.end_date>=date).sort((a,b)=>a.end_date.localeCompare(b.end_date)||a.title.localeCompare(b.title)).slice(0,1);
+ const ongoing=rows.filter(e=>e.start_date<=date&&e.end_date>=date&&!(e.excluded||'').split('|').includes(date)).sort((a,b)=>a.end_date.localeCompare(b.end_date)||a.title.localeCompare(b.title)).slice(0,1);
  const upcoming=rows.filter(e=>e.start_date>date).sort((a,b)=>a.start_date.localeCompare(b.start_date)||a.title.localeCompare(b.title)).slice(0,3-ongoing.length);
  const events=[...ongoing,...upcoming];
  const content=events.length?'<div class="welcome-event-list">'+events.map(e=>`<article class="welcome-event"><span class="event-kicker">${esc(e.category)}${e.start_date<date?' · Under way':''}</span><h3>${esc(e.title)}</h3><time datetime="${e.start_date}">${label(e.start_date)}${e.start_date!==e.end_date?'–'+label(e.end_date):''}</time><p>${esc(e.location)}</p><p>${esc(e.description)}</p><a href="ALBURY_LONDON_CALENDAR.html?month=${e.start_date.slice(0,7)}&amp;q=${encodeURIComponent(e.title)}">Details &amp; dates →</a></article>`).join('')+'</div>':'<p>No upcoming events remain in this calendar. <a href="ALBURY_LONDON_CALENDAR.html?month=all">Browse the full year →</a></p>';

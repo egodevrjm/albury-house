@@ -120,6 +120,20 @@ const culinary = culinarySource as unknown as {
   serviceRoster: string[];
   asOf: string;
 };
+const life = requireJson("../site/data/public/life.json") as Collection[];
+const daily = requireJson("../site/data/public/house-days.json") as Record<string, Record<string,string> & {cover:Record<string,string>}>;
+const lifeByCode = new Map(life.flatMap(group => group.rooms.map(item => [String(item.code),item] as const)));
+export function getHouseDay(date:string) {
+  isoDate(date);
+  const d=daily[date];
+  if(!d)return {date,covered:false};
+  const {cover,...choices}=d;
+  return {date,covered:true,cover,confirmedEvents:[],notice:"Usual cover and suggestions only. No booking, duty attendance, guest presence, order, screening or release of a reserve bottle is implied. Confirm with the household.",
+    suggestions:Object.fromEntries(Object.entries(choices).map(([key,code])=>{
+      const item=lifeByCode.get(code)!;
+      return [key,{code,title:item.title,description:item.description,setting:item.setting,page:PUBLIC_BASE_URL+"/"+item.page}];
+    }))};
+}
 const guestCollection = requireJson("../site/data/public/guest-collection.json") as Collection;
 const guestRegister = requireJson("../site/data/public/guest-register.json") as Collection;
 const guestPieces: Dict[] = guestRegister.rooms.map(item => ({
@@ -291,7 +305,11 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
   };
   for (const asset of assets) add(asset, "asset");
   for (const room of rooms) for (const view of room.views) add(view, "room", view.title, view.description);
-  for (const item of items) add(item, "collection", item.title, item.description);
+  for (const item of items) {
+    if (String(item.id).startsWith("life-")) {
+      if(String(item.path).startsWith("images/life/")) add({...item,id:item.image_id}, "collection", item.title, item.visible_details);
+    } else add(item, "collection", item.title, item.description);
+  }
   for (const item of Object.values(culinary.media)) add(item, "culinary", item.title, item.description);
   for (const dish of Object.values(diningCalendar.dishes)) {
     add({ ...dish, id: "menu-" + dish.id.toLowerCase() }, "culinary", dish.name, dish.imageAlt + " · " + dish.photoSeason);
@@ -317,6 +335,7 @@ function buildCatalogue(sections: TourSection[], collections: Collection[]) {
   const food = createFoodCatalogue(collections, baseCollections);
   const publicCollections = collections.map(collection => food.collections.find(item => item.id === collection.id) ?? collection);
   publicCollections.unshift(guestCollection, guestRegister);
+  publicCollections.push(...life);
   const items = collectionItems(publicCollections);
   return { sections, rooms, collections: publicCollections, items, food, images: imageRecords(rooms, items, food) };
 }
@@ -635,6 +654,8 @@ export function searchImages(input: { query?: string; kind?: string; offset?: nu
 export function getImage(idOrPath: string): Dict | undefined {
   const exact = (p: Dict) => p.id === idOrPath || p.path === idOrPath;
   const titled = (p: Dict) => normalize(p.title) === normalize(idOrPath);
+  const lifeEntry=lifeByCode.get(idOrPath.toUpperCase()) ?? [...lifeByCode.values()].find(row=>row.path?.startsWith("images/life/")&&(row.image_id===idOrPath||row.path===idOrPath));
+  if(lifeEntry?.path)return {...lifeEntry,id:lifeEntry.image_id,description:lifeEntry.visible_details,url:imageUrl(lifeEntry.path),kind:"collection"};
   const entry = guestPieces.find(piece => piece.image_id === idOrPath || piece.code === idOrPath.toUpperCase());
   if (entry) return entry;
   const guest = guestPhotos.find(photo => photo.image_id === idOrPath);
@@ -650,7 +671,7 @@ export function getImage(idOrPath: string): Dict | undefined {
 
 export function eventsForDate(date: string, category?: string) {
   isoDate(date);
-  return events.filter((event) => String(event.start_date) <= date && String(event.end_date) >= date && (!category || normalize(event.category) === normalize(category)));
+  return events.filter((event) => String(event.start_date) <= date && String(event.end_date) >= date && !String(event.excluded ?? "").split("|").includes(date) && (!category || normalize(event.category) === normalize(category)));
 }
 
 export function listEvents(input: { startDate: string; endDate?: string; category?: string; query?: string; offset?: number; limit?: number }) {
@@ -658,7 +679,7 @@ export function listEvents(input: { startDate: string; endDate?: string; categor
   const endDate = input.endDate ?? input.startDate;
   isoDate(endDate);
   if (endDate < input.startDate) throw new Error("endDate must be on or after startDate.");
-  const filtered = events.filter((event) => String(event.start_date) <= endDate && String(event.end_date) >= input.startDate && (!input.category || normalize(event.category) === normalize(input.category)) && matches(event, input.query));
+  const filtered = events.filter((event) => String(event.start_date) <= endDate && String(event.end_date) >= input.startDate && (input.startDate !== endDate || !String(event.excluded ?? "").split("|").includes(endDate)) && (!input.category || normalize(event.category) === normalize(input.category)) && matches(event, input.query));
   return { startDate: input.startDate, endDate, ...paginate(filtered, input.offset, input.limit) };
 }
 
@@ -678,7 +699,7 @@ export function getForecast(date: string) {
 }
 
 export function getDateContext(date: string) {
-  return { date, menu: getMenuForDate(date), events: eventsForDate(date), weather: weatherByDate.has(date) ? getForecast(date) : null, weatherCoverage: { ...weather.coverage }, isStoryOpeningDate: date === STORY_DATE };
+  return { date, house: getHouseDay(date), menu: getMenuForDate(date), events: eventsForDate(date), weather: weatherByDate.has(date) ? getForecast(date) : null, weatherCoverage: { ...weather.coverage }, isStoryOpeningDate: date === STORY_DATE };
 }
 
 export function searchAlbury(input: { query: string; domains?: string[]; limit?: number }, roomSource: Dict[] = currentCatalogue().rooms) {
@@ -688,7 +709,7 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
-  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, text: item.description, artist: item.artist, location: item.location })));
+  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, artist: item.artist, location: item.location })));
   if (domains.has("food")) records.push(...Object.values(culinary.media).map((item) => ({ domain: "food", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.productionNotes ?? ""}` })));
   if (domains.has("hospitality")) records.push(...hospitality.collections.map((item) => ({ domain: "hospitality", id: item.id, title: item.title, text: text(item) })));
   if (domains.has("events")) records.push(...events.map((item) => ({ domain: "events", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.location ?? ""}. ${item.description ?? ""}`, startDate: item.start_date, endDate: item.end_date })));

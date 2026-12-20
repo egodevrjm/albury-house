@@ -2,7 +2,7 @@ window.AlburyStoryDate = (() => {
   const opening = window.ALBURY_CONTENT?.house?.storyDate ?? '2025-08-11';
   const key = 'albury-story-date';
   const datePages = new Set(['ALBURY_WELCOME.html', 'ALBURY_CULINARY_MENU.html', 'ALBURY_WEEKLY_MENUS.html',
-    'ALBURY_WEATHER.html', 'ALBURY_LONDON_CALENDAR.html', 'ALBURY_GUEST_COLLECTION.html', 'ALBURY_YOUR_STAY.html', 'ALBURY_GIFTS.html', 'ALBURY_KITCHEN_LIBRARY.html', 'ALBURY_PANTRY_ITEMS.html']);
+    'ALBURY_WEATHER.html', 'ALBURY_LONDON_CALENDAR.html', 'ALBURY_GUEST_COLLECTION.html', 'ALBURY_YOUR_STAY.html', 'ALBURY_GIFTS.html', 'ALBURY_KITCHEN_LIBRARY.html', 'ALBURY_PANTRY_ITEMS.html', ...window.ALBURY_CONTENT.pages.pages.filter(p=>["music","studio","cellar","spa","club","cinema","library","garden","entertaining","household","neighbourhood","runs","search"].includes(p.id)).map(p=>p.href)]);
   const subscribers = new Set();
   const valid = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) &&
     new Date(value + 'T00:00:00Z').toISOString().slice(0, 10) === value;
@@ -62,10 +62,10 @@ const navigation=content.navigation;
 const activeId=navigation.activePageAliases[current?.id]||current?.id;
 const house=navigation.house.map(id=>pages.get(id));
 const groups=[['stay','Your stay',navigation.stay],['food','Food & Drink',navigation.food],
-  ['house','The house',house],['london','London',navigation.london]];
+  ['life','Life at Albury',navigation.life],['house','The house',house],['london','London',navigation.london]];
 const bar=document.createElement('div');bar.className='albury-bar';
 const sectionGroup=([kind,name,items])=>`<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
-bar.innerHTML=`<a class="albury-wordmark" aria-label="Albury home" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${groups.map(sectionGroup).join('')}</nav>
+bar.innerHTML=`<a class="albury-wordmark" aria-label="Albury home" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${groups.map(sectionGroup).join('')}</nav><a class="albury-find" aria-label="Search Albury" title="Search Albury" href="ALBURY_SEARCH.html"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></a>
 <details class="albury-house-menu albury-story-date"><summary><span>Date</span> <time></time></summary>
 <div class="albury-date-panel"><label>Choose a date<input type="date" required></label><button type="button">Reset date</button></div></details>`;
 if(inArchive) for(const link of bar.querySelectorAll('a[href]')) {
@@ -116,6 +116,10 @@ document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const
 function currentDestination(){
   const hash=location.hash.replace(/^#\/?(?:guide\/|collections\/)?/,'').replace(/^guide-/,'');
   const {stay,food,london}=navigation;
+  for(const kind of ['life','food','london']){
+    const direct=navigation[kind].find(i=>i.href===page)
+    if(direct&&['music','studio','club','cinema','spa','library','garden','entertaining','cellar','neighbourhood','runs'].includes(activeId))return [kind,direct]
+  }
   if(activeId==='your-stay')return ['stay',stay.find(i=>i.href===page+'#'+hash)];
   if(activeId==='house-guide'){
     if(/^staff(?:-|$)/.test(hash))return ['stay',stay.find(i=>i.href.endsWith('#staff'))];
@@ -124,7 +128,7 @@ function currentDestination(){
   if(activeId==='guest-collection'||activeId==='gifts')return ['stay',stay.find(i=>i.href===page)];
   if(activeId==='london-calendar'){
     const month=new URLSearchParams(location.search).get('month');
-    return ['london',london[month&&month!=='story'?1:0]];
+    return ['london',london.find(i=>i.href===page+(month&&month!=='story'?'?month=all':''))];
   }
   if(activeId==='weather')return ['london',london.find(i=>i.href===page)];
   if(activeId==='weekly-menus')return ['food',food.find(i=>i.href===page)];

@@ -12,8 +12,8 @@ const literalRewrites = new Map(
       && /^\/(?:images|site)\/[\w./%-]+$/.test(destination))
     .map(({ source, destination }) => [source.slice(1), destination.slice(1)]),
 );
-const imagePath = /(?:images\/albury[^\s"'<>),}\\#?]+|site\/(?:diagrams|identity)\/[^\s"'<>),}\\#?]+)\.(?:avif|gif|jpe?g|png|svg|webp)(?=[\s"'<>),}\\#?]|$)/gi;
-const managedImage = /^images\/albury\/managed\/[a-f0-9]{64}\.webp$/;
+const imagePath = /(?:images\/(?:albury|life)[^\s"'<>),}\\#?]+|site\/(?:diagrams|identity)\/[^\s"'<>),}\\#?]+)\.(?:avif|gif|jpe?g|png|svg|webp)(?=[\s"'<>),}\\#?]|$)/gi;
+const managedImage = /^images\/(?:albury|life)\/managed\/[a-f0-9]{64}\.webp$/;
 
 function addReference(path, source) {
   if (!references.has(path)) references.set(path, new Set());

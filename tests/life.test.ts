@@ -1,0 +1,52 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import test from "node:test";
+import {getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listCollectionItems,eventsForDate} from "../lib/albury-data.js";
+import {roomVisual} from "../lib/visuals.js";
+import {mcpWebHandler} from "../api/mcp.js";
+
+test("B2 is the spa including legacy queries. Club Alex stays on B1",()=>{
+ for(const query of ["B2","Lower Ground","Lower Basement"])assert.equal(getFloor(query)?.id,"lower-basement");
+ for(const query of ["B1","Upper Basement","Club Alex"])assert.equal(getFloor(query)?.id,"upper-basement");
+ assert.ok(roomVisual({room_id:"pool",floor_id:"Lower Ground",detail:"brief"}));
+});
+test("each section, code, entry and photograph can be retrieved",()=>{
+ const life=JSON.parse(readFileSync("site/data/public/life.json","utf8"));
+ const seen=new Set<string>();
+ for(const group of life){
+   const html=readFileSync(group.file,"utf8");
+   assert.equal(listCollectionItems({collectionId:group.id}).total,group.rooms.length);
+   for(const r of group.rooms){
+     assert.ok(!seen.has(r.code));seen.add(r.code);
+     assert.equal(getCollectionItem(r.code)?.title,r.title,r.code);
+     assert.ok(html.includes('id="'+r.code+'"'));
+     if(r.path){
+       assert.ok(html.includes(r.path));
+       assert.equal(getImage(r.code)?.visible_details,r.visible_details);
+       if(r.path.startsWith("images/life/"))assert.equal(getImage(r.image_id)?.path,r.path);
+     }
+   }
+ }
+ assert.equal([...seen].filter(id=>/^C\d+$/.test(id)).length,78);
+ assert.equal(listCollectionItems({collectionId:"guest-register"}).total,95);
+ assert.equal(getCollectionItem("HF21")?.quantity,72);
+});
+test("calendar, kitchen and daily suggestions agree without making bookings",()=>{
+ const days=JSON.parse(readFileSync("site/data/public/house-days.json","utf8"));
+ assert.equal(Object.keys(days).length,508);
+ for(const date of Object.keys(days)){
+   const day=getDateContext(date);
+   assert.ok(day.menu.covered&&day.weather&&day.house.covered,date);
+   assert.equal(day.house.cover?.kitchen,day.menu.kitchenLead,date);
+   assert.deepEqual(day.house.confirmedEvents,[]);
+ }
+ assert.equal(getHouseDay("2027-01-01").covered,false);
+ assert.equal(eventsForDate("2026-12-25").some(e=>e.title==="Christmas at Kew"),false);
+ assert.ok(eventsForDate("2026-12-24").some(e=>e.title==="Christmas at Kew"));
+});
+test("read-only MCP exposes the new house day",async()=>{
+ const res=await mcpWebHandler(new Request("http://localhost/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:41,method:"tools/call",params:{name:"get_house_day",arguments:{date:"2026-12-20"}}})}));
+ const raw=await res.text();
+ assert.match(raw,/suggestions/);
+ assert.match(raw,/Élodie/);
+});

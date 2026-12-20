@@ -18,7 +18,7 @@ test("daily and weekly pages share the complete dated MCP menu", async () => {
   vm.runInContext(readFileSync("site/menu-rotation.js", "utf8"), context);
   const browser = context.AlburyMenus;
   await browser.ready;
-  assert.equal(calendar.days.length, 184);
+  assert.equal(calendar.days.length, 508);
   assert.equal(Object.keys(calendar.dishes).length, 96);
   for (const dish of Object.values(calendar.dishes) as { path: string }[]) {
     const photo = readFileSync(dish.path);
@@ -46,11 +46,11 @@ test("daily and weekly pages share the complete dated MCP menu", async () => {
     assert.equal((mcp.meals[2].vegan as { description: string }).description, page.veganDinner.description);
     assert.deepEqual(mcp.snackOptions.map(choice => choice.description), page.snackOptions.map((choice: { description: string }) => choice.description));
   }
-  const lastWeek = browser.week("2026-02-10");
-  assert.equal(lastWeek[1][3].date, "2026-02-10");
-  assert.equal(lastWeek[2][3].covered, false);
-  assert.deepEqual(getMenuRange("2026-02-09", 3).menus.map(menu => menu.covered), [true, true, false]);
-  for (const date of ["2025-08-10", "2026-02-11"]) {
+  const lastWeek = browser.week("2026-12-31");
+  assert.equal(lastWeek[3][3].date, "2026-12-31");
+  assert.equal(lastWeek[4][3].covered, false);
+  assert.deepEqual(getMenuRange("2026-12-30", 3).menus.map(menu => menu.covered), [true, true, false]);
+  for (const date of ["2025-08-10", "2027-01-01"]) {
     assert.equal(getMenuForDate(date).covered, false);
     assert.deepEqual(getMenuForDate(date).meals, []);
     assert.equal(browser.forDate(date).rows.length, 0);

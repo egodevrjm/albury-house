@@ -11,7 +11,8 @@
     "cedars",
     "art",
     "alex-around-albury",
-    "house-at-work"
+    "house-at-work",
+    "household"
   ],
   "services": [],
   "activePageAliases": {
@@ -37,6 +38,10 @@
     {
       "label": "Drinks & bar",
       "href": "ALBURY_CULINARY_MENU.html#drinks"
+    },
+    {
+      "label": "The cellar",
+      "href": "ALBURY_CELLAR.html"
     },
     {
       "label": "The pantry",
@@ -75,6 +80,10 @@
   ],
   "london": [
     {
+      "label": "Around Albury",
+      "href": "ALBURY_NEIGHBOURHOOD.html"
+    },
+    {
       "label": "What’s on",
       "href": "ALBURY_LONDON_CALENDAR.html"
     },
@@ -85,6 +94,44 @@
     {
       "label": "Weather",
       "href": "ALBURY_WEATHER.html"
+    },
+    {
+      "label": "Running routes",
+      "href": "ALBURY_RUNS.html"
+    }
+  ],
+  "life": [
+    {
+      "label": "Music at Albury",
+      "href": "ALBURY_MUSIC.html"
+    },
+    {
+      "label": "Studio Albury",
+      "href": "ALBURY_STUDIO.html"
+    },
+    {
+      "label": "Club Alex",
+      "href": "ALBURY_CLUB.html"
+    },
+    {
+      "label": "The cinema",
+      "href": "ALBURY_CINEMA.html"
+    },
+    {
+      "label": "The spa & gym",
+      "href": "ALBURY_SPA.html"
+    },
+    {
+      "label": "The library",
+      "href": "ALBURY_LIBRARY.html"
+    },
+    {
+      "label": "The garden",
+      "href": "ALBURY_GARDEN.html"
+    },
+    {
+      "label": "Entertaining",
+      "href": "ALBURY_ENTERTAINING.html"
     }
   ]
 }

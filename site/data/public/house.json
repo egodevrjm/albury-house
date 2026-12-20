@@ -58,6 +58,8 @@
       "kind": "floor",
       "aliases": [
         "Lower Basement",
+        "Lower Ground",
+        "B2",
         "LB -2"
       ],
       "roomCount": 13
@@ -71,7 +73,8 @@
       "kind": "floor",
       "aliases": [
         "Upper Basement",
-        "Lower Ground"
+        "B1",
+        "UB -1"
       ],
       "roomCount": 18,
       "description": "Club Alex, the cinema, tasting room and listening lounge occupy the guest side. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."

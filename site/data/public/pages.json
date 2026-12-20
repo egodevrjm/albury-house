@@ -105,6 +105,71 @@
       "id": "guest-collection",
       "label": "The guest collection",
       "href": "ALBURY_GUEST_COLLECTION.html"
+    },
+    {
+      "id": "music",
+      "label": "Music at Albury",
+      "href": "ALBURY_MUSIC.html"
+    },
+    {
+      "id": "studio",
+      "label": "Studio Albury",
+      "href": "ALBURY_STUDIO.html"
+    },
+    {
+      "id": "cellar",
+      "label": "The cellar",
+      "href": "ALBURY_CELLAR.html"
+    },
+    {
+      "id": "spa",
+      "label": "The spa & gym",
+      "href": "ALBURY_SPA.html"
+    },
+    {
+      "id": "club",
+      "label": "Club Alex",
+      "href": "ALBURY_CLUB.html"
+    },
+    {
+      "id": "cinema",
+      "label": "The cinema",
+      "href": "ALBURY_CINEMA.html"
+    },
+    {
+      "id": "library",
+      "label": "The library",
+      "href": "ALBURY_LIBRARY.html"
+    },
+    {
+      "id": "garden",
+      "label": "The garden",
+      "href": "ALBURY_GARDEN.html"
+    },
+    {
+      "id": "entertaining",
+      "label": "Entertaining",
+      "href": "ALBURY_ENTERTAINING.html"
+    },
+    {
+      "id": "household",
+      "label": "Working together",
+      "href": "ALBURY_HOUSEHOLD.html"
+    },
+    {
+      "id": "neighbourhood",
+      "label": "Around Albury",
+      "href": "ALBURY_NEIGHBOURHOOD.html"
+    },
+    {
+      "id": "runs",
+      "label": "Running from Albury",
+      "href": "ALBURY_RUNS.html"
+    },
+    {
+      "id": "search",
+      "label": "Find at Albury",
+      "href": "ALBURY_SEARCH.html"
     }
   ]
 }

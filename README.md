@@ -5,7 +5,7 @@ The deployed project contains the Albury House visitor site, a public MCP refere
 - Website: <https://albury-house.vercel.app/ALBURY_WELCOME.html>
 - MCP endpoint: <https://albury-house.vercel.app/mcp>
 
-The MCP covers the house and its rooms, household staff, external partners, menus resolved against a date, the complete P01–P47 pantry, house collections, guest provision, image retrieval, and dated London events. The dated kitchen calendar covers 11 August 2025 through 10 February 2026.
+The MCP covers the house and its rooms, household staff, external partners, menus resolved against a date, the complete P01–P47 pantry, house collections, guest provision, image retrieval, and dated London events. The dated kitchen calendar covers 11 August 2025 through 31 December 2026.
 
 The public Albury House website: guest welcome, house guide, interactive Walk Albury maps, room tour, collections, house identity, kitchen and front of house, weekly menus, London calendar and authored story weather.
 
@@ -36,13 +36,13 @@ Walk Albury is available at `/ALBURY_WALK.html`. It links 117 current spaces acr
 
 ## Weather by story date
 
-`get_forecast({"date":"2025-08-11"})` returns the supplied daily London weather, including condition, high/low °C and °F, precipitation mm/chance %, wind mph, provenance and date coverage. It covers 396 days, 1 August 2025–31 August 2026 inclusive. Invalid calendar dates and uncovered dates return errors; there is no extrapolation. This is authored story weather.
+`get_forecast({"date":"2025-08-11"})` returns the supplied daily London weather, including condition, high/low °C and °F, precipitation mm/chance %, wind mph, provenance and date coverage. It covers 518 days, 1 August 2025–31 December 2026 inclusive. Invalid calendar dates and uncovered dates return errors; there is no extrapolation. This is authored story weather.
 
 `get_date_context` also includes `weather` (or null outside coverage) alongside menus and events. The MCP reads generated `site/data/public/weather.json`; its source is `aw_v45/content/schedules/weather.csv`. Rebuild via `python3 aw_v45/site/build_content.py`, then copy the generated weather JSON, CSV and browser fallback together with the weather UI files into this deployment. The public weather page and Welcome panel share that CSV.
 
 ## Dated menus and special occasions
 
-The daily page, weekly page and MCP share `site/data/public/dining-calendar.json`, drawn from the six-month menu workbook. From 11 August 2025 through 10 February 2026, each date has breakfast provision, lunch and dinner, vegan options and snacks, with puddings and guest service where scheduled. The house dishes gallery includes 96 individual photographs showing late-summer plating and each dish’s autumn and winter variations.
+The daily page, weekly page and MCP share `site/data/public/dining-calendar.json`, drawn from the original workbook and subsequent seasonal menus. From 11 August 2025 through 31 December 2026, each date has breakfast provision, lunch and dinner, vegan options and snacks, with puddings and guest service where scheduled. The house dishes gallery includes 96 individual photographs showing late-summer plating and each dish’s autumn and winter variations.
 
 Use `get_menu_for_date` for one day and `get_menu_range` for a span of dates. Uncovered dates report `covered: false` with an empty regular menu. Six optional occasion menus in `site/data/public/special-menus.json` remain available through `list_special_menus` and `get_special_menu`. Supplying `special_menu_id` to `get_menu_for_date` selects the designated lunch or dinner.
 

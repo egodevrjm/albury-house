@@ -53,9 +53,9 @@ test("all food destinations are discoverable and gifts have one destination", ()
   assert.equal(foodGift, undefined);
   assert.equal(stayGift.href, "ALBURY_GIFTS.html");
   assert.ok(![...destinations].some(href=>String(href).startsWith("ALBURY_GIFTS.html")));
-  assert.deepEqual(navigation.house, ["house-guide","room-tour","cedars","art","alex-around-albury","house-at-work"]);
+  assert.deepEqual(navigation.house, ["house-guide","room-tour","cedars","art","alex-around-albury","house-at-work","household"]);
   assert.equal(navigation.primary.length + navigation.services.length,0);
-  assert.deepEqual(navigation.london.map((item: {label:string})=>item.label),["What’s on","Calendar","Weather"]);
+  assert.deepEqual(navigation.london.map((item: {label:string})=>item.label),["Around Albury","What’s on","Calendar","Weather","Running routes"]);
   assert.match(source("ALBURY_ART.html"), /data-collection="art"/);
   assert.ok(source("ALBURY_HOUSE_TOUR.html").includes("ALBURY_WALK.html#/raised-ground"));
   assert.ok(source("ALBURY_HOUSE_GUIDE.html").includes("ALBURY_WALK.html#/raised-ground"));
@@ -88,9 +88,9 @@ test("story date follows the kitchen selection to weekly menus, weather and even
   weather.run("weather");
   await new Promise(resolve => setImmediate(resolve));
   assert.match(weather.element("#weather-content").innerHTML, /Sunday, 16 November 2025/);
-  weather.story.set("2026-09-01");
+  weather.story.set("2027-01-01");
   assert.match(weather.element("#weather-content").innerHTML, /No daily weather is published/);
-  assert.equal(weather.element("#weather-date").value, "2026-09-01");
+  assert.equal(weather.element("#weather-date").value, "2027-01-01");
 
   const events = browser("/ALBURY_LONDON_CALENDAR.html?date=" + selected, storage);
   events.run("calendar");
