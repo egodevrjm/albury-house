@@ -14,15 +14,20 @@ if(search){
   const shelves=Array.from(document.querySelectorAll('section.shelf'),s=>[s,Array.from(s.querySelectorAll('article'),a=>[a,clean(a.textContent)])]);
   let index,limit=30;
   function draw(){
-    const terms=clean(search.value).split(/\s+/);
+    const query=clean(search.value);
+    const exactCode=/^[a-z]{1,4}\d{2,3}$/.test(query);
+    const terms=query.split(/\s+/);
     const match=s=>terms.every(t=>s.includes(t));
     let n=0;
     if(output){
       if(!index)return;
-      const hits=index.filter(([title,text,url,group,key])=>(!filter.value||filter.value===group)&&match(key)).sort((a,b)=>Number(clean(b[0]).includes(clean(search.value)))-Number(clean(a[0]).includes(clean(search.value))));
+      const hits=index.filter(([title,text,url,group,key])=>(!filter.value||filter.value===group)&&(exactCode?clean(text.split(" · ")[0])===query:match(key))).sort((a,b)=>Number(clean(b[0]).includes(query))-Number(clean(a[0]).includes(query)));
       n=hits.length;output.replaceChildren();
       for(const [title,text,url,group] of hits.slice(0,limit)){
-        const a=anchor('',url),label=document.createElement('span'),h=document.createElement('h3'),p=document.createElement('p');
+        const target=new URL(url,location.href);
+        if(group==='Dishes')target.searchParams.set('dish',title);
+        if(group==='London events')target.searchParams.set('q',title);
+        const a=anchor('',target.href),label=document.createElement('span'),h=document.createElement('h3'),p=document.createElement('p');
         label.className='kicker';label.textContent=group;h.textContent=title+' ↗';p.textContent=text.length>155?text.slice(0,153)+'…':text;
         a.append(label,h,p);output.append(a);
       }
@@ -31,7 +36,7 @@ if(search){
       for(const [s,articles] of shelves){
         let before=n;
         for(const [a,key] of articles){
-          a.hidden=!!(filter.value&&filter.value!==s.dataset.shelf)||!match(s.dataset.shelf.toLowerCase()+' '+key);
+          a.hidden=!!(filter.value&&filter.value!==s.dataset.shelf)||(exactCode?clean(a.id)!==query:!match(clean(s.dataset.shelf)+' '+key));
           if(!a.hidden)n++;
         }
         s.hidden=before===n;

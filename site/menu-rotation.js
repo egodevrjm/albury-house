@@ -96,7 +96,7 @@ window.AlburyMenus = (() => {
   api.repertoire = () => {
     const groups = {};
     for (const dish of Object.values(data.dishes)) (groups[dish.category] ??= []).push(dish);
-    return `<section><h2>House dishes</h2><p class="intro">Look up a dish or ingredient. The photographs show late-summer plating. Open Seasonal versions to see what changes in autumn and winter.</p><label class="lookup">Search the dishes<input id="dish-query" type="search" placeholder="Try hake, tarragon or pears"></label><p role="status" id="dish-count"></p>
+    return `<section><h2>House dishes</h2><p class="intro">Look up a dish or ingredient. The photographs show late-summer plating. Open Seasonal versions to see how each dish changes through the year.</p><label class="lookup">Search the dishes<input id="dish-query" type="search" placeholder="Try hake, tarragon or pears"></label><p role="status" id="dish-count"></p>
       <nav class="dish-category-links" aria-label="Dish categories">${Object.keys(groups).map(group => `<a href="#repertoire" data-dish-group="${esc(group)}">${esc(group)}</a>`).join("")}</nav>
       ${Object.entries(groups).map(([group, dishes]) => `<section class="dish-repertoire-section" data-dish-section="${esc(group)}">
         <h3>${esc(group)}</h3><div class="dish-repertoire-grid">${dishes.map(dish => `<article class="panel dish-card">
@@ -113,6 +113,7 @@ window.AlburyMenus = (() => {
     renderPage = render;
     const search = document.querySelector('#dish-query');
     if(search){
+      search.value=new URLSearchParams(location.search).get('dish')||'';
       search.oninput=()=>{
         const terms=search.value.toLowerCase().trim().split(/\s+/);
         let n=0;
