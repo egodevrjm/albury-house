@@ -143,7 +143,8 @@
         "sent gifts",
         "courier gifts",
         "postal gifts",
-        "personal gifts"
+        "personal gifts",
+        "F10"
       ],
       "ownership": "The recipient keeps all presentation containers, objects and contents.",
       "deliveryMethods": [
@@ -177,7 +178,94 @@
         "Four brown-butter oat biscuits",
         "Four black-cherry thumbprints using P05, with Hatfield Original credited"
       ],
-      "assortmentNote": "Sixteen is the illustrated packing example, not a compulsory count. Oat biscuits and thumbprints acquire no new P numbers. Madeleines, financiers and brownies remain fresh plated provision."
+      "assortmentNote": "Every gift tin holds sixteen biscuits in one layer, four each of four different varieties. The photograph shows the house four. Guests may choose any four from Bethan’s wider repertoire or leave the choice to her. For a gift going out, the household can specify the four or ask Bethan to select for the recipient and journey. Confirm the bake, ingredients, dietary needs and suitability for travel before packing. No standing stock or dispatch is implied. The guest-lounge tin is separate. Madeleines, financiers and brownies stay on the fresh plate.",
+      "biscuitCount": 16,
+      "varietyCount": 4,
+      "perVariety": 4,
+      "houseFour": [
+        "butter-shortbread",
+        "chocolate-sables",
+        "brown-butter-oat",
+        "black-cherry-thumbprints"
+      ],
+      "biscuitChoices": [
+        {
+          "id": "butter-shortbread",
+          "name": "Butter shortbread",
+          "description": "Thick fingers with a little sugar on top.",
+          "pantryId": "P21",
+          "image": "images/albury-culinary/signature-bakes/butter-shortbread.webp"
+        },
+        {
+          "id": "chocolate-sables",
+          "name": "Dark chocolate & sea salt",
+          "description": "A dark cocoa sablé finished with flakes of sea salt.",
+          "pantryId": "P22",
+          "image": "images/albury-culinary/signature-bakes/chocolate-sables.webp"
+        },
+        {
+          "id": "brown-butter-oat",
+          "name": "Brown-butter oats",
+          "description": "A crisp edge and the toasty flavour of browned butter.",
+          "image": "images/albury-culinary/signature-bakes/brown-butter-oat.webp"
+        },
+        {
+          "id": "black-cherry-thumbprints",
+          "name": "Black-cherry thumbprints",
+          "description": "Butter biscuits filled with black cherry confiture. Contains bourbon.",
+          "pantryId": "P05",
+          "image": "images/albury-culinary/signature-bakes/black-cherry-thumbprints.webp"
+        },
+        {
+          "id": "lemon-verbena",
+          "name": "Lemon & verbena rounds",
+          "description": "A little chopped lemon verbena in a fine, buttery crumb.",
+          "image": "images/albury-gifts/biscuits/lemon-verbena.webp"
+        },
+        {
+          "id": "stem-ginger",
+          "name": "Stem ginger snaps",
+          "description": "Crackled tops, dark syrup and small pieces of stem ginger.",
+          "image": "images/albury-gifts/biscuits/stem-ginger.webp"
+        },
+        {
+          "id": "pistachio-orange",
+          "name": "Pistachio & orange cantucci",
+          "description": "Twice baked with whole pistachios and orange zest.",
+          "image": "images/albury-gifts/biscuits/pistachio-orange.webp"
+        },
+        {
+          "id": "chocolate-hazelnut",
+          "name": "Chocolate & hazelnut",
+          "description": "Dark chocolate biscuits with roughly chopped toasted hazelnuts.",
+          "image": "images/albury-gifts/biscuits/chocolate-hazelnut.webp"
+        },
+        {
+          "id": "raspberry",
+          "name": "Raspberry windows",
+          "description": "Two fluted rounds with house raspberry confiture in the middle.",
+          "pantryId": "P03",
+          "image": "images/albury-gifts/biscuits/raspberry.webp"
+        },
+        {
+          "id": "earl-grey",
+          "name": "Earl Grey sablés",
+          "description": "Finely ground tea leaves and a rim of crunchy sugar.",
+          "image": "images/albury-gifts/biscuits/earl-grey.webp"
+        },
+        {
+          "id": "florentine",
+          "name": "Almond Florentines",
+          "description": "Flaked almonds and candied fruit with dark chocolate underneath.",
+          "image": "images/albury-gifts/biscuits/florentine.webp"
+        },
+        {
+          "id": "currant",
+          "name": "Currant fingers",
+          "description": "A buttery shortbread with currants and a little mixed spice.",
+          "image": "images/albury-gifts/biscuits/currant.webp"
+        }
+      ]
     },
     {
       "category": "sent-gifts",

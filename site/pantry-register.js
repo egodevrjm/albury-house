@@ -24,7 +24,7 @@ window.AlburyShelves = (() => {
   function bakingSections(food){
     const lines = [
       ['Morning', 'Bread & pastries', ['Bread','Morning pastries']],
-      ['Biscuits', 'The biscuit tin', ['Biscuits']],
+      ['Biscuits', 'In the guest lounge', ['Biscuits']],
       ['Tea', 'Afternoon tea', ['Cakes & small bakes']],
       ['Savoury', 'With drinks', ['Savoury baking']]
     ];
@@ -85,7 +85,7 @@ window.AlburyShelves = (() => {
         <img loading="lazy" alt="" src="images/albury-gifts/${baking?'albury-bethan-biscuit-tin':'albury-four-jar-sweet-hamper'}.webp">
         <div><p class="larder-kicker">Gifts from Albury</p>
         <h2>${baking?'Bethan’s biscuit tin':'A four-jar hamper'}</h2>
-        <a href="ALBURY_GIFTS.html#${baking?'biscuits':'hampers'}">${baking?'See what goes in the tin':'Choose a hamper'} →</a></div>
+        <a href="ALBURY_GIFTS.html#${baking?'biscuits':'hampers'}">${baking?'Choose four from Bethan’s baking':'Choose a hamper'} →</a></div>
       </aside>
       <dialog aria-labelledby="larder-name" class="larder-dialog">
         <form method="dialog"><button aria-label="Close" class="larder-close">×</button></form>
@@ -147,9 +147,9 @@ window.AlburyShelves = (() => {
               <span class="larder-name">${esc(x.name)}</span>
             </button>${baking?`<p>${esc(x.copy)}</p>`:''}</article>`;
         }).join('');
-        const sub=section.key==='Biscuits'?'Shortbread and chocolate sablés are the regulars. Look out for the oat biscuits and black-cherry thumbprints when Bethan changes the tin.':'';
+        const sub=section.key==='Biscuits'?'Shortbread and chocolate sablés are the regulars. Bethan also bakes oat biscuits and black-cherry thumbprints. For a gift, choose four varieties from her wider selection.':'';
         return `<section id="${baking?'bake':'pantry'}-category-${i+1}">
-          <h2>${esc(section.title)}</h2>${sub?`<p>${sub}</p>`:''}
+          <h2>${esc(section.title)}</h2>${sub?`<p>${sub} <a href="ALBURY_GIFTS.html#biscuits">Fill a tin →</a></p>`:''}
           <div class="larder-grid ${size}">${cards}</div></section>`;
       }).join('');
       status.textContent=baking?'':visible.length+' '+(grouped?(visible.length===1?'group':'groups'):(visible.length===1?'item':'items'));

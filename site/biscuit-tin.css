@@ -1,0 +1,69 @@
+#biscuits{border-top:1px solid #c6bcab;padding-top:32px;margin-top:46px}
+.house-book #biscuits,#F10{scroll-margin-top:18px}
+.tin-cover{display:grid;grid-template-columns:47% 1fr;background:#203b2e;align-items:center}
+.tin-cover .gift-image{height:100%;display:flex;align-items:center;background:#efe9de}
+.tin-cover .gift-image img{aspect-ratio:3/2;object-fit:contain}
+.tin-cover>div{padding:clamp(24px,3.2vw,48px)}
+.house-book .tin-cover h2{font:normal clamp(34px,3.9vw,60px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:8px 0 16px;color:#fffaf2}
+.house-book .tin-cover p{color:#f8f5ee;margin:0;font-size:15px}
+.house-book .tin-cover .lead{font:italic clamp(20px,1.7vw,25px)/1.36 Georgia,serif;margin-bottom:14px}
+.house-book .tin-cover .folio{color:#e6cc97;font-size:11px}
+#tin-builder [hidden],#tin-builder[hidden]{display:none}
+#tin-builder .tin-paired{background:#ece4d3;padding:14px;margin:0;max-width:none;text-align:center}
+.tin-settings{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:25px 0 21px;border-bottom:1px solid #c6bcab}
+.tin-settings fieldset{margin:0;padding:0;min-width:0;border:0}
+.tin-settings legend{font:23px/1.25 Georgia,serif;padding:0;margin-bottom:5px}
+.tin-settings label{font:15px/1.4 system-ui,sans-serif;display:inline-flex;align-items:center;gap:8px;min-height:40px;cursor:pointer;margin-right:21px}
+.tin-settings input{margin:0;accent-color:#642d36;width:18px;height:18px}
+.tin-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 18px}
+.house-book .tin-heading h3,.house-book .tin-house h3{color:#203b2e;font-size:clamp(28px,2.7vw,39px);margin:0}
+.tin-heading button{padding:8px 0;font:14px system-ui,sans-serif;border:none;background:none;color:#642d36;text-decoration:underline;text-underline-offset:4px;margin-left:22px;min-height:42px;cursor:pointer}
+.tin-heading button:disabled{opacity:.5;cursor:default}
+#tin-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}
+#tin-options button{display:flex;position:relative;flex-direction:column;align-items:stretch;color:#203b2e;background:#fffcf6;border:1px solid #ded6c8;padding:0 0 18px;text-align:left;font:14px/1.44 system-ui,sans-serif;cursor:pointer}
+#tin-options button:enabled:hover{border-color:#642d36}
+#tin-options button[aria-pressed=true]{outline:2px solid #203b2e;outline-offset:-2px;background:#e8ede3}
+#tin-options button:focus-visible{outline:3px solid #906126;outline-offset:3px}
+#tin-options button:disabled{cursor:default;background:transparent}
+#tin-options button:disabled img{opacity:.65}
+#tin-options button:disabled b{display:none}
+#tin-options img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+#tin-options strong{font:normal clamp(21px,1.8vw,26px)/1.15 Georgia,serif;letter-spacing:-.015em;margin:16px 15px 8px}
+#tin-options span{margin:0 15px;color:#514d44}
+#tin-options b{position:absolute;top:10px;right:10px;font:22px/32px system-ui,sans-serif;text-align:center;width:32px;border:1px solid #c7bca9;border-radius:50%;background:#fffdf7}
+#tin-options button[aria-pressed=true] b{background:#203b2e;color:white;border-color:#203b2e}
+.house-book .tin-house{padding:24px 0 0}
+.house-book .tin-house p{margin:10px 0 0}
+.house-book #tin-check{margin:24px 0 16px;font-size:14px;max-width:none}
+.tin-summary{display:flex;align-items:center;justify-content:space-between;gap:22px;position:sticky;bottom:0;z-index:3;background:#642d36;color:#fffaf1;padding:18px 25px}
+.tin-summary strong{font:23px/1.2 Georgia,serif}
+.house-book .tin-summary p{color:#fff7e9;font-size:14px;margin:5px 0 0;line-height:1.4;max-width:none}
+#tin-note{flex:none;background:#fffaf1;color:#52232c;border:none;min-height:46px;padding:10px 18px;cursor:pointer;font:600 14px system-ui,sans-serif}
+#tin-note:disabled{background:#ffffff30;color:white;cursor:default}
+#tin-note:enabled:hover{background:#efd8aa}
+.house-book .tin-back{margin:18px 0 0;font-size:14px}
+#tin-options button{scroll-margin-bottom:165px}
+@media(max-width:940px){#tin-options{grid-template-columns:repeat(3,minmax(0,1fr))}.tin-settings label{font-size:14px;margin-right:12px}}
+@media(max-width:720px){
+ #biscuits{padding-top:18px}
+ .tin-cover{display:flex;flex-direction:column}
+ .tin-cover .gift-image{width:100%;height:auto}
+ .tin-cover .gift-image img{max-height:250px}
+ .tin-cover>div{padding:22px}
+ .house-book .tin-cover h2{font-size:33px}
+ .tin-settings{grid-template-columns:1fr;gap:12px;padding:19px 0 12px}
+ .tin-settings legend{font-size:21px}
+ .tin-settings label{margin-right:8px;gap:5px;font-size:14px}
+ .tin-heading{display:block;margin:20px 0 8px}
+ .tin-heading button{margin:0 20px 0 0}
+ #tin-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #tin-options button{font-size:13px;padding-bottom:13px;scroll-margin-bottom:200px}
+ #tin-options strong{font-size:20px;margin:12px 10px 6px;overflow-wrap:anywhere}
+ #tin-options span{margin:0 10px}
+ #tin-options b{top:5px;right:5px;width:26px;font-size:18px;line-height:26px}
+ .tin-summary{display:block;padding:14px;bottom:0}
+ .tin-summary strong{font-size:19px}
+ .house-book .tin-summary p{font-size:12px}
+ #tin-note{width:100%;margin-top:10px}
+}
+@media(max-height:540px){.tin-summary{position:static}}

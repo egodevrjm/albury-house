@@ -1512,17 +1512,31 @@
       "path": "images/albury-gifts/albury-bethan-biscuit-tin.webp",
       "viewSlug": "F10",
       "page": "ALBURY_GIFTS.html#F10",
-      "story": "There are four of each, so nobody has to be polite about the last chocolate sablé. Bethan fills the thumbprints with the house black cherry confiture.",
+      "story": "Choose four different biscuits or leave the selection to Bethan. She packs four of each in a single layer, sixteen in all.",
       "visible_details": "A green rectangular lid with a gold drawing of Albury leans against an open tin. Sixteen biscuits sit on parchment in four groups of four.",
-      "note": "Butter shortbread, dark chocolate and sea salt, brown-butter oats and black cherry thumbprints. The cherry filling contains bourbon.",
-      "description": "A green rectangular lid with a gold drawing of Albury leans against an open tin. Sixteen biscuits sit on parchment in four groups of four. Butter shortbread, dark chocolate and sea salt, brown-butter oats and black cherry thumbprints. The cherry filling contains bourbon.",
+      "note": "For a tin going out, the household can choose four to suit the recipient and the journey. The pictured four include black-cherry thumbprints made with bourbon. Confirm ingredients and availability with the kitchen.",
+      "description": "A green rectangular lid with a gold drawing of Albury leans against an open tin. Sixteen biscuits sit on parchment in four groups of four. Choose four different biscuits or leave the selection to Bethan. She packs four of each in a single layer, sixteen in all. For a tin going out, the household can choose four to suit the recipient and the journey. The pictured four include black-cherry thumbprints made with bourbon. Confirm ingredients and availability with the kitchen.",
       "related": [
         "P21",
         "P22",
         "P05"
       ],
       "provision_id": "gift-biscuit-tin",
-      "format": "Established postal or courier gift with updated presentation"
+      "format": "Established postal or courier gift with updated presentation",
+      "biscuitVarieties": [
+        "Butter shortbread",
+        "Dark chocolate & sea salt",
+        "Brown-butter oats",
+        "Black-cherry thumbprints",
+        "Lemon & verbena rounds",
+        "Stem ginger snaps",
+        "Pistachio & orange cantucci",
+        "Chocolate & hazelnut",
+        "Raspberry windows",
+        "Earl Grey sablés",
+        "Almond Florentines",
+        "Currant fingers"
+      ]
     },
     {
       "id": "albury.gift.f11",

@@ -27,7 +27,7 @@ put(g.file,body+foot)
 }
 for(let p of pages)add(p.label,'Albury House',p.href,'Pages')
 for(let p of pics)add(p.room_name+' · '+p.view,p.floor_name+' · '+p.room_note+' '+p.visible_details,p.tour_url.split('.app/')[1],'Room tour')
-for(let p of json(pub+'guest-register.json').rooms)add(p.title,p.code+' · '+p.description,p.page,'Guest register')
+for(let p of json(pub+'guest-register.json').rooms)add(p.title,p.code+' · '+p.description+(p.biscuitVarieties?' '+p.biscuitVarieties.join(', '):''),p.page,'Guest register')
 for(let p of json(pub+'staff.json').people)add(p.name,p.role+' · '+p.department,'ALBURY_HOUSE_GUIDE.html#staff-'+p.id,'People')
 for(let p of json('mcp-data/pantry-items.json').openingItems)add(p.name,p.id+' · '+p.uses,'ALBURY_PANTRY_ITEMS.html#'+p.id,'Pantry')
 for(let p of json(pub+'collections.json').collections.find(x=>x.id==='art').rooms)add(p.title,p.artist+' · '+p.description,'ALBURY_ART.html#art/'+(p.viewSlug||p.path?.split('/').pop().split('.')[0]||p.id),'Art')
