@@ -289,7 +289,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("search_images", {
     title: "Search Albury images",
-    description: "Search Alex around Albury (alex), house at work (work), house, room, staff, culinary, pantry, hospitality and collection images. For shared photos use guest suite doors, Literary Suites doors or Vinyl Suites doors. Use tour_only true for the 250 current Albury tour photographs with individual visible_details, room notes, access and direct links.",
+    description: "Search Alex around Albury (alex), house at work (work), house, room, staff, culinary, pantry, hospitality and collection images. For shared photos use guest suite doors, Literary Suites doors or Vinyl Suites doors. Use tour_only true for the current Albury tour photographs with individual visible_details, room notes, access and direct links.",
     inputSchema: z.object({ query: z.string().optional(), tour_only: z.boolean().optional(), kind: z.enum(["alex", "work", "asset", "room", "collection", "culinary", "staff", "pantry", "hospitality"]).optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(50).default(20) }), annotations: readOnly,
   }, async (input) => catalogueGuarded(() => searchImages(input)));
 

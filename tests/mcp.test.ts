@@ -197,8 +197,8 @@ test("visual tools return independent references and the real story-date menu",a
     return r.structuredContent;
   };
   const club=await call("get_room_visual_description",{room_id:"bar-games-room",configuration:"speakeasy",detail:"full"});
-  assert.equal(club.photo_count,5);
-  assert.equal(club.perspectives.length,5);
+  assert.equal(club.photo_count,9);
+  assert.equal(club.perspectives.length,9);
   assert.match(club.perspectives[0].description,/Eighteen oxblood/);
   assert.ok(!JSON.stringify(club).includes("club-night"));
   const reverse=await call("get_room_perspective",{room_id:"bar-games-room",perspective:"from the stage"});
