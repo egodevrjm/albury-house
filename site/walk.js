@@ -154,11 +154,12 @@
     $('room-gallery-link').href=roomLink(sid,rid);
     const gardenPlan=rid==='the-cedars' && section.additionalPlans?.find(p=>p.path.endsWith('/gardens-map.png'));
     $('full-plan-link').href=gardenPlan?.path||section.plan||'ALBURY_HOUSE_TOUR.html#/cedars';
-    $('full-plan-link').textContent=gardenPlan?'Map of both gardens ↗':'Original floor plan ↗';
+    $('full-plan-link').textContent=gardenPlan?'Garden plan ↗':'Original floor plan ↗';
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();
-    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-arrival">Approach No. 34 →</button><button data-go="cedars/cedars-garden">Explore the guest garden →</button>');
+    if (sid==='exterior'||rid==='cedars-garden') $('room-connections').insertAdjacentHTML('beforeend','<a href="ALBURY_GARDEN.html">Garden guide and planting plan →</a>');
+    if (rid==='the-cedars') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-arrival">Approach No. 34 →</button><button data-go="cedars/cedars-garden">Explore the east lawn →</button>');
     if (sid==='cedars') {
       if(rid==='cedars-arrival') $('room-connections').insertAdjacentHTML('beforeend','<button data-go="cedars/cedars-front-lounge">Enter the front lounge →</button>');
       $('room-connections').insertAdjacentHTML('beforeend',rid==='cedars-garden'?'<button data-go="cedars/cedars-garden-sitting-room">Inside the garden sitting room →</button><button data-go="exterior/garden-lawn">Through the arch to Albury →</button>':'<button data-go="cedars/cedars-garden">Out to the garden →</button>');

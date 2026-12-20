@@ -1,0 +1,32 @@
+.garden .lead>div{padding:clamp(24px,3.5vw,54px)}
+.garden .lead>a img{object-position:45% 50%}
+.garden .chapters{display:flex;flex-wrap:wrap;gap:10px clamp(18px,3vw,50px);padding:18px 0;border-bottom:1px solid #c6bda9;font:16px/1.6 Georgia,serif}
+.garden .date-note{max-width:86ch;font:19px/1.5 Georgia,serif;margin:30px 0}
+.garden .date-note a{font:600 15px system-ui}
+.garden section,.garden input{scroll-margin:24px}
+.garden #plan{display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(18px,3vw,46px);align-items:center;margin:36px 0}
+.garden .drawing{position:relative;overflow:hidden;aspect-ratio:838/589}
+.garden .drawing img{display:block;width:143.198%;max-width:none;position:absolute;top:-23.26%;left:-5.37%}
+.garden .drawing a{position:absolute;transform:translate(-50%,-50%);width:clamp(26px,3vw,39px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:#203b2e;border:2px solid #fff8e5;color:white;text-decoration:none;font:16px Georgia}
+.garden .drawing a:hover,.garden .drawing a:focus-visible,.garden .drawing a[href="#kitchen"]{background:#773c29}
+.garden .legend h2{font:normal clamp(32px,3.4vw,50px)/1.1 Georgia;letter-spacing:-.035em;margin:14px 0}
+.garden ol{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;padding:0;list-style-position:inside;font:17px/1.55 Georgia}
+.garden li::marker{color:#804127;font-size:.85em}
+.garden .legend p{font:15px/1.65 system-ui;max-width:48ch}
+.garden .picture-link{font-size:14px}
+.garden .intro{font:20px/1.55 Georgia;max-width:66ch;margin:0 0 24px}
+.garden .paths{margin:0 0 24px}
+.garden .shelf{margin:65px auto}
+.garden #walk .shelf-grid,.garden #kitchen .shelf-grid,.garden #beds .shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4%}
+.garden .shelf .kicker{letter-spacing:.095em}
+.garden #beds .row{padding-right:3%}
+.garden #year .current{border-color:#8a442c;border-top-width:3px}
+.garden #year .current h3{color:#773c29}
+.garden .row:target,.garden .plate:target{outline-offset:6px}
+@media(max-width:960px){.garden #plan{grid-template-columns:1fr}.garden ol{grid-template-columns:repeat(4,1fr)}.garden .legend p{max-width:75ch}}
+@media(max-width:720px){.garden ol{grid-template-columns:1fr 1fr;font-size:16px;gap:8px}.garden .chapters{display:grid;grid-template-columns:1fr 1fr;font-size:15px}.garden .shelf{margin:36px 0}.garden .intro,.garden .date-note{font-size:18px}.garden .lead>a{aspect-ratio:1.6}}
+@media(max-width:590px){.garden #walk .shelf-grid,.garden #kitchen .shelf-grid,.garden #beds .shelf-grid{grid-template-columns:1fr}.garden .drawing a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.garden .enlarge:hover img{transform:none}}
+.garden #year .current .enlarge{outline:3px solid #a6794a;outline-offset:3px}
+.garden #year .current h3::after{content:' · Selected month';font:500 12px system-ui;letter-spacing:.025em}
+.garden .shelf .enlarge img{aspect-ratio:1.51}

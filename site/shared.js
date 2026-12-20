@@ -62,9 +62,11 @@ const navigation=content.navigation;
 const activeId=navigation.activePageAliases[current?.id]||current?.id;
 const house=navigation.house.map(id=>pages.get(id));
 const groups=[['stay','Your stay',navigation.stay],['food','Food & Drink',navigation.food],
-  ['life','Life at Albury',navigation.life],['house','The house',house],['london','London',navigation.london]];
+  ['life','Life at Albury',navigation.life.filter(item=>item.href!==pages.get('garden').href)],['house','The house',house],['garden','The garden'],['london','London',navigation.london]];
 const bar=document.createElement('div');bar.className='albury-bar';
-const sectionGroup=([kind,name,items])=>`<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
+const sectionGroup=([kind,name,items])=>kind==='garden'
+  ? `<a href="${pages.get('garden').href}"${activeId==='garden'?' aria-current="page"':''}>${name}</a>`
+  : `<details class="albury-house-menu" data-nav-group="${kind}"><summary>${name}</summary><div class="albury-house-links">${items.map(item=>`<a href="${item.href}">${item.label}</a>`).join('')}</div></details>`;
 bar.innerHTML=`<a class="albury-wordmark" aria-label="Albury home" href="${navigation.wordmark.href}">${navigation.wordmark.label}</a><button class="albury-menu-toggle" aria-expanded="false" aria-controls="albury-global-links">Menu</button><nav id="albury-global-links" class="albury-links" aria-label="Albury site">${groups.map(sectionGroup).join('')}</nav><a class="albury-find" aria-label="Search Albury" title="Search Albury" href="ALBURY_SEARCH.html"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></a>
 <details class="albury-house-menu albury-story-date"><summary><span>Date</span> <time></time></summary>
 <div class="albury-date-panel"><label>Choose a date<input type="date" required></label><button type="button">Reset date</button></div></details>`;
@@ -114,6 +116,7 @@ document.addEventListener('click',event=>{
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=menus.find(menu=>menu.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(toggle.getAttribute('aria-expanded')==='true'){toggle.click();toggle.focus()}});
 // Resolve a single primary section even when a shortcut opens a different page.
 function currentDestination(){
+  if(activeId==='garden')return ['garden'];
   const hash=location.hash.replace(/^#\/?(?:guide\/|collections\/)?/,'').replace(/^guide-/,'');
   const {stay,food,london}=navigation;
   for(const kind of ['life','food','london']){
