@@ -62,7 +62,8 @@
         "B2",
         "LB -2"
       ],
-      "roomCount": 13
+      "roomCount": 13,
+      "description": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
     },
     {
       "id": "upper-basement",
@@ -77,7 +78,7 @@
         "UB -1"
       ],
       "roomCount": 18,
-      "description": "Club Alex, the cinema, tasting room and listening lounge occupy the guest side. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
+      "description": "Iris named both basements Club Alex. On B1, Rocco named the pub The Prince’s Head. The Cinema, The Tasting Room and The Listening Room share this level. The club stair continues to Albury Spa on B2. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
     },
     {
       "id": "raised-ground",
@@ -321,11 +322,11 @@
     "decisionOwner": "Saskia Rooke",
     "capacityBasis": "Story planning figures",
     "wholeHouseSpaces": [
-      "Club Alex bar in standing mode",
+      "The Prince’s Head in standing mode",
       "Cinema",
       "Tasting room",
-      "Listening lounge",
-      "Club Alex circulation",
+      "The Listening Room",
+      "Club Alex circulation on B1",
       "Raised-ground reception halls",
       "Drawing room",
       "Music Room",

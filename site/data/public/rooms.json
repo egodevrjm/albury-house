@@ -13,21 +13,23 @@
           "description": "The quiet threshold to a fully subterranean private wellness floor, lit entirely from within.",
           "roomName": "Spa Arrival Gallery",
           "roomId": "spa-arrival-gallery",
-          "roomDescription": "A separate stone stair leads into the spa arrival gallery in the lower basement. Concealed lighting picks out each tread on the way down to the wellness floor."
+          "roomDescription": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
         },
         {
           "path": "images/albury/lower-basement/new-views/00-spa-arrival-gallery.webp",
           "title": "Spa Arrival Gallery — Additional View",
           "description": "Alternative view. The quiet threshold to a fully subterranean private wellness floor, lit entirely from within.",
           "roomName": "Spa Arrival Gallery",
-          "roomId": "spa-arrival-gallery"
+          "roomId": "spa-arrival-gallery",
+          "roomDescription": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
         },
         {
           "path": "images/albury/stair-circulation/2026-11-26/spa-descent.jpg",
           "title": "Separate Stair to the Spa",
           "description": "Warm light catches the stone treads and bronze handrail as the stair turns into the lower-basement spa arrival gallery. This descent is separate from the Club Alex stair and the open stairwell upstairs.",
           "roomName": "Spa Arrival Gallery",
-          "roomId": "spa-arrival-gallery"
+          "roomId": "spa-arrival-gallery",
+          "roomDescription": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
         },
         {
           "path": "images/albury/lower-basement/01-lap-pool.webp",
@@ -267,7 +269,8 @@
         "Lower Ground",
         "B2",
         "LB -2"
-      ]
+      ],
+      "description": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
     },
     {
       "id": "upper-basement",
@@ -277,9 +280,9 @@
       "rooms": [
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/evening-speakeasy.jpg",
-          "title": "Bar & Games Room — Evening Speakeasy",
-          "description": "The Bar & Games Room spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening lounge and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
-          "roomName": "Bar & Games Room",
+          "title": "The Prince’s Head — Evening Speakeasy",
+          "description": "The Prince’s Head spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening room and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "normal",
           "defaultConfigurationId": "normal",
@@ -343,13 +346,13 @@
             "banquetteSeatsApprox": 5
           },
           "imageVersion": "20261129-tour-media",
-          "roomDescription": "The Bar & Games Room spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening lounge and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled."
+          "roomDescription": "The Prince’s Head spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening room and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled."
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
-          "title": "Bar & Games Room — From the Stage",
+          "title": "The Prince’s Head — From the Stage",
           "description": "Looking into the room from the stage towards the guest doors and oxblood banquette. The limestone bar and lamp-lit tables carry the light. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
-          "roomName": "Bar & Games Room",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "normal",
           "dimensions": {
@@ -369,9 +372,9 @@
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
-          "title": "Bar & Games Room — Stage Set for a Band",
+          "title": "The Prince’s Head — Stage Set for a Band",
           "description": "The 36 by 16 ft stage set for a band, with drums, microphone stands and a keyboard. The Welmar upright stays at floor level beside the east wing. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
-          "roomName": "Bar & Games Room",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "live-music",
           "dimensions": {
@@ -391,9 +394,9 @@
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-30/nightclub.jpg",
-          "title": "Bar & Games Room — Nightclub Mode",
+          "title": "The Prince’s Head — Nightclub Mode",
           "description": "Club Alex set for a DJ with two professional decks. The screen behind the booth is as wide as the limestone bar counter. The Albury Acoustics PA flanks the stage, concealed ceiling fixtures wash the cleared floor in blue and violet, and the Welmar stays at floor level beside the east wing.",
-          "roomName": "Bar & Games Room",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "nightclub",
           "dimensions": {
@@ -416,9 +419,9 @@
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
-          "title": "Bar & Games Room — Projector Screen",
+          "title": "The Prince’s Head — Projector Screen",
           "description": "The motorised screen is down for football. The stage is clear. It spans the same width as the limestone bar counter. The ceiling projector plays the house television and streaming feeds. Staff operate the projector, screen and source selection from behind the bar.",
-          "roomName": "Bar & Games Room",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "projection",
           "dimensions": {
@@ -437,9 +440,9 @@
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/games-end.jpg",
-          "title": "Bar & Games Room — Games End",
+          "title": "The Prince’s Head — Games End",
           "description": "The west games end. Its current layout has a full-size 9 ft billiards table, a 16 ft shuffleboard table, Bally’s Creature from the Black Lagoon and Theatre of Magic pinball machines, and a restored 1956 Wurlitzer 2000 Centennial. This render predates the jukebox installation. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
-          "roomName": "Bar & Games Room",
+          "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "normal",
           "dimensions": {
@@ -478,7 +481,7 @@
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
           "title": "Cinema Approach",
-          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
+          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening room, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
           "roomName": "Cinema Approach",
           "roomId": "cinema-approach",
           "eventCapacity": {
@@ -489,7 +492,7 @@
         {
           "path": "images/albury/upper-basement/new-views/01b-cinema-approach-lobby.webp",
           "title": "Cinema Approach — Additional View",
-          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening lounge, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. Alternative view. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
+          "description": "The approximately 100-by-20-foot strip south of the bar holds the cinema and projection booth at the south-west corner, the cinema approach, tasting room, listening room, guest washroom suite and separate accessible WC, enclosed Club Alex stair and passenger lift, and the service core at the east end. Alternative view. A blackened-oak and navy transition carrying the club floor's art and metalwork into the cinema; the first glimpse is of the same navy-to-black seating used inside.",
           "roomName": "Cinema Approach",
           "roomId": "cinema-approach",
           "eventCapacity": {
@@ -501,7 +504,7 @@
           "path": "images/albury/upper-basement/cinema.webp",
           "title": "Cinema",
           "description": "A dark acoustic screening room with consistent navy-to-black velvet seating, rust-gold cushions and warm bronze detailing, used for films, concert footage and private rough cuts. The twenty-seat cinema has a rear projection booth with 70mm, 35mm and full digital capability, built out and installed by Bell Theatre Services. Cinema acoustics and sound are by Albury Acoustics; Studio Ashby coordinated the commissions.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
@@ -511,7 +514,7 @@
           "path": "images/albury/upper-basement/new-views/cinema.webp",
           "title": "Cinema — Additional View",
           "description": "Alternative view. A dark acoustic screening room with consistent navy-to-black velvet seating, rust-gold cushions and warm bronze detailing, used for films, concert footage and private rough cuts. The twenty-seat cinema has a rear projection booth with 70mm, 35mm and full digital capability, built out and installed by Bell Theatre Services. Cinema acoustics and sound are by Albury Acoustics; Studio Ashby coordinated the commissions.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
@@ -521,7 +524,7 @@
           "path": "images/albury/upper-basement/17-screening-in-progress.webp",
           "title": "Screening in Progress",
           "description": "Eleven friends settle across the stepped navy seating as a staff member works quietly at the rear minibar; the image retains enough ambient light for the room itself to remain legible. The twenty-seat cinema has a rear projection booth with 70mm, 35mm and full digital capability, built out and installed by Bell Theatre Services. Cinema acoustics and sound are by Albury Acoustics; Studio Ashby coordinated the commissions.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
@@ -529,9 +532,9 @@
         },
         {
           "path": "images/albury/upper-basement/02-wine-bourbon-tasting-room.webp",
-          "title": "Wine & Spirits Tasting Room",
+          "title": "The Tasting Room",
           "description": "A formal ten-seat room with a monumental Kentucky-limestone table, green-and-tobacco leather chairs, walnut and bronze-mesh storage, an abstract copper still-coil light and Wade Tollison’s limestone-dust relief Springhead. Hatfield bourbon sits within a serious mixed wine and spirits programme; Limestone Springs appears only in the chilled mixer niche.",
-          "roomName": "Wine & Spirits Tasting Room",
+          "roomName": "The Tasting Room",
           "roomId": "wine-spirits-tasting-room",
           "eventCapacity": {
             "seated": 10,
@@ -540,9 +543,9 @@
         },
         {
           "path": "images/albury/upper-basement/new-views/02-wine-bourbon-tasting-room.webp",
-          "title": "Wine & Spirits Tasting Room — Additional View",
+          "title": "The Tasting Room — Additional View",
           "description": "Alternative view. A formal ten-seat room with a monumental Kentucky-limestone table, green-and-tobacco leather chairs, walnut and bronze-mesh storage, an abstract copper still-coil light and Wade Tollison’s limestone-dust relief Springhead. Hatfield bourbon sits within a serious mixed wine and spirits programme; Limestone Springs appears only in the chilled mixer niche.",
-          "roomName": "Wine & Spirits Tasting Room",
+          "roomName": "The Tasting Room",
           "roomId": "wine-spirits-tasting-room",
           "eventCapacity": {
             "seated": 10,
@@ -551,9 +554,9 @@
         },
         {
           "path": "images/albury/upper-basement/03-wine-bourbon-lounge.webp",
-          "title": "Wine & Spirits Listening Lounge",
+          "title": "The Listening Room",
           "description": "A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below.",
-          "roomName": "Wine & Spirits Listening Lounge",
+          "roomName": "The Listening Room",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,
@@ -562,9 +565,9 @@
         },
         {
           "path": "images/albury/upper-basement/new-views/03-wine-bourbon-lounge.webp",
-          "title": "Wine & Spirits Listening Lounge — Additional View",
+          "title": "The Listening Room — Additional View",
           "description": "Alternative view. A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below.",
-          "roomName": "Wine & Spirits Listening Lounge",
+          "roomName": "The Listening Room",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,
@@ -782,17 +785,17 @@
           "title": "Cinema — Closer Perspective",
           "description": "A dark acoustic screening room with consistent navy-to-black velvet seating, rust-gold cushions and warm bronze detailing, used for films, concert footage and private rough cuts. A closer perspective of the established arrangement. The twenty-seat cinema has a rear projection booth with 70mm, 35mm and full digital capability, built out and installed by Bell Theatre Services. Cinema acoustics and sound are by Albury Acoustics; Studio Ashby coordinated the commissions.",
           "path": "images/albury/guide-expansion/cinema-closer-perspective.webp",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
           }
         },
         {
-          "title": "Wine & Spirits Tasting Room — Closer Perspective",
+          "title": "The Tasting Room — Closer Perspective",
           "description": "A formal ten-seat room with a monumental Kentucky-limestone table, green-and-tobacco leather chairs, walnut and bronze-mesh storage, an abstract copper still-coil light and Wade Tollison’s limestone-dust relief Springhead. Hatfield bourbon sits within a serious mixed wine and spirits programme; Limestone Springs appears only in the chilled mixer niche. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/wine-spirits-tasting-room-closer-perspective.webp",
-          "roomName": "Wine & Spirits Tasting Room",
+          "roomName": "The Tasting Room",
           "roomId": "wine-spirits-tasting-room",
           "eventCapacity": {
             "seated": 10,
@@ -800,10 +803,10 @@
           }
         },
         {
-          "title": "Wine & Spirits Listening Lounge — Closer Perspective",
+          "title": "The Listening Room — Closer Perspective",
           "description": "A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/wine-spirits-listening-lounge-closer-perspective.webp",
-          "roomName": "Wine & Spirits Listening Lounge",
+          "roomName": "The Listening Room",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,
@@ -851,7 +854,7 @@
           "path": "images/albury/upper-basement/cinema-projection-booth.webp",
           "title": "Cinema — Projection Booth",
           "description": "The rear projection booth looking through the acoustic window into the twenty-seat cinema, with the digital projector, operator desk and control screens. Projection systems and booth by Bell Theatre Services; acoustics and audio by Albury Acoustics, coordinated by Studio Ashby.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
@@ -861,7 +864,7 @@
           "path": "images/albury/upper-basement/cinema-projection-booth-doorway.webp",
           "title": "Cinema — Projection Booth from the Doorway",
           "description": "A doorway perspective of the same rear projection booth, showing its film and digital projection equipment, extraction ducts, control desk and view into the cinema. The cinema supports 70mm, 35mm and full digital projection; installation by Bell Theatre Services under Studio Ashby’s coordination.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 20
@@ -871,7 +874,7 @@
           "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
           "title": "The projection check — House at Work",
           "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
-          "roomName": "Cinema",
+          "roomName": "The Cinema",
           "roomId": "cinema",
           "viewSlug": "the-projection-check"
         }
@@ -883,7 +886,7 @@
         "B1",
         "UB -1"
       ],
-      "description": "Club Alex, the cinema, tasting room and listening lounge occupy the guest side. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
+      "description": "Iris named both basements Club Alex. On B1, Rocco named the pub The Prince’s Head. The Cinema, The Tasting Room and The Listening Room share this level. The club stair continues to Albury Spa on B2. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
     },
     {
       "id": "raised-ground",
@@ -946,7 +949,7 @@
           "path": "images/albury/stair-circulation/2026-11-26/main-stair-raised-ground.jpg",
           "title": "Main Stair Hall — Raised Ground",
           "description": "The oak handrail curves up beside the Kiefer. Amber and smoked glass pendants hang above the bronze bench. The open stairwell ends here on the herringbone floor. The enclosed stair to Club Alex is beside the passenger lift on the right.",
-          "roomDescription": "The open main stairwell starts at raised ground. A poured-bronze bench stands at the foot of the oak stair, with Anselm Kiefer’s painting beside the first flight. Look down through the amber and smoked glass pendants and you see the herringbone floor of the hall. Beside the passenger lift, a separate enclosed stair leads down past Tracey Emin’s neon to Club Alex. The spa has its own staircase.",
+          "roomDescription": "The open main stairwell starts at raised ground. A poured-bronze bench stands at the foot of the oak stair, with Anselm Kiefer’s painting beside the first flight. Look down through the amber and smoked glass pendants and you see the herringbone floor of the hall. Beside the passenger lift, a separate enclosed stair leads down past Tracey Emin’s neon to Club Alex. The stair continues from the B1 lobby to Albury Spa on B2. The spa also has its own staircase.",
           "viewSlug": "02-main-stair-hall",
           "legacySlugs": [
             "02-main-stair-hall-additional-view",

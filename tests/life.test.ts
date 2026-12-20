@@ -5,7 +5,8 @@ import {getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listColle
 import {roomVisual} from "../lib/visuals.js";
 import {mcpWebHandler} from "../api/mcp.js";
 
-test("B2 is the spa including legacy queries. Club Alex stays on B1",()=>{
+test("B2 is the spa including legacy queries. Club Alex opens on B1 and includes B2",()=>{
+ for(const floor of ["B1","B2"])assert.match(String(Reflect.get(getFloor(floor)!, "description")),/Club Alex/);
  for(const query of ["B2","Lower Ground","Lower Basement"])assert.equal(getFloor(query)?.id,"lower-basement");
  for(const query of ["B1","Upper Basement","Club Alex"])assert.equal(getFloor(query)?.id,"upper-basement");
  assert.ok(roomVisual({room_id:"pool",floor_id:"Lower Ground",detail:"brief"}));

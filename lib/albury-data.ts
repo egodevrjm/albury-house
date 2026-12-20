@@ -471,6 +471,14 @@ export function listRooms(input: { floorId?: string; outdoorAreaId?: string; que
 export function getRoom(id: string, floorId?: string) {
   if (floorId) floorId = guestFloorId(floorId);
   id = guestRoomId(id);
+  const clubKey = id.toLowerCase().replace(/^upper-basement\//, "").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim().replace(/^the /, "");
+  const clubNames = new Map([
+    ["princes head", "bar-games-room"], ["bar and games room", "bar-games-room"], ["bar games room", "bar-games-room"],
+    ["cinema and projection booth", "cinema"], ["cinema", "cinema"],
+    ["listening lounge", "wine-spirits-listening-lounge"], ["listening room", "wine-spirits-listening-lounge"],
+    ["wine and spirits tasting room", "wine-spirits-tasting-room"], ["tasting room", "wine-spirits-tasting-room"]
+  ]);
+  id = clubNames.get(clubKey) ?? id;
   // The guest house is a separate property reached from the garden.
   const neighbour = slug(id.replace(/^(exterior|garden)\//i, ""));
   if (["the-cedars", "cedars", "the-cedars-guest-house", "guest-house", "no-34", "no34", "34-upper-phillimore-gardens", "the-cedars-future-landscape-proposal"].includes(neighbour)) {
@@ -760,7 +768,7 @@ for (const p of tourPhotos) {
 }
 
 function roomQuery(query?: string) {
-  return query?.replace(/\b(?:the )?dorm\b/gi, "Vinyl Suites").replace(/\bfriends['’] salon\b/gi,"The Hangout");
+  return query?.replace(/\b(?:the )?prince['’]?s head\b/gi,"The Prince’s Head").replace(/\bbar (?:and|&) games room\b/gi,"The Prince’s Head").replace(/\blistening lounge\b/gi,"Listening Room").replace(/\b(?:the )?dorm\b/gi, "Vinyl Suites").replace(/\bfriends['’] salon\b/gi,"The Hangout");
 }
 
 export function searchPublishedImages(input: { query?: string; kind?: string; tour_only?: boolean; offset?: number; limit?: number }) {
@@ -813,7 +821,7 @@ export function publishedRoom(id: string, floorId?: string) {
   // The seven canonical Club Alex views are used by configuration selectors.
   // A separate tour series includes the extra rehearsal and detail photographs.
   if (original?.localId === "bar-games-room" && selected) {
-    return { ...original, tour_url: selected.tour_url, tourPhotographs: selected.views,
+    return { ...original, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,
       tourPhotographCount: selected.viewCount, tourNote: selected.description };
   }
   return selected ? { ...original, ...selected } : original;

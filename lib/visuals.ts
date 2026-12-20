@@ -17,7 +17,7 @@ type Request = {room_id:string;floor_id?:string;configuration?:string;detail?:De
 type Filter = {detail?:Detail; query?:string; image_id?:string; offset?:number; limit?:number};
 type RecordData = Record<string,unknown>;
 const guidance = referenceUse;
-const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
+const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","princes head":"bar-games-room","bar and games room":"bar-games-room","listening room":"wine-spirits-listening-lounge","tasting room":"wine-spirits-tasting-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
 function resolve(name:string, floor?:string){
   if(floor) floor=guestFloorId(floor);
   if(floor) floor=({"lower ground":"lower-basement","lower basement":"lower-basement","b2":"lower-basement","club alex":"upper-basement","upper basement":"upper-basement","b1":"upper-basement"} as Record<string,string>)[key(floor)]??floor;
@@ -104,8 +104,10 @@ const edges: [string,string,string][] = [
  ["east-garden-border","the-cedars","The gravel path passes through the yew arch into the garden at No. 34."],
  ["new-main-stair-hall","main-acoustic-lobby","One flight up from raised ground leads to Studio Albury."],
  ["new-main-stair-hall","club-lobby","The open stair ends at raised ground. Take the separate enclosed stair beside the lift past the red Emin neon."],
- ["club-lobby","bar-games-room","Green double doors with brass handles enter the club from the south."],
- ["club-lobby","cinema-approach","Facing the club, the cinema is to the left."],
+ ["club-lobby","spa-arrival-gallery","The club stair continues down one flight from the B1 lobby to the dry side of Albury Spa on B2."],
+ ["new-main-stair-hall","spa-arrival-gallery","The separate spa stair and passenger lift also give direct access to B2."],
+ ["club-lobby","bar-games-room","Green double doors with brass handles lead into The Prince’s Head."],
+ ["club-lobby","cinema-approach","Facing The Prince’s Head, the cinema is to the left."],
  ["cinema-approach","cinema","The guest approach ends at the screening room doors."],
  ["bar-games-room","event-kitchen-pantry","The service kitchen door is at the rear of the bartender’s aisle."],
  ["bar-games-room","backstage-store-preparation-room","The stage door is at platform level in the north wall."],

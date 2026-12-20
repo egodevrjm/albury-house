@@ -631,7 +631,7 @@
     "access": "authorised mews access",
     "view": "The entrance off the mews",
     "visible_details": "A strip of amber light follows the ramp down behind the open grille. Two narrow dark doors interrupt the long brick wall. A black Range Rover stands on the cobbles to the right, beneath the trees.",
-    "room_note": "The mews runs behind the north wall. The ramp descends to the garage and loading court on the Club Alex level. The personnel entrance leads to the security desk.",
+    "room_note": "The mews runs behind the north wall. The ramp descends to the garage and loading court on the upper level of Club Alex. The personnel entrance leads to the security desk.",
     "view_slug": "01-rear-mews-current",
     "related_room_ids": [
       "security-mews-vestibule",
@@ -931,7 +931,7 @@
     "access": "house guests",
     "view": "The last turn of the stair",
     "visible_details": "A bronze rail follows the stone wall down to the turn. Light catches the lip of each tread. Through the bronze surround at the foot of the stair, the end of a bench, a potted tree and a pair of white robes come into view.",
-    "room_note": "A separate stair turns into the gallery on the dry side of the spa. The passenger lift also serves this level. The open stairwell upstairs ends at Raised Ground, where a different enclosed stair leads to Club Alex.",
+    "room_note": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2.",
     "view_slug": "spa-descent",
     "path": "images/albury/tour-20261219/lower-basement/044.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/spa-arrival-gallery/spa-descent"
@@ -951,7 +951,7 @@
     "access": "house guests",
     "view": "Across the gallery to the water",
     "visible_details": "The stair opens on the left beside a pale bench and a circular wall relief. Opposite, two robes hang beside an olive tree. The stone floor continues to the deck, where a strip of teal water crosses the opening beneath two wall lights.",
-    "room_note": "A separate stair turns into the gallery on the dry side of the spa. The passenger lift also serves this level. The open stairwell upstairs ends at Raised Ground, where a different enclosed stair leads to Club Alex.",
+    "room_note": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2.",
     "view_slug": "arrival-from-stair",
     "path": "images/albury/tour-20261219/lower-basement/045.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/spa-arrival-gallery/arrival-from-stair"
@@ -971,7 +971,7 @@
     "access": "house guests",
     "view": "Back towards the passenger lift",
     "visible_details": "The bronze lift doors stand in a recess straight ahead, with a single illuminated call button on the right. The bench and the edge of the round relief are close to the camera. Beyond them, the first lit steps rise to the right.",
-    "room_note": "A separate stair turns into the gallery on the dry side of the spa. The passenger lift also serves this level. The open stairwell upstairs ends at Raised Ground, where a different enclosed stair leads to Club Alex.",
+    "room_note": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2.",
     "view_slug": "passenger-lift",
     "path": "images/albury/tour-20261219/lower-basement/046.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/lower-basement/spa-arrival-gallery/passenger-lift"
@@ -1501,7 +1501,7 @@
     "access": "house guests",
     "view": "At the foot of the club stair",
     "visible_details": "A brass handle catches the light at the edge of the open stair door. Across the parquet, a pair of green doors frames the café lamps and the empty stage. The bronze passenger lift is on the right. To the left the corridor runs past a navy bench and a cream print.",
-    "room_note": "The open staircase finishes at raised ground. A separate enclosed stair leads past the red Emin neon to this lobby. The cinema is to the left when facing the club. The spa has its own approach.",
+    "room_note": "The enclosed stair beside the lift takes you past Tracey Emin’s red neon, ‘You Were Always Coming Home’. This is the entrance to Club Alex. On B1, face the green double doors of The Prince’s Head and The Cinema is on your left. Continue down one flight for Albury Spa on B2.",
     "view_slug": "arrival",
     "path": "images/albury/tour-20261219/upper-basement/072.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/club-lobby/arrival"
@@ -1509,63 +1509,72 @@
   {
     "image_id": "images.albury.upper.basement.bar.games.room.from.the.double.doors",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "From the double doors",
     "visible_details": "Seven little pools of light mark out the tables on the herringbone floor. Three tables sit nearest the low stage, then two pairs flank the approach. Eighteen oxblood chairs surround them. The billiards table is to the left and six green stools line the bar on the right. The Welmar sits on the parquet beyond the right edge of the stage.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "from-the-double-doors",
     "configuration": "speakeasy",
     "architectural_master": true,
     "path": "images/albury/tour-20261219/upper-basement/073.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/from-the-double-doors"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/from-the-double-doors",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.evening.speakeasy",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "An evening at the bar",
     "visible_details": "Copper pendants pick out the pale Kentucky limestone counter above a ribbed oxblood front. There are six green stools on brass stems. A red leather banquette turns the corner of the view and the edge of the piano is just visible on the left.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "evening-speakeasy",
     "configuration": "speakeasy",
     "path": "images/albury/tour-20261219/upper-basement/074.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/evening-speakeasy"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/evening-speakeasy",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.from.the.stage",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "Looking back to the entrance",
     "visible_details": "The two brass handles meet in the middle of the green doors. To the left, two small brass tables stand against the long ribbed banquette. The shuffleboard runs along the same wall to the right. Two lamps frame the way back to the lobby.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "from-the-stage",
     "configuration": "speakeasy",
     "path": "images/albury/tour-20261219/upper-basement/075.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/from-the-stage"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/from-the-stage",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.games.end",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "Billiards and the jukebox",
     "visible_details": "A cue lies across the green baize under a brass light. Beyond it stand two pinball machines, the illuminated Wurlitzer and a dark KAWS figure on its plinth. Two posters and a panelled door mark the start of the stage on the same stretch of wall.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "games-end",
     "configuration": "speakeasy",
     "games": [
@@ -1576,88 +1585,106 @@
       "16 ft shuffleboard"
     ],
     "path": "images/albury/tour-20261219/upper-basement/076.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/games-end"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/games-end",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.live.music",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "Instruments on stage",
     "visible_details": "A red Nord stands to the right of the drum kit. Guitars, amps and microphones occupy the other half of the platform, with wedges along the front. The piano and its framed press photograph are beyond the stage to the right.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "live-music",
     "configuration": "live music",
     "path": "images/albury/tour-20261219/upper-basement/077.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/live-music"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/live-music",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.quartet.rehearsal",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "String quartet",
     "visible_details": "Four players turn towards one another with their bows down. Two violins and a viola rest against their players’ shoulders and laps. The cellist has folded his arms over the instrument. Four black music stands follow the shallow curve of the chairs.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "quartet-rehearsal",
     "configuration": "quartet",
     "path": "images/albury/tour-20261219/upper-basement/078.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/quartet-rehearsal"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/quartet-rehearsal",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.nightclub",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "Club night",
     "visible_details": "A temporary black booth sits between two speaker stacks. The decks catch a patch of warm light beneath a blue and violet projection. Tables have moved to the sides, leaving the centre of the parquet clear. The Welmar is still beside the stage.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "nightclub",
     "configuration": "nightclub",
     "path": "images/albury/tour-20261219/upper-basement/079.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/nightclub"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/nightclub",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.projector.screen",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "house guests",
     "view": "Football on the big screen",
     "visible_details": "The ceiling projector is down and the screen hangs over the bare platform. A football pitch fills the screen between the framed posters and the Welmar. The seven café lamps are lit and the chairs are still in their usual groups.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "projector-screen",
     "configuration": "projection",
     "path": "images/albury/tour-20261219/upper-basement/080.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/projector-screen"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/projector-screen",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.playback.controls",
     "room_id": "bar-games-room",
-    "room_name": "Bar and games room",
+    "room_name": "The Prince’s Head",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Into the club",
     "access": "staff only",
     "view": "Behind the bottles",
     "visible_details": "Below a shelf of backlit bottles, record sleeves stand beside a turntable with its arm lowered. A black player with a disc slot and input socket sits alongside. Three illuminated symbols on a separate panel control the screen, projector and source.",
-    "room_note": "The room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the club normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
+    "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign outside the double doors as a housewarming present. It shows Alex in profile, looking faintly imperious under an absurd amount of heraldry. The bar and games room measures about 100 × 45 ft. The fixed stage is 36 × 16 ft. The Welmar from the Freemasons Arms stands on the floor to its east. With the banquette, the pub normally seats about 29. The west end holds the 9 ft billiards table, 16 ft shuffleboard, two Bally pinballs and the 1956 Wurlitzer.",
     "view_slug": "playback-controls",
     "configuration": "speakeasy",
     "playback": "Albury Acoustics supports vinyl, CD, streaming and AUX. The DJ takes control on club nights and jukebox playback is disabled.",
     "path": "images/albury/tour-20261219/upper-basement/081.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/playback-controls"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/playback-controls",
+    "room_aliases": [
+      "Bar and games room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.cinema.approach.01b.cinema.approach.lobby",
@@ -1677,7 +1704,7 @@
   {
     "image_id": "images.albury.upper.basement.cinema.cinema",
     "room_id": "cinema",
-    "room_name": "Cinema and projection booth",
+    "room_name": "The Cinema",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1687,12 +1714,15 @@
     "room_note": "Bell Theatre Services fitted the rear booth for 70 mm, 35 mm and digital projection. Albury Acoustics designed the sound. The booth is a working space for the projectionist.",
     "view_slug": "cinema",
     "path": "images/albury/tour-20261219/upper-basement/083.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/cinema"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/cinema",
+    "room_aliases": [
+      "Cinema and projection booth"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.cinema.17.screening.in.progress",
     "room_id": "cinema",
-    "room_name": "Cinema and projection booth",
+    "room_name": "The Cinema",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1702,12 +1732,15 @@
     "room_note": "Bell Theatre Services fitted the rear booth for 70 mm, 35 mm and digital projection. Albury Acoustics designed the sound. The booth is a working space for the projectionist.",
     "view_slug": "17-screening-in-progress",
     "path": "images/albury/tour-20261219/upper-basement/084.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/17-screening-in-progress"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/17-screening-in-progress",
+    "room_aliases": [
+      "Cinema and projection booth"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.cinema.cinema.projection.booth.doorway",
     "room_id": "cinema",
-    "room_name": "Cinema and projection booth",
+    "room_name": "The Cinema",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1717,12 +1750,15 @@
     "room_note": "Bell Theatre Services fitted the rear booth for 70 mm, 35 mm and digital projection. Albury Acoustics designed the sound. The booth is a working space for the projectionist.",
     "view_slug": "cinema-projection-booth-doorway",
     "path": "images/albury/tour-20261219/upper-basement/085.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/cinema-projection-booth-doorway"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/cinema-projection-booth-doorway",
+    "room_aliases": [
+      "Cinema and projection booth"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.cinema.the.projection.check",
     "room_id": "cinema",
-    "room_name": "Cinema and projection booth",
+    "room_name": "The Cinema",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1732,12 +1768,15 @@
     "room_note": "Bell Theatre Services fitted the rear booth for 70 mm, 35 mm and digital projection. Albury Acoustics designed the sound. The booth is a working space for the projectionist.",
     "view_slug": "the-projection-check",
     "path": "images/albury/tour-20261219/upper-basement/086.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/the-projection-check"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/the-projection-check",
+    "room_aliases": [
+      "Cinema and projection booth"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.wine.spirits.tasting.room.02.wine.bourbon.tasting.room",
     "room_id": "wine-spirits-tasting-room",
-    "room_name": "Wine and spirits tasting room",
+    "room_name": "The Tasting Room",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1747,12 +1786,15 @@
     "room_note": "Wade Tollison made Springhead for this room. The walnut cabinets hold wine and spirits behind bronze mesh. The chilled niche holds Limestone Springs mixers.",
     "view_slug": "02-wine-bourbon-tasting-room",
     "path": "images/albury/tour-20261219/upper-basement/087.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-tasting-room/02-wine-bourbon-tasting-room"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-tasting-room/02-wine-bourbon-tasting-room",
+    "room_aliases": [
+      "Wine and spirits tasting room"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.wine.spirits.listening.lounge.03.wine.bourbon.lounge",
     "room_id": "wine-spirits-listening-lounge",
-    "room_name": "Listening lounge",
+    "room_name": "The Listening Room",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1762,12 +1804,15 @@
     "room_note": "This is the two-person listening room beside the tasting room. The secured reserve collection is one floor below.",
     "view_slug": "03-wine-bourbon-lounge",
     "path": "images/albury/tour-20261219/upper-basement/088.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-listening-lounge/03-wine-bourbon-lounge"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-listening-lounge/03-wine-bourbon-lounge",
+    "room_aliases": [
+      "Listening lounge"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.wine.spirits.listening.lounge.wine.spirits.listening.lounge.closer.perspective",
     "room_id": "wine-spirits-listening-lounge",
-    "room_name": "Listening lounge",
+    "room_name": "The Listening Room",
     "floor_id": "upper-basement",
     "floor_name": "Club Alex",
     "section": "Off the guest corridor",
@@ -1777,7 +1822,10 @@
     "room_note": "This is the two-person listening room beside the tasting room. The secured reserve collection is one floor below.",
     "view_slug": "wine-spirits-listening-lounge-closer-perspective",
     "path": "images/albury/tour-20261219/upper-basement/089.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-listening-lounge/wine-spirits-listening-lounge-closer-perspective"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/wine-spirits-listening-lounge/wine-spirits-listening-lounge-closer-perspective",
+    "room_aliases": [
+      "Listening lounge"
+    ]
   },
   {
     "image_id": "images.albury.upper.basement.powder.room.powder.suite.from.corridor",
@@ -2215,7 +2263,7 @@
     "access": "house guests",
     "view": "At the foot of the stairs",
     "visible_details": "Anselm Kiefer’s ochre and grey canvas fills the wall beside the first flight. The oak handrail curls into a broad newel beside the charcoal runner and its narrow oxblood edge. Across the parquet, the poured-bronze bench stands under amber and smoked glass. The arch frames the breakfast table. The dining room is through the smaller opening to its right.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The separate enclosed stair beside the passenger lift goes down to Club Alex. The spa has its own stair.",
+    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa.",
     "view_slug": "02-main-stair-hall",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
@@ -2232,7 +2280,7 @@
     "access": "house guests",
     "view": "From the first turn",
     "visible_details": "Looking down towards the black front door, the Kiefer is close on the right. The grand piano is visible through the first opening on that side. Across the hall, the bronze lift doors, red glow of the Club stair and blue sofa in the salon come into view in that order.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The separate enclosed stair beside the passenger lift goes down to Club Alex. The spa has its own stair.",
+    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa.",
     "view_slug": "first-turn",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
@@ -2249,7 +2297,7 @@
     "access": "house guests",
     "view": "Looking down through the lights",
     "visible_details": "Thin black uprights follow the curve of each upper landing. Between the hanging glass cylinders, the bronze bench is visible from end to end. Herringbone parquet runs right round it and meets pale stone in the arch beyond.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The separate enclosed stair beside the passenger lift goes down to Club Alex. The spa has its own stair.",
+    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa.",
     "view_slug": "15-main-stair-top-down",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
@@ -2266,7 +2314,7 @@
     "access": "house guests",
     "view": "Down to Club Alex",
     "visible_details": "Inside the enclosed stair, Tracey Emin’s red neon reads ‘You Were Always Coming Home’ above the left handrail. The runner leads down between plaster and dark timber to a small landing. Through the half-open door at the bottom there’s a glimpse of the bar.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The separate enclosed stair beside the passenger lift goes down to Club Alex. The spa has its own stair.",
+    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa.",
     "view_slug": "club-alex-descent",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",

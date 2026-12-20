@@ -261,7 +261,7 @@
         {
           "number": "01",
           "label": [
-            "BAR & GAMES ROOM",
+            "THE PRINCE’S HEAD",
             "FIXED STAGE · 7 TABLES · BILLIARDS"
           ],
           "x": 72,
@@ -277,7 +277,7 @@
         {
           "number": "04",
           "label": [
-            "CINEMA"
+            "THE CINEMA"
           ],
           "x": 72,
           "y": 1755,
@@ -307,8 +307,8 @@
         {
           "number": "05",
           "label": [
-            "WINE & SPIRITS",
-            "TASTING ROOM"
+            "THE TASTING",
+            "ROOM"
           ],
           "x": 378,
           "y": 1755,
@@ -322,8 +322,8 @@
         {
           "number": "06",
           "label": [
-            "WINE & SPIRITS",
-            "LOUNGE"
+            "THE LISTENING",
+            "ROOM"
           ],
           "x": 570,
           "y": 1755,
