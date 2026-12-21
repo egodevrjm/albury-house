@@ -252,6 +252,13 @@
       "remit": "Executed bespoke house linens under the Studio Ashby-led project."
     }
   ],
+  "connectedHouse": {
+    "climate": "Whole-house climate control covers all seven levels of Albury. During the 2021–25 rebuild, modern services went behind the historic façade and period finishes. Independent zones provide heating, air conditioning, filtered fresh air and humidity management. Underfloor heating, concealed outlets and acoustically isolated plant keep rooms quiet. Music rooms, instrument storage, the clothing archive, cellar and spa have specialist environmental controls. In hot weather the terrace can be sweltering while the breakfast room stays cool.",
+    "audio": "Albury Acoustics installed concealed speakers for multi-room audio in the principal reception rooms, guest suites, kitchens, bathrooms, gym, pool and guest lounges. Each zone plays independently. Alex can link selected zones from his phone for a party without disturbing bedrooms. The Music Room, studio, cinema, Listening Room and The Prince’s Head retain their dedicated systems.",
+    "intranet": "The private Albury House intranet opens on guest Wi-Fi across Albury, the terrace, garden and The Cedars. Guests can use a phone or laptop without installing an app. Today at Albury shows the weather, London diary, menus, drinks, rooms, art, music, gardens and household directory. It is available from the story opening, independently of the public website.",
+    "bedroom": "All 17 guest suites (eight at Albury and nine at The Cedars) have a bedside tablet in a charging dock. It opens the house intranet and controls only that suite’s temperature, lights, blinds, curtains and concealed speakers. Physical switches and room controls work independently.",
+    "requests": "Guests can order food and drinks, request early breakfast, late supper, fresh towels or laundry, arrange a car or cinema screening and ask about spa treatments. Requests go to the relevant team on duty. Staff acknowledge them and confirm arrangements separately. A request alone establishes no booking or delivery."
+  },
   "audioSystems": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, cinema, listening room and bar, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work.",
   "cinema": {
     "seats": 20,

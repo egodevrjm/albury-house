@@ -126,7 +126,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("search_albury", {
     title: "Search Albury House",
-    description: "Search rooms, household staff, external partners, pantry preparations, house collections, food, hospitality and personal courier/post gifts, and dated London events. This is the broad discovery tool for the closed Albury House reference.",
+    description: "Search climate control, concealed audio, the house intranet, guest tablets, rooms, household staff, external partners, pantry preparations, house collections, food, hospitality and personal courier/post gifts, and dated London events. This is the broad discovery tool for the closed Albury House reference.",
     inputSchema: z.object({
       query: z.string().min(1),
       domains: z.array(z.enum(["rooms", "staff", "partners", "pantry", "collections", "food", "hospitality", "events"])).optional(),
@@ -136,7 +136,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_albury_summary", {
     title: "Get Albury summary",
-    description: "Return the controlling house facts, purpose, story-opening date, record totals and whole-house floor-plan documents.",
+    description: "Return the controlling house facts including connectedHouse (climate, audio, guest tablets, intranet and service requests), purpose, story-opening date, record totals and whole-house floor-plan documents.",
     inputSchema: z.object({}), annotations: readOnly,
   }, async () => catalogueGuarded(getSummary));
 
@@ -292,7 +292,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_guest_provision", {
     title: "Get Albury guest provision",
-    description: "Use kind with a guest register code (G01 for the bedroom robe, F01 for the gift case), name or material to retrieve individual records. Use list_collection_items with guest-register to browse. Return the guest collection photographs, arrival, departure and gift provision, including the six established courier/post gifts, contents, ownership, packing, gift-batch storage and image links. These are available formats, not established dispatches or retail offers.",
+    description: "Includes the guest tablet, room controls and intranet. Use kind with a guest register code (G01 for the bedroom robe, F01 for the gift case), name or material to retrieve individual records. Use list_collection_items with guest-register to browse. Return the guest collection photographs, arrival, departure and gift provision, including the six established courier/post gifts, contents, ownership, packing, gift-batch storage and image links. These are available formats, not established dispatches or retail offers.",
     inputSchema: z.object({ kind: z.string().optional().describe("Filter photographs by room, object or stable ID such as albury.guest.desk. Other terms include arrival, food hamper, stationery, drinkware, selected gifts, sent gifts, cordial pair or breakfast parcel. Use sent gifts for all six sendable formats.") }), annotations: readOnly,
   }, async ({ kind }) => guarded(() => getGuestProvision(kind)));
 

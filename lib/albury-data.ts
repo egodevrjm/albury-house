@@ -47,6 +47,9 @@ const basementRefresh = basementRefreshSource as {
   views: ViewUpdate[];
 };
 const house = houseSource as unknown as Dict;
+const systems = houseSource.connectedHouse as Record<"climate" | "audio" | "intranet" | "bedroom" | "requests", string>;
+function guestTablet() { return { controls: systems.bedroom, intranet: systems.intranet, service: systems.requests,
+  guide: PUBLIC_BASE_URL + "/ALBURY_YOUR_STAY.html#tablet" }; }
 const floorPlanDocuments = (floorPlanDocumentsSource as Array<{
   id: string;
   title: string;
@@ -504,7 +507,11 @@ export function getRoom(id: string, floorId?: string) {
   if (!room) return undefined;
   const documents = floorPlanDocuments.filter((document) =>
     document.floorId === room.floorId && document.roomIds?.includes(room.localId));
-  return { ...room, ...(room.id === "the-cedars" ? {
+  const suite = (room.sectionId === "cedars" && room.views[0]?.suiteName) ||
+    /^(principal-guest-bedroom|guest-bedroom-(two|three)|guest-room-(four|five|six|seven|eight))$/.test(room.localId);
+  return { ...room, ...(suite || room.id === "the-cedars" ? { guestTablet: guestTablet() } : {}),
+    ...(room.id === "plant-water-systems" ? { climate: systems.climate } : {}),
+    ...(room.id === "the-cedars" ? {
     interiorSection: "cedars",
     arrival: { roomId: "cedars-arrival", tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/cedars-arrival", frontUrl:imageUrl(room.views.find(v=>v.viewSlug==="street-front")?.path) },
     garden: { roomId: "cedars-garden", tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/cedars-garden",
@@ -671,7 +678,7 @@ export function getGuestProvision(kind?: string) {
       title: current.title, path: current.path, imageUrl: current.url, page: current.page, visible_details: current.visible_details,
     } });
   }
-  return { principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs, register,
+  return { guestTablet: guestTablet(), principles: hospitality.principles, serviceContext: DRINK_SERVICE_CONTEXT, provisions, photographs, register,
     guestRegister: { collection_id: "guest-register", count: guestPieces.length, page: PUBLIC_BASE_URL + "/ALBURY_GUEST_COLLECTION.html" } };
 }
 
@@ -734,6 +741,15 @@ export function getDateContext(date: string) {
 export function searchAlbury(input: { query: string; domains?: string[]; limit?: number }, roomSource: Dict[] = currentCatalogue().rooms) {
   const domains = new Set(input.domains?.length ? input.domains : ["rooms", "staff", "partners", "pantry", "collections", "food", "hospitality", "events"]);
   const records: Dict[] = [];
+  if (domains.has("rooms") || domains.has("hospitality")) {
+    const domain = domains.has("rooms") ? "rooms" : "hospitality";
+    records.push(
+      { domain, id: "house-climate", title: "Climate control and ventilation", text: systems.climate },
+      { domain, id: "house-audio", title: "Smart home and hidden speakers", text: systems.audio },
+      { domain, id: "house-intranet", title: "House intranet, bedroom tablets and room service",
+        text: [systems.intranet, systems.bedroom, systems.requests].join(" "), guide: guestTablet().guide }
+    );
+  }
   if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));

@@ -1,0 +1,14 @@
+#suite-panel{margin:0;box-sizing:border-box;width:100%;min-width:0;background:#203b2e;color:#f4f0e7;border:0;padding:clamp(18px,3vw,40px);font:16px/1.45 system-ui,sans-serif}
+#suite-panel legend{float:left;width:100%;font:normal 28px Georgia,serif;padding:0 0 12px}
+#suite-panel label{clear:both;display:block;border-top:1px solid #ffffff40;padding:12px 0}
+#suite-panel select{display:block;box-sizing:border-box;width:100%;margin-top:6px;background:#f4f0e7;color:#203b2e;font:inherit;padding:9px;border:none}
+#suite-panel input{width:100%;margin:5px 0 0;display:block;height:30px;accent-color:#dbba81}
+#suite-panel output{float:right;font-variant-numeric:tabular-nums}
+#suite-panel button{background:transparent;border:1px solid #f4f0e7;color:inherit;font:inherit;padding:11px 15px;cursor:pointer;margin:4px 0}
+#suite-panel #sleep{background:#f4f0e7;color:#203b2e}
+#suite-panel :focus-visible{outline:3px solid #efc981;outline-offset:3px}
+#suite-panel #suite-status{font:14px/1.5 system-ui,sans-serif;color:#f4f0e7;margin:12px 0 0}
+#service-form #use-suite,#service-form #copy-brief{background:transparent;color:#203b2e;margin:0 0 14px}
+#service-form #send-brief{margin-bottom:14px}
+#request-status{font-weight:bold}
+#tablet,#service{scroll-margin-top:110px}
