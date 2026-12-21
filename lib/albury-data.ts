@@ -79,7 +79,7 @@ const roomViewUpdates = requireJson("../site/data/public/room-views-2026-11-25.j
   replace?: boolean;
 }>;
 const roomViewAssets: Dict[] = [];
-export const baseTourSections = (roomsSource as unknown as { tour: TourSection[] }).tour.map(section => {
+export const baseTourSections: TourSection[] = (roomsSource as unknown as { tour: TourSection[] }).tour.map(section => {
   const hasPowderViews = section.id === powderSuite.sectionId;
   const hasRefreshedViews = section.id === basementRefresh.sectionId;
   const newViews = roomViewUpdates.filter(entry => entry.section === section.id);
@@ -818,7 +818,7 @@ export function publishedRoom(id: string, floorId?: string) {
   if (original?.sectionId === "cedars") return original;
   const selected = publicRooms().find(r => original ? original.id === r.id :
     (!floorId || floorId === r.sectionId) && (r.id === id || r.sectionId + "/" + String(r.localId) === id || normalize(r.name) === normalize(id)));
-  // The seven canonical Club Alex views are used by configuration selectors.
+  // The canonical Club Alex views are used by configuration selectors.
   // A separate tour series includes the extra rehearsal and detail photographs.
   if (original?.localId === "bar-games-room" && selected) {
     return { ...original, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,

@@ -3292,6 +3292,51 @@
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/above-the-shuffleboard",
         "view": "Above the shuffleboard",
         "status": "register"
+      },
+      {
+        "id": "life-cl12",
+        "code": "CL12",
+        "title": "The Long Table",
+        "section": "Dinner at The Prince’s Head",
+        "setting": "24–32 guests",
+        "description": "One bare oak table runs parallel to the stage. White roses and pots of herbs sit between brass lamps. Twelve places on each side make 24 here. Extra sections extend the table to 32.",
+        "page": "ALBURY_CLUB.html#CL12",
+        "path": "images/albury/upper-basement/club-alex-2026-12-21/long.webp",
+        "visible_details": "One bare oak table runs parallel to the stage. White roses and pots of herbs sit between brass lamps. Twelve places on each side make 24 here. Extra sections extend the table to 32.",
+        "image_id": "images.albury.upper.basement.bar.games.room.long.table",
+        "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/long-table",
+        "view": "The Long Table · 24–32 guests",
+        "status": "register"
+      },
+      {
+        "id": "life-cl13",
+        "code": "CL13",
+        "title": "Twin Tables",
+        "section": "Dinner at The Prince’s Head",
+        "setting": "48 guests",
+        "description": "Two parallel tables seat 24 each, twelve a side. Claret and orange dahlias sit on narrow linen runners. An aisle of bare parquet separates the tables, with the billiards table to the left and the bar to the right.",
+        "page": "ALBURY_CLUB.html#CL13",
+        "path": "images/albury/upper-basement/club-alex-2026-12-21/twin.webp",
+        "visible_details": "Two parallel tables seat 24 each, twelve a side. Claret and orange dahlias sit on narrow linen runners. An aisle of bare parquet separates the tables, with the billiards table to the left and the bar to the right.",
+        "image_id": "images.albury.upper.basement.bar.games.room.twin.tables",
+        "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/twin-tables",
+        "view": "Twin Tables · 48 guests",
+        "status": "register"
+      },
+      {
+        "id": "life-cl14",
+        "code": "CL14",
+        "title": "The Banquet",
+        "section": "Dinner at The Prince’s Head",
+        "setting": "64 guests",
+        "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+        "page": "ALBURY_CLUB.html#CL14",
+        "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
+        "visible_details": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+        "image_id": "images.albury.upper.basement.bar.games.room.banquet",
+        "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/banquet",
+        "view": "The Banquet · 64 guests",
+        "status": "register"
       }
     ]
   },

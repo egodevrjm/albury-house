@@ -4,17 +4,18 @@
     "section": "raised-ground",
     "anchor": "images/albury/ground-floor/07-dining-room.webp",
     "view": {
-      "path": "images/albury/ground-floor/2026-11-25/dining-room-summer-daylight.webp",
-      "imageVersion": "20261129-tour-media",
-      "title": "Dining Room — Summer Daylight",
+      "path": "images/albury/dining-20261221/twelve.webp",
+      "imageVersion": "20261221-dining",
+      "title": "Dining Room — The table for twelve",
       "legacySlugs": [
-        "07-dining-room"
+        "07-dining-room",
+        "dining-room-summer-daylight"
       ]
     },
     "asset": {
       "id": "images.albury.raised-ground.dining-room-summer-daylight",
-      "path": "images/albury/ground-floor/2026-11-25/dining-room-summer-daylight.webp",
-      "imageVersion": "20261129-tour-media",
+      "path": "images/albury/dining-20261221/twelve.webp",
+      "imageVersion": "20261221-dining",
       "format": "webp"
     },
     "replace": true

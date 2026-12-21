@@ -323,6 +323,37 @@
               "name": "Projection",
               "path": "images/albury/upper-basement/club-alex-2026-12-02/projector-screen.jpg",
               "description": "The motorised screen is down for football. The stage is clear. It spans the same width as the limestone bar counter. The ceiling projector plays the house television and streaming feeds. Staff operate the projector, screen and source selection from behind the bar."
+            },
+            {
+              "id": "long-table",
+              "name": "The Long Table",
+              "seated": 32,
+              "tables": 1,
+              "path": "images/albury/upper-basement/club-alex-2026-12-21/long.webp",
+              "description": "One bare oak table runs parallel to the stage. White roses and pots of herbs sit between brass lamps. Twelve places on each side make 24 here. Extra sections extend the table to 32.",
+              "group": "Banquet",
+              "seatsPerTable": 32,
+              "minSeated": 24
+            },
+            {
+              "id": "twin-tables",
+              "name": "Twin Tables",
+              "seated": 48,
+              "tables": 2,
+              "path": "images/albury/upper-basement/club-alex-2026-12-21/twin.webp",
+              "description": "Two parallel tables seat 24 each, twelve a side. Claret and orange dahlias sit on narrow linen runners. An aisle of bare parquet separates the tables, with the billiards table to the left and the bar to the right.",
+              "group": "Banquet",
+              "seatsPerTable": 24
+            },
+            {
+              "id": "banquet",
+              "name": "The Banquet",
+              "seated": 64,
+              "tables": 4,
+              "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
+              "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+              "group": "Banquet",
+              "seatsPerTable": 16
             }
           ],
           "dimensions": {
@@ -336,7 +367,8 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           },
           "seatingArrangement": {
             "cafeTables": 7,
@@ -346,7 +378,7 @@
             "banquetteSeatsApprox": 5
           },
           "imageVersion": "20261129-tour-media",
-          "roomDescription": "The Prince’s Head spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening room and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled."
+          "roomDescription": "The Prince’s Head spans the full 100-foot width of the house and 45 feet of its depth, about 4,500 sq ft. In standing mode roughly 3,500 sq ft is available to guests, with room for about 250 comfortably or about 350 packed. The default setup combines the intimacy of a speakeasy with a private London club and a hint of 1920s Paris. The fully equipped, stocked east-wall bar has a solid Kentucky limestone counter, oxblood frontage, copper pendants and six spaced bottle-green stools. Albury Acoustics custom-built the room’s sound system. Staff can play CDs, vinyl or streaming audio through the behind-the-bar playback system, which also has an AUX input. Seven small round café tables with 18 oxblood chairs and a 13 ft oxblood banquette on the south wall opposite the stage bring everyday seating to about 29. The west games end has a full-size 9 ft billiards table, a 16 ft shuffleboard table at the south end, two Bally pinball machines and a restored 1956 Wurlitzer 2000 Centennial jukebox. The pinball machines are Creature from the Black Lagoon (1992) and Theatre of Magic (1995), with the KAWS sculpture nearby. The Wurlitzer retains its original selector buttons for 45 rpm singles. Albury Acoustics adapted its audio output to feed the room’s custom sound system. Bottle-green panelling and herringbone timber frame the room. The lit back bar and table lamps provide the everyday light. The permanent raised stage at the north end is 36 by 16 ft and takes a full band, a string quartet or a DJ booth. A motorised screen the same width as the east-wall limestone bar counter drops behind the DJ position. A projector lowers from the ceiling and plays the house television and streaming feeds. Staff control the screen, projector and source selection from behind the bar. The screen and projector can be used independently of the DJ booth and decks. The dark mahogany Welmar pub upright and its stool sit at floor level beside the east wing. It came from The Freemasons Arms, Long Acre, Covent Garden, where it had stood since the early 1960s before the pub’s corporate refurbishment. The provenance is fictional. For live music, light the stage and bring in the instruments for the chosen setup. For nightclub mode, move the café tables and chairs to the perimeter, keeping the central dance floor and routes clear. The fixed stage, six-stool bar, oxblood banquette and floor-level Welmar stay in place. A temporary black oak DJ booth sits at centre stage, with two world-class professional DJ decks, a mixer and a pair of Albury A-Series cue monitors. A PA speaker and compact subwoofer flank the booth on each side as part of the custom-built Albury Acoustics sound system. There is working space behind the booth and a clear route to the backstage door. In nightclub mode the DJ controls the room sound and jukebox playback is disabled. House lights are off. Discreetly integrated ceiling fixtures wash the dance floor in blue and violet and cast a warm spot on the decks. The table lamps glow at the perimeter, and KAWS stays on its plinth. Guest double doors open from the stair and lift lobby on the south. The guest corridor also serves the cinema, tasting room, listening room and washroom suite, with four enclosed WCs and a shared vanity plus a separately accessed accessible WC. The north-wall stage door leads to the 10 by 12 ft Backstage Store / Preparation Room, with a second door to the service corridor from the mews. The backstage room stocks a full PA, a drum kit, guitars, microphones, amps and the DJ decks and mixer, along with the stands, cables and other kit needed to put on a show. A separate door at the rear of the bartender aisle connects the bar to the service kitchen and pantry between it and the same service corridor. Two framed original 1970s concert posters hang to the left of the stage, one of them Bowie. A framed 1950s press photograph of a pianist at the keys hangs above the Welmar. The framed pieces stay up in nightclub mode. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled. For dinner the team exchange the seven café tables and eighteen chairs for modular oak tables and oxblood leather dining chairs. The Long Table seats 24–32, Twin Tables seat 48 and The Banquet seats 64. The bar stays open and the event kitchen serves dinner. The furniture has its own storage bay on the service side, separate from the backstage instruments."
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
@@ -366,7 +398,8 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           },
           "imageVersion": "20261129-tour-media"
         },
@@ -388,7 +421,8 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           },
           "imageVersion": "20261129-tour-media"
         },
@@ -410,7 +444,8 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           },
           "legacySlugs": [
             "08-nightclub-mode",
@@ -435,7 +470,8 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           }
         },
         {
@@ -456,7 +492,77 @@
             "standing": 250,
             "packedStandingApprox": 350,
             "netOpenFloorSqFtApprox": 3500,
-            "seatedBasis": "Approximate everyday seating, including about five on the banquette"
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
+          }
+        },
+        {
+          "path": "images/albury/upper-basement/club-alex-2026-12-21/long.webp",
+          "title": "The Prince’s Head — The Long Table",
+          "roomName": "The Prince’s Head",
+          "roomId": "bar-games-room",
+          "description": "One bare oak table runs parallel to the stage. White roses and pots of herbs sit between brass lamps. Twelve places on each side make 24 here. Extra sections extend the table to 32.",
+          "configurationId": "long-table",
+          "viewSlug": "long-table",
+          "dimensions": {
+            "widthFt": 100,
+            "depthFt": 45,
+            "areaSqFt": 4500,
+            "basis": "Approximate working dimensions"
+          },
+          "eventCapacity": {
+            "seated": 29,
+            "standing": 250,
+            "packedStandingApprox": 350,
+            "netOpenFloorSqFtApprox": 3500,
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
+          }
+        },
+        {
+          "path": "images/albury/upper-basement/club-alex-2026-12-21/twin.webp",
+          "title": "The Prince’s Head — Twin Tables",
+          "roomName": "The Prince’s Head",
+          "roomId": "bar-games-room",
+          "description": "Two parallel tables seat 24 each, twelve a side. Claret and orange dahlias sit on narrow linen runners. An aisle of bare parquet separates the tables, with the billiards table to the left and the bar to the right.",
+          "configurationId": "twin-tables",
+          "viewSlug": "twin-tables",
+          "dimensions": {
+            "widthFt": 100,
+            "depthFt": 45,
+            "areaSqFt": 4500,
+            "basis": "Approximate working dimensions"
+          },
+          "eventCapacity": {
+            "seated": 29,
+            "standing": 250,
+            "packedStandingApprox": 350,
+            "netOpenFloorSqFtApprox": 3500,
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
+          }
+        },
+        {
+          "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
+          "title": "The Prince’s Head — The Banquet",
+          "roomName": "The Prince’s Head",
+          "roomId": "bar-games-room",
+          "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+          "configurationId": "banquet",
+          "viewSlug": "banquet",
+          "dimensions": {
+            "widthFt": 100,
+            "depthFt": 45,
+            "areaSqFt": 4500,
+            "basis": "Approximate working dimensions"
+          },
+          "eventCapacity": {
+            "seated": 29,
+            "standing": 250,
+            "packedStandingApprox": 350,
+            "netOpenFloorSqFtApprox": 3500,
+            "seatedBasis": "Approximate everyday seating, including about five on the banquette",
+            "seatedBanquet": 64
           }
         },
         {
@@ -1183,7 +1289,7 @@
         {
           "path": "images/albury/ground-floor/07-dining-room.webp",
           "title": "Dining Room",
-          "description": "A lived-in ten-seat room with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen.",
+          "description": "A room for twelve, extending to sixteen or eighteen, with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen.",
           "roomName": "Dining Room",
           "roomId": "dining-room",
           "dimensions": {
@@ -1191,15 +1297,52 @@
             "basis": "Approximate working area"
           },
           "eventCapacity": {
-            "seated": 10,
+            "seated": 12,
             "standing": 25,
-            "includedInWholeHouseGuestLimit": false
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
+          },
+          "roomDescription": "The oak table seats twelve every day. With the leaves in, it takes sixteen for dinner or eighteen for a close family gathering. The two pale armchairs stay at the ends. Staff come through the butler’s pantry from the kitchen. Alex bought the small painting between the garden doors for £400 in a Lewes junk shop when he was sixteen.",
+          "defaultConfigurationId": "twelve",
+          "configurations": [
+            {
+              "id": "twelve",
+              "name": "The table for twelve",
+              "seated": 12,
+              "tables": 1,
+              "path": "images/albury/dining-20261221/twelve.webp",
+              "description": "Five tobacco leather chairs on each side and a pale armchair at either end make twelve. Light from the open garden door falls across the rug. Two bronze shades hang over the oak and the Soulages hangs above the black marble fireplace."
+            },
+            {
+              "id": "sixteen",
+              "name": "Summer dinner for sixteen",
+              "seated": 16,
+              "tables": 1,
+              "path": "images/albury/dining-20261221/sixteen.webp",
+              "description": "With the leaves in, seven guests sit along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit."
+            },
+            {
+              "id": "eighteen",
+              "name": "Christmas for eighteen",
+              "seated": 18,
+              "tables": 1,
+              "path": "images/albury/dining-20261221/eighteen.webp",
+              "description": "At full length the table takes eight on either side and two at the ends. Crackers lie across the plates. Sprigs of fir, red berries and clementines run between the candles, with a fire under the Soulages."
+            }
+          ],
+          "configurationId": "twelve",
+          "seatingArrangement": {
+            "everyday": 12,
+            "extended": 16,
+            "family": 18,
+            "endChairs": 2
           }
         },
         {
           "path": "images/albury/ground-floor/new-views/07-dining-room.webp",
           "title": "Dining Room — Additional View",
-          "description": "Alternative view. A lived-in ten-seat room with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen.",
+          "description": "Alternative view. A room for twelve, extending to sixteen or eighteen, with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen.",
           "roomName": "Dining Room",
           "roomId": "dining-room",
           "dimensions": {
@@ -1207,15 +1350,17 @@
             "basis": "Approximate working area"
           },
           "eventCapacity": {
-            "seated": 10,
+            "seated": 12,
             "standing": 25,
-            "includedInWholeHouseGuestLimit": false
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
           }
         },
         {
           "path": "images/albury/ground-floor/19-dining-service-in-progress.webp",
           "title": "Dinner Service in Progress",
-          "description": "First courses, poured wine and quiet footman service bring the ten-seat dining room into its intended evening use.",
+          "description": "First courses, poured wine and quiet footman service bring the dining room into its intended evening use.",
           "roomName": "Dining Room",
           "roomId": "dining-room",
           "dimensions": {
@@ -1223,9 +1368,11 @@
             "basis": "Approximate working area"
           },
           "eventCapacity": {
-            "seated": 10,
+            "seated": 12,
             "standing": 25,
-            "includedInWholeHouseGuestLimit": false
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
           }
         },
         {
@@ -1458,7 +1605,7 @@
         },
         {
           "title": "Dining Room — Closer Perspective",
-          "description": "A lived-in ten-seat room with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen. A closer perspective of the established arrangement.",
+          "description": "A room for twelve, extending to sixteen or eighteen, with tobacco leather chairs, contrasting host chairs and broad dark-bronze pendants, supported invisibly by the butler’s pantry and event kitchen. A closer perspective of the established arrangement.",
           "path": "images/albury/guide-expansion/dining-room-closer-perspective.webp",
           "roomName": "Dining Room",
           "roomId": "dining-room",
@@ -1467,9 +1614,11 @@
             "basis": "Approximate working area"
           },
           "eventCapacity": {
-            "seated": 10,
+            "seated": 12,
             "standing": 25,
-            "includedInWholeHouseGuestLimit": false
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
           }
         },
         {
@@ -1479,6 +1628,46 @@
           "roomName": "Dining Room",
           "roomId": "dining-room",
           "viewSlug": "setting-the-dining-table"
+        },
+        {
+          "path": "images/albury/dining-20261221/sixteen.webp",
+          "title": "Dining Room — Summer dinner for sixteen",
+          "roomName": "Dining Room",
+          "roomId": "dining-room",
+          "description": "With the leaves in, seven guests sit along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit.",
+          "configurationId": "sixteen",
+          "viewSlug": "summer-dinner-for-sixteen",
+          "dimensions": {
+            "areaSqFt": 570,
+            "basis": "Approximate working area"
+          },
+          "eventCapacity": {
+            "seated": 12,
+            "standing": 25,
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
+          }
+        },
+        {
+          "path": "images/albury/dining-20261221/eighteen.webp",
+          "title": "Dining Room — Christmas for eighteen",
+          "roomName": "Dining Room",
+          "roomId": "dining-room",
+          "description": "At full length the table takes eight on either side and two at the ends. Crackers lie across the plates. Sprigs of fir, red berries and clementines run between the candles, with a fire under the Soulages.",
+          "configurationId": "eighteen",
+          "viewSlug": "christmas-for-eighteen",
+          "dimensions": {
+            "areaSqFt": 570,
+            "basis": "Approximate working area"
+          },
+          "eventCapacity": {
+            "seated": 12,
+            "standing": 25,
+            "includedInWholeHouseGuestLimit": false,
+            "extended": 16,
+            "familyMaximum": 18
+          }
         },
         {
           "title": "Garden Room — Closer Perspective",

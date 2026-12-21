@@ -33,13 +33,21 @@ function resolve(name:string, floor?:string){
   return list[0];
 }
 function configuration(p:Photo, raw?:string) {
+  if(p.room_id==="dining-room"){
+    if(!raw) return undefined;
+    const val=key(raw);
+    const config=({"12":"twelve",everyday:"twelve","16":"sixteen",extended:"sixteen","18":"eighteen",christmas:"eighteen",family:"eighteen"} as Record<string,string>)[val]
+      ?? ["twelve","sixteen","eighteen"].find(n=>val.split(" ").includes(n));
+    if(!config) throw Error("Choose twelve, sixteen or eighteen.");
+    return config;
+  }
   if(p.room_id!=="bar-games-room"){
     if(raw) throw Error("This room has no separate photographic configurations.");
     return undefined;
   }
   const value=key(raw??"speakeasy");
-  const config=({normal:"speakeasy","live":"live music","club night":"nightclub","screen":"projection"} as Record<string,string>)[value]??value;
-  if(!["speakeasy","live music","quartet","projection","nightclub"].includes(config)) throw Error("Choose speakeasy, live music, quartet, nightclub or projection.");
+  const config=({"the long table":"long table","the banquet":"banquet","24":"long table","32":"long table","48":"twin tables","64":"banquet",normal:"speakeasy","live":"live music","club night":"nightclub","screen":"projection"} as Record<string,string>)[value]??value;
+  if(!["speakeasy","live music","quartet","projection","nightclub","long table","twin tables","banquet"].includes(config)) throw Error("Choose speakeasy, live music, quartet, nightclub, projection, long table, twin tables or banquet.");
   return config;
 }
 function views(p:Photo, config?:string) {
@@ -61,7 +69,7 @@ export function roomVisual(input:Request){
   const setup=(r?.configurations as RecordData[]|undefined)?.find(c=>c.id===mode);
   const chosen=detail==="brief"?list.slice(0,1):detail==="standard"?list.slice(0,3):list;
   return {...roomKey(p),configuration:config,room_note:p.room_note,photo_count:list.length,
-    ...(config && detail!=="brief"?{layout:club,setup:config==="quartet"?list[0].visible_details:setup?.description}:{}),
+    ...(config && detail!=="brief"?{layout:p.room_id==="dining-room"?r?.seatingArrangement:club,setup:config==="quartet"?list[0].visible_details:setup?.description}:{}),
     ...(detail==="full"?{dimensions:r?.dimensions??undefined,ceiling:r?.ceilingHeight??undefined,artworks:r?.artworks,connections:neighbours(p)}:{}),
     perspectives:chosen.map(ref),other_image_ids:list.slice(chosen.length).map(v=>v.image_id)};
 }

@@ -19,9 +19,9 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   const room = result.structuredContent;
   assert.equal(room.name, 'The Prince’s Head');
   assert.equal(room.floorName, 'Club Alex');
-  assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub', 'projection']);
+  assert.deepEqual(room.configurations.map((c: { id: string }) => c.id), ['normal', 'live-music', 'nightclub', 'projection', 'long-table', 'twin-tables', 'banquet']);
   assert.equal(room.defaultConfigurationId, 'normal');
-  assert.equal(room.viewCount, 7);
+  assert.equal(room.viewCount, 10);
   for (const config of room.configurations.filter((config: { path?: string }) => config.path)) {
     assert.ok(room.views.some((view: { configurationId: string; path: string }) => view.configurationId === config.id && view.path === config.path));
     assert.ok(fs.existsSync(config.path));
@@ -104,5 +104,5 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   assert.equal(JSON.stringify(galleryPaths), JSON.stringify(mcpPaths));
   assert.ok(fs.existsSync(String(workScene.path)));
   const designPaths = mcpPaths.filter(path => path !== workScene.path);
-  assert.ok(designPaths.every(path => /\/club-alex-2026-(?:11-(?:24|25|30)|12-02)\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
+  assert.ok(designPaths.every(path => /\/club-alex-2026-(?:11-(?:24|25|30)|12-(?:02|21))\/[^/]+\.(?:jpg|webp)$/.test(String(path)) && fs.existsSync(String(path))));
 });

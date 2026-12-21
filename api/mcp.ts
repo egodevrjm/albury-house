@@ -72,7 +72,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_room_visual_description", {
     title: "Room visual description",
-    description: "Read a room's photographed layout, materials, fixed features and sightlines. Use full for every relevant view. For bar-games-room choose speakeasy (default), live music, quartet, nightclub or projection.",
+    description: "Read a room's photographed layout, materials, fixed features and sightlines. Use full for every relevant view. For bar-games-room choose speakeasy (default), live music, quartet, nightclub, projection, Long Table, Twin Tables or Banquet. For dining-room choose twelve, sixteen or eighteen.",
     inputSchema: z.object({...roomFields}), annotations: readOnly,
   }, async input => catalogueGuarded(() => visuals.roomVisual(input)));
 
@@ -166,7 +166,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_room", {
     title: "Get an Albury room",
-    description: "Return one room with its floor, description, images and any floor-plan documents. Treat views as examples only. Room names impose no guest or activity restrictions. For Club Alex use tourPhotographs for the nine current photographs and views for the seven configuration references. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use room_id cedars-arrival for the front of No. 34 and the aerial view. Use room_id cedars-garden for the guest terrace, lawn, arch, kitchen garden, Rafael and the map. Use suite names such as Magnolia, Mulberry or Hazel directly. Hazel, Rowan and Willow convert to twins. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
+    description: "Return one room with its floor, description, images and any floor-plan documents. Treat views as examples only. Room names impose no guest or activity restrictions. For Club Alex use tourPhotographs for the current photographs and views for the configuration references. Use room_id the-cedars for the guest house, its three convertible suites, interiors and gardens. Use room_id cedars-arrival for the front of No. 34 and the aerial view. Use room_id cedars-garden for the guest terrace, lawn, arch, kitchen garden, Rafael and the map. Use suite names such as Magnolia, Mulberry or Hazel directly. Hazel, Rowan and Willow convert to twins. Use the exact id returned by list_rooms; floor-qualified IDs distinguish repeated spaces such as rear service landings. Legacy local IDs require floor_id when ambiguous.",
     inputSchema: z.object({ room_id: z.string().min(1), floor_id: z.string().optional() }), annotations: readOnly,
   }, async ({ room_id, floor_id }) => catalogueGuarded(() => {
     const room = getRoom(room_id, floor_id);

@@ -11,8 +11,8 @@ test("Iris named both levels and Rocco named the pub",()=>{
    const r = publishedRoom(id) as Record<string,unknown>;
    assert.equal(r.name,"The Prince’s Head");
    assert.match(String(r.description),/Rocco named the pub/);
-   assert.equal(r.tourPhotographCount, 13);
-   assert.equal((r.views as unknown[]).length,7);
+   assert.equal(r.tourPhotographCount, 16);
+   assert.equal((r.views as unknown[]).length,10);
  }
  for(const name of ["The Cinema","The Tasting Room","The Listening Room","The Prince’s Head"]){
    assert.equal(publishedRoom(name)?.name,name);
@@ -26,9 +26,9 @@ test("Club guide, tour and stable photograph routes agree",()=>{
  const guide=readFileSync("ALBURY_CLUB.html","utf8");
  const routes=readFileSync("site/house-tour.js","utf8");
  for(const html of [page,guide])for(const name of ["The Prince’s Head","Albury Spa","Iris","Rocco"])assert.ok(html.includes(name));
- for(let offset=0;offset<256;offset+=50){
+ for(let offset=0;offset<261;offset+=50){
    const result=searchPublishedImages({tour_only:true,offset,limit:50});
-   assert.equal(result.total,256);
+   assert.equal(result.total,261);
    for(const photo of result.items){
      assert.ok(page.includes(String(photo.path)));
      assert.ok(routes.includes(JSON.stringify(new URL(String(photo.tour_url)).hash.slice(2))));
