@@ -1,3 +1,4 @@
+import {diary, outlook} from "../lib/historical.js";
 import * as visuals from "../lib/visuals.js";
 import { createMcpHandler } from "mcp-handler";
 import { z } from "zod";
@@ -6,11 +7,9 @@ import { nodeHandler } from "../lib/node-http.js";
 import {
   referenceUse,
   PUBLIC_BASE_URL,
-  eventsForDate,
   getCollectionItem,
   getDateContext, getHouseDay,
   getFloor,
-  getForecast,
   getOutdoorArea,
   getGuestProvision,
   getImage,
@@ -30,7 +29,6 @@ import {
   listCollectionCategories,
   listCollectionItems,
   listDrinks,
-  listEvents,
   listFloors,
   listOutdoorAreas,
   listPantry,
@@ -61,14 +59,20 @@ export const mcpWebHandler = createMcpHandler((server) => {
   const identifier=z.string().trim().min(1);
   const optionalText=identifier.optional();
   const detail=z.enum(["brief","standard","full"]).default("standard");
+  const time=z.string().regex(/^(?:[01]\d|2[0-3]):[0-5]\d$/).optional().describe("London story time, HH:mm. Defaults to 14:00 London time.");
   const roomFields={room_id:identifier,floor_id:optionalText,configuration:optionalText,detail};
   const locationFields={room_id:optionalText,location:optionalText,floor_id:optionalText};
   const lookup={query:optionalText,image_id:optionalText,offset:z.number().int().nonnegative().default(0),limit:z.number().int().min(1).max(20).optional(),detail};
 
   server.registerTool("get_house_day", {
-    title:"Today at Albury", description:"Get the usual household cover, dinner pairings, record choices, cinema suggestion and garden note for a date. These are ideas, never bookings or evidence of attendance.",
-    inputSchema:z.object({date:isoDate}),annotations:readOnly,
-  },async ({date})=>guarded(()=>getHouseDay(date)));
+    title:"Today at Albury", description:"Get the usual household cover, dinner pairings, record choices, cinema suggestion and garden note, weather and up to five public London listings. These are ideas, never bookings or evidence of attendance.",
+    inputSchema:z.object({date:isoDate,time}),annotations:readOnly,
+  },async ({date,time})=>guarded(async()=>{
+    const house=getHouseDay(date);
+    if(!house.covered)return house;
+    const [weather,calendar]=await Promise.all([outlook(date,time),diary({startDate:date,time,limit:5})]);
+    return {...house,weather,publicListings:calendar.items,historical:calendar.historical,known_as_of:calendar.known_as_of};
+  }));
 
   server.registerTool("get_room_visual_description", {
     title: "Room visual description",
@@ -113,7 +117,12 @@ export const mcpWebHandler = createMcpHandler((server) => {
       characters:z.array(identifier).max(30).optional(),activity:optionalText,dish_id:optionalText,
       meal:z.enum(["Breakfast","Lunch","Dinner","Snack"]).optional(),
       include:z.array(z.enum(["architecture","working_activity","character_references","food","lighting"])).optional()}), annotations: readOnly,
-  }, async input => catalogueGuarded(() => visuals.scene(input)));
+  }, async input => catalogueGuarded(async () => {
+    const scene=visuals.scene(input);
+    if (!input.date || !scene.lighting?.weather) return scene;
+    const weather=await outlook(input.date,input.time);
+    return {...scene,lighting:{...scene.lighting,weather,guidance:"Lighting describes the photograph. Regional bulletins do not establish conditions at the house."}};
+  }));
 
   server.registerTool("search_albury", {
     title: "Search Albury House",
@@ -323,27 +332,34 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_events_for_date", {
     title: "Get London events for a date",
-    description: "Return every London and social-calendar event active on a date, including multi-day events whose spans contain that date.",
-    inputSchema: z.object({ date: isoDate, category: z.string().optional() }), annotations: readOnly,
-  }, async ({ date, category }) => guarded(() => ({ date, events: eventsForDate(date, category) })));
+    description: "London diary for the story date and time. Public listings from Historical World Events plus labelled Albury supplements. A listing does not place Alex there.",
+    inputSchema:z.object({date:isoDate,time,category:z.string().optional()}),annotations:readOnly,
+  }, async ({date,time,category})=>guarded(async()=>{
+    const {items,known_as_of,historical}=await diary({startDate:date,time,category,limit:500});
+    return {date,known_as_of,historical,events:items};
+  }));
 
   server.registerTool("list_events", {
     title: "List London events",
-    description: "List events overlapping an inclusive date range, optionally filtered by category or text, with source and verification fields preserved.",
-    inputSchema: z.object({ start_date: isoDate, end_date: isoDate.optional(), category: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
-  }, async ({ start_date, end_date, ...input }) => guarded(() => listEvents({ startDate: start_date, endDate: end_date, ...input })));
+    description: "Search public listings available as of the story date (as_of, default start_date) and time. Historical returns selected matches per category. For long ranges narrow the dates or query. Albury entries are separately labelled.",
+    inputSchema:z.object({start_date:isoDate,end_date:isoDate.optional(),as_of:isoDate.optional(),time,category:z.string().optional(),query:z.string().max(120).optional(),offset:z.number().int().min(0).default(0),limit:z.number().int().min(1).max(100).default(50)}),annotations:readOnly,
+  },async ({start_date,end_date,as_of,...input})=>guarded(()=>diary({startDate:start_date,endDate:end_date,asOf:as_of,...input})));
 
   server.registerTool("get_forecast", {
-    title: "Get Albury weather for a date",
-    description: "Return the authored London story weather for one date: condition, high/low temperatures in Celsius and Fahrenheit, daily precipitation in mm, precipitation chance as a percentage and wind speed in mph. Coverage: 2025-08-01 through 2026-12-31 inclusive. Dates outside the dataset return an error. This is fictional story weather, not live or historical observations.",
-    inputSchema: z.object({ date: isoDate.describe("Story date in YYYY-MM-DD format, e.g. 2025-08-11.") }), annotations: readOnly,
-  }, async ({ date }) => guarded(() => getForecast(date)));
+    title: "London weather at story time",
+    description: "Historical World Events regional bulletins and alerts available by the London story time. Only when absent, return a labelled fictional Albury fallback. Never infer local readings from a regional forecast.",
+    inputSchema:z.object({date:isoDate,time}),annotations:readOnly,
+  },async ({date,time})=>guarded(()=>outlook(date,time)));
 
   server.registerTool("get_date_context", {
-    title: "Get Albury date context",
-    description: "Return the same dated Albury menu as get_menu_for_date and the Albury website, alongside every active calendar event and authored weather for one story date. The menu reports its own date coverage. Weather is null outside its supplied date range.",
-    inputSchema: z.object({ date: isoDate.describe("Exact story date in YYYY-MM-DD form, for example 2025-08-20.") }), annotations: readOnly,
-  }, async ({ date }) => guarded(() => getDateContext(date)));
+    title:"Get Albury date context",
+    description:"The house day and menu, London diary and regional weather at the selected London story time. Check source and fictional flags for Albury fallbacks.",
+    inputSchema:z.object({date:isoDate,time}),annotations:readOnly,
+  },async ({date,time})=>guarded(async()=>{
+    const base=getDateContext(date);
+    const [weather,calendar]=await Promise.all([base.weather?outlook(date,time):null,diary({startDate:date,time,limit:500})]);
+    return {...base,weather,events:calendar.items,historical:calendar.historical,known_as_of:calendar.known_as_of};
+  }));
 }, {
   serverInfo: { name: "Albury House MCP", version: "1.2.0" },
   instructions: [
@@ -353,7 +369,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
     "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
     "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
     "Use list_collection_items with collection_id music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. Film choices, menus and work patterns do not establish story actions.",
-    "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and authored daily London weather.",
+    "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and weather from Historical World Events with labelled Albury fallbacks. Pass London story time when known. Only Historical listings have a verified publication cutoff. Use the dated tools for public events.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",
     "Use get_forecast with the story date for weather; never substitute the computer date or invent values outside its coverage. Treat returned records as the closed-world Albury reference and do not invent absent room, staff, menu, pantry or partner details.",
   ].join(" "),

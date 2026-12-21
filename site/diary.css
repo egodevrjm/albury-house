@@ -1,0 +1,11 @@
+.london-clock{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;margin:1rem 0 1.5rem;padding:.7rem 0;border-block:1px solid #94785755;color:inherit}
+.london-clock label,.london-bulletins small{font:600 .75rem/1.5 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.london-clock input{font:500 1rem system-ui;color:inherit;background:transparent;border:1px solid #94785777;padding:.45rem .6rem;margin-left:.6rem;border-radius:3px}
+.london-clock span{font-size:.91rem;line-height:1.5;max-width:65ch}
+.london-bulletins{grid-column:1/-1;min-width:0;padding:clamp(14px,3vw,36px);background:#f3efe6;color:#27392f;border-top:3px solid #71543a}
+.london-bulletins article{padding:1.15rem 0;border-top:1px solid #94785755}
+.london-bulletins h3{font:normal clamp(1.35rem,2.3vw,1.85rem)/1.2 Georgia,serif;margin:0 0 .6rem}
+.london-bulletins p{line-height:1.55;max-width:72ch;margin:.5rem 0}
+.london-bulletins nav{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.4rem}
+.london-bulletins a,.welcome-weather .london-bulletins a{color:#305340;text-decoration:underline;text-underline-offset:.2em;font-size:.95rem}
+.london-fallback{font-size:.94rem;line-height:1.5;grid-column:1/-1;padding:.7rem 0}

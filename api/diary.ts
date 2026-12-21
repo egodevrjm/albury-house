@@ -8,7 +8,7 @@ export async function response(request:Request){
  try{
   const startDate=p.get("start")??date,endDate=p.get("end")??startDate;
   if(startDate<"2025-08-01"||endDate>"2026-12-31")throw Error("Outside calendar range");
-  const [weather,events]=await Promise.all([view==="calendar"?null:outlook(date,time),view==="weather"?null:diary({startDate,endDate,asOf:date,time,limit:500})]);
+  const [weather,events]=await Promise.all([view==="calendar"?null:outlook(date,time),view==="weather"?null:diary({startDate,endDate,asOf:date,time,limit:500,query:p.get("q")?.trim().slice(0,100)})]);
   return Response.json({date,time,weather,events},{headers:{"Cache-Control":"public, max-age=60, s-maxage=900, stale-while-revalidate=3600"}});
  }catch{return Response.json({error:"Choose a valid date and London time."},{status:400})}
 }

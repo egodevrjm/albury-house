@@ -80,7 +80,7 @@ export async function diary(input:Range){
  if(endDate<startDate)throw Error("End precedes start.");
  const known_as_of=londonInstant(asOf,time);
  const start=startDate<archiveStart?archiveStart:startDate,end=endDate>archiveEnd?archiveEnd:endDate;
- const active=start<=end&&asOf>=archiveStart;
+ const active=start<=end&&asOf>=archiveStart&&asOf<=archiveEnd;
  const missing:string[]=[],limited:string[]=[];
  const groups=active?await Promise.all(Object.keys(labels).map(async key=>{
   try{
@@ -91,9 +91,10 @@ export async function diary(input:Range){
  })): [];
  const historical=groups.flat().filter(x=>x.start_date<=endDate&&x.end_date>=startDate);
  const combined:Listing[]=[];
+ const titleKey=(s:string)=>normal(s.replace(/^the /i,"").replace(/ at (the )?(V&A|Design Museum|Somerset House|Hayward Gallery|Royal Albert Hall)$/i,""));
  const add=(item:Listing)=>{
-  const key=normal(item.title);
-  if(combined.some(e=>e.start_date<=item.end_date&&e.end_date>=item.start_date&&normal(e.title)===key))return;
+  const key=titleKey(item.title);
+  if(combined.some(e=>e.start_date<=item.end_date&&e.end_date>=item.start_date&&titleKey(e.title)===key&&(!e.time||!item.time||e.time===item.time)))return;
   combined.push(item);
  };
  historical.sort((a,b)=>a.start_date.localeCompare(b.start_date)||String(a.time??'99').localeCompare(String(b.time??'99'))).forEach(add);
@@ -103,6 +104,10 @@ export async function diary(input:Range){
  for(const e of local){
   if(startDate===endDate&&e.id==="bbc-proms-2025"&&historical.some(x=>/\bproms?\b/i.test(x.title)))continue;
   add({...e,source:"Albury fallback · house calendar",fallback:true} as unknown as Listing);
+ }
+ if(startDate===endDate){
+  const rank=(e:Listing)=>e.fallback?4:e.start_date!==startDate?3:e.time?(String(e.time)>=known_as_of.slice(11,16)?0:1):2;
+  combined.sort((a,b)=>rank(a)-rank(b));
  }
  const rows=combined.filter(e=>(!category||[e.category,e.historical_category].some(c=>normal(String(c))===normal(category)))&&
   (!query||[e.title,e.description,e.location,e.category].join(" ").toLowerCase().includes(query.trim().toLowerCase())));
