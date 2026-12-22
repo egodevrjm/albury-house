@@ -134,7 +134,7 @@ export function getHouseDay(date:string) {
   return {date,covered:true,cover,confirmedEvents:[],notice:"Usual cover and suggestions only. No booking, duty attendance, guest presence, order, screening or release of a reserve bottle is implied. Confirm with the household.",
     suggestions:Object.fromEntries(Object.entries(choices).map(([key,code])=>{
       const item=lifeByCode.get(code)!;
-      return [key,{code,title:item.title,description:item.description,setting:item.setting,page:PUBLIC_BASE_URL+"/"+item.page}];
+      return [key,{...(key==="film" ? {languages:item.languages,year:item.year,collections:item.collections,alternateTitle:item.alternateTitle,alexNote:item.alexNote} : {}),code,title:item.title,description:item.description,setting:item.setting,page:PUBLIC_BASE_URL+"/"+item.page}];
     }))};
 }
 const guestCollection = requireJson("../site/data/public/guest-collection.json") as Collection;
@@ -662,7 +662,7 @@ export function listCollectionItems(input: { collectionId?: string; query?: stri
 }
 
 export function getCollectionItem(id: string) {
-  return currentCatalogue().items.find((item) => item.code === id.toUpperCase() || item.id === id || item.legacyId === id || normalize(item.title) === normalize(id));
+  return currentCatalogue().items.find((item) => item.code === id.toUpperCase() || item.id === id || item.legacyId === id || normalize(item.title) === normalize(id) || (!!item.alternateTitle && normalize(item.alternateTitle) === normalize(id)));
 }
 
 export function getGuestProvision(kind?: string) {
@@ -754,7 +754,7 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
-  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, artist: item.artist, location: item.location })));
+  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, ...(item.collectionId==="cinema" && item.year ? {alternateTitle:item.alternateTitle,collections:item.collections,languages:item.languages,page:item.page,alexNote:item.alexNote} : {}), artist: item.artist, location: item.location })));
   if (domains.has("food")) records.push(...Object.values(culinary.media).map((item) => ({ domain: "food", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.productionNotes ?? ""}` })));
   if (domains.has("hospitality")) records.push(...hospitality.collections.map((item) => ({ domain: "hospitality", id: item.id, title: item.title, text: text(item) })));
   if (domains.has("events")) records.push(...events.map((item) => ({ domain: "events", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.location ?? ""}. ${item.description ?? ""}`, startDate: item.start_date, endDate: item.end_date })));

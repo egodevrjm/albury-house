@@ -70,6 +70,10 @@ function select(value){
  document.getElementById('recipient').textContent=hints[kind.value];clearNote();
 }
 select(new URLSearchParams(location.search).get('request'));
+const screening=new URLSearchParams(location.search).get('film');
+if(kind.value==='film' && screening && !form.elements.notes.value){
+ form.elements.notes.value=screening.slice(0,160)+'\nOriginal soundtrack. Please confirm format and available subtitles.';
+}
 const gifts={"F01":"The dressing gown case","F02":"A print from Alex","F03":"The Club Alex games case","F04":"The writing case","F05":"Breakfast the next morning","F06":"Two drinks on the terrace","F07":"A quiet evening","F08":"The sweet hamper","F09":"The savoury hamper","F10":"Bethan’s biscuit tin","F11":"The early train","F12":"The kitchen basket","F13":"The coaster box","F14":"The first page"};
 const piece=new URLSearchParams(location.search).get('piece');
 if(kind.value==='gift' && Object.hasOwn(gifts,piece)){

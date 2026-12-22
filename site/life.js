@@ -3,13 +3,13 @@
 const $=id=>document.getElementById(id);
 const clean=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f’']/g,'').toLowerCase().trim();
 const fetchData=async name=>{
-  const response=await fetch('site/data/public/'+name+'.json?v=life-1');
+  const response=await fetch('site/data/public/'+name+'.json?v=cinema300');
   if(!response.ok)throw Error(name);
   return response.json();
 };
 function anchor(title,href){const a=document.createElement('a');a.textContent=title;a.href=window.AlburyStoryDate?.link(href)||href;return a}
 const search=$('find'),filter=$('filter');
-if(search){
+if(search && !$("films")){
   const output=$('results'),more=$('more'),count=$('count');
   const shelves=Array.from(document.querySelectorAll('section.shelf'),s=>[s,Array.from(s.querySelectorAll('article'),a=>[a,clean(a.textContent)])]);
   let index,limit=30;
@@ -65,6 +65,9 @@ if(search){
     fetchData('find').then(rows=>{index=rows.map(r=>[...r,clean(r.join(' '))]);draw()}).catch(()=>{count.textContent='Search unavailable. Please reload.'});
   }else{
     draw();
+  }
+}
+if($('viewer')){
     const dlg=$('viewer'),photo=dlg.querySelector('img');
     document.querySelectorAll('.enlarge').forEach(button=>button.onclick=()=>{
       const img=button.querySelector('img');
@@ -73,8 +76,60 @@ if(search){
       dlg.showModal();
     });
     dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
-  }
 }
+if($('films')){
+  const language=$('language'), perPage=18, controls=[search,filter,language];
+  const films=Array.from($('films').querySelectorAll('article'),node=>({
+    node, key:clean(node.textContent), tags:node.dataset.tags.split('|'), languages:node.dataset.languages.split('|')
+  }));
+  let matches=films, page=0;
+  function drawFilms(){
+    const first=page*perPage, last=Math.min(matches.length,first+perPage);
+    const shown=new Set(matches.slice(first,last));
+    for(const film of films)film.node.hidden=!shown.has(film);
+    $('count').textContent=matches.length?(first+1)+'–'+last+' of '+matches.length+(matches.length===1?' film':' films'):'No films found. Try another title or clear the filters.';
+    $('shuffle').disabled=!matches.length;
+    $('picks').setAttribute('aria-pressed',String(filter.value==='Alex’s Picks'));
+    $('pages').hidden=matches.length<=perPage;
+    $('page-number').textContent=(page+1)+' / '+Math.ceil(matches.length/perPage);
+    $('previous').disabled=!page;
+    $('next').disabled=last>=matches.length;
+  }
+  function updateFilms(){
+    const query=clean(search.value), terms=query.split(/\s+/);
+    matches=films.filter(f=>(!filter.value||f.tags.includes(filter.value))&&(!language.value||f.languages.includes(language.value))&&
+      (/^fl\d{2,3}$/.test(query)?clean(f.node.id)===query:terms.every(t=>f.key.includes(t))));
+    page=0;
+    if(/^#FL\d+$/i.test(location.hash))history.replaceState(history.state,'',location.pathname+location.search);
+    drawFilms();
+  }
+  function showFilm(){
+    const chosen=films.find(f=>f.node.id===location.hash.slice(1).toUpperCase());
+    if(!chosen)return;
+    if(!matches.includes(chosen)){controls.forEach(c=>c.value='');matches=films}
+    page=Math.floor(matches.indexOf(chosen)/perPage);
+    drawFilms();
+    chosen.node.focus({preventScroll:true});chosen.node.scrollIntoView({block:'center'});
+  }
+  function turn(n){
+    page+=n;drawFilms();
+    history.replaceState(history.state,'',location.pathname+location.search);
+    $('programme').scrollIntoView();matches[page*perPage].node.focus({preventScroll:true});
+  }
+  search.oninput=filter.onchange=language.onchange=updateFilms;
+  $('previous').onclick=()=>turn(-1);
+  $('next').onclick=()=>turn(1);
+  $('clear').onclick=()=>{controls.forEach(c=>c.value='');updateFilms();search.focus()};
+  $('picks').onclick=()=>{filter.value=filter.value==='Alex’s Picks'?'':'Alex’s Picks';updateFilms()};
+  $('shuffle').onclick=()=>{
+    if(!matches.length)return;
+    location.hash=matches[Math.floor(Math.random()*matches.length)].node.id;showFilm();
+  };
+  window.addEventListener('hashchange',showFilm);
+  window.addEventListener('load',showFilm);
+  drawFilms();showFilm();
+}
+
 const area=document.querySelector('[data-day]');
 if(!area)return;
 const section=area.dataset.day,story=window.AlburyStoryDate;
@@ -106,7 +161,7 @@ Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetch
       area.append(story.label()+' · '+(section==='garden'?'In the garden':'A suggestion')+'  ');
       for(const key of fields){
         const item=get(key),a=anchor(item.title+' ↘',item.page);
-        a.onclick=()=>{search.value=filter.value='';search.dispatchEvent(new Event('input'))};
+        a.onclick=()=>{if($('films'))return;search.value=filter.value='';search.dispatchEvent(new Event('input'))};
         area.append(a,'  ');
       }
       if(section==='garden')area.append(get('garden').description);

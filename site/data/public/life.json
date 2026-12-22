@@ -3344,7 +3344,7 @@
     "id": "cinema",
     "name": "The cinema",
     "short": "Twenty seats · Upper Basement",
-    "description": "Follow the navy bench round the corner from the club. Choose a film and tell the team roughly when you want to start. They’ll check the copy and arrange the projectionist if you want to run film.",
+    "description": "Follow the navy bench round the corner from The Prince’s Head. There are 300 films to choose from, including Alex’s own 35mm print of Les Demoiselles de Rochefort. Ask the booth about other titles, print loans and subtitles.",
     "hero": {
       "path": "images/albury/tour-20261219/upper-basement/083.webp",
       "visible_details": "The camera looks over the backs of the navy velvet seats towards the blank screen. Low amber lights edge the steps on the right. A narrow bronze glow traces the ceiling and the drinks shelves to the left of the screen.",
@@ -3363,7 +3363,7 @@
         "title": "Film projection",
         "section": "The booth",
         "setting": "70 mm & 35 mm",
-        "description": "Two projectors occupy the booth behind the seats. Bell Theatre Services fitted the equipment. Ask for a print check well ahead of a screening.",
+        "description": "Alex owns the 35mm print of Les Demoiselles de Rochefort. Bell Theatre Services fitted the two projectors. Check the print and book a projectionist in advance. Other film prints are by arrangement.",
         "page": "ALBURY_CINEMA.html#PR01",
         "path": "images/albury/tour-20261219/upper-basement/085.webp",
         "visible_details": "Two film machines stand one behind the other, their reels and black exhaust ducts almost reaching the ceiling. The desk and equipment rack run under a window looking straight through the auditorium to the screen.",
@@ -3378,7 +3378,7 @@
         "title": "Digital projection",
         "section": "The booth",
         "setting": "House programme",
-        "description": "Owen or Hannah can check the source, soundtrack and subtitles. Allow time to run the opening scene before guests sit down.",
+        "description": "Owen or Hannah can check the original soundtrack and subtitle tracks for your guests. Allow time to test the opening scene before everyone sits down.",
         "page": "ALBURY_CINEMA.html#PR02",
         "path": "images/albury/tour-20261219/upper-basement/086.webp",
         "visible_details": "A projectionist sits at the desk beside the nearest reels. One hand is on the controls under the viewing window. A small lamp picks out the console against the darker machinery.",
@@ -3401,144 +3401,5632 @@
         "status": "register"
       },
       {
+        "id": "life-fl001",
+        "code": "FL001",
+        "title": "Les Demoiselles de Rochefort",
+        "section": "Film library",
+        "year": 1967,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "The Beautiful People",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1967 · French · Alex’s personal 35mm print · Digital restoration · 126 min",
+        "page": "ALBURY_CINEMA.html#FL001",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Young Girls of Rochefort",
+        "alexNote": "I know every bloody note of this film. If you’ve never seen it, come and get me before you start.",
+        "director": "Jacques Demy",
+        "composer": "Michel Legrand",
+        "minutes": 126,
+        "printOwner": "Alex Wilson",
+        "printCare": "Professionally stored and maintained. Arrange the 35mm print with the projectionist. The digital restoration is available for everyday screenings.",
+        "subtitles": "Optional English subtitles",
+        "description": "Jacques Demy · Music by Michel Legrand. Alex’s favourite film. Professionally stored and maintained. Arrange the 35mm print with the projectionist. The digital restoration is available for everyday screenings. Optional English subtitles. Alex’s note — “I know every bloody note of this film. If you’ve never seen it, come and get me before you start.”"
+      },
+      {
+        "id": "life-fl002",
+        "code": "FL002",
+        "title": "Mujeres al borde de un ataque de nervios",
+        "section": "Film library",
+        "year": 1988,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Comedy",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1988 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL002",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Women on the Verge of a Nervous Breakdown",
+        "alexNote": "I always think I could sort this out for Pepa in ten minutes. Then the doorbell goes again.",
+        "description": "Alex’s note — “I always think I could sort this out for Pepa in ten minutes. Then the doorbell goes again.”"
+      },
+      {
+        "id": "life-fl003",
+        "code": "FL003",
+        "title": "La grande bellezza",
+        "section": "Film library",
+        "year": 2013,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2013 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL003",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Great Beauty",
+        "alexNote": "I’ve been at that party. Several times, actually. On at least one occasion I was the arsehole with the microphone.",
+        "description": "Alex’s note — “I’ve been at that party. Several times, actually. On at least one occasion I was the arsehole with the microphone.”"
+      },
+      {
+        "id": "life-fl004",
+        "code": "FL004",
+        "title": "Tampopo",
+        "section": "Film library",
+        "year": 1985,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "At the Table",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1985 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL004",
+        "status": "screening choice, check availability",
+        "alternateTitle": "タンポポ",
+        "alexNote": "I showed this to someone on a first date and completely forgot about the egg. Anyway, we went out again.",
+        "description": "Alex’s note — “I showed this to someone on a first date and completely forgot about the egg. Anyway, we went out again.”"
+      },
+      {
+        "id": "life-fl005",
+        "code": "FL005",
+        "title": "Ocean’s Eleven",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "Chases and Capers"
+        ],
+        "setting": "2001 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL005",
+        "status": "screening choice, check availability",
+        "alexNote": "Watch Brad Pitt eat his way through this in a succession of extremely good shirts. I’d have taken the job for the shirts.",
+        "description": "Alex’s note — “Watch Brad Pitt eat his way through this in a succession of extremely good shirts. I’d have taken the job for the shirts.”"
+      },
+      {
+        "id": "life-fl006",
+        "code": "FL006",
+        "title": "The Thomas Crown Affair",
+        "section": "Film library",
+        "year": 1968,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "Romance"
+        ],
+        "setting": "1968 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL006",
+        "status": "screening choice, check availability",
+        "alexNote": "They play chess for a few minutes and I feel I ought to leave the room.",
+        "description": "Alex’s note — “They play chess for a few minutes and I feel I ought to leave the room.”"
+      },
+      {
+        "id": "life-fl007",
+        "code": "FL007",
+        "title": "The Italian Job",
+        "section": "Film library",
+        "year": 1969,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Chases and Capers",
+          "Comedy"
+        ],
+        "setting": "1969 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL007",
+        "status": "screening choice, check availability",
+        "alexNote": "I’m English. I’m quite happy to watch three Minis go down some steps for the rest of my life.",
+        "description": "Alex’s note — “I’m English. I’m quite happy to watch three Minis go down some steps for the rest of my life.”"
+      },
+      {
+        "id": "life-fl008",
+        "code": "FL008",
+        "title": "Notting Hill",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Romance",
+          "Comedy"
+        ],
+        "setting": "1999 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL008",
+        "status": "screening choice, check availability",
+        "alexNote": "Hugh Grant saying the wrong thing, hearing himself say it and having another go is a very specific form of torture I enjoy.",
+        "description": "Alex’s note — “Hugh Grant saying the wrong thing, hearing himself say it and having another go is a very specific form of torture I enjoy.”"
+      },
+      {
+        "id": "life-fl009",
+        "code": "FL009",
+        "title": "À bout de souffle",
+        "section": "Film library",
+        "year": 1960,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1960 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL009",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Breathless",
+        "alexNote": "First time I saw this I spent the next fortnight trying to do the thing with my thumb. Looked a complete dick.",
+        "description": "Alex’s note — “First time I saw this I spent the next fortnight trying to do the thing with my thumb. Looked a complete dick.”"
+      },
+      {
+        "id": "life-fl010",
+        "code": "FL010",
+        "title": "Les Chansons d’amour",
+        "section": "Film library",
+        "year": 2007,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2007 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL010",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Love Songs",
+        "alexNote": "There’s a point where you realise you’ve stopped waiting for them to finish singing. I’d quite like to do that to people.",
+        "description": "Alex’s note — “There’s a point where you realise you’ve stopped waiting for them to finish singing. I’d quite like to do that to people.”"
+      },
+      {
+        "id": "life-fl011",
+        "code": "FL011",
+        "title": "Intouchables",
+        "section": "Film library",
+        "year": 2011,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2011 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL011",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Intouchables",
+        "description": "The birthday concert moves from the string ensemble to Earth, Wind & Fire."
+      },
+      {
+        "id": "life-fl012",
+        "code": "FL012",
+        "title": "La dolce vita",
+        "section": "Film library",
+        "year": 1960,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1960 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL012",
+        "status": "screening choice, check availability",
+        "description": "Rome, a photographer and an actress who wants to go paddling."
+      },
+      {
+        "id": "life-fl013",
+        "code": "FL013",
+        "title": "Il sorpasso",
+        "section": "Film library",
+        "year": 1962,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1962 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL013",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Easy Life",
+        "alexNote": "The horn on that Lancia. Two hours of that and I’d have pushed him out of his own car.",
+        "description": "Alex’s note — “The horn on that Lancia. Two hours of that and I’d have pushed him out of his own car.”"
+      },
+      {
+        "id": "life-fl014",
+        "code": "FL014",
+        "title": "Mediterraneo",
+        "section": "Film library",
+        "year": 1991,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1991 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL014",
+        "status": "screening choice, check availability",
+        "description": "Italian soldiers settle rather comfortably into life on a Greek island."
+      },
+      {
+        "id": "life-fl015",
+        "code": "FL015",
+        "title": "Volver",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2006 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL015",
+        "status": "screening choice, check availability",
+        "description": "A dead mother has a few things left to sort out in La Mancha."
+      },
+      {
+        "id": "life-fl016",
+        "code": "FL016",
+        "title": "Y tu mamá también",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Romance",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2001 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL016",
+        "status": "screening choice, check availability",
+        "alternateTitle": "And Your Mother Too",
+        "description": "A trip to a beach the boys have invented gets out of hand."
+      },
+      {
+        "id": "life-fl017",
+        "code": "FL017",
+        "title": "Todo sobre mi madre",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1999 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL017",
+        "status": "screening choice, check availability",
+        "alternateTitle": "All About My Mother",
+        "description": "A Barcelona theatre company acquires an unexpected understudy."
+      },
+      {
+        "id": "life-fl018",
+        "code": "FL018",
+        "title": "Never on Sunday",
+        "section": "Film library",
+        "year": 1960,
+        "languages": [
+          "Greek",
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1960 · Greek / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL018",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Ποτέ την Κυριακή",
+        "alexNote": "I love that he goes all the way to Piraeus to tell this woman how to enjoy herself. Good luck, mate.",
+        "description": "Alex’s note — “I love that he goes all the way to Piraeus to tell this woman how to enjoy herself. Good luck, mate.”"
+      },
+      {
+        "id": "life-fl019",
+        "code": "FL019",
+        "title": "A Touch of Spice",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "Greek",
+          "Turkish"
+        ],
+        "collections": [
+          "At the Table",
+          "Around the World"
+        ],
+        "setting": "2003 · Greek / Turkish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL019",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Πολίτικη Κουζίνα",
+        "description": "A grandfather teaches geography with a handful of spices."
+      },
+      {
+        "id": "life-fl020",
+        "code": "FL020",
+        "title": "The Other Me",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2016 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL020",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Έτερος Εγώ",
+        "description": "A professor follows a trail of numbers through Athens."
+      },
+      {
+        "id": "life-fl021",
+        "code": "FL021",
+        "title": "Lola rennt",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Chases and Capers",
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1998 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL021",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Run Lola Run",
+        "alexNote": "That’s what a click track feels like when you’re half a beat behind it and absolutely flying.",
+        "description": "Alex’s note — “That’s what a click track feels like when you’re half a beat behind it and absolutely flying.”"
+      },
+      {
+        "id": "life-fl022",
+        "code": "FL022",
+        "title": "Good Bye, Lenin!",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2003 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL022",
+        "status": "screening choice, check availability",
+        "description": "One family tries to keep East Germany going in a single flat."
+      },
+      {
+        "id": "life-fl023",
+        "code": "FL023",
+        "title": "Victoria",
+        "section": "Film library",
+        "year": 2015,
+        "languages": [
+          "German",
+          "English"
+        ],
+        "collections": [
+          "After Midnight",
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2015 · German / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL023",
+        "status": "screening choice, check availability",
+        "description": "One continuous shot follows a night out in Berlin into daylight."
+      },
+      {
+        "id": "life-fl024",
+        "code": "FL024",
+        "title": "Shall We Dance?",
+        "section": "Film library",
+        "year": 1996,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1996 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL024",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Shall We ダンス？",
+        "alexNote": "I like him practising the steps when he thinks nobody’s looking. There isn’t a lift in London I haven’t danced in.",
+        "description": "Alex’s note — “I like him practising the steps when he thinks nobody’s looking. There isn’t a lift in London I haven’t danced in.”"
+      },
+      {
+        "id": "life-fl025",
+        "code": "FL025",
+        "title": "After Life",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1998 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL025",
+        "status": "screening choice, check availability",
+        "alternateTitle": "ワンダフルライフ",
+        "description": "A film crew recreates the one memory each arrival can keep."
+      },
+      {
+        "id": "life-fl026",
+        "code": "FL026",
+        "title": "Tokyo Godfathers",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2003 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL026",
+        "status": "screening choice, check availability",
+        "alternateTitle": "東京ゴッドファーザーズ",
+        "description": "Three friends find a baby in the rubbish on Christmas Eve."
+      },
+      {
+        "id": "life-fl027",
+        "code": "FL027",
+        "title": "The Handmaiden",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Korean",
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "2016 · Korean / Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL027",
+        "status": "screening choice, check availability",
+        "alternateTitle": "아가씨",
+        "description": "Watch the same house change hands as the point of view shifts."
+      },
+      {
+        "id": "life-fl028",
+        "code": "FL028",
+        "title": "Parasite",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2019 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL028",
+        "status": "screening choice, check availability",
+        "alternateTitle": "기생충",
+        "description": "The family downstairs has rehearsed its references beautifully."
+      },
+      {
+        "id": "life-fl029",
+        "code": "FL029",
+        "title": "My Sassy Girl",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2001 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL029",
+        "status": "screening choice, check availability",
+        "alternateTitle": "엽기적인 그녀",
+        "description": "An encounter on a train turns into a wildly uneven courtship."
+      },
+      {
+        "id": "life-fl030",
+        "code": "FL030",
+        "title": "Extreme Job",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "At the Table",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2019 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL030",
+        "status": "screening choice, check availability",
+        "alternateTitle": "극한직업",
+        "alexNote": "Five coppers open a chicken shop as a cover and the chicken’s too good. Rafael, there’s a lesson in this for you.",
+        "description": "Alex’s note — “Five coppers open a chicken shop as a cover and the chicken’s too good. Rafael, there’s a lesson in this for you.”"
+      },
+      {
         "id": "life-fl01",
         "code": "FL01",
         "title": "Lawrence of Arabia",
         "section": "Film library",
-        "setting": "70 mm print · By arrangement",
-        "description": "Leave the interval in. Ask the booth to confirm a loan print before inviting anyone.",
+        "year": 1962,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1962 · English · 70 mm print · By arrangement",
         "page": "ALBURY_CINEMA.html#FL01",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "Leave the interval in. Ask the booth to confirm a loan print before inviting anyone."
       },
       {
         "id": "life-fl02",
         "code": "FL02",
         "title": "The Red Shoes",
         "section": "Film library",
-        "setting": "35 mm print · By arrangement",
-        "description": "A film about the price of performing. Check print availability and ask for a digital alternative if needed.",
+        "year": 1948,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1948 · English · 35 mm print · By arrangement",
         "page": "ALBURY_CINEMA.html#FL02",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "A film about the price of performing. Check print availability and ask for a digital alternative if needed."
       },
       {
         "id": "life-fl03",
         "code": "FL03",
         "title": "Singin’ in the Rain",
         "section": "Film library",
-        "setting": "35 mm print · By arrangement",
-        "description": "A useful double bill with The Artist. Confirm the loan with the projectionist.",
+        "year": 1952,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Comedy"
+        ],
+        "setting": "1952 · English · 35 mm print · By arrangement",
         "page": "ALBURY_CINEMA.html#FL03",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "alexNote": "Donald O’Connor runs up a wall, lands on his feet and goes straight on with the number. I can do the last bit.",
+        "description": "Alex’s note — “Donald O’Connor runs up a wall, lands on his feet and goes straight on with the number. I can do the last bit.”"
       },
       {
         "id": "life-fl04",
         "code": "FL04",
         "title": "The Apartment",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "Billy Wilder’s New York, a borrowed key and a very long Christmas Eve.",
+        "year": 1960,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy"
+        ],
+        "setting": "1960 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL04",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "Billy Wilder’s New York, a borrowed key and a very long Christmas Eve."
       },
       {
         "id": "life-fl05",
         "code": "FL05",
         "title": "A Hard Day’s Night",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "For the band after tracking. Start with the train and listen to the cutting as closely as the songs.",
+        "year": 1964,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy"
+        ],
+        "setting": "1964 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL05",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "For the band after tracking. Start with the train and listen to the cutting as closely as the songs."
       },
       {
         "id": "life-fl06",
         "code": "FL06",
         "title": "Stop Making Sense",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "Start with a bare stage and see how long it takes before someone gets up to dance.",
+        "year": 1984,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1984 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL06",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "alexNote": "I’ve got a perfectly good band and every time I see this I want to make the poor bastards walk on one at a time.",
+        "description": "Alex’s note — “I’ve got a perfectly good band and every time I see this I want to make the poor bastards walk on one at a time.”"
       },
       {
         "id": "life-fl07",
         "code": "FL07",
         "title": "Amadeus",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "A long night for the pianists. Leave time afterwards for an argument about Salieri.",
+        "year": 1984,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1984 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL07",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "A long night for the pianists. Leave time afterwards for an argument about Salieri."
       },
       {
         "id": "life-fl08",
         "code": "FL08",
         "title": "In the Mood for Love",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "An evening of corridors, strings and missed connections. Ask for English subtitles.",
+        "year": 2000,
+        "languages": [
+          "Cantonese",
+          "Mandarin"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2000 · Cantonese / Mandarin · Digital selection",
         "page": "ALBURY_CINEMA.html#FL08",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "alexNote": "I bought a tie because of this film. Still waiting to look like Tony Leung in it.",
+        "description": "Alex’s note — “I bought a tie because of this film. Still waiting to look like Tony Leung in it.”"
       },
       {
         "id": "life-fl09",
         "code": "FL09",
         "title": "Cinema Paradiso",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "For the person who wants to look inside the booth after the film.",
+        "year": 1988,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1988 · Italian · Digital selection",
         "page": "ALBURY_CINEMA.html#FL09",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "alternateTitle": "Nuovo Cinema Paradiso",
+        "description": "For the person who wants to look inside the booth after the film."
       },
       {
         "id": "life-fl10",
         "code": "FL10",
         "title": "The Umbrellas of Cherbourg",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "For the colour as much as Michel Legrand’s score. Ask for subtitles.",
+        "year": 1964,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1964 · French · Digital selection",
         "page": "ALBURY_CINEMA.html#FL10",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "alternateTitle": "Les Parapluies de Cherbourg",
+        "alexNote": "If somebody’s put the two Demy films on together, do this one first. I’d quite like you to go home happy.",
+        "description": "Alex’s note — “If somebody’s put the two Demy films on together, do this one first. I’d quite like you to go home happy.”"
       },
       {
         "id": "life-fl11",
         "code": "FL11",
         "title": "Some Like It Hot",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "The band is on the run and the bass case is doing a lot of work.",
+        "year": 1959,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy"
+        ],
+        "setting": "1959 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL11",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "The band is on the run and the bass case is doing a lot of work."
       },
       {
         "id": "life-fl12",
         "code": "FL12",
         "title": "The Commitments",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "Try this one with friends who have ever had to organise a rehearsal.",
+        "year": 1991,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy"
+        ],
+        "setting": "1991 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL12",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "Try this one with friends who have ever had to organise a rehearsal."
       },
       {
         "id": "life-fl13",
         "code": "FL13",
         "title": "The Artist",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "A quiet screen and a very busy score. Pair it with Singin’ in the Rain.",
+        "year": 2011,
+        "languages": [
+          "Silent"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Projectionist’s Collection"
+        ],
+        "setting": "2011 · Silent · Digital selection",
         "page": "ALBURY_CINEMA.html#FL13",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "A quiet screen and a very busy score. Pair it with Singin’ in the Rain."
       },
       {
         "id": "life-fl14",
         "code": "FL14",
         "title": "The Grand Budapest Hotel",
         "section": "Film library",
-        "setting": "Digital selection",
-        "description": "Look for the changes of frame as the story moves between decades.",
+        "year": 2014,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Comedy"
+        ],
+        "setting": "2014 · English · Digital selection",
         "page": "ALBURY_CINEMA.html#FL14",
-        "status": "screening choice, check availability"
+        "status": "screening choice, check availability",
+        "description": "Look for the changes of frame as the story moves between decades."
+      },
+      {
+        "id": "life-fl031",
+        "code": "FL031",
+        "title": "Lola",
+        "section": "Film library",
+        "year": 1961,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1961 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL031",
+        "status": "screening choice, check availability",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl032",
+        "code": "FL032",
+        "title": "Cléo de 5 à 7",
+        "section": "Film library",
+        "year": 1962,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1962 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL032",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Cléo from 5 to 7",
+        "description": "Listen to the room disappear as she rehearses with Michel Legrand."
+      },
+      {
+        "id": "life-fl033",
+        "code": "FL033",
+        "title": "Le Mépris",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "French",
+          "Italian",
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "1963 · French / Italian / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL033",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Contempt",
+        "description": "The steps up to the roof of the Casa Malaparte on Capri."
+      },
+      {
+        "id": "life-fl034",
+        "code": "FL034",
+        "title": "Le Samouraï",
+        "section": "Film library",
+        "year": 1967,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1967 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL034",
+        "status": "screening choice, check availability",
+        "description": "A hitman, a caged bird and a very precise way of putting on a hat."
+      },
+      {
+        "id": "life-fl035",
+        "code": "FL035",
+        "title": "Belle de jour",
+        "section": "Film library",
+        "year": 1967,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "After Midnight",
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "1967 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL035",
+        "status": "screening choice, check availability",
+        "description": "After Midnight · The Beautiful People · Around the World"
+      },
+      {
+        "id": "life-fl036",
+        "code": "FL036",
+        "title": "La Piscine",
+        "section": "Film library",
+        "year": 1969,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "The Beautiful People",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1969 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL036",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Swimming Pool",
+        "alexNote": "If I ever suggest inviting an ex and her new boyfriend on holiday, please put this on.",
+        "description": "Alex’s note — “If I ever suggest inviting an ex and her new boyfriend on holiday, please put this on.”"
+      },
+      {
+        "id": "life-fl037",
+        "code": "FL037",
+        "title": "Un homme et une femme",
+        "section": "Film library",
+        "year": 1966,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1966 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL037",
+        "status": "screening choice, check availability",
+        "alternateTitle": "A Man and a Woman",
+        "description": "The Beautiful People · Romance · Around the World"
+      },
+      {
+        "id": "life-fl038",
+        "code": "FL038",
+        "title": "La Grande Vadrouille",
+        "section": "Film library",
+        "year": 1966,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1966 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL038",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl039",
+        "code": "FL039",
+        "title": "L’Homme de Rio",
+        "section": "Film library",
+        "year": 1964,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1964 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL039",
+        "status": "screening choice, check availability",
+        "alternateTitle": "That Man from Rio",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl040",
+        "code": "FL040",
+        "title": "La Nuit américaine",
+        "section": "Film library",
+        "year": 1973,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1973 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL040",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Day for Night",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl041",
+        "code": "FL041",
+        "title": "La Cage aux folles",
+        "section": "Film library",
+        "year": 1978,
+        "languages": [
+          "French",
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1978 · French / Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL041",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl042",
+        "code": "FL042",
+        "title": "La Boum",
+        "section": "Film library",
+        "year": 1980,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1980 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL042",
+        "status": "screening choice, check availability",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl043",
+        "code": "FL043",
+        "title": "Jean de Florette",
+        "section": "Film library",
+        "year": 1986,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1986 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL043",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl044",
+        "code": "FL044",
+        "title": "Manon des Sources",
+        "section": "Film library",
+        "year": 1986,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1986 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL044",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl045",
+        "code": "FL045",
+        "title": "Le Grand Bleu",
+        "section": "Film library",
+        "year": 1988,
+        "languages": [
+          "French",
+          "English"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1988 · French / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL045",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Big Blue",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl046",
+        "code": "FL046",
+        "title": "Nikita",
+        "section": "Film library",
+        "year": 1990,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1990 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL046",
+        "status": "screening choice, check availability",
+        "alternateTitle": "La Femme Nikita",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl047",
+        "code": "FL047",
+        "title": "Delicatessen",
+        "section": "Film library",
+        "year": 1991,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "At the Table",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1991 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL047",
+        "status": "screening choice, check availability",
+        "description": "At the Table · After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl048",
+        "code": "FL048",
+        "title": "La Cité de la peur",
+        "section": "Film library",
+        "year": 1994,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1994 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL048",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl049",
+        "code": "FL049",
+        "title": "La Haine",
+        "section": "Film library",
+        "year": 1995,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1995 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL049",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl050",
+        "code": "FL050",
+        "title": "Le Dîner de cons",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1998 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL050",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Dinner Game",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl051",
+        "code": "FL051",
+        "title": "Taxi",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1998 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL051",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl052",
+        "code": "FL052",
+        "title": "Le Fabuleux Destin d’Amélie Poulain",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2001 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL052",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Amélie",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl053",
+        "code": "FL053",
+        "title": "8 femmes",
+        "section": "Film library",
+        "year": 2002,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2002 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL053",
+        "status": "screening choice, check availability",
+        "alternateTitle": "8 Women",
+        "description": "Music and Movement · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl054",
+        "code": "FL054",
+        "title": "Astérix et Obélix : Mission Cléopâtre",
+        "section": "Film library",
+        "year": 2002,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2002 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL054",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Asterix & Obelix: Mission Cleopatra",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl055",
+        "code": "FL055",
+        "title": "Les Choristes",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2004 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL055",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Chorus",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl056",
+        "code": "FL056",
+        "title": "Hors de prix",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2006 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL056",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Priceless",
+        "description": "Romance · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl057",
+        "code": "FL057",
+        "title": "La Môme",
+        "section": "Film library",
+        "year": 2007,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2007 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL057",
+        "status": "screening choice, check availability",
+        "alternateTitle": "La Vie en Rose",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl058",
+        "code": "FL058",
+        "title": "Bienvenue chez les Ch’tis",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2008 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL058",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Welcome to the Sticks",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl059",
+        "code": "FL059",
+        "title": "L’Arnacœur",
+        "section": "Film library",
+        "year": 2010,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2010 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL059",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Heartbreaker",
+        "description": "Romance · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl060",
+        "code": "FL060",
+        "title": "Un monstre à Paris",
+        "section": "Film library",
+        "year": 2011,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2011 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL060",
+        "status": "screening choice, check availability",
+        "alternateTitle": "A Monster in Paris",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl061",
+        "code": "FL061",
+        "title": "Populaire",
+        "section": "Film library",
+        "year": 2012,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2012 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL061",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People · Romance · Around the World"
+      },
+      {
+        "id": "life-fl062",
+        "code": "FL062",
+        "title": "La Famille Bélier",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2014 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL062",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl063",
+        "code": "FL063",
+        "title": "Portrait de la jeune fille en feu",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2019 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL063",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Portrait of a Lady on Fire",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl064",
+        "code": "FL064",
+        "title": "Anatomie d’une chute",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "French",
+          "English"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2023 · French / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL064",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Anatomy of a Fall",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl065",
+        "code": "FL065",
+        "title": "La Passion de Dodin Bouffant",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "At the Table",
+          "Around the World"
+        ],
+        "setting": "2023 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL065",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Taste of Things",
+        "description": "No talking through the first course. You’ll miss the sound of the kitchen."
+      },
+      {
+        "id": "life-fl066",
+        "code": "FL066",
+        "title": "Le Comte de Monte-Cristo",
+        "section": "Film library",
+        "year": 2024,
+        "languages": [
+          "French"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2024 · French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL066",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Count of Monte Cristo",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl067",
+        "code": "FL067",
+        "title": "Ladri di biciclette",
+        "section": "Film library",
+        "year": 1948,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1948 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL067",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Bicycle Thieves",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl068",
+        "code": "FL068",
+        "title": "I vitelloni",
+        "section": "Film library",
+        "year": 1953,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1953 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL068",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl069",
+        "code": "FL069",
+        "title": "I soliti ignoti",
+        "section": "Film library",
+        "year": 1958,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1958 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL069",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Big Deal on Madonna Street",
+        "description": "Chases and Capers · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl070",
+        "code": "FL070",
+        "title": "Rocco e i suoi fratelli",
+        "section": "Film library",
+        "year": 1960,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1960 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL070",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Rocco and His Brothers",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl071",
+        "code": "FL071",
+        "title": "Divorzio all’italiana",
+        "section": "Film library",
+        "year": 1961,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1961 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL071",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Divorce Italian Style",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl072",
+        "code": "FL072",
+        "title": "Il Gattopardo",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1963 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL072",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Leopard",
+        "description": "Set aside the whole evening for the ball in Palermo."
+      },
+      {
+        "id": "life-fl073",
+        "code": "FL073",
+        "title": "8½",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1963 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL073",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Eight and a Half",
+        "description": "The Projectionist’s Collection · Around the World"
+      },
+      {
+        "id": "life-fl074",
+        "code": "FL074",
+        "title": "Ieri, oggi, domani",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1963 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL074",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Yesterday, Today and Tomorrow",
+        "description": "The Beautiful People · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl075",
+        "code": "FL075",
+        "title": "Matrimonio all’italiana",
+        "section": "Film library",
+        "year": 1964,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1964 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL075",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Marriage Italian Style",
+        "description": "Romance · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl076",
+        "code": "FL076",
+        "title": "Giulietta degli spiriti",
+        "section": "Film library",
+        "year": 1965,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "1965 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL076",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Juliet of the Spirits",
+        "description": "The Beautiful People · Around the World"
+      },
+      {
+        "id": "life-fl077",
+        "code": "FL077",
+        "title": "Il buono, il brutto, il cattivo",
+        "section": "Film library",
+        "year": 1966,
+        "languages": [
+          "Italian",
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1966 · Italian / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL077",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Good, the Bad and the Ugly",
+        "description": "Chases and Capers · The Projectionist’s Collection · Around the World"
+      },
+      {
+        "id": "life-fl078",
+        "code": "FL078",
+        "title": "C’era una volta il West",
+        "section": "Film library",
+        "year": 1968,
+        "languages": [
+          "Italian",
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1968 · Italian / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL078",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Once Upon a Time in the West",
+        "description": "Three men waiting for a train. A fly gets a solo."
+      },
+      {
+        "id": "life-fl079",
+        "code": "FL079",
+        "title": "Amarcord",
+        "section": "Film library",
+        "year": 1973,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1973 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL079",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl080",
+        "code": "FL080",
+        "title": "Suspiria",
+        "section": "Film library",
+        "year": 1977,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1977 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL080",
+        "status": "screening choice, check availability",
+        "alexNote": "I put the Goblin score on in the car once. Had to pull over and let the drums finish.",
+        "description": "Alex’s note — “I put the Goblin score on in the car once. Had to pull over and let the drums finish.”"
+      },
+      {
+        "id": "life-fl081",
+        "code": "FL081",
+        "title": "Non ci resta che piangere",
+        "section": "Film library",
+        "year": 1984,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1984 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL081",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Nothing Left to Do but Cry",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl082",
+        "code": "FL082",
+        "title": "Il postino",
+        "section": "Film library",
+        "year": 1994,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1994 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL082",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Postman",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl083",
+        "code": "FL083",
+        "title": "La vita è bella",
+        "section": "Film library",
+        "year": 1997,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1997 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL083",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Life Is Beautiful",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl084",
+        "code": "FL084",
+        "title": "Malèna",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2000 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL084",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl085",
+        "code": "FL085",
+        "title": "L’ultimo bacio",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2001 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL085",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Last Kiss",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl086",
+        "code": "FL086",
+        "title": "La meglio gioventù",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2003 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL086",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Best of Youth",
+        "description": "Allow two evenings for the Carati brothers."
+      },
+      {
+        "id": "life-fl087",
+        "code": "FL087",
+        "title": "Gomorra",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2008 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL087",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Gomorrah",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl088",
+        "code": "FL088",
+        "title": "Io sono l’amore",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "At the Table",
+          "Around the World"
+        ],
+        "setting": "2009 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL088",
+        "status": "screening choice, check availability",
+        "alternateTitle": "I Am Love",
+        "description": "At the Table · Around the World"
+      },
+      {
+        "id": "life-fl089",
+        "code": "FL089",
+        "title": "Benvenuti al Sud",
+        "section": "Film library",
+        "year": 2010,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2010 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL089",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Welcome to the South",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl090",
+        "code": "FL090",
+        "title": "Smetto quando voglio",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2014 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL090",
+        "status": "screening choice, check availability",
+        "alternateTitle": "I Can Quit Whenever I Want",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl091",
+        "code": "FL091",
+        "title": "Perfetti sconosciuti",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2016 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL091",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Perfect Strangers",
+        "alexNote": "Everybody puts their phone on the table and reads out every message that comes in. Absolutely fucking not.",
+        "description": "Alex’s note — “Everybody puts their phone on the table and reads out every message that comes in. Absolutely fucking not.”"
+      },
+      {
+        "id": "life-fl092",
+        "code": "FL092",
+        "title": "Call Me by Your Name",
+        "section": "Film library",
+        "year": 2017,
+        "languages": [
+          "Italian",
+          "English",
+          "French"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2017 · Italian / English / French · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL092",
+        "status": "screening choice, check availability",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl093",
+        "code": "FL093",
+        "title": "È stata la mano di Dio",
+        "section": "Film library",
+        "year": 2021,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2021 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL093",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Hand of God",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl094",
+        "code": "FL094",
+        "title": "C’è ancora domani",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2023 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL094",
+        "status": "screening choice, check availability",
+        "alternateTitle": "There’s Still Tomorrow",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl095",
+        "code": "FL095",
+        "title": "La chimera",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2023 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL095",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl096",
+        "code": "FL096",
+        "title": "Parthenope",
+        "section": "Film library",
+        "year": 2024,
+        "languages": [
+          "Italian"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2024 · Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL096",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl097",
+        "code": "FL097",
+        "title": "¡Bienvenido, Mister Marshall!",
+        "section": "Film library",
+        "year": 1953,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1953 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL097",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Welcome Mr. Marshall!",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl098",
+        "code": "FL098",
+        "title": "Viridiana",
+        "section": "Film library",
+        "year": 1961,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1961 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL098",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl099",
+        "code": "FL099",
+        "title": "El verdugo",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1963 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL099",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Executioner",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl100",
+        "code": "FL100",
+        "title": "El espíritu de la colmena",
+        "section": "Film library",
+        "year": 1973,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1973 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL100",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Spirit of the Beehive",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl101",
+        "code": "FL101",
+        "title": "Pepi, Luci, Bom y otras chicas del montón",
+        "section": "Film library",
+        "year": 1980,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1980 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL101",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Pepi, Luci, Bom",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl102",
+        "code": "FL102",
+        "title": "La ley del deseo",
+        "section": "Film library",
+        "year": 1987,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1987 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL102",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Law of Desire",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl103",
+        "code": "FL103",
+        "title": "¡Átame!",
+        "section": "Film library",
+        "year": 1990,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1990 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL103",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Tie Me Up! Tie Me Down!",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl104",
+        "code": "FL104",
+        "title": "Tacones lejanos",
+        "section": "Film library",
+        "year": 1991,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "1991 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL104",
+        "status": "screening choice, check availability",
+        "alternateTitle": "High Heels",
+        "description": "Music and Movement · The Beautiful People · Around the World"
+      },
+      {
+        "id": "life-fl105",
+        "code": "FL105",
+        "title": "Belle Époque",
+        "section": "Film library",
+        "year": 1992,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1992 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL105",
+        "status": "screening choice, check availability",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl106",
+        "code": "FL106",
+        "title": "Jamón, jamón",
+        "section": "Film library",
+        "year": 1992,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "At the Table",
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1992 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL106",
+        "status": "screening choice, check availability",
+        "description": "At the Table · After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl107",
+        "code": "FL107",
+        "title": "Como agua para chocolate",
+        "section": "Film library",
+        "year": 1992,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "At the Table",
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1992 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL107",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Like Water for Chocolate",
+        "description": "At the Table · Romance · Around the World"
+      },
+      {
+        "id": "life-fl108",
+        "code": "FL108",
+        "title": "El día de la bestia",
+        "section": "Film library",
+        "year": 1995,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1995 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL108",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Day of the Beast",
+        "description": "After Midnight · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl109",
+        "code": "FL109",
+        "title": "Abre los ojos",
+        "section": "Film library",
+        "year": 1997,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1997 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL109",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Open Your Eyes",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl110",
+        "code": "FL110",
+        "title": "Amores perros",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2000 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL110",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl111",
+        "code": "FL111",
+        "title": "Nueve reinas",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2000 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL111",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Nine Queens",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl112",
+        "code": "FL112",
+        "title": "Intacto",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2001 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL112",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl113",
+        "code": "FL113",
+        "title": "Hable con ella",
+        "section": "Film library",
+        "year": 2002,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2002 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL113",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Talk to Her",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl114",
+        "code": "FL114",
+        "title": "La mala educación",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2004 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL114",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Bad Education",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl115",
+        "code": "FL115",
+        "title": "Diarios de motocicleta",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2004 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL115",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Motorcycle Diaries",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl116",
+        "code": "FL116",
+        "title": "El laberinto del fauno",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2006 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL116",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Pan’s Labyrinth",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl117",
+        "code": "FL117",
+        "title": "El orfanato",
+        "section": "Film library",
+        "year": 2007,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2007 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL117",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Orphanage",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl118",
+        "code": "FL118",
+        "title": "El secreto de sus ojos",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2009 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL118",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Secret in Their Eyes",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl119",
+        "code": "FL119",
+        "title": "Los abrazos rotos",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Around the World"
+        ],
+        "setting": "2009 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL119",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Broken Embraces",
+        "description": "The Beautiful People · Around the World"
+      },
+      {
+        "id": "life-fl120",
+        "code": "FL120",
+        "title": "La piel que habito",
+        "section": "Film library",
+        "year": 2011,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2011 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL120",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Skin I Live In",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl121",
+        "code": "FL121",
+        "title": "Relatos salvajes",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "After Midnight",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2014 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL121",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Wild Tales",
+        "description": "Save the wedding for anyone still thinking of getting married."
+      },
+      {
+        "id": "life-fl122",
+        "code": "FL122",
+        "title": "Roma",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "Spanish",
+          "Mixtec"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2018 · Spanish / Mixtec · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL122",
+        "status": "screening choice, check availability",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl123",
+        "code": "FL123",
+        "title": "Dolor y gloria",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2019 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL123",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Pain and Glory",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl124",
+        "code": "FL124",
+        "title": "Madres paralelas",
+        "section": "Film library",
+        "year": 2021,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2021 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL124",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Parallel Mothers",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl125",
+        "code": "FL125",
+        "title": "Competencia oficial",
+        "section": "Film library",
+        "year": 2021,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2021 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL125",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Official Competition",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl126",
+        "code": "FL126",
+        "title": "La sociedad de la nieve",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Spanish"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2023 · Spanish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL126",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Society of the Snow",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl127",
+        "code": "FL127",
+        "title": "Στέλλα",
+        "section": "Film library",
+        "year": 1955,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1955 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL127",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Stella",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl128",
+        "code": "FL128",
+        "title": "Ο δράκος",
+        "section": "Film library",
+        "year": 1956,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1956 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL128",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Ogre of Athens",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl129",
+        "code": "FL129",
+        "title": "Η Αλίκη στο Ναυτικό",
+        "section": "Film library",
+        "year": 1961,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1961 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL129",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Alice in the Navy",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl130",
+        "code": "FL130",
+        "title": "Zorba the Greek",
+        "section": "Film library",
+        "year": 1964,
+        "languages": [
+          "English",
+          "Greek"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1964 · English / Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL130",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Αλέξης Ζορμπάς",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl131",
+        "code": "FL131",
+        "title": "Η δε γυνή να φοβήται τον άνδρα",
+        "section": "Film library",
+        "year": 1965,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1965 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL131",
+        "status": "screening choice, check availability",
+        "alternateTitle": "And the Wife Shall Revere Her Husband",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl132",
+        "code": "FL132",
+        "title": "Οι θαλασσιές οι χάντρες",
+        "section": "Film library",
+        "year": 1967,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1967 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL132",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Blue Beads",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl133",
+        "code": "FL133",
+        "title": "Ρεμπέτικο",
+        "section": "Film library",
+        "year": 1983,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1983 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL133",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Rembetiko",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl134",
+        "code": "FL134",
+        "title": "Μια αιωνιότητα και μια μέρα",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1998 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL134",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Eternity and a Day",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl135",
+        "code": "FL135",
+        "title": "Safe Sex",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "1999 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL135",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl136",
+        "code": "FL136",
+        "title": "Κυνόδοντας",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2009 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL136",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Dogtooth",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl137",
+        "code": "FL137",
+        "title": "Xenia",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2014 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL137",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Ξενία",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl138",
+        "code": "FL138",
+        "title": "Chevalier",
+        "section": "Film library",
+        "year": 2015,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2015 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL138",
+        "status": "screening choice, check availability",
+        "description": "A competition to decide which man on the boat is the best at absolutely everything."
+      },
+      {
+        "id": "life-fl139",
+        "code": "FL139",
+        "title": "Suntan",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2016 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL139",
+        "status": "screening choice, check availability",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl140",
+        "code": "FL140",
+        "title": "Οίκτος",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2018 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL140",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Pity",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl141",
+        "code": "FL141",
+        "title": "Ευδοκία",
+        "section": "Film library",
+        "year": 1971,
+        "languages": [
+          "Greek"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1971 · Greek · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL141",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Evdokia",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl142",
+        "code": "FL142",
+        "title": "Metropolis",
+        "section": "Film library",
+        "year": 1927,
+        "languages": [
+          "Silent"
+        ],
+        "collections": [
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1927 · Silent · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL142",
+        "status": "screening choice, check availability",
+        "description": "The Projectionist’s Collection"
+      },
+      {
+        "id": "life-fl143",
+        "code": "FL143",
+        "title": "M",
+        "section": "Film library",
+        "year": 1931,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1931 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL143",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl144",
+        "code": "FL144",
+        "title": "Aguirre, der Zorn Gottes",
+        "section": "Film library",
+        "year": 1972,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "1972 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL144",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Aguirre, the Wrath of God",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl145",
+        "code": "FL145",
+        "title": "Das Boot",
+        "section": "Film library",
+        "year": 1981,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1981 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL145",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl146",
+        "code": "FL146",
+        "title": "Der Himmel über Berlin",
+        "section": "Film library",
+        "year": 1987,
+        "languages": [
+          "German",
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "1987 · German / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL146",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Wings of Desire",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl147",
+        "code": "FL147",
+        "title": "Jenseits der Stille",
+        "section": "Film library",
+        "year": 1996,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "1996 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL147",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Beyond Silence",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl148",
+        "code": "FL148",
+        "title": "Absolute Giganten",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1999 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL148",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Gigantic",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl149",
+        "code": "FL149",
+        "title": "Das Experiment",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2001 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL149",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl150",
+        "code": "FL150",
+        "title": "Gegen die Wand",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "German",
+          "Turkish"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2004 · German / Turkish · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL150",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Head-On",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl151",
+        "code": "FL151",
+        "title": "Das Leben der Anderen",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2006 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL151",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Lives of Others",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl152",
+        "code": "FL152",
+        "title": "Wer früher stirbt ist länger tot",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2006 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL152",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Grave Decisions",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl153",
+        "code": "FL153",
+        "title": "Das weiße Band",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2009 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL153",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The White Ribbon",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl154",
+        "code": "FL154",
+        "title": "Phoenix",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2014 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL154",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl155",
+        "code": "FL155",
+        "title": "Toni Erdmann",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "German",
+          "English"
+        ],
+        "collections": [
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2016 · German / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL155",
+        "status": "screening choice, check availability",
+        "description": "Comedy · Around the World"
+      },
+      {
+        "id": "life-fl156",
+        "code": "FL156",
+        "title": "Werk ohne Autor",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2018 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL156",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Never Look Away",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl157",
+        "code": "FL157",
+        "title": "Systemsprenger",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2019 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL157",
+        "status": "screening choice, check availability",
+        "alternateTitle": "System Crasher",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl158",
+        "code": "FL158",
+        "title": "Das Lehrerzimmer",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "German"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2023 · German · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL158",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Teachers’ Lounge",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl159",
+        "code": "FL159",
+        "title": "七人の侍",
+        "section": "Film library",
+        "year": 1954,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1954 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL159",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Seven Samurai",
+        "description": "The Projectionist’s Collection · Around the World"
+      },
+      {
+        "id": "life-fl160",
+        "code": "FL160",
+        "title": "悪い奴ほどよく眠る",
+        "section": "Film library",
+        "year": 1960,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1960 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL160",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Bad Sleep Well",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl161",
+        "code": "FL161",
+        "title": "天国と地獄",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "1963 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL161",
+        "status": "screening choice, check availability",
+        "alternateTitle": "High and Low",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl162",
+        "code": "FL162",
+        "title": "ハウス",
+        "section": "Film library",
+        "year": 1977,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1977 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL162",
+        "status": "screening choice, check availability",
+        "alternateTitle": "House",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl163",
+        "code": "FL163",
+        "title": "乱",
+        "section": "Film library",
+        "year": 1985,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1985 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL163",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Ran",
+        "description": "The Projectionist’s Collection · Around the World"
+      },
+      {
+        "id": "life-fl164",
+        "code": "FL164",
+        "title": "となりのトトロ",
+        "section": "Film library",
+        "year": 1988,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "1988 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL164",
+        "status": "screening choice, check availability",
+        "alternateTitle": "My Neighbour Totoro",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl165",
+        "code": "FL165",
+        "title": "AKIRA",
+        "section": "Film library",
+        "year": 1988,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1988 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL165",
+        "status": "screening choice, check availability",
+        "alternateTitle": "アキラ",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl166",
+        "code": "FL166",
+        "title": "魔女の宅急便",
+        "section": "Film library",
+        "year": 1989,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "1989 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL166",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Kiki’s Delivery Service",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl167",
+        "code": "FL167",
+        "title": "紅の豚",
+        "section": "Film library",
+        "year": 1992,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "1992 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL167",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Porco Rosso",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl168",
+        "code": "FL168",
+        "title": "もののけ姫",
+        "section": "Film library",
+        "year": 1997,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "1997 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL168",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Princess Mononoke",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl169",
+        "code": "FL169",
+        "title": "リング",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1998 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL169",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Ring",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl170",
+        "code": "FL170",
+        "title": "オーディション",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "1999 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL170",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Audition",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl171",
+        "code": "FL171",
+        "title": "バトル・ロワイアル",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2000 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL171",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Battle Royale",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl172",
+        "code": "FL172",
+        "title": "千と千尋の神隠し",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2001 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL172",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Spirited Away",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl173",
+        "code": "FL173",
+        "title": "ハウルの動く城",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2004 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL173",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Howl’s Moving Castle",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl174",
+        "code": "FL174",
+        "title": "リンダ リンダ リンダ",
+        "section": "Film library",
+        "year": 2005,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2005 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL174",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Linda Linda Linda",
+        "description": "A school band has three days to learn a set of Blue Hearts covers."
+      },
+      {
+        "id": "life-fl175",
+        "code": "FL175",
+        "title": "時をかける少女",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2006 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL175",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Girl Who Leapt Through Time",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl176",
+        "code": "FL176",
+        "title": "おくりびと",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2008 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL176",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Departures",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl177",
+        "code": "FL177",
+        "title": "歩いても 歩いても",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2008 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL177",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Still Walking",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl178",
+        "code": "FL178",
+        "title": "そして父になる",
+        "section": "Film library",
+        "year": 2013,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2013 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL178",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Like Father, Like Son",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl179",
+        "code": "FL179",
+        "title": "海街diary",
+        "section": "Film library",
+        "year": 2015,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "At the Table",
+          "Around the World"
+        ],
+        "setting": "2015 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL179",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Our Little Sister",
+        "description": "At the Table · Around the World"
+      },
+      {
+        "id": "life-fl180",
+        "code": "FL180",
+        "title": "君の名は。",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Family and Animation",
+          "Around the World"
+        ],
+        "setting": "2016 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL180",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Your Name",
+        "description": "Family and Animation · Around the World"
+      },
+      {
+        "id": "life-fl181",
+        "code": "FL181",
+        "title": "万引き家族",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2018 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL181",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Shoplifters",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl182",
+        "code": "FL182",
+        "title": "ドライブ・マイ・カー",
+        "section": "Film library",
+        "year": 2021,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2021 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL182",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Drive My Car",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl183",
+        "code": "FL183",
+        "title": "怪物",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2023 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL183",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Monster",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl184",
+        "code": "FL184",
+        "title": "Perfect Days",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Japanese"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2023 · Japanese · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL184",
+        "status": "screening choice, check availability",
+        "alexNote": "Every time he picks a tape in the van I think, yes, exactly that one.",
+        "description": "Alex’s note — “Every time he picks a tape in the van I think, yes, exactly that one.”"
+      },
+      {
+        "id": "life-fl185",
+        "code": "FL185",
+        "title": "공동경비구역 JSA",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2000 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL185",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Joint Security Area",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl186",
+        "code": "FL186",
+        "title": "살인의 추억",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2003 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL186",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Memories of Murder",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl187",
+        "code": "FL187",
+        "title": "올드보이",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2003 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL187",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Oldboy",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl188",
+        "code": "FL188",
+        "title": "내 머리 속의 지우개",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2004 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL188",
+        "status": "screening choice, check availability",
+        "alternateTitle": "A Moment to Remember",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl189",
+        "code": "FL189",
+        "title": "친절한 금자씨",
+        "section": "Film library",
+        "year": 2005,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2005 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL189",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Lady Vengeance",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl190",
+        "code": "FL190",
+        "title": "괴물",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2006 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL190",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Host",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl191",
+        "code": "FL191",
+        "title": "좋은 놈, 나쁜 놈, 이상한 놈",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2008 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL191",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Good, the Bad, the Weird",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl192",
+        "code": "FL192",
+        "title": "마더",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2009 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL192",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Mother",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl193",
+        "code": "FL193",
+        "title": "아저씨",
+        "section": "Film library",
+        "year": 2010,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2010 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL193",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Man from Nowhere",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl194",
+        "code": "FL194",
+        "title": "써니",
+        "section": "Film library",
+        "year": 2011,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Around the World"
+        ],
+        "setting": "2011 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL194",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Sunny",
+        "description": "Music and Movement · Around the World"
+      },
+      {
+        "id": "life-fl195",
+        "code": "FL195",
+        "title": "도둑들",
+        "section": "Film library",
+        "year": 2012,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2012 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL195",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Thieves",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl196",
+        "code": "FL196",
+        "title": "변호인",
+        "section": "Film library",
+        "year": 2013,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2013 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL196",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Attorney",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl197",
+        "code": "FL197",
+        "title": "수상한 그녀",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy",
+          "Around the World"
+        ],
+        "setting": "2014 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL197",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Miss Granny",
+        "description": "Music and Movement · Comedy · Around the World"
+      },
+      {
+        "id": "life-fl198",
+        "code": "FL198",
+        "title": "베테랑",
+        "section": "Film library",
+        "year": 2015,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2015 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL198",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Veteran",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl199",
+        "code": "FL199",
+        "title": "부산행",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2016 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL199",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Train to Busan",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl200",
+        "code": "FL200",
+        "title": "곡성",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "After Midnight",
+          "Around the World"
+        ],
+        "setting": "2016 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL200",
+        "status": "screening choice, check availability",
+        "alternateTitle": "The Wailing",
+        "description": "After Midnight · Around the World"
+      },
+      {
+        "id": "life-fl201",
+        "code": "FL201",
+        "title": "옥자",
+        "section": "Film library",
+        "year": 2017,
+        "languages": [
+          "Korean",
+          "English"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2017 · Korean / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL201",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Okja",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl202",
+        "code": "FL202",
+        "title": "버닝",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2018 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL202",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Burning",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl203",
+        "code": "FL203",
+        "title": "리틀 포레스트",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "At the Table",
+          "Around the World"
+        ],
+        "setting": "2018 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL203",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Little Forest",
+        "description": "At the Table · Around the World"
+      },
+      {
+        "id": "life-fl204",
+        "code": "FL204",
+        "title": "모가디슈",
+        "section": "Film library",
+        "year": 2021,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "Around the World"
+        ],
+        "setting": "2021 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL204",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Escape from Mogadishu",
+        "description": "Chases and Capers · Around the World"
+      },
+      {
+        "id": "life-fl205",
+        "code": "FL205",
+        "title": "헤어질 결심",
+        "section": "Film library",
+        "year": 2022,
+        "languages": [
+          "Korean",
+          "Mandarin"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2022 · Korean / Mandarin · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL205",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Decision to Leave",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl206",
+        "code": "FL206",
+        "title": "브로커",
+        "section": "Film library",
+        "year": 2022,
+        "languages": [
+          "Korean"
+        ],
+        "collections": [
+          "Drama",
+          "Around the World"
+        ],
+        "setting": "2022 · Korean · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL206",
+        "status": "screening choice, check availability",
+        "alternateTitle": "Broker",
+        "description": "Drama · Around the World"
+      },
+      {
+        "id": "life-fl207",
+        "code": "FL207",
+        "title": "Past Lives",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "Korean",
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Around the World"
+        ],
+        "setting": "2023 · Korean / English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL207",
+        "status": "screening choice, check availability",
+        "description": "Romance · Around the World"
+      },
+      {
+        "id": "life-fl208",
+        "code": "FL208",
+        "title": "Casablanca",
+        "section": "Film library",
+        "year": 1942,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance"
+        ],
+        "setting": "1942 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL208",
+        "status": "screening choice, check availability",
+        "description": "Romance"
+      },
+      {
+        "id": "life-fl209",
+        "code": "FL209",
+        "title": "It’s a Wonderful Life",
+        "section": "Film library",
+        "year": 1946,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Drama"
+        ],
+        "setting": "1946 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL209",
+        "status": "screening choice, check availability",
+        "description": "Drama"
+      },
+      {
+        "id": "life-fl210",
+        "code": "FL210",
+        "title": "An American in Paris",
+        "section": "Film library",
+        "year": 1951,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1951 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL210",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl211",
+        "code": "FL211",
+        "title": "Roman Holiday",
+        "section": "Film library",
+        "year": 1953,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Romance"
+        ],
+        "setting": "1953 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL211",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People · Romance"
+      },
+      {
+        "id": "life-fl212",
+        "code": "FL212",
+        "title": "Rear Window",
+        "section": "Film library",
+        "year": 1954,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "1954 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL212",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl213",
+        "code": "FL213",
+        "title": "Funny Face",
+        "section": "Film library",
+        "year": 1957,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "The Beautiful People"
+        ],
+        "setting": "1957 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL213",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement · The Beautiful People"
+      },
+      {
+        "id": "life-fl214",
+        "code": "FL214",
+        "title": "North by Northwest",
+        "section": "Film library",
+        "year": 1959,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "The Beautiful People"
+        ],
+        "setting": "1959 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL214",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · The Beautiful People"
+      },
+      {
+        "id": "life-fl215",
+        "code": "FL215",
+        "title": "West Side Story",
+        "section": "Film library",
+        "year": 1961,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1961 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL215",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl216",
+        "code": "FL216",
+        "title": "Charade",
+        "section": "Film library",
+        "year": 1963,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Romance"
+        ],
+        "setting": "1963 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL216",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People · Romance"
+      },
+      {
+        "id": "life-fl217",
+        "code": "FL217",
+        "title": "Mary Poppins",
+        "section": "Film library",
+        "year": 1964,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1964 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL217",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl218",
+        "code": "FL218",
+        "title": "The Sound of Music",
+        "section": "Film library",
+        "year": 1965,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1965 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL218",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl219",
+        "code": "FL219",
+        "title": "2001: A Space Odyssey",
+        "section": "Film library",
+        "year": 1968,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1968 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL219",
+        "status": "screening choice, check availability",
+        "description": "The Projectionist’s Collection"
+      },
+      {
+        "id": "life-fl220",
+        "code": "FL220",
+        "title": "The Godfather",
+        "section": "Film library",
+        "year": 1972,
+        "languages": [
+          "English",
+          "Italian"
+        ],
+        "collections": [
+          "The Projectionist’s Collection",
+          "Around the World"
+        ],
+        "setting": "1972 · English / Italian · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL220",
+        "status": "screening choice, check availability",
+        "description": "The Projectionist’s Collection · Around the World"
+      },
+      {
+        "id": "life-fl221",
+        "code": "FL221",
+        "title": "Cabaret",
+        "section": "Film library",
+        "year": 1972,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1972 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL221",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl222",
+        "code": "FL222",
+        "title": "The Wicker Man",
+        "section": "Film library",
+        "year": 1973,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "1973 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL222",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl223",
+        "code": "FL223",
+        "title": "The Rocky Horror Picture Show",
+        "section": "Film library",
+        "year": 1975,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "1975 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL223",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl224",
+        "code": "FL224",
+        "title": "Jaws",
+        "section": "Film library",
+        "year": 1975,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "1975 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL224",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl225",
+        "code": "FL225",
+        "title": "Saturday Night Fever",
+        "section": "Film library",
+        "year": 1977,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1977 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL225",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl226",
+        "code": "FL226",
+        "title": "Star Wars",
+        "section": "Film library",
+        "year": 1977,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "1977 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL226",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl227",
+        "code": "FL227",
+        "title": "Grease",
+        "section": "Film library",
+        "year": 1978,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1978 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL227",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl228",
+        "code": "FL228",
+        "title": "Alien",
+        "section": "Film library",
+        "year": 1979,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "1979 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL228",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl229",
+        "code": "FL229",
+        "title": "Airplane!",
+        "section": "Film library",
+        "year": 1980,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "1980 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL229",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl230",
+        "code": "FL230",
+        "title": "The Blues Brothers",
+        "section": "Film library",
+        "year": 1980,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement"
+        ],
+        "setting": "1980 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL230",
+        "status": "screening choice, check availability",
+        "alexNote": "Aretha Franklin in a pink apron gets about four minutes and walks off with the entire film.",
+        "description": "Alex’s note — “Aretha Franklin in a pink apron gets about four minutes and walks off with the entire film.”"
+      },
+      {
+        "id": "life-fl231",
+        "code": "FL231",
+        "title": "Blade Runner",
+        "section": "Film library",
+        "year": 1982,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Projectionist’s Collection"
+        ],
+        "setting": "1982 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL231",
+        "status": "screening choice, check availability",
+        "description": "The Projectionist’s Collection"
+      },
+      {
+        "id": "life-fl232",
+        "code": "FL232",
+        "title": "Flashdance",
+        "section": "Film library",
+        "year": 1983,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "1983 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL232",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl233",
+        "code": "FL233",
+        "title": "This Is Spinal Tap",
+        "section": "Film library",
+        "year": 1984,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "1984 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL233",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl234",
+        "code": "FL234",
+        "title": "Ghostbusters",
+        "section": "Film library",
+        "year": 1984,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1984 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL234",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl235",
+        "code": "FL235",
+        "title": "Back to the Future",
+        "section": "Film library",
+        "year": 1985,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1985 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL235",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl236",
+        "code": "FL236",
+        "title": "Ferris Bueller’s Day Off",
+        "section": "Film library",
+        "year": 1986,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "1986 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL236",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl237",
+        "code": "FL237",
+        "title": "Dirty Dancing",
+        "section": "Film library",
+        "year": 1987,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement",
+          "Romance"
+        ],
+        "setting": "1987 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL237",
+        "status": "screening choice, check availability",
+        "alexNote": "Yes, I can do the lift. No, we’re not doing it on the bloody terrace.",
+        "description": "Alex’s note — “Yes, I can do the lift. No, we’re not doing it on the bloody terrace.”"
+      },
+      {
+        "id": "life-fl238",
+        "code": "FL238",
+        "title": "The Princess Bride",
+        "section": "Film library",
+        "year": 1987,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1987 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL238",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl239",
+        "code": "FL239",
+        "title": "Die Hard",
+        "section": "Film library",
+        "year": 1988,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "1988 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL239",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl240",
+        "code": "FL240",
+        "title": "When Harry Met Sally…",
+        "section": "Film library",
+        "year": 1989,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy"
+        ],
+        "setting": "1989 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL240",
+        "status": "screening choice, check availability",
+        "description": "Romance · Comedy"
+      },
+      {
+        "id": "life-fl241",
+        "code": "FL241",
+        "title": "Home Alone",
+        "section": "Film library",
+        "year": 1990,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1990 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL241",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl242",
+        "code": "FL242",
+        "title": "Point Break",
+        "section": "Film library",
+        "year": 1991,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "1991 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL242",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl243",
+        "code": "FL243",
+        "title": "Wayne’s World",
+        "section": "Film library",
+        "year": 1992,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Comedy"
+        ],
+        "setting": "1992 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL243",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement · Comedy"
+      },
+      {
+        "id": "life-fl244",
+        "code": "FL244",
+        "title": "Groundhog Day",
+        "section": "Film library",
+        "year": 1993,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "1993 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL244",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl245",
+        "code": "FL245",
+        "title": "Jurassic Park",
+        "section": "Film library",
+        "year": 1993,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "1993 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL245",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl246",
+        "code": "FL246",
+        "title": "Four Weddings and a Funeral",
+        "section": "Film library",
+        "year": 1994,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy"
+        ],
+        "setting": "1994 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL246",
+        "status": "screening choice, check availability",
+        "description": "Romance · Comedy"
+      },
+      {
+        "id": "life-fl247",
+        "code": "FL247",
+        "title": "Clueless",
+        "section": "Film library",
+        "year": 1995,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "Comedy"
+        ],
+        "setting": "1995 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL247",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People · Comedy"
+      },
+      {
+        "id": "life-fl248",
+        "code": "FL248",
+        "title": "Showgirls",
+        "section": "Film library",
+        "year": 1995,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "1995 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL248",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl249",
+        "code": "FL249",
+        "title": "Romeo + Juliet",
+        "section": "Film library",
+        "year": 1996,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People"
+        ],
+        "setting": "1996 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL249",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People"
+      },
+      {
+        "id": "life-fl250",
+        "code": "FL250",
+        "title": "Batman & Robin",
+        "section": "Film library",
+        "year": 1997,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Terrible Films We Love"
+        ],
+        "setting": "1997 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL250",
+        "status": "screening choice, check availability",
+        "description": "Give a prize to whoever can get through the most ice puns without laughing."
+      },
+      {
+        "id": "life-fl251",
+        "code": "FL251",
+        "title": "Spice World",
+        "section": "Film library",
+        "year": 1997,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Terrible Films We Love"
+        ],
+        "setting": "1997 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL251",
+        "status": "screening choice, check availability",
+        "description": "Take the bus through London with the Spice Girls."
+      },
+      {
+        "id": "life-fl252",
+        "code": "FL252",
+        "title": "The Big Lebowski",
+        "section": "Film library",
+        "year": 1998,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "1998 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL252",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl253",
+        "code": "FL253",
+        "title": "Eyes Wide Shut",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "1999 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL253",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl254",
+        "code": "FL254",
+        "title": "10 Things I Hate About You",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance"
+        ],
+        "setting": "1999 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL254",
+        "status": "screening choice, check availability",
+        "description": "Romance"
+      },
+      {
+        "id": "life-fl255",
+        "code": "FL255",
+        "title": "The Talented Mr. Ripley",
+        "section": "Film library",
+        "year": 1999,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Chases and Capers",
+          "The Beautiful People"
+        ],
+        "setting": "1999 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL255",
+        "status": "screening choice, check availability",
+        "alexNote": "I’d like the house, the boat and most of Jude Law’s trousers. You can keep the rest of the holiday.",
+        "description": "Alex’s note — “I’d like the house, the boat and most of Jude Law’s trousers. You can keep the rest of the holiday.”"
+      },
+      {
+        "id": "life-fl256",
+        "code": "FL256",
+        "title": "Almost Famous",
+        "section": "Film library",
+        "year": 2000,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2000 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL256",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl257",
+        "code": "FL257",
+        "title": "Bridget Jones’s Diary",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance",
+          "Comedy"
+        ],
+        "setting": "2001 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL257",
+        "status": "screening choice, check availability",
+        "description": "Romance · Comedy"
+      },
+      {
+        "id": "life-fl258",
+        "code": "FL258",
+        "title": "Moulin Rouge!",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2001 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL258",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl259",
+        "code": "FL259",
+        "title": "Legally Blonde",
+        "section": "Film library",
+        "year": 2001,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "2001 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL259",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl260",
+        "code": "FL260",
+        "title": "Bend It Like Beckham",
+        "section": "Film library",
+        "year": 2002,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Comedy"
+        ],
+        "setting": "2002 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL260",
+        "status": "screening choice, check availability",
+        "alexNote": "I’m very fond of this film considering how often I have to look at a Manchester United shirt.",
+        "description": "Alex’s note — “I’m very fond of this film considering how often I have to look at a Manchester United shirt.”"
+      },
+      {
+        "id": "life-fl261",
+        "code": "FL261",
+        "title": "School of Rock",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Alex’s Picks",
+          "Music and Movement"
+        ],
+        "setting": "2003 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL261",
+        "status": "screening choice, check availability",
+        "alexNote": "Every musician I know watches this and privately decides which child they were.",
+        "description": "Alex’s note — “Every musician I know watches this and privately decides which child they were.”"
+      },
+      {
+        "id": "life-fl262",
+        "code": "FL262",
+        "title": "The Room",
+        "section": "Film library",
+        "year": 2003,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Terrible Films We Love"
+        ],
+        "setting": "2003 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL262",
+        "status": "screening choice, check availability",
+        "description": "Plastic spoons only. There’s a fairly expensive screen at the front."
+      },
+      {
+        "id": "life-fl263",
+        "code": "FL263",
+        "title": "Mean Girls",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "2004 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL263",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl264",
+        "code": "FL264",
+        "title": "Shaun of the Dead",
+        "section": "Film library",
+        "year": 2004,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight"
+        ],
+        "setting": "2004 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL264",
+        "status": "screening choice, check availability",
+        "description": "After Midnight"
+      },
+      {
+        "id": "life-fl265",
+        "code": "FL265",
+        "title": "Pride & Prejudice",
+        "section": "Film library",
+        "year": 2005,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Romance"
+        ],
+        "setting": "2005 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL265",
+        "status": "screening choice, check availability",
+        "description": "Romance"
+      },
+      {
+        "id": "life-fl266",
+        "code": "FL266",
+        "title": "The Devil Wears Prada",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People"
+        ],
+        "setting": "2006 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL266",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People"
+      },
+      {
+        "id": "life-fl267",
+        "code": "FL267",
+        "title": "Casino Royale",
+        "section": "Film library",
+        "year": 2006,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "The Beautiful People"
+        ],
+        "setting": "2006 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL267",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · The Beautiful People"
+      },
+      {
+        "id": "life-fl268",
+        "code": "FL268",
+        "title": "Ratatouille",
+        "section": "Film library",
+        "year": 2007,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "At the Table",
+          "Family and Animation"
+        ],
+        "setting": "2007 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL268",
+        "status": "screening choice, check availability",
+        "description": "At the Table · Family and Animation"
+      },
+      {
+        "id": "life-fl269",
+        "code": "FL269",
+        "title": "Hot Fuzz",
+        "section": "Film library",
+        "year": 2007,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "2007 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL269",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl270",
+        "code": "FL270",
+        "title": "Mamma Mia!",
+        "section": "Film library",
+        "year": 2008,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2008 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL270",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl271",
+        "code": "FL271",
+        "title": "The Hangover",
+        "section": "Film library",
+        "year": 2009,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "After Midnight",
+          "Comedy"
+        ],
+        "setting": "2009 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL271",
+        "status": "screening choice, check availability",
+        "description": "After Midnight · Comedy"
+      },
+      {
+        "id": "life-fl272",
+        "code": "FL272",
+        "title": "Black Swan",
+        "section": "Film library",
+        "year": 2010,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People",
+          "After Midnight"
+        ],
+        "setting": "2010 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL272",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People · After Midnight"
+      },
+      {
+        "id": "life-fl273",
+        "code": "FL273",
+        "title": "Pitch Perfect",
+        "section": "Film library",
+        "year": 2012,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2012 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL273",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl274",
+        "code": "FL274",
+        "title": "Sharknado",
+        "section": "Film library",
+        "year": 2013,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Terrible Films We Love"
+        ],
+        "setting": "2013 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL274",
+        "status": "screening choice, check availability",
+        "description": "Los Angeles has a problem with the weather and an even bigger one with the fish."
+      },
+      {
+        "id": "life-fl275",
+        "code": "FL275",
+        "title": "Whiplash",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2014 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL275",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl276",
+        "code": "FL276",
+        "title": "Paddington",
+        "section": "Film library",
+        "year": 2014,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "2014 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL276",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl277",
+        "code": "FL277",
+        "title": "Mad Max: Fury Road",
+        "section": "Film library",
+        "year": 2015,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers",
+          "The Projectionist’s Collection"
+        ],
+        "setting": "2015 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL277",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers · The Projectionist’s Collection"
+      },
+      {
+        "id": "life-fl278",
+        "code": "FL278",
+        "title": "La La Land",
+        "section": "Film library",
+        "year": 2016,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement",
+          "Romance"
+        ],
+        "setting": "2016 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL278",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement · Romance"
+      },
+      {
+        "id": "life-fl279",
+        "code": "FL279",
+        "title": "Paddington 2",
+        "section": "Film library",
+        "year": 2017,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Family and Animation"
+        ],
+        "setting": "2017 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL279",
+        "status": "screening choice, check availability",
+        "description": "Family and Animation"
+      },
+      {
+        "id": "life-fl280",
+        "code": "FL280",
+        "title": "A Star Is Born",
+        "section": "Film library",
+        "year": 2018,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2018 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL280",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl281",
+        "code": "FL281",
+        "title": "Cats",
+        "section": "Film library",
+        "year": 2019,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Terrible Films We Love"
+        ],
+        "setting": "2019 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL281",
+        "status": "screening choice, check availability",
+        "description": "Please agree in advance whether you’re going to sing."
+      },
+      {
+        "id": "life-fl282",
+        "code": "FL282",
+        "title": "Top Gun: Maverick",
+        "section": "Film library",
+        "year": 2022,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Chases and Capers"
+        ],
+        "setting": "2022 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL282",
+        "status": "screening choice, check availability",
+        "description": "Chases and Capers"
+      },
+      {
+        "id": "life-fl283",
+        "code": "FL283",
+        "title": "Barbie",
+        "section": "Film library",
+        "year": 2023,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Comedy"
+        ],
+        "setting": "2023 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL283",
+        "status": "screening choice, check availability",
+        "description": "Comedy"
+      },
+      {
+        "id": "life-fl284",
+        "code": "FL284",
+        "title": "Challengers",
+        "section": "Film library",
+        "year": 2024,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "The Beautiful People"
+        ],
+        "setting": "2024 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL284",
+        "status": "screening choice, check availability",
+        "description": "The Beautiful People"
+      },
+      {
+        "id": "life-fl285",
+        "code": "FL285",
+        "title": "Wicked",
+        "section": "Film library",
+        "year": 2024,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2024 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL285",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
+      },
+      {
+        "id": "life-fl286",
+        "code": "FL286",
+        "title": "Sinners",
+        "section": "Film library",
+        "year": 2025,
+        "languages": [
+          "English"
+        ],
+        "collections": [
+          "Music and Movement"
+        ],
+        "setting": "2025 · English · Digital selection",
+        "page": "ALBURY_CINEMA.html#FL286",
+        "status": "screening choice, check availability",
+        "description": "Music and Movement"
       }
     ]
   },

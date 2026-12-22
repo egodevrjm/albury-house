@@ -280,13 +280,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_collection_items", {
     title: "List Albury collection items",
-    description: "Use music for instruments and vinyl, cellar for wine or spirits, and guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
+    description: "Use cinema for 300 films and three booth records. Search by film title, language, collection or Alex’s Picks. FL001 is Alex’s own 35mm print of Les Demoiselles de Rochefort. Use music for instruments and vinyl, cellar for wine or spirits, and guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
     inputSchema: z.object({ collection_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
   }, async ({ collection_id, ...input }) => catalogueGuarded(() => listCollectionItems({ collectionId: collection_id, ...input })));
 
   server.registerTool("get_collection_item", {
     title: "Get an Albury collection item",
-    description: "Fetch one collection item by code (M05, C01), stable ID or exact title, including an artwork’s opening location or an image URL where available.",
+    description: "Fetch one collection item by code (FL001, M05, C01), stable ID or exact title (either listed film title), including an artwork’s opening location or an image URL where available.",
     inputSchema: z.object({ item: z.string().min(1) }), annotations: readOnly,
   }, async ({ item }) => catalogueGuarded(() => getCollectionItem(item) ?? (() => { throw new Error(`No Albury collection item found for ${item}.`); })()));
 
