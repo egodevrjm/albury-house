@@ -52,3 +52,15 @@ test("the lobby sign and eight prints have working links in the guide, tour and 
    assert.equal(searchPublishedImages({tour_only:true,query:p.image_id}).total,1);
  }
 });
+
+test("the lobby arrival shows the sign on the left-hand door in the tour and MCP",()=>{
+ const image = searchPublishedImages({query:"images.albury.upper.basement.club.lobby.arrival",tour_only:true}).items[0];
+ assert.equal(image.path,"images/albury/tour-20261219/upper-basement/072.webp");
+ assert.match(String(image.description),/upper panel of the left-hand door, above the brass handle/);
+ assert.match(String(image.room_note),/left-hand green door/);
+ const page=readFileSync("ALBURY_HOUSE_TOUR.html","utf8");
+ assert.ok(page.includes('alt="'+image.description+'"'));
+ assert.ok(page.includes('<p>'+image.description+'</p>'));
+ assert.ok(JSON.stringify(roomVisual({room_id:"club-lobby",detail:"full"})).includes(String(image.description)));
+ assert.ok(readFileSync("ALBURY_CLUB.html","utf8").includes("ALBURY_HOUSE_TOUR.html#/upper-basement/club-lobby/arrival"));
+});

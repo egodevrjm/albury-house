@@ -114,7 +114,7 @@ const edges: [string,string,string][] = [
  ["new-main-stair-hall","club-lobby","The open stair ends at raised ground. Take the separate enclosed stair beside the lift past the red Emin neon."],
  ["club-lobby","spa-arrival-gallery","The club stair continues down one flight from the B1 lobby to the dry side of Albury Spa on B2."],
  ["new-main-stair-hall","spa-arrival-gallery","The separate spa stair and passenger lift also give direct access to B2."],
- ["club-lobby","bar-games-room","Green double doors with brass handles lead into The Prince’s Head."],
+ ["club-lobby","bar-games-room","Green double doors lead into The Prince’s Head. The painted sign is on the left-hand door above the brass handle as you approach from the lobby."],
  ["club-lobby","cinema-approach","Facing The Prince’s Head, the cinema is to the left."],
  ["cinema-approach","cinema","The guest approach ends at the screening room doors."],
  ["bar-games-room","event-kitchen-pantry","The service kitchen door is at the rear of the bartender’s aisle."],
