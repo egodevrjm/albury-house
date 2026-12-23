@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id);
 const clean=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f’']/g,'').toLowerCase().trim();
 const fetchData=async name=>{
-  const response=await fetch('site/data/public/'+name+'.json?v=records1');
+  const response=await fetch('site/data/public/'+name+'.json?v=books1');
   if(!response.ok)throw Error(name);
   return response.json();
 };
@@ -168,6 +168,14 @@ Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetch
         label.className='kicker';label.textContent=title;h.textContent=item.title+' ↗';a.append(label,h);area.append(a);
       }
       recordToday(area,story);
+      const books=anchor('Three books for today ↗','ALBURY_LIBRARY.html#today');
+      books.className='garden-line';area.append(books);
+      fetchData('books').then(b=>{
+        const picks=b.days[date];
+        if(!picks||date!==story.date)return;
+        const r=b.records.find(x=>x.code===picks[0]);
+        books.textContent='A short read · '+r.title+' by '+r.author+' · All three books for today ↗';
+      }).catch(()=>{ /* The guide is always available from this link. */ });
       const a=anchor('In the garden · '+get('garden').description+' ↗',get('garden').page);a.className='garden-line';area.append(a);
     }else{
       let fields=({cellar:['pairing','zero'],garden:['garden'],music:['music'],club:['music'],studio:['music'],cinema:['film'],entertaining:['pairing','zero'],spa:['zero']})[section];

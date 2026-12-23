@@ -65,7 +65,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
   const lookup={query:optionalText,image_id:optionalText,offset:z.number().int().nonnegative().default(0),limit:z.number().int().min(1).max(20).optional(),detail};
 
   server.registerTool("get_house_day", {
-    title:"Today at Albury", description:"Get the usual household cover, dinner pairings, nine dated turntable suggestions (playing copies), house playlist, cinema suggestion and garden note, weather and up to five public London listings. These are ideas, never bookings or evidence of attendance.",
+    title:"Today at Albury", description:"Get the usual household cover, dinner pairings, three reading suggestions with borrowing rules, nine dated turntable suggestions (playing copies), house playlist, cinema suggestion and garden note, weather and up to five public London listings. These are ideas, never bookings or evidence of attendance.",
     inputSchema:z.object({date:isoDate,time}),annotations:readOnly,
   },async ({date,time})=>guarded(async()=>{
     const house=getHouseDay(date);
@@ -280,13 +280,13 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("list_collection_items", {
     title: "List Albury collection items",
-    description: "Use cinema for 300 films and three booth records. Search by film title, language, collection or Alex’s Picks. FL001 is Alex’s own 35mm print of Les Demoiselles de Rochefort. Use vinyl for 1,000 catalogued copies from 4,200 records. Query artist, room, title, genre, origin, Alex’s note or handling. Use music for instruments and the 14 original selections, cellar for wine or spirits, and guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
+    description: "Use library for 1,000 catalogued books. Query Vestibule for all 200 (paginate), Special collection, Alex’s note, author, title, room, language, borrowing status or genre. Use cinema for 300 films and three booth records. Search by film title, language, collection or Alex’s Picks. FL001 is Alex’s own 35mm print of Les Demoiselles de Rochefort. Use vinyl for 1,000 catalogued copies from 4,200 records. Query artist, room, title, genre, origin, Alex’s note or handling. Use music for instruments and the 14 original selections, cellar for wine or spirits, and guest-register for individual pieces G01–G81 and gifts F01–F14, or guest-collection for the original 18 room photographs. List artworks, house-marked items and pantry/baking records, optionally within one collection or matching text. Search the art collection for an artist, work or room.",
     inputSchema: z.object({ collection_id: z.string().optional(), query: z.string().optional(), offset: z.number().int().min(0).default(0), limit: z.number().int().min(1).max(100).default(50) }), annotations: readOnly,
   }, async ({ collection_id, ...input }) => catalogueGuarded(() => listCollectionItems({ collectionId: collection_id, ...input })));
 
   server.registerTool("get_collection_item", {
     title: "Get an Albury collection item",
-    description: "Fetch one collection item by code (LP01 through LP1000, FL001, M05, C01), stable ID or exact title (either listed film title), including an artwork’s opening location or an image URL where available.",
+    description: "Fetch one collection item by code (VB001 through VB200, BK06, RD01, DS01, LP01 through LP1000, FL001, M05, C01), stable ID or exact title (either listed film title), including an artwork’s opening location or an image URL where available.",
     inputSchema: z.object({ item: z.string().min(1) }), annotations: readOnly,
   }, async ({ item }) => catalogueGuarded(() => getCollectionItem(item) ?? (() => { throw new Error(`No Albury collection item found for ${item}.`); })()));
 
@@ -353,7 +353,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_date_context", {
     title:"Get Albury date context",
-    description:"The house day and menu, London diary and regional weather at the selected London story time. Check source and fictional flags for Albury fallbacks.",
+    description:"The house day with three reading suggestions, menu, London diary and regional weather at the selected London story time. Check source and fictional flags for Albury fallbacks.",
     inputSchema:z.object({date:isoDate,time}),annotations:readOnly,
   },async ({date,time})=>guarded(async()=>{
     const base=getDateContext(date);
@@ -368,7 +368,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
     "For photos shared in a chat, retrieve the requested views as text and stay in the chat. Search guest suite doors for the eight main-house doors, Literary Suites doors for three or Vinyl Suites doors for five. Use visible_details for each attachment. A pictured setup establishes no story history.",
     "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
     "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
-    "Use list_collection_items with collection_id vinyl, music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. Film choices, menus and work patterns do not establish story actions.",
+    "Use list_collection_items with collection_id vinyl, music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. The vestibule and gallery share the same bookcase. VB loans need Alex’s permission. DS01–DS03 stay under glass. RD01–RD03 are reading copies. Film choices, menus and work patterns do not establish story actions.",
     "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and weather from Historical World Events with labelled Albury fallbacks. Pass London story time when known. Only Historical listings have a verified publication cutoff. Use the dated tools for public events.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",
     "Use get_forecast with the story date for weather; never substitute the computer date or invent values outside its coverage. Treat returned records as the closed-world Albury reference and do not invent absent room, staff, menu, pantry or partner details.",
