@@ -145,8 +145,9 @@ function recordToday(area,story) {
 }
 if(!area)return;
 const section=area.dataset.day,story=window.AlburyStoryDate;
-Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetchData('dining-calendar'):null]).then(([days,life,calendar])=>{
+Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetchData('dining-calendar'):null,section==='welcome'?fetchData('books').catch(()=>null):null]).then(([days,life,calendar,library])=>{
   const items=new Map(life.flatMap(g=>g.rooms.map(x=>[x.code,x])));
+  for(const r of library?.records??[])items.set(r.code,r);
   function render(){
     const date=story.date,day=days[date];
     area.replaceChildren();
@@ -164,18 +165,15 @@ Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetch
     }
     if(calendar){
       for(const [k,title] of [['pairing','With dinner'],['music','House playlist'],['film','A film to try'],['idea','An idea for today']]){
-        const item=get(k),a=anchor('',item.page),label=document.createElement('span'),h=document.createElement('h2');
+        const item=get(k);if(!item)continue;
+        const a=anchor('',item.page),label=document.createElement('span'),h=document.createElement('h2');
         label.className='kicker';label.textContent=title;h.textContent=item.title+' ↗';a.append(label,h);area.append(a);
       }
       recordToday(area,story);
       const books=anchor('Three books for today ↗','ALBURY_LIBRARY.html#today');
       books.className='garden-line';area.append(books);
-      fetchData('books').then(b=>{
-        const picks=b.days[date];
-        if(!picks||date!==story.date)return;
-        const r=b.records.find(x=>x.code===picks[0]);
-        books.textContent='A short read · '+r.title+' by '+r.author+' · All three books for today ↗';
-      }).catch(()=>{ /* The guide is always available from this link. */ });
+      const shortRead=items.get(library?.days[date]?.[0]);
+      if(shortRead)books.textContent='A short read · '+shortRead.title+' by '+shortRead.author+' · All three books for today ↗';
       const a=anchor('In the garden · '+get('garden').description+' ↗',get('garden').page);a.className='garden-line';area.append(a);
     }else{
       let fields=({cellar:['pairing','zero'],garden:['garden'],music:['music'],club:['music'],studio:['music'],cinema:['film'],entertaining:['pairing','zero'],spa:['zero']})[section];

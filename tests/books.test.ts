@@ -65,3 +65,21 @@ test('MCP returns Calvino in Italian and cross-references his other copies',asyn
  const body=await res.text();
  for(const key of ['Italian','BK06','Vestibule','Ask Alex','alexNote','WF'])assert.ok(body.includes(key),key);
 });
+import {runInNewContext} from 'node:vm';
+test('Welcome page resolves the old library idea and the new short read on all 508 dates',async()=>{
+ const feeds=new Map(['house-days','books','life','dining-calendar','vinyl'].map(k=>[k,read(k)]));
+ const links:{href:string;textContent:string}[]=[];
+ let refresh=()=>{};
+ const story={date:'2025-08-13',link:(href:string)=>href,subscribe:(f:()=>void)=>{refresh=f}};
+ const area={dataset:{day:'welcome'},replaceChildren:()=>{links.length=0},append:(link:typeof links[number])=>links.push(link)};
+ const document={querySelector:()=>area,createElement:()=>({append(){}}),getElementById:(id:string)=>['dateline','lunch'].includes(id)?{}:null};
+ runInNewContext(readFileSync('site/life.js','utf8'),{document,window:{AlburyStoryDate:story},fetch:async (path:string)=>({ok:true,json:()=>feeds.get(path.split('/').pop()!.split('.')[0])})});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.ok(links.some(x=>x.href==='ALBURY_LIBRARY.html#RD05'));
+ for(const date of Object.keys(days)){
+  story.date=date;refresh();
+  assert.equal(links.length,7,date);
+  const pick=links.find(l=>l.href==='ALBURY_LIBRARY.html#today')!;
+  assert.ok(pick.textContent.includes(String(getCollectionItem(days[date][0])!.title)),date);
+ }
+});
