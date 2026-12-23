@@ -1,7 +1,7 @@
 window.AlburyStoryDate = (() => {
   const opening = window.ALBURY_CONTENT?.house?.storyDate ?? '2025-08-11';
   const key = 'albury-story-date';
-  const datePages = new Set(['ALBURY_WELCOME.html', 'ALBURY_CULINARY_MENU.html', 'ALBURY_WEEKLY_MENUS.html',
+  const datePages = new Set(['ALBURY_VINYL.html','ALBURY_WELCOME.html', 'ALBURY_CULINARY_MENU.html', 'ALBURY_WEEKLY_MENUS.html',
     'ALBURY_WEATHER.html', 'ALBURY_LONDON_CALENDAR.html', 'ALBURY_GUEST_COLLECTION.html', 'ALBURY_YOUR_STAY.html', 'ALBURY_GIFTS.html', 'ALBURY_KITCHEN_LIBRARY.html', 'ALBURY_PANTRY_ITEMS.html', ...window.ALBURY_CONTENT.pages.pages.filter(p=>["music","studio","cellar","spa","club","cinema","library","garden","entertaining","household","neighbourhood","runs","search"].includes(p.id)).map(p=>p.href)]);
   const subscribers = new Set();
   const valid = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) &&
@@ -58,7 +58,8 @@ const inArchive=location.pathname.startsWith('/alex-around-albury/');
 const page=inArchive?'alex-around-albury/':location.pathname.split('/').pop();
 const pages=new Map(content.pages.pages.map(item=>[item.id,item]));
 const current=[...pages.values()].find(item=>item.href.split('#')[0]===page);
-const navigation=content.navigation;
+const navigation={...content.navigation};
+navigation.life=[...navigation.life.filter(x=>x.href!=='ALBURY_VINYL.html'),{href:'ALBURY_VINYL.html',label:'The vinyl collection'}];
 const activeId=navigation.activePageAliases[current?.id]||current?.id;
 const house=navigation.house.map(id=>pages.get(id));
 const groups=[['stay','Your stay',navigation.stay],['food','Food & Drink',navigation.food],
@@ -116,6 +117,7 @@ document.addEventListener('click',event=>{
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const open=menus.find(menu=>menu.open);if(open){open.open=false;open.querySelector('summary').focus()}else if(toggle.getAttribute('aria-expanded')==='true'){toggle.click();toggle.focus()}});
 // Resolve a single primary section even when a shortcut opens a different page.
 function currentDestination(){
+  if(page==='ALBURY_VINYL.html')return ['life',navigation.life.find(x=>x.href===page)];
   if(activeId==='garden')return ['garden'];
   const hash=location.hash.replace(/^#\/?(?:guide\/|collections\/)?/,'').replace(/^guide-/,'');
   const {stay,food,london}=navigation;

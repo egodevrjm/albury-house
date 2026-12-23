@@ -2,8 +2,8 @@
   {
     "id": "music",
     "name": "Music at Albury",
-    "short": "Four pianos, five turntables",
-    "description": "The grand downstairs came back from Steinway to a room that hadn’t existed when it went away. Upstairs, you can see the engineer through the glass from the Bechstein stool.",
+    "short": "Four pianos · Nine turntables",
+    "description": "The grand downstairs came back from Steinway to a room that hadn’t existed when it went away. Upstairs, you can see the engineer through the glass from the Bechstein stool. Explore 4,200 records across nine rooms, with 1,000 copies in the vinyl guide.",
     "hero": {
       "path": "images/albury/tour-20261219/raised-ground/123.webp",
       "visible_details": "The raised lid of the restored 1930s Steinway cuts across the tall street windows. Two guitars flank a cello by the fireplace. The blue sofa and rust armchairs face each other across a glass table.",
@@ -469,7 +469,7 @@
         "title": "The record cabinet",
         "section": "Listening",
         "setting": "Music Room · Raised Ground",
-        "description": "Records for the room with the grand. The other two players are upstairs in Alex’s bedroom and private lounge.",
+        "description": "The walnut shelves hold 1,100 records beside the grand. There are nine turntables across Albury and The Cedars. The Wurlitzer has its own singles.",
         "page": "ALBURY_MUSIC.html#HI03",
         "path": "images/life/detail7.webp",
         "image_id": "albury.life.detail7",

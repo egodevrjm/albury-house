@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id);
 const clean=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f’']/g,'').toLowerCase().trim();
 const fetchData=async name=>{
-  const response=await fetch('site/data/public/'+name+'.json?v=cinema300');
+  const response=await fetch('site/data/public/'+name+'.json?v=records1');
   if(!response.ok)throw Error(name);
   return response.json();
 };
@@ -15,7 +15,7 @@ if(search && !$("films")){
   let index,limit=30;
   function draw(){
     const query=clean(search.value);
-    const exactCode=/^[a-z]{1,4}\d{2,3}$/.test(query);
+    const exactCode=/^[a-z]{1,4}\d{2,4}$/.test(query);
     const terms=query.split(/\s+/);
     const match=s=>terms.every(t=>s.includes(t));
     let n=0;
@@ -131,6 +131,18 @@ if($('films')){
 }
 
 const area=document.querySelector('[data-day]');
+function recordToday(area,story) {
+  const link=anchor('Nine rooms, nine records ↗','ALBURY_VINYL.html#today');
+  link.className='garden-line'; area.append(link);
+  const date=story.date;
+  fetchData('vinyl').then(v=>{
+    const day=v.days[date]; if(!day||date!==story.date)return;
+    const i=[0,1,3,4,6,8][Object.keys(v.days).indexOf(date)%6];
+    const r=v.records.find(r=>r.code===day[i]);
+    link.textContent='On the turntable · '+r.shelving+' · '+r.artist+' — '+r.title+' ↗';
+    link.href=story.link(r.page);
+  }).catch(()=>{ /* Keep the catalogue link if the daily feed is unavailable. */ });
+}
 if(!area)return;
 const section=area.dataset.day,story=window.AlburyStoryDate;
 Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetchData('dining-calendar'):null]).then(([days,life,calendar])=>{
@@ -151,10 +163,11 @@ Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetch
       return
     }
     if(calendar){
-      for(const [k,title] of [['pairing','With dinner'],['music','On the turntable'],['film','A film to try'],['idea','An idea for today']]){
+      for(const [k,title] of [['pairing','With dinner'],['music','House playlist'],['film','A film to try'],['idea','An idea for today']]){
         const item=get(k),a=anchor('',item.page),label=document.createElement('span'),h=document.createElement('h2');
         label.className='kicker';label.textContent=title;h.textContent=item.title+' ↗';a.append(label,h);area.append(a);
       }
+      recordToday(area,story);
       const a=anchor('In the garden · '+get('garden').description+' ↗',get('garden').page);a.className='garden-line';area.append(a);
     }else{
       let fields=({cellar:['pairing','zero'],garden:['garden'],music:['music'],club:['music'],studio:['music'],cinema:['film'],entertaining:['pairing','zero'],spa:['zero']})[section];
@@ -164,6 +177,7 @@ Promise.all([fetchData('house-days'),fetchData('life'),section==='welcome'?fetch
         a.onclick=()=>{if($('films'))return;search.value=filter.value='';search.dispatchEvent(new Event('input'))};
         area.append(a,'  ');
       }
+      if(section==='music'){area.append(document.createElement('br'));recordToday(area,story)}
       if(section==='garden')area.append(get('garden').description);
     }
   }

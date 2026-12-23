@@ -1,0 +1,47 @@
+.vinyl{--iron:#243c32;--rule:#c9bda6;--red:#7c3128;--ink:#32271f}
+.vinyl .lead{background:#3d201a;grid-template-columns:41fr 59fr}
+.vinyl .lead>div{padding:clamp(28px,4vw,60px)}
+.vinyl .lead a{display:inline-block;line-height:2}
+.vinyl .lead a span{background:#311d17e6}
+.vinyl .rowhead,.vinyl .actions,.vinyl .tools label,#pager{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.vinyl .rowhead{justify-content:space-between}
+.vinyl main section{margin:44px 0;scroll-margin-top:36px}
+.vinyl h2,.vinyl h3,.vinyl blockquote{font:normal clamp(32px,3.7vw,52px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:0}
+.vinyl .intro{font-size:15px;margin:14px 0 22px;max-width:89ch}
+#daily{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#ede6d7;border-block:1px solid var(--rule)}
+#daily article{padding:18px 22px;border:1px solid #f7f4ed;position:relative;overflow-wrap:anywhere}
+#daily .kicker{letter-spacing:.095em}
+#daily .choice{display:block;font:23px/1.15 Georgia,serif;text-decoration:none;margin:7px 0;color:var(--ink)}
+#daily .choice:hover{text-decoration:underline}
+#daily .artist{font-size:14px}
+#daily .blank{grid-column:1/-1;padding:0 20px}
+.vinyl .finder{grid-template-columns:1.45fr repeat(4,1fr);padding:20px 0 14px;margin:22px 0 12px;gap:14px}
+.vinyl .actions{grid-column:1/-1}
+.vinyl .finder .tick{display:flex;align-items:center;letter-spacing:.07em;cursor:pointer}
+.vinyl .actions input{accent-color:var(--red);width:18px;height:18px;margin:0 3px 0 0}
+.vinyl main #clear{background:transparent;color:var(--iron);border:0;text-decoration:underline;padding:5px 0;font-size:14px;margin-left:auto}
+#shelving{padding:17px 20px;background:#ede6d7;color:var(--ink);font-size:15px}
+#shelving b{display:block}
+.vinyl .tools{font-size:14px;margin:12px 0}
+.vinyl .tools label{gap:8px}
+.vinyl #sort{width:auto;height:40px;font-size:14px}
+#list{border-bottom:1px solid var(--rule)}
+#list details{border-top:1px solid var(--rule);scroll-margin:55px}
+#list summary{display:grid;align-items:center;grid-template-columns:68px minmax(0,1.65fr) minmax(0,1fr) minmax(0,1fr) 24px;gap:16px;padding:16px 10px;cursor:pointer;list-style:none;font-size:14px;overflow-wrap:anywhere}
+#list summary::-webkit-details-marker{display:none}
+#list summary::after{content:'+';font:26px Georgia;justify-self:center;color:var(--red)}
+#list details[open] summary::after{content:'−'}
+#list details[open],#list summary:hover{background:#efe8d9}
+#list .code{font-size:12px;font-variant-numeric:tabular-nums;color:var(--red)}
+#list .title{font:22px/1.2 Georgia,serif;color:var(--ink);letter-spacing:-.015em}
+#list .title small,#list .spot small{display:block;font:14px/1.4 system-ui;letter-spacing:0;margin-top:4px;color:#44594f}
+#list .badge{display:block;color:var(--red);font-size:12px;margin-top:3px}
+#list .info{padding:6px 7% 24px;font-size:15px;overflow-wrap:anywhere}
+#list .info p{margin:8px 0}
+#list blockquote{margin:8px 0 20px;font:italic 23px/1.38 Georgia,serif;letter-spacing:0;max-width:61ch;color:#562a21;border-left:2px solid #b78d57;padding-left:18px}
+#list cite{display:block;margin-top:7px}
+#list .others a{display:block;padding:4px 0}
+#pager{justify-content:center;margin-top:24px}
+.vinyl button:disabled{opacity:.45;cursor:default}
+@media(max-width:990px){.vinyl .finder{grid-template-columns:1fr 1fr}.vinyl .finder label:first-child{grid-column:1/-1}#daily{grid-template-columns:1fr 1fr}#list summary{grid-template-columns:60px 1.5fr 1fr 22px}#list summary .category{display:none}}
+@media(max-width:650px){.vinyl .lead{grid-template-columns:1fr}.vinyl .lead>a{min-height:230px}.vinyl .lead h1 br{display:none}.vinyl .lead h1 br:after{content:' '}.vinyl .lead h1{font-size:42px}#daily{grid-template-columns:1fr}#daily article{padding:13px 16px}#daily .choice{font-size:21px}.vinyl main select{padding:8px;font-size:15px}.vinyl .actions{gap:14px}.vinyl main #clear{margin-left:0}#list summary{grid-template-columns:1fr 24px;gap:5px;padding:14px 8px}#list .spot,#list .title,#list .code{grid-column:1}#list summary::after{grid-column:2;grid-row:2}#list .badge,#list .spot small{display:inline;margin-left:8px}#list .info{padding:4px 12px 18px}#list blockquote{font-size:20px}#pager{gap:9px}#pager button{font-size:14px;padding:9px}.vinyl .finder{gap:11px}}

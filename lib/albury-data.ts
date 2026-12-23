@@ -123,6 +123,21 @@ const culinary = culinarySource as unknown as {
   serviceRoster: string[];
   asOf: string;
 };
+type VinylRow = Collection['rooms'][number] & { code:string; page:string; artist:string; shelving:string; access:string };
+const vinyl = requireJson("../site/data/public/vinyl.json") as {
+  holding:number; rooms:Array<{name:string;roomId:string;holding:number;indexed:number;private:boolean;description:string}>;
+  records:VinylRow[]; days:Record<string,string[]>;
+};
+const vinylIndex = new Map(vinyl.records.map(r=>[r.code,r]));
+const vinylCollection: Collection = {id:"vinyl",name:"The vinyl collection",short:"4,200 records across nine rooms",
+  description:"1,000 individual copies with shelf references, including 100 notes by Alex. Ask before playing protected copies. The apartment is private. Jukebox selections are separate.",
+  rooms:vinyl.records,plan:"images/albury/tour-20261219/music-nobile/180.webp"};
+function turntables(date:string) {
+  return vinyl.days[date]?.map((code,i)=>{
+    const r=vinylIndex.get(code)!;
+    return {room:vinyl.rooms[i].name,code,artist:r.artist,title:r.title,shelf:r.shelf,access:r.access,page:PUBLIC_BASE_URL+"/"+r.page};
+  });
+}
 const life = requireJson("../site/data/public/life.json") as Collection[];
 const daily = requireJson("../site/data/public/house-days.json") as Record<string, Record<string,string> & {cover:Record<string,string>}>;
 const lifeByCode = new Map(life.flatMap(group => group.rooms.map(item => [String(item.code),item] as const)));
@@ -131,7 +146,7 @@ export function getHouseDay(date:string) {
   const d=daily[date];
   if(!d)return {date,covered:false};
   const {cover,...choices}=d;
-  return {date,covered:true,cover,confirmedEvents:[],notice:"Usual cover and suggestions only. No booking, duty attendance, guest presence, order, screening or release of a reserve bottle is implied. Confirm with the household.",
+  return {date,covered:true,cover,turntables:turntables(date),confirmedEvents:[],notice:"Usual cover and suggestions only. No booking, duty attendance, guest presence, order, screening or release of a reserve bottle is implied. Confirm with the household.",
     suggestions:Object.fromEntries(Object.entries(choices).map(([key,code])=>{
       const item=lifeByCode.get(code)!;
       return [key,{...(key==="film" ? {languages:item.languages,year:item.year,collections:item.collections,alternateTitle:item.alternateTitle,alexNote:item.alexNote} : {}),code,title:item.title,description:item.description,setting:item.setting,page:PUBLIC_BASE_URL+"/"+item.page}];
@@ -338,8 +353,9 @@ function buildCatalogue(sections: TourSection[], collections: Collection[]) {
   const food = createFoodCatalogue(collections, baseCollections);
   const publicCollections = collections.map(collection => food.collections.find(item => item.id === collection.id) ?? collection);
   publicCollections.unshift(guestCollection, guestRegister);
-  publicCollections.push(...life);
-  const items = collectionItems(publicCollections);
+  publicCollections.push(...life,vinylCollection);
+  // LP01–14 are also displayed on the original music page. Index each copy only once.
+  const items = collectionItems(publicCollections).filter(r=>!(r.collectionId==="music" && vinylIndex.has(String(r.code))));
   return { sections, rooms, collections: publicCollections, items, food, images: imageRecords(rooms, items, food) };
 }
 
@@ -653,11 +669,13 @@ export function listDrinks(input: { category?: string; query?: string }) {
 }
 
 export function listCollectionCategories() {
-  return currentCatalogue().collections.map((collection) => ({ id: collection.id, name: collection.name, short: collection.short, description: collection.description, plan: collection.plan, planUrl: imageUrl(collection.plan), itemCount: ((collection.rooms as Dict[]) ?? []).length }));
+  return currentCatalogue().collections.map((collection) => ({ id: collection.id, name: collection.name, short: collection.short, description: collection.description, plan: collection.plan, planUrl: imageUrl(collection.plan), ...(collection.id==="vinyl"?{physicalRecords:vinyl.holding,listeningRooms:vinyl.rooms}:{}),itemCount: ((collection.rooms as Dict[]) ?? []).length }));
 }
 
 export function listCollectionItems(input: { collectionId?: string; query?: string; offset?: number; limit?: number }) {
-  const filtered = currentCatalogue().items.filter((item) => (!input.collectionId || item.collectionId === input.collectionId) && matches(item, input.query));
+  const filtered = currentCatalogue().items.filter((item) =>
+    (!input.collectionId || item.collectionId===input.collectionId ||
+     (input.collectionId==="music" && /^LP(0[1-9]|1[0-4])$/.test(String(item.code)))) && matches(item,input.query));
   return paginate(filtered, input.offset, input.limit);
 }
 
@@ -750,11 +768,11 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
         text: [systems.intranet, systems.bedroom, systems.requests].join(" "), guide: guestTablet().guide }
     );
   }
-  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, artworks: item.artworks })));
+  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, vinyl:item.vinyl, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
-  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, ...(item.collectionId==="cinema" && item.year ? {alternateTitle:item.alternateTitle,collections:item.collections,languages:item.languages,page:item.page,alexNote:item.alexNote} : {}), artist: item.artist, location: item.location })));
+  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, ...(item.collectionId==="vinyl"?{page:item.page,genre:item.genre,alexNote:item.alexNote,shelving:item.shelving,shelf:item.shelf,access:item.access,handling:item.handling,origin:item.origin}:{}), ...(item.collectionId==="cinema" && item.year ? {alternateTitle:item.alternateTitle,collections:item.collections,languages:item.languages,page:item.page,alexNote:item.alexNote} : {}), artist: item.artist, location: item.location })));
   if (domains.has("food")) records.push(...Object.values(culinary.media).map((item) => ({ domain: "food", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.productionNotes ?? ""}` })));
   if (domains.has("hospitality")) records.push(...hospitality.collections.map((item) => ({ domain: "hospitality", id: item.id, title: item.title, text: text(item) })));
   if (domains.has("events")) records.push(...events.map((item) => ({ domain: "events", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.location ?? ""}. ${item.description ?? ""}`, startDate: item.start_date, endDate: item.end_date })));
@@ -822,7 +840,10 @@ function publicRooms() {
       tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/" + key, viewCount: views.length,
     });
   }
-  return [...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[];
+  return ([...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[]).map(room=>{
+    const player=vinyl.rooms.find(p=>p.roomId===room.localId||p.roomId===room.id);
+    return player ? {...room,vinyl:{...player,turntable:true,guide:PUBLIC_BASE_URL+'/ALBURY_VINYL.html?room='+encodeURIComponent(player.name)}} : room;
+  });
 }
 
 export function publishedRoom(id: string, floorId?: string) {
@@ -831,13 +852,16 @@ export function publishedRoom(id: string, floorId?: string) {
     p.room_aliases?.some(a => normalize(a) === normalize(id)));
   if (alias) { id = alias.room_id; floorId = alias.floor_id; }
   const original = getRoom(id, floorId);
-  if (original?.sectionId === "cedars") return original;
+  if (original?.sectionId === "cedars") {
+    if (original.localId!=="cedars-front-lounge") return original;
+    return { ...original, vinyl:publicRooms().find(x=>x.id===original.id)?.vinyl };
+  }
   const selected = publicRooms().find(r => original ? original.id === r.id :
     (!floorId || floorId === r.sectionId) && (r.id === id || r.sectionId + "/" + String(r.localId) === id || normalize(r.name) === normalize(id)));
   // The canonical Club Alex views are used by configuration selectors.
   // A separate tour series includes the extra rehearsal and detail photographs.
   if (original?.localId === "bar-games-room" && selected) {
-    return { ...original, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,
+    return { ...original, vinyl:selected.vinyl, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,
       tourPhotographCount: selected.viewCount, tourNote: selected.description };
   }
   return selected ? { ...original, ...selected } : original;
@@ -861,7 +885,7 @@ export function publishedSummary() {
   const summary = getSummary();
   const rooms = publicRooms();
   return { ...summary, totals: { ...summary.totals, rooms: rooms.length,
-    roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
+    vinylRecords:vinyl.holding, indexedVinyl:vinyl.records.length, turntables:vinyl.rooms.length, roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
     houseTourPhotographs: tourPhotos.length,
     alexPhotographs: supplemental.filter(p=>p.kind==="alex").length, workingScenes:supplemental.filter(p=>p.kind==="work").length,
     foodAndHospitalityPhotographs: visualImages.length-supplemental.length, images: searchPublishedImages({limit:1}).total } };
