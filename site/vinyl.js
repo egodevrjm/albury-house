@@ -43,8 +43,8 @@ try{
   info.append(make('p',[r.genre,r.edition,r.origin,r.source].filter(Boolean).join(' · ')));
   const shelf=make('p');shelf.append(make('b','Filed in '),link(r.shelving,'?room='+encodeURIComponent(r.shelving)+'#catalogue'),' · '+r.shelf);
   info.append(shelf);
-  const suggestion=make('p');suggestion.append(make('b','Try it in '),r.setting,'. ');info.append(suggestion);
-  const access={'Private apartment':'The apartment is private. Ask Alex about this copy.','Guest suite':'Available to the guest staying in Hendrix.','Guest house':'For guests staying at The Cedars.','Ask at the bar':'Ask the bar team to put this on.','House':'Return the sleeve to the same shelf.'};
+  if(r.setting!==r.shelving){const suggestion=make('p');suggestion.append(make('b','Suggested listening room · '),r.setting);info.append(suggestion)}
+  const access={'Private apartment':'The apartment is private.','Guest suite':'Available to the guest staying in Hendrix.','Guest house':'For guests staying at The Cedars.','Ask at the bar':'Ask the bar team to put this on.','House':'Return the sleeve to the same shelf.'};
   info.append(make('p',(r.handling==='Ask first'?'Please ask before handling this copy. ':'')+access[r.access]));
   if(r.otherCopies){
    const others=make('p',null,'others');others.append(make('b','Other copies in the house'));
@@ -96,6 +96,9 @@ try{
   $('number').textContent=(page+1)+' / '+pages;
   $('random').disabled=!results.some(r=>r.handling==='Playing copy');
  }
+ function clearFields(){
+  for(const k of fields){const el=$(k);if(el.type==='checkbox')el.checked=false;else if(el.tagName==='SELECT')el.selectedIndex=0;else el.value=''}
+ }
  function update(){page=0;filter();draw();save()}
  function change(delta){page+=delta;draw();save();$('catalogue').scrollIntoView();$('list').querySelector('summary')?.focus({preventScroll:true})}
  function route(){
@@ -103,14 +106,19 @@ try{
   if(!byCode.has(code)){if(['today','catalogue'].includes(target))$(target).scrollIntoView();return}
   let n=results.findIndex(r=>r.code===code);
   if(n<0){
-   for(const k of fields){const el=$(k);if(el.type==='checkbox')el.checked=false;else if(el.tagName==='SELECT')el.selectedIndex=0;else el.value=''}
+   clearFields();
    filter();n=results.indexOf(byCode.get(code));
   }
   page=Math.floor(n/per);draw();save(code);
   const row=$(code);row.open=true;row.querySelector('summary').focus({preventScroll:true});row.scrollIntoView({block:'start'});
  }
  $('filters').onsubmit=e=>e.preventDefault();
- $('filters').onreset=()=>queueMicrotask(update);
+ $('filters').onreset=event=>{
+  event.preventDefault();
+  clearFields();
+  update();
+  $('q').focus();
+ };
  $('filters').oninput=$('sort').onchange=update;
  $('prev').onclick=()=>change(-1);$('next').onclick=()=>change(1);
  $('random').onclick=()=>{
