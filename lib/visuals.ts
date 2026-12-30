@@ -26,7 +26,7 @@ type Request = {room_id:string;floor_id?:string;configuration?:string;detail?:De
 type Filter = {detail?:Detail; query?:string; image_id?:string; offset?:number; limit?:number};
 type RecordData = Record<string,unknown>;
 const guidance = referenceUse;
-const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","princes head":"bar-games-room","bar and games room":"bar-games-room","listening room":"wine-spirits-listening-lounge","tasting room":"wine-spirits-tasting-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
+const aliases:Record<string,string> = {"service kitchen":"event-kitchen-pantry","event kitchen":"event-kitchen-pantry","principal kitchen":"principal-kitchen-breakfast-room","club alex":"bar-games-room","princes head":"bar-games-room","bar and games room":"bar-games-room","listening room":"wine-spirits-tasting-room","tasting room":"wine-spirits-tasting-room","main staircase":"new-main-stair-hall","pool":"25-metre-lap-pool","private lounge":"private-lounge","writing room":"study-writing-room"};
 function resolve(name:string, floor?:string){
   if(floor) floor=guestFloorId(floor);
   if(floor) floor=({"lower ground":"lower-basement","lower basement":"lower-basement","b2":"lower-basement","club alex":"upper-basement","upper basement":"upper-basement","b1":"upper-basement"} as Record<string,string>)[key(floor)]??floor;

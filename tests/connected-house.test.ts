@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFileSync } from 'node:fs';
-import { publishedRoom, publishedSummary, getGuestProvision, searchPublishedAlbury } from '../lib/albury-data.js';
+import { publishedSection, getFloor, publishedRoom, publishedSummary, getGuestProvision, searchPublishedAlbury } from '../lib/albury-data.js';
 
 test('All 17 suite tablets correspond to guest rooms across both houses',()=>{
  const page=readFileSync('ALBURY_YOUR_STAY.html','utf8');
@@ -20,4 +20,27 @@ test('Climate, audio and intranet can be found with existing MCP queries',()=>{
  for(const query of ['intranet','bedroom tablet','air conditioning','hidden speakers','guest Wi-Fi']){
   assert.ok(searchPublishedAlbury({query}).total,query);
  }
+});
+
+test('The seven Albury levels have one consistent room, washroom and piano register',()=>{
+ const house=publishedSummary().house as Record<string,any>;
+ const rooms=(house.levels as {id:string}[]).flatMap(level=>Reflect.get(publishedSection(getFloor(level.id))!,'rooms') as Record<string,unknown>[]);
+ const indoor=rooms.filter(r=>r.localId!=='roof-terrace');
+ assert.equal(rooms.length,109);
+ assert.equal(indoor.length,108);
+ assert.equal(house.mainHouseSpaces.indoorSpaces,indoor.length);
+ for(const room of indoor) assert.match(String(room.roomControls),/wall-mounted tablet/);
+ assert.equal(indoor.filter(r=>r.piano).length,5);
+ const wc=house.washrooms;
+ assert.equal(wc.totalIncludingSeparateWCs,26);
+ for(const key of ['bathOrShowerWithWC','separateWC'] as const)
+   assert.equal(wc.byFloor.reduce((sum:number,r:Record<string,number>)=>sum+r[key]!,0),wc[key]);
+ for(const p of house.pianos.instruments){
+   const room=publishedRoom(p.roomId)!;
+   assert.deepEqual(Reflect.get(room,'piano'),p);
+   assert.match(Reflect.get(room,'roomControls'),/Albury Acoustics/);
+ }
+ assert.equal(Reflect.get(publishedRoom('dance-studio')!,'piano').model,'U3');
+ assert.equal(Reflect.get(publishedRoom('no-change-given')!,'eventCapacity').party,40);
+ assert.equal(Reflect.get(publishedRoom('cinema')!,'eventCapacity').seated,30);
 });

@@ -661,9 +661,9 @@
         },
         {
           "path": "images/albury/upper-basement/03-wine-bourbon-lounge.webp",
-          "title": "The Listening Room",
-          "description": "A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below.",
-          "roomName": "The Listening Room",
+          "title": "The Tasting Room · Listening corner",
+          "description": "Two leather chairs sit by the turntable in the Tasting Room. The walnut cabinet holds 200 records. Dragan’s portrait hangs above the chairs. The reserve cellar is on B2.",
+          "roomName": "The Tasting Room · Listening corner",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,
@@ -672,9 +672,9 @@
         },
         {
           "path": "images/albury/upper-basement/new-views/03-wine-bourbon-lounge.webp",
-          "title": "The Listening Room — Additional View",
-          "description": "Alternative view. A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below.",
-          "roomName": "The Listening Room",
+          "title": "The Tasting Room · Listening corner — Additional View",
+          "description": "Two leather chairs sit by the turntable in the Tasting Room. The walnut cabinet holds 200 records. Dragan’s portrait hangs above the chairs. The reserve cellar is on B2.",
+          "roomName": "The Tasting Room · Listening corner",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,
@@ -910,10 +910,10 @@
           }
         },
         {
-          "title": "The Listening Room — Closer Perspective",
-          "description": "A two-chair bottle-green and walnut retreat inspired by the private intimacy of Hatfield's Stave: worn leather, Persian rug, records, proper hi-fi, shaded lamps and a discreet Limestone Springs mixer drawer. The secured trophy reserve remains one floor below. A closer perspective of the established arrangement.",
+          "title": "The Tasting Room · Listening corner — Closer Perspective",
+          "description": "Two leather chairs sit by the turntable in the Tasting Room. The walnut cabinet holds 200 records. Dragan’s portrait hangs above the chairs. The reserve cellar is on B2.",
           "path": "images/albury/guide-expansion/wine-spirits-listening-lounge-closer-perspective.webp",
-          "roomName": "The Listening Room",
+          "roomName": "The Tasting Room · Listening corner",
           "roomId": "wine-spirits-listening-lounge",
           "eventCapacity": {
             "seated": 2,

@@ -48,7 +48,9 @@ const basementRefresh = basementRefreshSource as {
   views: ViewUpdate[];
 };
 const house = houseSource as unknown as Dict;
-const systems = houseSource.connectedHouse as Record<"climate" | "audio" | "intranet" | "bedroom" | "requests", string>;
+const systems = houseSource.connectedHouse as Record<"climate" | "audio" | "intranet" | "bedroom" | "requests" | "roomControls", string>;
+const houseFloorIds = new Set((houseSource.levels as {id:string}[]).map(level=>level.id));
+const pianoByRoom = new Map((houseSource.pianos.instruments as {roomId:string}[]).map(piano=>[piano.roomId,piano]));
 function guestTablet() { return { controls: systems.bedroom, intranet: systems.intranet, service: systems.requests,
   guide: PUBLIC_BASE_URL + "/ALBURY_YOUR_STAY.html#tablet" }; }
 const floorPlanDocuments = (floorPlanDocumentsSource as Array<{
@@ -790,12 +792,16 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
     const domain = domains.has("rooms") ? "rooms" : "hospitality";
     records.push(
       { domain, id: "house-climate", title: "Climate control and ventilation", text: systems.climate },
+      { domain, id:"wall-controls", title:"Wall-mounted tablets and room controls", text:systems.roomControls },
       { domain, id: "house-audio", title: "Smart home and hidden speakers", text: systems.audio },
       { domain, id: "house-intranet", title: "House intranet, bedroom tablets and room service",
         text: [systems.intranet, systems.bedroom, systems.requests].join(" "), guide: guestTablet().guide }
     );
   }
-  if (domains.has("rooms")) records.push({domain:"rooms",id:"albury-house-history",title:"Albury House · villa and basements",text:scheme.history+" Each basement is 100 × 196 ft, or 19,600 sq ft gross."});
+  if (domains.has("rooms")) records.push(
+    {domain:"rooms",id:"albury-size",title:"Albury House size, room count and bathrooms",text:[houseSource.dimensions.basis,"The main house directory lists 109 spaces including the roof terrace, 108 indoors. Suites and service areas are grouped.",houseSource.washrooms.description].join(" ")},
+    {domain:"rooms",id:"albury-pianos",title:"Five pianos at Albury House",text:houseSource.pianos.description,instruments:houseSource.pianos.instruments},
+    {domain:"rooms",id:"albury-house-history",title:"Albury House · villa and basements",text:scheme.history+" Each basement is 100 × 196 ft, or 19,600 sq ft gross."});
   if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, aliases:item.aliases, image_description:item.image_description, vinyl:item.vinyl, books:item.books, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
@@ -870,12 +876,19 @@ function publicRooms() {
       tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/" + key, viewCount: views.length,
     });
   }
-  return scheme.rooms(([...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[]).map(room=>{
+  const current = scheme.rooms(([...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[]).map(room=>{
     const player=vinyl.rooms.find(p=>p.roomId===room.localId||p.roomId===room.id);
     const shelf=books.rooms.find(s=>s.roomId===room.localId||s.roomId===room.id||(room.localId==='private-gallery'&&s.roomId==='private-vestibule'));
     const result=player ? {...room,vinyl:{...player,turntable:true,guide:PUBLIC_BASE_URL+'/ALBURY_VINYL.html?room='+encodeURIComponent(player.name)}} : room;
     return shelf ? {...result,books:{...shelf,guide:PUBLIC_BASE_URL+'/ALBURY_LIBRARY.html?room='+encodeURIComponent(shelf.name)+'#catalogue'}} : result;
-  })) as Dict[];
+  }));
+  for(const room of current){
+    if(!houseFloorIds.has(room.sectionId)||room.localId==="roof-terrace")continue;
+    room.roomControls=systems.roomControls;
+    const piano=pianoByRoom.get(room.localId);
+    if(piano)room.piano=piano;
+  }
+  return current as Dict[];
 }
 
 export function publishedRoom(id: string, floorId?: string) {
@@ -903,7 +916,7 @@ export function publishedRoom(id: string, floorId?: string) {
   // The canonical Club Alex views are used by configuration selectors.
   // A separate tour series includes the extra rehearsal and detail photographs.
   if (original?.localId === "bar-games-room" && selected) {
-    return { ...original, ceilingHeight:selected.ceilingHeight, dimensions:selected.dimensions, floorPlanDocuments:undefined, image_description:selected.image_description, media_note:selected.media_note,
+    return { ...original, roomControls:selected.roomControls, piano:selected.piano, ceilingHeight:selected.ceilingHeight, dimensions:selected.dimensions, floorPlanDocuments:undefined, image_description:selected.image_description, media_note:selected.media_note,
       vinyl:selected.vinyl, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,
       tourPhotographCount: selected.viewCount, tourNote: selected.description };
   }

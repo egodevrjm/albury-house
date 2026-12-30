@@ -1024,9 +1024,9 @@
           "description": "Portrait head of a young woman with a wash of red across the eyes, on a dark ground",
           "location": {
             "sectionId": "upper-basement",
-            "roomId": "wine-spirits-listening-lounge",
-            "roomName": "The Listening Room",
-            "placement": ""
+            "roomId": "wine-spirits-tasting-room",
+            "roomName": "The Tasting Room",
+            "placement": "Above the two leather chairs"
           },
           "attribution": "Mirela Dragan (b. 1994, Timișoara; Lysippos studio), 2024",
           "fictional": true

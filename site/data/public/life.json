@@ -2,7 +2,7 @@
   {
     "id": "music",
     "name": "Music at Albury",
-    "short": "Four pianos · Nine turntables",
+    "short": "Five pianos · Nine turntables",
     "description": "The grand downstairs came back from Steinway to a room that hadn’t existed when it went away. Upstairs, you can see the engineer through the glass from the Bechstein stool. Explore 4,200 records across nine rooms, with 1,000 copies in the vinyl guide.",
     "hero": {
       "path": "images/albury/tour-20261219/raised-ground/123.webp",
@@ -74,6 +74,21 @@
         "image_id": "images.albury.top.floor.06.private.lounge.current",
         "tour": "ALBURY_HOUSE_TOUR.html#/top-floor/private-lounge/06-private-lounge-current",
         "view": "The Steinway at dusk",
+        "status": "register"
+      },
+      {
+        "id": "life-m16",
+        "code": "M16",
+        "title": "Yamaha U3 upright",
+        "section": "Instruments",
+        "setting": "Dance Studio · B2",
+        "description": "The black Yamaha U3 stands against the timber end wall, clear of the dancers’ diagonal. An accompanist plays for class. For recorded music, the wall-mounted tablet controls song selection, playback and the studio’s Albury Acoustics system. The same tablet sets the lighting, temperature and ventilation.",
+        "page": "ALBURY_MUSIC.html#M16",
+        "path": "images/albury/scheme-b-20261230/lower-basement/dance-studio-sprung-floor.webp",
+        "visible_details": "A charcoal dance surface stretches towards an upright piano against the timber wall. Mirrors and two long ballet barres run along the right side. The glass on the left looks into the Winter Garden.",
+        "image_id": "images.albury.lower.basement.dance.studio.sprung.floor",
+        "tour": "ALBURY_HOUSE_TOUR.html#/lower-basement/dance-studio/sprung-floor",
+        "view": "The sprung floor",
         "status": "register"
       },
       {
@@ -3014,6 +3029,21 @@
         "status": "register"
       },
       {
+        "id": "life-gy05",
+        "code": "GY05",
+        "title": "Dance Studio",
+        "section": "Training",
+        "setting": "Winter Garden · B2",
+        "description": "Draw the curtains for a private class. The sprung floor takes removable tap boards, and the black Yamaha U3 is ready for an accompanist. On the wall-mounted tablet you can choose a song, repeat a passage and set the Albury Acoustics volume, lights, temperature and ventilation without affecting the next room.",
+        "page": "ALBURY_SPA.html#GY05",
+        "path": "images/albury/scheme-b-20261230/lower-basement/dance-studio-garden-curtains.webp",
+        "visible_details": "From beside a planted bench, the glass doors frame the empty dance floor. Pale curtains draw back to reveal the piano, mirrors and parallel barres.",
+        "image_id": "images.albury.lower.basement.dance.studio.garden.curtains",
+        "tour": "ALBURY_HOUSE_TOUR.html#/lower-basement/dance-studio/garden-curtains",
+        "view": "Through the garden curtains",
+        "status": "register"
+      },
+      {
         "id": "life-sw01",
         "code": "SW01",
         "title": "The Garden Bar",
@@ -3106,7 +3136,7 @@
         "title": "Games end",
         "section": "In the club",
         "setting": "West wall",
-        "description": "You’ll find billiards, shuffleboard, two Bally pinballs, the Wurlitzer, darts and table football here. The door between the banquette and the shuffleboard opens into No Change Given.",
+        "description": "You’ll find billiards, shuffleboard, two Bally pinballs, the Wurlitzer, darts and table football here. The door between the banquette and the shuffleboard opens into No Change Given. No Change Given holds about 40 people at a party, including those playing. The separate lobby door stays available during a gig.",
         "page": "ALBURY_CLUB.html#CL03",
         "path": "images/albury/tour-20261219/upper-basement/076.webp",
         "visible_details": "A green billiards table stands beside table football. Two pinball machines and the illuminated Wurlitzer sit along the far wall, just beyond the dartboards.",

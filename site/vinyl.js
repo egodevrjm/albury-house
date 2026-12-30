@@ -58,6 +58,7 @@ try{
  }
  function restore(){
   const params=new URLSearchParams(location.search);
+  if(params.get('room')==='The Listening Room')params.set('room','The Tasting Room');
   for(const k of fields){
    const el=$(k);
    if(el.type==='checkbox')el.checked=params.get(k)==='1';

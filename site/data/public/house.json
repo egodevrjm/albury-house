@@ -6,8 +6,8 @@
   "purpose": "A London home for friends, music and entertaining.",
   "facts": [
     {
-      "value": "c. 50,000",
-      "label": "square feet internally"
+      "value": "68,200–69,200",
+      "label": "sq ft gross planning allowance, including ramp, yard and voids"
     },
     {
       "value": "7",
@@ -15,7 +15,7 @@
     },
     {
       "value": "2",
-      "label": "joined basements"
+      "label": "full-footprint basements"
     },
     {
       "value": "100 × 131 ft",
@@ -66,8 +66,8 @@
         "B2",
         "LB -2"
       ],
-      "roomCount": 13,
-      "description": "Albury Spa occupies the lower level of Club Alex. From the B1 lobby, continue down one flight to the dry side of the arrival gallery. The separate spa stair and passenger lift also lead directly to B2."
+      "roomCount": 25,
+      "description": "Albury Spa is one continuous guest facility. The club stair, separate spa stair and passenger lift open onto the dry landing. Walk north through the Long Gallery and Winter Garden to the loggia, Garden Bar and pool. Enclosed studios are west, with yin yoga, treatments and the thermal suite east. A glazed wet walk connects pool and hot rooms. Staff use the east passage and south landing for laundry, reserve cellar and plant."
     },
     {
       "id": "upper-basement",
@@ -81,7 +81,7 @@
         "B1",
         "UB -1"
       ],
-      "roomCount": 18,
+      "roomCount": 22,
       "description": "Iris named both basements Club Alex. B1 has a 20 ft ceiling throughout, measured from the main finished floor. From the lobby the green doors of The Prince’s Head are straight ahead. The Glass Staircase serves the foyer opposite The Victoria Bell Theatre. No Change Given opens to both the lobby and the pub. The Tasting Room opens off the bar. The club stair continues to Albury Spa on B2. The staff route connects the event kitchen, backstage room, receiving, six-bay garage, staff kitchen, staff room and goods lift. The laundry is downstairs on B2. The overnight staff rooms are on the third floor."
     },
     {
@@ -135,7 +135,7 @@
         "Third Floor",
         "Vinyl Suites"
       ],
-      "roomCount": 11,
+      "roomCount": 12,
       "description": "The Vinyl Suites are five private luxury suites named Hendrix, Mercury, Mitchell, Jones and Bowie. Each has a large bed, desk, seating and a private shower room. The names refer to the artwork on the doors. Any guest may stay in any available suite. The Hangout is the shared lounge, dining area and pantry on the guest side. Only staff have a key to the rear half, which contains three en-suite on-call bedrooms, a wardrobe workroom, linen and luggage rooms, a staff WC, the service stair and the goods lift."
     },
     {
@@ -149,7 +149,7 @@
         "Top Floor",
         "Alex’s Private Suite"
       ],
-      "roomCount": 10
+      "roomCount": 12
     }
   ],
   "outdoorAreas": [
@@ -231,7 +231,7 @@
       "id": "albury-acoustics",
       "name": "Albury Acoustics",
       "role": "Acoustic Architecture & Integrated Audio Systems",
-      "remit": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, The Victoria Bell Theatre, the Tasting Room listening corner, Dance Studio and The Prince’s Head, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work."
+      "remit": "Albury Acoustics designed the Music Room, Studio Albury, The Victoria Bell Theatre, The Prince’s Head, the Tasting Room listening corner, the dedicated Dance Studio sound system and acoustic isolation, and the house-wide audio system."
     },
     {
       "id": "bell-theatre-services",
@@ -254,12 +254,13 @@
   ],
   "connectedHouse": {
     "climate": "Whole-house climate control covers all seven levels of Albury. During the 2021–25 rebuild, modern services went behind the historic façade and period finishes. Independent zones provide heating, air conditioning, filtered fresh air and humidity management. Underfloor heating, concealed outlets and acoustically isolated plant keep rooms quiet. Music rooms, instrument storage, the clothing archive, cellar and spa have specialist environmental controls. In hot weather the terrace can be sweltering while the breakfast room stays cool.",
-    "audio": "Albury Acoustics installed concealed speakers for multi-room audio in the principal reception rooms, guest suites, kitchens, bathrooms, gym, pool and guest lounges. Each zone plays independently. Alex can link selected zones from his phone for a party without disturbing bedrooms. The Music Room, Studio Albury, The Victoria Bell Theatre, the listening corner in the Tasting Room and The Prince’s Head have dedicated systems.",
+    "audio": "Albury Acoustics fitted each room with its own independently controlled sound system. Speakers are concealed throughout the house. The Music Room, Studio Albury, The Prince’s Head, The Victoria Bell Theatre, the Tasting Room listening corner and Dance Studio have dedicated systems. Alex can link selected rooms for a party without disturbing the bedrooms.",
     "intranet": "The private Albury House intranet opens on guest Wi-Fi across Albury, the terrace, garden and The Cedars. Guests can use a phone or laptop without installing an app. Today at Albury shows the weather, London diary, menus, drinks, rooms, art, music, gardens and household directory. It is available from the story opening, independently of the public website.",
     "bedroom": "All 17 guest suites (eight at Albury and nine at The Cedars) have a bedside tablet in a charging dock. It opens the house intranet and controls only that suite’s temperature, lights, blinds, curtains and concealed speakers. Physical switches and room controls work independently.",
-    "requests": "Guests can order food and drinks, request early breakfast, late supper, fresh towels or laundry, arrange a car or cinema screening and ask about spa treatments. Requests go to the relevant team on duty. Staff acknowledge them and confirm arrangements separately. A request alone establishes no booking or delivery."
+    "requests": "Guests can order food and drinks, request early breakfast, late supper, fresh towels or laundry, arrange a car or cinema screening and ask about spa treatments. Requests go to the relevant team on duty. Staff acknowledge them and confirm arrangements separately. A request alone establishes no booking or delivery.",
+    "roomControls": "Every room in Albury House has a wall-mounted tablet on the house intranet. Choose a song or playlist, control playback and volume through Albury Acoustics, and set the lights, temperature and ventilation for that room. Blinds and curtains appear where fitted. Physical switches still work. The guest suites also have bedside tablets."
   },
-  "audioSystems": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, The Victoria Bell Theatre, the Tasting Room listening corner, Dance Studio and The Prince’s Head, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work.",
+  "audioSystems": "Albury Acoustics designed the Music Room, Studio Albury, The Victoria Bell Theatre, The Prince’s Head, the Tasting Room listening corner, the dedicated Dance Studio sound system and acoustic isolation, and the house-wide audio system.",
   "cinema": {
     "seats": 30,
     "projectionBooth": "Behind the screening room",
@@ -280,14 +281,14 @@
       "areaSqFt": 6500,
       "basis": "Approximate working dimensions"
     },
-    "totalInternalAreaSqFt": 50000,
+    "totalInternalAreaSqFt": null,
     "aboveGroundAreaSqFt": {
       "min": 29000,
       "max": 30000
     },
     "basementsAreaSqFt": {
-      "min": 20000,
-      "max": 21000
+      "min": 39200,
+      "max": 39200
     },
     "walledRearGarden": {
       "widthFt": 100,
@@ -309,19 +310,29 @@
     },
     "farGardenDepthFt": 36,
     "upperBasement": {
+      "widthFt": 100,
+      "depthFt": 196,
       "areaSqFt": {
-        "min": 11000,
-        "max": 12000
+        "min": 19600,
+        "max": 19600
       },
-      "reachUnderGardenFt": 85
+      "reachUnderGardenFt": 131,
+      "ceilingHeightFt": 20
     },
     "lowerBasement": {
+      "widthFt": 100,
+      "depthFt": 196,
       "areaSqFt": {
-        "min": 9000,
-        "max": 10000
+        "min": 19600,
+        "max": 19600
       },
-      "reachUnderGardenFt": 60
-    }
+      "reachUnderGardenFt": 131
+    },
+    "grossPlanningAreaSqFt": {
+      "min": 68200,
+      "max": 69200
+    },
+    "basis": "Albury House covers roughly 69,000 sq ft gross across seven levels. The two 100 × 196 ft basements each extend under the whole house and garden. Together they account for 39,200 sq ft. The 68,200–69,200 sq ft gross estimate includes the garage ramp, loading yard and voids. The enclosed internal area has not been measured."
   },
   "eventCapacity": {
     "houseTeamNoNotice": 50,
@@ -347,7 +358,9 @@
       "Covered terrace",
       "Lawn in good weather",
       "Cleared Studio Albury live room"
-    ]
+    ],
+    "arcadePartyGuests": 40,
+    "arcadeBasis": "Comfortable party estimate including players and spectators, with both doorways and the aisle clear. Included in the whole-house figure."
   },
   "staffAndService": "About a third of the existing house is given over to staff and service. The upper basement has the staff room and its own small kitchen. The staff spine occupies the rear half of the third floor. It contains three small en-suite on-call bedrooms, the linen workroom, the luggage and garment store, a staff WC, the service stair and the goods lift. A secure door separates the two halves. Only staff have a key. Guests stay on the suite side and have no access to the rear.",
   "guestHouse": {
@@ -608,6 +621,102 @@
           "images/albury/the-cedars/suites/willow-twins.jpg",
           "images/albury/the-cedars/suites/willow-shower.jpg"
         ]
+      }
+    ]
+  },
+  "washrooms": {
+    "description": "Albury has 14 bath or shower rooms with WCs and 12 separate WCs. The 26 includes the staff facilities and individually enclosed cubicles. The five private pool changing suites, treatment showers and thermal showers do not add separate WCs. The Cedars is excluded.",
+    "bathOrShowerWithWC": 14,
+    "separateWC": 12,
+    "totalIncludingSeparateWCs": 26,
+    "byFloor": [
+      {
+        "floorId": "upper-basement",
+        "bathOrShowerWithWC": 0,
+        "separateWC": 7,
+        "detail": "Four guest cubicles, one accessible WC and two staff WCs in changing."
+      },
+      {
+        "floorId": "lower-basement",
+        "bathOrShowerWithWC": 2,
+        "separateWC": 0,
+        "detail": "Two shared pool changing rooms, each with a shower and WC."
+      },
+      {
+        "floorId": "raised-ground",
+        "bathOrShowerWithWC": 0,
+        "separateWC": 2,
+        "detail": "Two cloakroom WCs."
+      },
+      {
+        "floorId": "music-nobile",
+        "bathOrShowerWithWC": 0,
+        "separateWC": 1,
+        "detail": "Studio WC."
+      },
+      {
+        "floorId": "second-floor",
+        "bathOrShowerWithWC": 3,
+        "separateWC": 1,
+        "detail": "Three Literary Suite bathrooms and the landing powder room."
+      },
+      {
+        "floorId": "third-floor",
+        "bathOrShowerWithWC": 8,
+        "separateWC": 1,
+        "detail": "Five Vinyl Suite shower rooms, three on-call en suites and a staff WC."
+      },
+      {
+        "floorId": "top-floor",
+        "bathOrShowerWithWC": 1,
+        "separateWC": 0,
+        "detail": "The principal bathroom."
+      }
+    ]
+  },
+  "pianos": {
+    "acousticCount": 5,
+    "description": "Five acoustic pianos live at Albury. The Music Room and Studio Albury have grands. The Prince’s Head, Alex’s private lounge and the Dance Studio have uprights. The Yamaha CP4 Stage, Rhodes and Nord are counted separately.",
+    "instruments": [
+      {
+        "code": "M01",
+        "roomId": "music-room",
+        "room": "Music Room",
+        "make": "Steinway",
+        "model": "1930s grand",
+        "type": "grand"
+      },
+      {
+        "code": "M02",
+        "roomId": "live-tracking-room",
+        "room": "Studio Albury",
+        "make": "C. Bechstein",
+        "model": "1910 Model E",
+        "type": "grand"
+      },
+      {
+        "code": "M03",
+        "roomId": "bar-games-room",
+        "room": "The Prince’s Head",
+        "make": "Welmar",
+        "model": "pub upright",
+        "type": "upright"
+      },
+      {
+        "code": "M04",
+        "roomId": "private-lounge",
+        "room": "Private lounge",
+        "make": "Steinway",
+        "model": "2025 upright",
+        "type": "upright"
+      },
+      {
+        "code": "M16",
+        "roomId": "dance-studio",
+        "room": "Dance Studio",
+        "make": "Yamaha",
+        "model": "U3",
+        "type": "upright"
       }
     ]
   }
