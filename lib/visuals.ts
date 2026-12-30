@@ -1,3 +1,4 @@
+import * as ground from "./raised-ground.js";
 import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
 import { referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
@@ -8,7 +9,7 @@ type Photo = {
   image_id:string; room_id:string; room_name:string; floor_id:string; access:string; room_note:string;
   image_description?:string; media_note?:string; written?:boolean; view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
 };
-const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>scheme.photo(p));
+const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>ground.photo(scheme.photo(p)));
 // Descriptions without images can be endpoints of a route, never photographic results.
 const places = [...tour];
 for (const [id,s] of Object.entries(scheme.specs)) {
@@ -64,7 +65,7 @@ function views(p:Photo, config?:string) {
   return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
 }
 const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
-const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
+const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:ground.settings[p.room_id]?.image??p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
 const club = {
   orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
   fixed_features:"A 36 × 16 ft stage, the floor-level mahogany Welmar at its east wing, the east-wall limestone counter with six bottle-green stools, the 13 ft oxblood banquette opposite the stage and the games area remain in place.",
@@ -110,14 +111,18 @@ const edges: [string,string,string][] = [
  ["street-arrival","entrance-reception-hall","The front door opens from the forecourt into the raised-ground hall."],
  ["entrance-reception-hall","new-main-stair-hall","The main stair starts on raised ground. A seven-foot-wide cross corridor runs behind the stairs."],
  ["entrance-reception-hall","music-room","On entering from the street, the Music Room is on the left."],
- ["entrance-reception-hall","guest-salon-media-room","On entering from the street, the guest salon is on the right."],
+ ["entrance-reception-hall","guest-salon-media-room","On entering from the street, The Snug is on the right."],
  ["entrance-reception-hall","formal-drawing-room","Turn left along the cross corridor behind the stairs. The drawing room is on the street side beyond the Music Room."],
  ["entrance-reception-hall","principal-kitchen-breakfast-room","Walk past the stair and across the cross corridor. The arch ahead frames the breakfast bay."],
  ["entrance-reception-hall","dining-room","Cross the seven-foot corridor behind the main stair. The smaller opening to the right of the breakfast arch leads to the dining room."],
  ["principal-kitchen-breakfast-room","butlers-pantry-dining-service-lobby","Service passes from the kitchen into the butler’s pantry."],
  ["butlers-pantry-dining-service-lobby","dining-room","The pantry provides the dining room service entrance."],
  ["music-room","garden-room","Leave the Music Room through its rear door and turn left along the cross corridor. The Garden Room opens on the right and leads out to the terrace."],
- ["garden-room","rear-terrace","The sitting room opens towards the limestone terrace."],
+ ["garden-room","rear-terrace","Bronze-framed doors slide clear at the flush western threshold onto the terrace lounge."],
+ ["principal-kitchen-breakfast-room","rear-terrace","The glazed breakfast bay doors slide back onto the level terrace. The dining table and bar are to the east."],
+ ["butlers-pantry-dining-service-lobby","rear-terrace","The pantry service door opens beside the eastern terrace dining area and bar."],
+ ["butlers-pantry-dining-service-lobby","rear-service-landing","The service door connects the pantry to the raised-ground goods lift and back stair."],
+ ["dining-room","rear-terrace","Garden doors connect the dining room to the terrace."],
  ["rear-terrace","garden-lawn","The terrace steps face the lawn."],
  ["garden-lawn","east-garden-border","The border path runs past the bench and pleached limes."],
  ["east-garden-border","the-cedars","The gravel path passes through the yew arch into the garden at No. 34."],
@@ -180,7 +185,7 @@ const edges: [string,string,string][] = [
  ["steam-room","cold-plunge","The wet route continues past the steam room to the plunge."]
 ];
 function neighbours(p:Photo){
-  return edges.filter(([a,b])=>a===p.room_id||b===p.room_id).map(([a,b,note])=>({room_id:a===p.room_id?b:a,note}));
+  return edges.filter(([a,b])=>(a===p.room_id||b===p.room_id)&&(p.room_id!=="rear-service-landing"||p.floor_id==="raised-ground")).map(([a,b,note])=>({room_id:a===p.room_id?b:a,note}));
 }
 export function transition(input:{from_room_id:string;to_room_id:string;from_floor_id?:string;to_floor_id?:string;detail?:Detail}){
  const a=resolve(input.from_room_id,input.from_floor_id),b=resolve(input.to_room_id,input.to_floor_id);
@@ -190,14 +195,14 @@ export function transition(input:{from_room_id:string;to_room_id:string;from_flo
    const here=queue.shift()!;
    if(here.p===b){route=here;break}
    for(const link of neighbours(here.p)){
-     const p=resolve(link.room_id);
+     const p=resolve(link.room_id,link.room_id==="rear-service-landing"?"raised-ground":undefined);
      if(seen.has(p)||(!/staff|service/i.test(a.access+" "+b.access)&&/staff|service/i.test(p.access)))continue;
      seen.add(p);queue.push({p,steps:[...here.steps,link]});
    }
  }
  const endpoint=(p:Photo)=>({...roomKey(p),room_note:p.room_note,view:p.written?undefined:ref(p)});
  return {from:endpoint(a),to:endpoint(b),route_documented:!!route,
-   steps:route?.steps.map(step=>({...step,...(input.detail==="full"?{reference:resolve(step.room_id).written?roomKey(resolve(step.room_id)):ref(resolve(step.room_id))}:{})}))??[],
+   steps:route?.steps.map(step=>({...step,...(input.detail==="full"?{reference:resolve(step.room_id,step.room_id==="rear-service-landing"?"raised-ground":undefined).written?roomKey(resolve(step.room_id,step.room_id==="rear-service-landing"?"raised-ground":undefined)):ref(resolve(step.room_id,step.room_id==="rear-service-landing"?"raised-ground":undefined))}:{})}))??[],
    guidance:route?"Use the recorded approaches. A step may cross a lobby or passage.":"Only the endpoints are documented here. Do not invent a connecting door or turn."};
 }
 
@@ -303,7 +308,7 @@ export function scene(input:Scene){
  }
  const alex=()=>sorted(locationSet("alex",ctx)).filter(v=>!chars.length||chars.some(c=>["alex","alex wilson"].includes(key(c)))||rank(v)>0);
  const work=()=>sorted(locationSet("work",{...ctx,configuration:undefined})).filter(v=>!input.activity||matches(input.activity,v.activity+" "+v.title));
- return {...roomKey(p),date:input.date,time:input.time,configuration:config,
+ return {...roomKey(p),room_note:p.room_note,date:input.date,time:input.time,configuration:config,
    architecture:wants("architecture")?roomVisual(input):undefined,
    character_references:wants("character_references")?{requested,photographs:select(alex(),ctx).items}:undefined,
    working_activity:wants("working_activity")?select(work(),ctx).items:undefined,

@@ -262,7 +262,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
 
   server.registerTool("get_pantry_item", {
     title: "Get an Albury pantry item",
-    description: "Fetch one pantry product by P-number, catalogue ID or exact name. imageUrl gives the individual portrait. Where an older group photograph exists, it is under imageGroup.",
+    description: "Fetch one pantry product with its printed Studio Frith label details by P-number, catalogue ID or exact name. imageUrl gives the individual portrait. Where an older group photograph exists, it is under imageGroup.",
     inputSchema: z.object({ item: z.string().min(1) }), annotations: readOnly,
   }, async ({ item }) => catalogueGuarded(() => getPantryItem(item) ?? (() => { throw new Error(`No Albury pantry item found for ${item}.`); })()));
 
@@ -367,7 +367,7 @@ export const mcpWebHandler = createMcpHandler((server) => {
     "The Literary Suites (second floor) and The Vinyl Suites (third floor) are private luxury guest accommodation open to any guest. The Hangout is the shared third-floor lounge, dining area and pantry. Names refer to design, never eligibility. Preserve documented access boundaries.",
     "For photos shared in a chat, retrieve the requested views as text and stay in the chat. Search guest suite doors for the eight main-house doors, Literary Suites doors for three or Vinyl Suites doors for five. Use visible_details for each attachment. A pictured setup establishes no story history.",
     "For scenes use get_visual_scene. For visual detail use get_room_visual_description, get_room_perspective, get_visual_transition, get_alex_visual_description, get_working_scene or get_food_visual_description. A photograph does not establish present action, dress, location or attendance.",
-    "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note is context for the room.",
+    "For a tour photograph use get_image with its exact image_id and include_data false. Use search_images with tour_only true to find it. visible_details describes the photograph. room_note describes the current room and takes precedence for the setting. Earlier photographs can differ. Treat the grand as an everyday piano and reserve its history for relevant enquiries.",
     "Use list_collection_items with collection_id vinyl, music, studio, cellar, spa, club, cinema, library, garden, entertaining, neighbourhood, runs or household. Use get_collection_item for a code such as M05, LP03 or C01. The vestibule and gallery share the same bookcase. VB loans need Alex’s permission. DS01–DS03 stay under glass. RD01–RD03 are reading copies. Film choices, menus and work patterns do not establish story actions.",
     "Use this read-only server for Albury House rooms, household staff, contracted partners, dated menus, pantry preparations, house collections, imagery, dated London events and weather from Historical World Events with labelled Albury fallbacks. Pass London story time when known. Only Historical listings have a verified publication cutoff. Use the dated tools for public events.",
     "For a meal on a specific story date, call get_menu_for_date or get_date_context with the full YYYY-MM-DD date. The returned dated calendar is shared with the website and supersedes the old two-week rotation, sample menus and remembered menus. If covered is false, report that no regular menu is available for that date.",

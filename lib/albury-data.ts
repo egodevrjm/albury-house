@@ -1,3 +1,4 @@
+import * as ground from "./raised-ground.js";
 import * as scheme from "./scheme-b.js";
 import { visualImages, supplemental, enrichImage } from "./visual-images.js";
 import { applyCollectionEdits, collectionItemId, type Collection } from "./collection-edits.js";
@@ -113,7 +114,9 @@ export const baseTourSections: TourSection[] = (roomsSource as unknown as { tour
   return { ...section, rooms: rooms as TourSection["rooms"] };
 });
 
-const staff = staffSource as unknown as { summary: Dict; people: Dict[]; servicePartners: Dict[]; asOf: string };
+const team = staffSource as unknown as { summary: Dict; people: Dict[]; servicePartners: Dict[]; asOf: string };
+const staff={...team, people:team.people.map(p=>p.id==="rafael-bellocq"?{...p,remit:p.remit+" "+ground.service}:p),
+  servicePartners:team.servicePartners.map(p=>p.id==="studio-frith"?{...p,remit:p.remit+" "+ground.packaging}:p)};
 export const baseCollections = withPantryEditorItems((collectionsSource as { collections: Collection[] }).collections);
 const culinary = culinarySource as unknown as {
   programme: Dict;
@@ -159,7 +162,7 @@ function reading(date:string){
     return {slot:books.slots[i],code,title:r.title,author:r.author,language:r.language,room:r.setting,shelf:r.shelf,handling:r.handling,alexNote:r.alexNote,page:PUBLIC_BASE_URL+"/"+r.page};
   });
 }
-const life = requireJson("../site/data/public/life.json") as Collection[];
+const life = (requireJson("../site/data/public/life.json") as Collection[]).map(group=>group.id!=="music"?group:{...group,rooms:group.rooms.map(row=>row.code==="M01"?{...row,description:"The grand stands in the bay of the Music Room, an everyday instrument available to play. It is the restored 1930s Steinway from No. 30. About thirty chairs fit for a recital."}:row)});
 const daily = requireJson("../site/data/public/house-days.json") as Record<string, Record<string,string> & {cover:Record<string,string>}>;
 const lifeByCode = new Map([...life,library].flatMap(group => group.rooms.map(item => [String(item.code),item] as const)));
 export function getHouseDay(date:string) {
@@ -441,7 +444,7 @@ export function getSummary() {
   };
 }
 
-export const referenceUse = "A room record describes space and equipment. Its name and furnishings imply no exclusive activity or guest. Photo details, including people, props and actions, apply only to that frame. Never infer routines, past events, attendance or memories from a reference. Follow the active story and explicit canon for those.";
+export const referenceUse = "A room record describes space and equipment. Its name and furnishings imply no exclusive activity or guest. Use current written room descriptions for the setting. A piano is an everyday instrument. Mention provenance only when it matters. Photo details, including people, props and actions, apply only to that frame. Never infer routines, past events, attendance or memories from a reference. Follow the active story and explicit canon for those.";
 
 // Resolve old links without advertising obsolete names to clients.
 export function guestFloorId(id: string) {
@@ -678,16 +681,16 @@ export function listCordialServes(query?: string) {
 }
 
 export function listPantry(input: { category?: string; labelFamily?: string; includeSeasonal?: boolean; query?: string; offset?: number; limit?: number }) {
-  const candidates = currentCatalogue().food.pantry.filter(item => input.includeSeasonal || !item.season);
+  const candidates = currentCatalogue().food.pantry.filter(item => input.includeSeasonal || !item.season).map(ground.labels);
   const filtered = candidates.filter((item) => (!input.category || normalize(item.category) === normalize(input.category)) && (!input.labelFamily || normalize(item.labelFamily) === normalize(input.labelFamily)) && matches(item, input.query));
-  return { asOf: pantryItems.asOf, summary: pantryItems.summary, categories: [...new Set(candidates.map((item) => item.category))].sort(), ...paginate(filtered.map(withImage), input.offset, input.limit) };
+  return { asOf: pantryItems.asOf, summary: pantryItems.summary, packaging:ground.packaging, categories: [...new Set(candidates.map((item) => item.category))].sort(), ...paginate(filtered.map(withImage), input.offset, input.limit) };
 }
 
 export function getPantryItem(id: string): Dict | undefined {
   const item = currentCatalogue().food.pantry.find((entry) => normalize(entry.id) === normalize(id) || normalize(entry.name) === normalize(id));
   if (!item) return undefined;
   const group = pantryGroups.find((candidate) => candidate.id === item.imageGroupId);
-  return { ...withImage(item), imageGroup: group ? withImage(group) : undefined };
+  return { ...ground.labels(withImage(item)), imageGroup: group ? withImage(group) : undefined };
 }
 
 export function listDrinks(input: { category?: string; query?: string }) {
@@ -798,11 +801,17 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
         text: [systems.intranet, systems.bedroom, systems.requests].join(" "), guide: guestTablet().guide }
     );
   }
+  if(domains.has("pantry"))records.push({domain:"pantry",id:"house-labels",title:"Albury House pantry labels and packaging",text:ground.packaging});
+  if(domains.has("collections")||domains.has("rooms")){
+    const domain=domains.has("rooms")?"rooms":"collections";
+    records.push({domain,id:"landing-art",title:"Landing art and stair galleries",text:ground.landingList.map(v=>v.text).join(" "),locations:ground.landingList},
+      {domain,id:"drawing-room-hang",title:"Drawing Room gallery and temporary exhibitions",text:ground.gallery});
+  }
   if (domains.has("rooms")) records.push(
     {domain:"rooms",id:"albury-size",title:"Albury House size, room count and bathrooms",text:[houseSource.dimensions.basis,"The main house directory lists 109 spaces including the roof terrace, 108 indoors. Suites and service areas are grouped.",houseSource.washrooms.description].join(" ")},
     {domain:"rooms",id:"albury-pianos",title:"Five pianos at Albury House",text:houseSource.pianos.description,instruments:houseSource.pianos.instruments},
     {domain:"rooms",id:"albury-house-history",title:"Albury House · villa and basements",text:scheme.history+" Each basement is 100 × 196 ft, or 19,600 sq ft gross."});
-  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, aliases:item.aliases, image_description:item.image_description, vinyl:item.vinyl, books:item.books, artworks: item.artworks })));
+  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, aliases:item.aliases, landingArt:item.landingArt, instrumentCupboard:item.instrumentCupboard,gamesCupboard:item.gamesCupboard,kitchen:item.kitchen, image_description:item.image_description, vinyl:item.vinyl, books:item.books, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
@@ -825,7 +834,7 @@ type TourPhoto = Dict & {
   room_aliases?: string[];
   floor_id: string; room_id: string; room_name: string; room_note: string; tour_url: string;
 };
-const tourPhotos = (requireJson("../site/data/public/tour-photographs.json") as TourPhoto[]).map(p=>scheme.photo(p)).map(p => ({
+const tourPhotos = (requireJson("../site/data/public/tour-photographs.json") as TourPhoto[]).map(p=>ground.photo(scheme.photo(p))).map(p => ({
   ...p, id: p.image_id, kind: "room", title: p.view, description: p.visible_details, image_description:p.image_description, media_note:p.media_note, url: imageUrl(p.path),
 }));
 const tourIds = new Set(tourPhotos.map(p => p.id));
@@ -883,6 +892,7 @@ function publicRooms() {
     return shelf ? {...result,books:{...shelf,guide:PUBLIC_BASE_URL+'/ALBURY_LIBRARY.html?room='+encodeURIComponent(shelf.name)+'#catalogue'}} : result;
   }));
   for(const room of current){
+    ground.apply(room);
     if(!houseFloorIds.has(room.sectionId)||room.localId==="roof-terrace")continue;
     room.roomControls=systems.roomControls;
     const piano=pianoByRoom.get(room.localId);
@@ -933,14 +943,16 @@ export function publishedRooms(input: Parameters<typeof listRooms>[0]) {
 export function publishedSection(section: Dict | undefined) {
   if (!section || section.id === "cedars") return section;
   const rooms = publicRooms().filter(r => r.sectionId === section.id);
-  return { ...scheme.section(section), reference_use:referenceUse, uniqueRooms: rooms.length, views: rooms.reduce((n,r) => n + Number(r.viewCount),0),
+  return { ...scheme.section(section), ...(section.id==="raised-ground"?{description:ground.overview}:{}),reference_use:referenceUse, uniqueRooms: rooms.length, views: rooms.reduce((n,r) => n + Number(r.viewCount),0),
     ...(section.rooms ? { rooms } : {}) };
 }
 
 export function publishedSummary() {
   const summary = getSummary();
   const rooms = publicRooms();
-  return { ...summary, house:scheme.house(summary.house,rooms), totals: { ...summary.totals, rooms: rooms.length,
+  const currentHouse=scheme.house(summary.house,rooms);
+  return { ...summary, house:{...currentHouse,raisedGround:ground.overview,landingArt:ground.landingList,gallery:ground.gallery,
+    pantryPackaging:ground.packaging,kitchenService:ground.service,levels:currentHouse.levels.map((v:Dict)=>v.id==="raised-ground"?{...v,description:ground.overview}:v)}, totals: { ...summary.totals, rooms: rooms.length,
     books:books.holding, indexedBooks:books.records.length, bookOrigins:books.origins, vinylRecords:vinyl.holding, indexedVinyl:vinyl.records.length, turntables:vinyl.rooms.length, roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
     houseTourPhotographs: tourPhotos.length,
     alexPhotographs: supplemental.filter(p=>p.kind==="alex").length, workingScenes:supplemental.filter(p=>p.kind==="work").length,
