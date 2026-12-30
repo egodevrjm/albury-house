@@ -110,6 +110,7 @@ export function floorId(name:string){
     ["b2","lower basement","lower ground","albury spa","lb 2"].includes(key(name))?B2:name;
 }
 const specific:Record<string,string> = {
+  "from-the-double-doors":"Seven little pools of light mark out the tables on the herringbone floor. Three tables sit nearest the low stage, then two pairs flank the approach. Eighteen oxblood chairs surround them. Billiards and the arcade door are on the left. Six green stools and the Tasting Room door are on the right. The Welmar stays on the parquet beside the stage.",
   "the-princes-head-sign":"A hand-painted profile of Alex on the upper panel of the left green door above the brass handle. Keep the bronze lift on the right of the approach.",
   "games-end":"Look past the cue rack and two framed prints to the Bally pinballs, Wurlitzer, darts, table football and the separate door to No Change Given beyond the shuffleboard.",
   "projector-screen":"The 16 × 9 ft screen covers the stage, with the ceiling lift down and the Welmar still on the floor to the east. Retain the football picture and seven table lamps.",
@@ -135,7 +136,8 @@ export function photo<T extends Row>(p:T):T & Row {
   if(!s)return {...p,image_description:p.visible_details,media_note:mediaNote};
   const pub=id==="bar-games-room";
   const note=pub?(p.room_note??"").replace(/100 × 45 ft/g,"94 × 48 ft")+" "+s.description:s.description;
-  const detail=specific[p.view_slug]??((pub&&p.view_slug!=="from-the-double-doors")||p.kind==="work"||p.kind==="alex"?p.visible_details:s.image);
+  const keepFrame=pub || ["work","alex"].includes(p.kind) || ["before-the-first-swim","13-morning-laps","09-pool-changing-shower-suite","second-changing-room","professional-gym-closer-perspective","14-training-session","twin-sumps","the-engineers-round","getting-the-stage-ready","04-sauna"].includes(p.view_slug) || (id==="event-kitchen-pantry"&&p.view_slug!=="from-the-bar");
+  const detail=specific[p.view_slug]??(keepFrame?p.visible_details:s.image);
   return {...p,room_id:id,room_name:s.name,floor_id:s.floor,room_note:note,
     room_aliases:[...new Set([...(p.room_aliases??[]),...s.aliases])],
     image_description:detail,media_note:mediaNote};
@@ -171,7 +173,7 @@ export function section<T extends Row>(x:T){
   return {...x,description:floorText[x.id],dimensions:footprint,plan:null,planUrl:null,additionalPlans:[],floorPlanDocuments:[],
     layout:"Scheme B · north at the mews. The legacy tour plan predates this layout."};
 }
-export function house(h:Row,all:Row[]){
+export function house<T extends Row>(h:T,all:Row[]){
   const area={min:19600,max:19600};
   const level={...footprint,areaSqFt:area};
   const audio="Albury Acoustics designed the Music Room, Studio Albury, Victoria Bell Theatre, Prince’s Head, Tasting Room listening corner, dance studio isolation and distributed household sound.";
