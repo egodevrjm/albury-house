@@ -45,3 +45,9 @@ test("suite doors and shared facilities resolve without inherited stories",()=>{
     assert.doesNotMatch(JSON.stringify(room), /tends to fill|usually picks|Sunday papers|where people end up|partner sleeps|the dorm\b/i);
   }
 });
+
+test("Alex gallery labels describe photographs without production tags or unsupported identities",()=>{
+  for(const v of visualImages.filter(v=>v.kind==="alex")){
+    assert.doesNotMatch([v.title,v.description,v.visible_details].join(" "),/\b(?:Tolu|J-45|likeness revision|first take|alternate|earlier five-piece take)\b/i,v.id);
+  }
+});

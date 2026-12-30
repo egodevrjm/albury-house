@@ -6,8 +6,8 @@
         "legacyPath": "images/albury/upper-basement/club-alex-2026-11-24/games-end.jpg",
         "view": {
           "path": "images/albury/upper-basement/club-alex-2026-11-25/games-end.jpg",
-          "title": "Bar & Games Room — Games End",
-          "description": "The billiards table and table football face the dartboards, pinballs and Wurlitzer. The arcade door sits beside the machines, with shuffleboard along the right wall.",
+          "title": "The Prince’s Head — Games End",
+          "description": "The billiards table and table football face the dartboards, two Bally pinballs and the Wurlitzer. The door to No Change Given is between the banquette and the shuffleboard.",
           "legacySlugs": [
             "games-end"
           ],

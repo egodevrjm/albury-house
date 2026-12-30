@@ -202,7 +202,7 @@ test("visual tools return independent references and the real story-date menu",a
   assert.match(club.perspectives[0].description,/herringbone floor.*low stage/);
   assert.ok(!JSON.stringify(club).includes("club-night"));
   const reverse=await call("get_room_perspective",{room_id:"bar-games-room",perspective:"from the stage"});
-  assert.match(reverse.description,/green double doors.*framed prints/);
+  assert.match(reverse.description,/green double doors are closed.*framed prints/);
   const route=await call("get_visual_transition",{from_room_id:"new-main-stair-hall",to_room_id:"bar-games-room"});
   assert.equal(route.steps[0].room_id,"club-lobby");
   assert.match(route.steps[0].note,/enclosed/);

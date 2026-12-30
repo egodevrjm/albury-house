@@ -108,7 +108,7 @@
       "Around Albury",
       "Club Alex"
     ],
-    "description": "Alex tells Jess and Tolu a story on the oxblood banquette, his black-and-gold stage jacket draped over a chair.",
+    "description": "Alex tells Jess and a friend a story on the oxblood banquette. His black-and-gold stage jacket hangs over a chair.",
     "visible_details": "Alex has one arm along the seat back and the other hand out mid-story. He wears a dark sleeveless top. The three faces turn towards one another across a small shaded lamp, with the embroidered jacket in the foreground."
   },
   {
@@ -299,7 +299,7 @@
   },
   {
     "id": "alex.kitchen-toast-first-take",
-    "title": "Morning toast, first take",
+    "title": "Breakfast at the counter",
     "path": "alex-around-albury/images/kitchen-toast-first-take.jpg",
     "kind": "alex",
     "floor_id": "raised-ground",
@@ -308,7 +308,7 @@
     "groups": [
       "Around the house"
     ],
-    "description": "An earlier angle on the same breakfast scene.",
+    "description": "Alex stands at the kitchen counter with his hands over the breakfast things.",
     "visible_details": "The camera looks straight down the length of the kitchen. Alex stands slightly left of centre with both hands over breakfast, the brass tap behind his elbow. The long green cabinets are visible at left."
   },
   {
@@ -327,7 +327,7 @@
   },
   {
     "id": "alex.writing-room-dusk-first-take",
-    "title": "Writing room, first take",
+    "title": "The open notebook",
     "path": "alex-around-albury/images/writing-room-dusk-first-take.jpg",
     "kind": "alex",
     "floor_id": "top-floor",
@@ -336,7 +336,7 @@
     "groups": [
       "Around the house"
     ],
-    "description": "A quieter take at the upstairs desk.",
+    "description": "Alex rests his cheek on his hand as he reads back a line at the upstairs desk.",
     "visible_details": "His gaze has dropped towards the notebook and his cheek rests deeper into his palm. The open laptop is on his left, guitars on his right and a strip of dusk shows between the two windows."
   },
   {
@@ -411,7 +411,7 @@
   },
   {
     "id": "alex.music-room-steinway-first-take",
-    "title": "At the Steinway, first take",
+    "title": "The Steinway by the bay windows",
     "path": "alex-around-albury/images/music-room-steinway-first-take.jpg",
     "kind": "alex",
     "floor_id": "raised-ground",
@@ -420,7 +420,7 @@
     "groups": [
       "Music rooms"
     ],
-    "description": "An earlier view of Alex playing by the bay windows.",
+    "description": "Alex plays the grand piano by the bay windows, seen from behind the blue sofa.",
     "visible_details": "The near edge of the blue sofa and the coffee table frame the lower left. Alex looks down at the keys, his feet visible beneath the piano. A rust chair cuts into the opposite corner."
   },
   {
@@ -606,13 +606,13 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "Alex sings and plays the sunburst J-45 in his open black-and-gold Versace jacket.",
+    "description": "Alex sings into the stand mic with an acoustic guitar. The gold embroidery on his open Versace jacket catches the light.",
     "visible_details": "Close view from the audience. A fine chain shows between the scrolling gold lapels, his mouth close to the stand mic. His fretting hand and the upper curve of the guitar fill the lower edge.",
     "configuration": "live music"
   },
   {
     "id": "alex.club-alex-handheld-portrait-revision",
-    "title": "Handheld vocal, likeness revision",
+    "title": "At the front of the stage",
     "path": "alex-around-albury/images/club-alex-handheld-portrait-revision.jpg",
     "kind": "alex",
     "floor_id": "upper-basement",
@@ -621,7 +621,7 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "An earlier five-piece take with Alex singing out front.",
+    "description": "Alex sings into a handheld microphone in front of the five-piece band. The drummer is just behind him.",
     "visible_details": "Seen across the front monitors, he sings with the mic raised and one knee bent. The drummer is just behind him, with two standing players to the left and the red keyboard to the right.",
     "configuration": "live music"
   },
@@ -642,7 +642,7 @@
   },
   {
     "id": "alex.club-alex-five-piece-j45",
-    "title": "Five-piece with the J-45",
+    "title": "Guitar and vocals with the five-piece",
     "path": "alex-around-albury/images/club-alex-five-piece-j45.jpg",
     "kind": "alex",
     "floor_id": "upper-basement",
@@ -651,13 +651,13 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "Alex plays guitar and sings with the red Nord on keys.",
+    "description": "Alex plays acoustic guitar and sings between the bassist and the keyboard player at the red Nord.",
     "visible_details": "A wide frontal view puts the sunburst guitar at the centre, with the bass player in white to one side and the seated keyboard player to the other. Table lamps mark the two near corners.",
     "configuration": "live music"
   },
   {
     "id": "alex.club-alex-six-piece-tambourine",
-    "title": "Six-piece gig, alternate",
+    "title": "The six-piece with tambourine",
     "path": "alex-around-albury/images/club-alex-six-piece-tambourine.jpg",
     "kind": "alex",
     "floor_id": "upper-basement",
@@ -666,13 +666,13 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "An earlier stage setup with Maya on tambourine.",
+    "description": "Alex sings at the stand mic, with Maya on tambourine beside the keyboard.",
     "visible_details": "The kit is visible between Alex and the bassist. Alex plays at the stand mic, with a separate standing performer to the right of the red keyboard. The full width of the low platform is visible.",
     "configuration": "live music"
   },
   {
     "id": "alex.club-alex-six-piece-rehearsal",
-    "title": "Six-piece rehearsal, alternate",
+    "title": "Rehearsing with the Hammond",
     "path": "alex-around-albury/images/club-alex-six-piece-rehearsal.jpg",
     "kind": "alex",
     "floor_id": "upper-basement",
@@ -681,7 +681,7 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "An earlier setup with Maya at the charts and Jess at the Hammond.",
+    "description": "Alex plays guitar at the front of the stage. Maya reads the charts and Jess plays the Hammond.",
     "visible_details": "Alex and his guitar are front and centre. The keyboard has a substantial timber case, with a standing musician reading from a black music stand on the far right. Floor lights mark the stage edge.",
     "configuration": "live music"
   },
@@ -717,7 +717,7 @@
   },
   {
     "id": "alex.club-alex-original-bar-portrait",
-    "title": "At the bar, first take",
+    "title": "Lamplight at the bar",
     "path": "alex-around-albury/images/club-alex-original-bar-portrait.jpg",
     "kind": "alex",
     "floor_id": "upper-basement",
@@ -726,7 +726,7 @@
     "groups": [
       "Club Alex"
     ],
-    "description": "The original lamplit portrait beside the limestone counter.",
+    "description": "Alex rests one forearm on the limestone counter. Light catches his rolled white sleeves.",
     "visible_details": "A waist-up view with Alex’s forearm over the counter edge. Light catches his rolled white sleeves, the bottles and the brass footrests. The banquette is visible across the room.",
     "configuration": "speakeasy"
   },
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "alex.staircase-friends-alternate",
-    "title": "Staircase group, alternate",
+    "title": "Friends on the landing",
     "path": "alex-around-albury/images/staircase-friends-alternate.jpg",
     "kind": "alex",
     "floor_id": "raised-ground",
@@ -1010,7 +1010,7 @@
     "groups": [
       "Dressing room and staircase"
     ],
-    "description": "A second group pose on the Albury staircase.",
+    "description": "Alex and the woman in ivory sit side by side on the stairs, with their friends standing behind them.",
     "visible_details": "The group occupies the left half of the wider landing view. Alex and the woman in ivory sit close together below the standing figures. The hanging glass lights and low bronze bench remain visible at right."
   },
   {

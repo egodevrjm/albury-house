@@ -82,7 +82,7 @@
         "UB -1"
       ],
       "roomCount": 18,
-      "description": "Iris named both basements Club Alex. On B1, Rocco named the pub The Prince’s Head. The Cinema, The Tasting Room and The Listening Room share this level. The club stair continues to Albury Spa on B2. Behind the scenes, a small staff kitchen opens directly off the staff room. The club has a separate event kitchen and pantry. All on-call bedrooms are on the third floor."
+      "description": "Iris named both basements Club Alex. B1 has a 20 ft ceiling throughout, measured from the main finished floor. From the lobby the green doors of The Prince’s Head are straight ahead. The Glass Staircase serves the foyer opposite The Victoria Bell Theatre. No Change Given opens to both the lobby and the pub. The Tasting Room opens off the bar. The club stair continues to Albury Spa on B2. The staff route connects the event kitchen, backstage room, receiving, six-bay garage, staff kitchen, staff room and goods lift. The laundry is downstairs on B2. The overnight staff rooms are on the third floor."
     },
     {
       "id": "raised-ground",
@@ -231,7 +231,7 @@
       "id": "albury-acoustics",
       "name": "Albury Acoustics",
       "role": "Acoustic Architecture & Integrated Audio Systems",
-      "remit": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, cinema, listening room and bar, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work."
+      "remit": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, The Victoria Bell Theatre, the Tasting Room listening corner, Dance Studio and The Prince’s Head, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work."
     },
     {
       "id": "bell-theatre-services",
@@ -254,23 +254,24 @@
   ],
   "connectedHouse": {
     "climate": "Whole-house climate control covers all seven levels of Albury. During the 2021–25 rebuild, modern services went behind the historic façade and period finishes. Independent zones provide heating, air conditioning, filtered fresh air and humidity management. Underfloor heating, concealed outlets and acoustically isolated plant keep rooms quiet. Music rooms, instrument storage, the clothing archive, cellar and spa have specialist environmental controls. In hot weather the terrace can be sweltering while the breakfast room stays cool.",
-    "audio": "Albury Acoustics installed concealed speakers for multi-room audio in the principal reception rooms, guest suites, kitchens, bathrooms, gym, pool and guest lounges. Each zone plays independently. Alex can link selected zones from his phone for a party without disturbing bedrooms. The Music Room, studio, cinema, Listening Room and The Prince’s Head retain their dedicated systems.",
+    "audio": "Albury Acoustics installed concealed speakers for multi-room audio in the principal reception rooms, guest suites, kitchens, bathrooms, gym, pool and guest lounges. Each zone plays independently. Alex can link selected zones from his phone for a party without disturbing bedrooms. The Music Room, Studio Albury, The Victoria Bell Theatre, the listening corner in the Tasting Room and The Prince’s Head have dedicated systems.",
     "intranet": "The private Albury House intranet opens on guest Wi-Fi across Albury, the terrace, garden and The Cedars. Guests can use a phone or laptop without installing an app. Today at Albury shows the weather, London diary, menus, drinks, rooms, art, music, gardens and household directory. It is available from the story opening, independently of the public website.",
     "bedroom": "All 17 guest suites (eight at Albury and nine at The Cedars) have a bedside tablet in a charging dock. It opens the house intranet and controls only that suite’s temperature, lights, blinds, curtains and concealed speakers. Physical switches and room controls work independently.",
     "requests": "Guests can order food and drinks, request early breakfast, late supper, fresh towels or laundry, arrange a car or cinema screening and ask about spa treatments. Requests go to the relevant team on duty. Staff acknowledge them and confirm arrangements separately. A request alone establishes no booking or delivery."
   },
-  "audioSystems": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, cinema, listening room and bar, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work.",
+  "audioSystems": "Shaped acoustics throughout the house; delivered the full sound build-out for the Music Room, Studio Albury, The Victoria Bell Theatre, the Tasting Room listening corner, Dance Studio and The Prince’s Head, plus smart-speaker systems throughout. Its Albury Studio Design division delivered the specialist music-floor work.",
   "cinema": {
-    "seats": 20,
+    "seats": 30,
     "projectionBooth": "Behind the screening room",
     "projectionFormats": [
       "70mm",
       "35mm",
-      "Full digital"
+      "DCI 4K laser"
     ],
     "projectionContractor": "Bell Theatre Services",
     "acousticsAndAudio": "Albury Acoustics",
-    "projectCoordination": "Studio Ashby (Sophie Ashby)"
+    "projectCoordination": "Studio Ashby (Sophie Ashby)",
+    "clearHeightAtScreenFt": 20
   },
   "dimensions": {
     "houseFootprint": {
@@ -334,9 +335,9 @@
     "capacityBasis": "Story planning figures",
     "wholeHouseSpaces": [
       "The Prince’s Head in standing mode",
-      "Cinema",
+      "The Victoria Bell Theatre",
       "Tasting room",
-      "The Listening Room",
+      "No Change Given",
       "Club Alex circulation on B1",
       "Raised-ground reception halls",
       "Drawing room",

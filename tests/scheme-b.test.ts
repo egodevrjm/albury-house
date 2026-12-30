@@ -40,3 +40,40 @@ test("The listening corner retains the records and every image keeps its identit
   assert.ok(searchPublishedAlbury({query:"No Change Given",domains:["rooms"]}).total);
   assert.equal(roomVisual({room_id:"dance-studio"}).photo_count,2);
 });
+
+test("B1 shares one ceiling, the theatre seats thirty, and the pub has one specification",()=>{
+  const b1=publishedRooms({floorId:"B1",limit:50}).items;
+  for(const r of b1){
+    assert.equal(Reflect.get(r,"ceilingHeight"),"20 ft above the main finished floor");
+  }
+  const theatre=publishedRoom("cinema")!;
+  assert.equal(Reflect.get(theatre,"eventCapacity").seated,30);
+  assert.equal(Reflect.get(publishedSummary().house.cinema,"clearHeightAtScreenFt"),20);
+  assert.equal(Reflect.get(publishedRoom("dance-studio")!,"ceilingHeight"),"15 ft clear");
+  const pub=publishedRoom("bar-games-room")!;
+  const text=String(Reflect.get(pub,"description"));
+  assert.equal(text.match(/94 × 48 ft/g)?.length,1);
+  assert.equal(text.match(/36 × 16 ft/g)?.length,1);
+  assert.match(text,/AW-661.*AW-436.*private.*later/);
+  assert.doesNotMatch(JSON.stringify(pub),/counter-width|bar-width|(?:as wide as|same width as) the (?:east-wall )?limestone|covers the stage|Bar & Games Room —/i);
+});
+test("Basement photographs describe their frames, and room captions contain no rendering directions",()=>{
+  const directions=/(?:^|[,.] )(?:look (?:from|north|along|across|past|down)|show |frame the|keep the|retain the|let the edge)/i;
+  for(const floorId of ["B1","B2"]){
+    for(const room of publishedRooms({floorId,limit:50}).items){
+      assert.doesNotMatch(String(Reflect.get(room,"image_description")??""),directions);
+      const full=publishedRoom(String(Reflect.get(room,"localId")),floorId)!;
+      const photos=Reflect.get(full,"tourPhotographs")??Reflect.get(full,"views");
+      for(const p of photos){
+        assert.equal(p.description,p.visible_details,p.image_id);
+        assert.equal(p.image_description,p.visible_details,p.image_id);
+      }
+    }
+  }
+  for(const slug of ["projector-screen","playback-controls"]){
+    const v=roomVisual({room_id:"bar-games-room",detail:"full"}).perspectives.find(p=>p.tour_url?.endsWith("/"+slug));
+    assert.ok(v,slug);
+    assert.equal(v.description,v.visible_details);
+    assert.doesNotMatch(v.description,directions);
+  }
+});

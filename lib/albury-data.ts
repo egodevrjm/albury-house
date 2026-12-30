@@ -266,7 +266,7 @@ function menuPosition(dateText: string) {
   return { date: dateText, day: days[dayIndex], weekOffset: weekIndex };
 }
 
-const princesHeadProjection = "The 220-inch motorised, tensioned screen measures 16 × 9 ft (4.88 × 2.74 m), the same width as the limestone bar counter. It drops over the fixed stage for football and behind the DJ booth on club nights. A 12,000-lumen native 4K UHD laser projector (3840 × 2160, up to 120 Hz) lowers from a concealed ceiling lift. The pub has its own playback equipment and a custom Albury Acoustics sound system. It operates independently of the cinema. Both rooms can play different films at the same time from the same digital film library. Staff can control the screen, projector and source from behind the bar or via the house intranet. Other sources include live television, satellite sport, streaming and gaming.";
+const princesHeadProjection = scheme.pubProjection;
 
 function roomGroups(sections: TourSection[], collections: Collection[]) {
   const artworkCollection = collections.find(collection => collection.id === "art");
@@ -300,7 +300,7 @@ function roomGroups(sections: TourSection[], collections: Collection[]) {
       studioName: roomViews[0]?.studioName ?? null,
       parentRoomId: roomViews[0]?.parentRoomId ?? null,
       containedRoomIds: roomViews[0]?.containedRoomIds ?? [],
-      ceilingHeight: roomViews[0]?.ceilingHeight ?? null,
+      ceilingHeight: floor.id===scheme.B1 ? scheme.b1Ceiling : roomViews[0]?.ceilingHeight ?? null,
       comfortableCapacity: roomViews[0]?.comfortableCapacity ?? null,
       dimensions: roomViews[0]?.dimensions ?? null,
       eventCapacity: roomViews[0]?.eventCapacity ?? null,
@@ -903,7 +903,7 @@ export function publishedRoom(id: string, floorId?: string) {
   // The canonical Club Alex views are used by configuration selectors.
   // A separate tour series includes the extra rehearsal and detail photographs.
   if (original?.localId === "bar-games-room" && selected) {
-    return { ...original, dimensions:selected.dimensions, floorPlanDocuments:undefined, image_description:selected.image_description, media_note:selected.media_note,
+    return { ...original, ceilingHeight:selected.ceilingHeight, dimensions:selected.dimensions, floorPlanDocuments:undefined, image_description:selected.image_description, media_note:selected.media_note,
       vinyl:selected.vinyl, name: selected.name, description: selected.description, tour_url: selected.tour_url, tourPhotographs: selected.views,
       tourPhotographCount: selected.viewCount, tourNote: selected.description };
   }

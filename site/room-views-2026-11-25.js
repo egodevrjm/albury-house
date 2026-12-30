@@ -106,7 +106,7 @@
     "view": {
       "path": "images/albury/upper-basement/club-alex-2026-11-25/empty-stage-welmar.webp",
       "imageVersion": "20261129-tour-media",
-      "title": "Bar & Games Room — Empty Stage",
+      "title": "The Prince’s Head — Empty Stage",
       "description": "The stage between setups."
     },
     "asset": {

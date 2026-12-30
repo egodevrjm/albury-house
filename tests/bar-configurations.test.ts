@@ -64,7 +64,7 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   const projectionView = room.views.find((view: { configurationId: string }) => view.configurationId === 'projection');
   assert.ok(projectionView);
   assert.equal(projection.imageUrl, projectionView.imageUrl);
-  assert.match(projection.description, /same width as the limestone bar counter/);
+  assert.match(projection.description, /16 × 9 ft.*centre of the stage.*both wings visible/);
   assert.ok(searchImages({ query: 'projector screen', kind: 'room' }).items.some(image => image.path === projectionView.path));
   assert.equal(room.views[0].configurationId, 'normal');
   assert.equal(getRoom('bar-games-room')?.viewCount, room.viewCount);
@@ -84,7 +84,7 @@ test('Club Alex opens on the permanent-stage speakeasy and keeps the nightclub a
   const workScene = backstage.views.find(view => view.viewSlug === 'getting-the-stage-ready');
   assert.ok(workScene);
   assert.equal(workScene.path, 'images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg');
-  assert.match(backstage.description, /10 by 12 ft/);
+  assert.match(backstage.description, /14 by 18 ft/);
   assert.match(backstage.description, /bench.*large brass-framed mirror.*vertical.*sconces/);
   assert.match(backstage.description, /opal ceiling light/);
   assert.match(backstage.description, /task lighting inside the instrument cupboards/);
