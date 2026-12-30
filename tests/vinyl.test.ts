@@ -41,8 +41,10 @@ test('All 4,572 dated suggestions are on the right shelf and cleared for play',(
   assert.equal(new Set(choices.map(c=>c.code)).size,9);
   choices.forEach((x,i)=>{
    const row=records[Number(x.code.slice(2))-1];
-   assert.equal(x.room,rooms[i].name);
-   assert.equal(row.shelving,x.room);
+   const current=(s:string)=>s==='The Listening Room'?'The Tasting Room':s;
+   assert.equal(x.room,current(rooms[i].name));
+   assert.equal(current(row.shelving),x.room);
+   assert.equal(getCollectionItem(x.code)?.shelving,x.room);
    assert.equal(row.handling,'Playing copy');
    assert.notEqual(prev[i],x.code);
   });

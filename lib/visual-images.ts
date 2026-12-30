@@ -1,3 +1,4 @@
+import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
 export type Visual = {
   id:string; image_id:string; kind:string; title:string; path:string; url:string; description:string; visible_details:string;
@@ -7,7 +8,7 @@ export type Visual = {
 };
 const read = createRequire(import.meta.url);
 const rows:Visual[] = read("../mcp-data/visual-references.json");
-export const visualImages = rows.map(p=>({...p,image_id:p.id,url:p.url??"https://albury-house.vercel.app/"+p.path}));
+export const visualImages = rows.map(p=>scheme.photo(p)).map(p=>({...p,image_id:p.id,url:p.url??"https://albury-house.vercel.app/"+p.path}));
 export const supplemental = visualImages.filter(v=>v.kind==="alex"||v.kind==="work");
 const at = new Map(visualImages.map(v=>[v.path,v]));
 export function enrichImage(i:Record<string,unknown>){

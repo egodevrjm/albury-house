@@ -1,3 +1,4 @@
+import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
 import { referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
 import { visualImages, type Visual } from "./visual-images.js";
@@ -5,9 +6,17 @@ import { visualImages, type Visual } from "./visual-images.js";
 const read = createRequire(import.meta.url);
 type Photo = {
   image_id:string; room_id:string; room_name:string; floor_id:string; access:string; room_note:string;
-  view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
+  image_description?:string; media_note?:string; written?:boolean; view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
 };
-const tour:Photo[] = read("../site/data/public/tour-photographs.json");
+const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>scheme.photo(p));
+// Descriptions without images can be endpoints of a route, never photographic results.
+const places = [...tour];
+for (const [id,s] of Object.entries(scheme.specs)) {
+  if (tour.some(p=>p.room_id===id&&p.floor_id===s.floor)) continue;
+  places.push({room_id:id,room_name:s.name,floor_id:s.floor,access:s.access??"house guests",
+    room_note:s.description,room_aliases:s.aliases,written:true,image_description:s.image,
+    image_id:"",view:"",view_slug:"",visible_details:"",tour_url:""});
+}
 const calendar: {dishes:Record<string, {versions:Record<string,string>; category:string}>} = read("../site/data/public/dining-calendar.json");
 const staff: {id:string; name:string; role:string}[] = read("../site/data/public/staff.json").people;
 const key = (s:string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’]/g,"").replace(/[^a-z0-9]+/g," ").trim();
@@ -26,8 +35,9 @@ function resolve(name:string, floor?:string){
     if (floor && floor!==pieces[0]) throw Error("Conflicting floor identifiers.");
     floor=pieces[0];name=pieces[1];
   }
-  const id=aliases[key(name)]??guestRoomId(name);
-  const list=tour.filter(p=>(!floor||floor===p.floor_id)&&[p.room_id,p.room_name,...(Array.isArray(p.room_aliases)?p.room_aliases:[])].some(v=>key(v)===key(id)));
+  const id=scheme.lookup(name)??aliases[key(name)]??guestRoomId(name);
+  if (id==="laundry-garment-care"&&floor===scheme.B1) floor=scheme.B2;
+  const list=places.filter(p=>(!floor||floor===p.floor_id)&&[p.room_id,p.room_name,...(Array.isArray(p.room_aliases)?p.room_aliases:[])].some(v=>key(v)===key(id)));
   if (!list.length) throw Error("No tour photographs for "+name+". Use a room_id from list_rooms and its floor_id.");
   if(new Set(list.map(p=>p.floor_id+"/"+p.room_id)).size!==1) throw Error("Ambiguous room. Specify floor_id or floor/room.");
   return list[0];
@@ -53,12 +63,12 @@ function configuration(p:Photo, raw?:string) {
 function views(p:Photo, config?:string) {
   return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
 }
-const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.visible_details,tour_url:p.tour_url});
-const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access});
+const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
+const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
 const club = {
   orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
   fixed_features:"A 36 × 16 ft stage, the floor-level mahogany Welmar at its east wing, the east-wall limestone counter with six bottle-green stools, the 13 ft oxblood banquette opposite the stage and the games area remain in place.",
-  connections:"The north stage door leads backstage. The door behind the bartender leads to the service kitchen. The south double doors open to the stair and lift lobby.",
+  connections:"The north stage door leads backstage. The door behind the bartender leads to the service kitchen. The south double doors open to the stair and lift lobby. The west games end connects to No Change Given and the east bar to the Tasting Room.",
   finishes:"Bottle-green panelling, herringbone timber, brass, copper pendants and ribbed oxblood leather. Two concert posters hang to the left of the stage and a framed pianist hangs over the Welmar."
 };
 export function roomVisual(input:Request){
@@ -75,6 +85,7 @@ export function roomVisual(input:Request){
 }
 export function perspective(input: Request & {perspective?:string;image_id?:string}) {
   const p=resolve(input.room_id,input.floor_id);
+  if(p.written)return {...roomKey(p),matched:false,available:[],room_note:p.room_note};
   const config=input.configuration?configuration(p,input.configuration):undefined;
   const list=views(p,config);
   const term=input.perspective??"";
@@ -122,7 +133,49 @@ const edges: [string,string,string][] = [
  ["staff-room-changing","staff-kitchen","An adjoining door connects the staff kitchen."],
  ["protected-service-passage","reserve-wine-spirits-cellar","The service passage gives access without crossing the pool deck."],
  ["protected-service-passage","plant-water-systems","Plant is reached from the protected passage."],
- ["recovery-mobility-lounge","sauna","The sauna is the first wet room east of recovery."],
+ ["club-lobby","no-change-given","The arcade opens on the left before the pub doors."],
+ ["no-change-given","bar-games-room","The second arcade door opens to the west games end. Use the lobby if closed."],
+ ["bar-games-room","wine-spirits-tasting-room","A door beside the bar leads to the Tasting Room."],
+ ["club-lobby","glass-staircase","The foyer bar opens directly onto the lobby."],
+ ["glass-staircase","cinema-approach","The marble counter faces the theatre approach."],
+ ["club-lobby","powder-room","Follow the guest passage beside the foyer."],
+ ["club-lobby","accessible-wc","The accessible WC has its own entrance off the guest passage."],
+ ["spa-arrival-gallery","winter-garden","The Long Gallery opens into the planted court."],
+ ["spa-arrival-gallery","professional-gym","The gym opens off the dry gallery."],
+ ["spa-arrival-gallery","recovery-mobility-lounge","Use the studio lobby beside the robe point."],
+ ["spa-arrival-gallery","pilates-studio","The studio lobby leads to the reformers."],
+ ["professional-gym","pilates-studio","Use the shared studio lobby."],
+ ["professional-gym","recovery-mobility-lounge","The south gym door opens into the studio lobby."],
+ ["professional-gym","winter-garden","The northeast door opens beside the garden bench."],
+ ["winter-garden","yin-yoga","The curtained door faces the garden."],
+ ["winter-garden","dance-studio","The door is just north of the studio glass in the loggia."],
+ ["winter-garden","25-metre-lap-pool","The pool loggia runs north to the deck."],
+ ["winter-garden","wellness-hydration-lounge","The Garden Bar opens off the pool loggia."],
+ ["winter-garden","pool-changing-suite","Use the western changing lobby off the loggia."],
+ ["winter-garden","treatment-room","Use the first door in the treatment lobby."],
+ ["winter-garden","physiotherapy-room","The middle treatment door leads to physio."],
+ ["winter-garden","quiet-lounge","Follow the treatment lobby to the last door."],
+ ["winter-garden","thermal-walk","Glazed doors separate the dry garden from the thermal walk."],
+ ["25-metre-lap-pool","pool-changing-suite","Both shared rooms open onto the deck."],
+ ["25-metre-lap-pool","wellness-hydration-lounge","Use the shared threshold on the south deck."],
+ ["25-metre-lap-pool","thermal-walk","The wet walk runs alongside the pool loggia."],
+ ["thermal-walk","sauna","The first south door opens into the sauna."],
+ ["thermal-walk","steam-room","Use the second south door."],
+ ["thermal-walk","experience-showers","The showers are between steam and plunge."],
+ ["thermal-walk","cold-plunge","The plunge is at the east end."],
+ ["thermal-walk","hammam","The hammam faces the plunge."],
+ ["thermal-walk","vitality-pool","A separate door leads to the jetted pool."],
+ ["service-core","protected-service-passage","The goods lift and back stair link the two staff landings."],
+ ["protected-service-passage","laundry-garment-care","The return door is beside the lift. Clean linen leaves by the west door."],
+ ["protected-service-passage","spa-linen","Follow the east staff passage to the linen store."],
+ ["protected-service-passage","wellness-hydration-lounge","Staff can enter via the pantry."],
+ ["service-core","projection-booth","Staff enter the booth off the south landing."],
+ ["service-core","film-archive","The archive opens to the staff landing across from the booth."],
+ ["service-core","mews-garage-loading-court","The east passage reaches the mews cross-corridor and court."],
+ ["service-core","delivery-staging","Receiving opens off the mews service passage."],
+ ["service-core","staff-room-changing","The staff room is on the cross-corridor."],
+ ["service-core","wine-spirits-tasting-room","Staff use the separate east passage door."],
+ ["service-core","event-kitchen-pantry","The event kitchen has a second door on the cross-corridor."],
  ["sauna","steam-room","Follow the wet route between these separate rooms."],
  ["steam-room","cold-plunge","The wet route continues past the steam room to the plunge."]
 ];
@@ -138,13 +191,13 @@ export function transition(input:{from_room_id:string;to_room_id:string;from_flo
    if(here.p===b){route=here;break}
    for(const link of neighbours(here.p)){
      const p=resolve(link.room_id);
-     if(seen.has(p)||(!/staff|service/i.test(a.access+" "+b.access)&&/staff only/i.test(p.access)))continue;
+     if(seen.has(p)||(!/staff|service/i.test(a.access+" "+b.access)&&/staff|service/i.test(p.access)))continue;
      seen.add(p);queue.push({p,steps:[...here.steps,link]});
    }
  }
- const endpoint=(p:Photo)=>({...roomKey(p),room_note:p.room_note,view:ref(p)});
+ const endpoint=(p:Photo)=>({...roomKey(p),room_note:p.room_note,view:p.written?undefined:ref(p)});
  return {from:endpoint(a),to:endpoint(b),route_documented:!!route,
-   steps:route?.steps.map(step=>({...step,...(input.detail==="full"?{reference:ref(resolve(step.room_id))}:{})}))??[],
+   steps:route?.steps.map(step=>({...step,...(input.detail==="full"?{reference:resolve(step.room_id).written?roomKey(resolve(step.room_id)):ref(resolve(step.room_id))}:{})}))??[],
    guidance:route?"Use the recorded approaches. A step may cross a lobby or passage.":"Only the endpoints are documented here. Do not invent a connecting door or turn."};
 }
 

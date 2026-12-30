@@ -26,7 +26,9 @@ test("every visual reference resolves to the authored description and packaged i
     const room=roomVisual({room_id:p.room_id,floor_id:p.floor_id,configuration:p.configuration,detail:"full"});
     assert.ok(room.perspectives.some(v=>v.image_id===p.image_id),p.image_id);
   }
-  assert.equal(transition({from_room_id:"new-main-stair-hall",to_room_id:"25-metre-lap-pool"}).route_documented,false);
+  const swim=transition({from_room_id:"new-main-stair-hall",to_room_id:"25-metre-lap-pool"});
+  assert.equal(swim.route_documented,true);
+  assert.deepEqual(swim.steps.map(s=>s.room_id),["spa-arrival-gallery","winter-garden","25-metre-lap-pool"]);
 });
 
 test("suite doors and shared facilities resolve without inherited stories",()=>{
