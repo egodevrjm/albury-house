@@ -100,3 +100,15 @@ export function labels<T extends Row>(item:T) {
  return {...item,packaging:{designer:"Studio Frith",brand:"Albury House",printing:"Professionally printed labels. Batch and date details are printed in-house.",
   design:item.category==="cordial"?"Pale house label.":/fruit preserves|house sauces|table condiments/.test(item.category)?"Dark label, gold lettering and the house emblem.":"Printed Albury House design for the product family."}};
 }
+
+export function location<T extends Row>(item:T):T{
+ const updated:Row={...item};
+ if(item.location?.roomId==="guest-salon-media-room")updated.location={...item.location,roomName:"The Snug"};
+ for(const field of ["setting","shelving","roomName","room","where","shelf"]){
+   if(typeof item[field]==="string"&&/guest salon/i.test(item[field])){
+     updated[field]=item[field].replace(/guest salon( ?\/ ?media room)?/ig,"The Snug");
+     updated.previousRoomName="Guest Salon";
+   }
+ }
+ return updated as T;
+}

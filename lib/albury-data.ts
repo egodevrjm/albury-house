@@ -155,14 +155,14 @@ const books = requireJson("../site/data/public/books.json") as {
 const bookIndex=new Map(books.records.map(r=>[r.code,r]));
 const library:Collection={id:"library",name:"The library",short:"2,800 books across Albury and The Cedars",
   description:"1,000 catalogued copies including all 200 in the vestibule, 150 special copies and 100 notes by Alex. The top floor is private. Ask Alex for loans from the vestibule. Display copies stay under glass.",
-  plan:"images/albury/tour-20261219/top-floor/020.webp", rooms:books.records};
+  plan:"images/albury/tour-20261219/top-floor/020.webp", rooms:books.records.map(ground.location)};
 function reading(date:string){
   return books.days[date]?.map((code,i)=>{
     const r=bookIndex.get(code)!;
     return {slot:books.slots[i],code,title:r.title,author:r.author,language:r.language,room:r.setting,shelf:r.shelf,handling:r.handling,alexNote:r.alexNote,page:PUBLIC_BASE_URL+"/"+r.page};
   });
 }
-const life = (requireJson("../site/data/public/life.json") as Collection[]).map(group=>group.id!=="music"?group:{...group,rooms:group.rooms.map(row=>row.code==="M01"?{...row,description:"The grand stands in the bay of the Music Room, an everyday instrument available to play. It is the restored 1930s Steinway from No. 30. About thirty chairs fit for a recital."}:row)});
+const life = (requireJson("../site/data/public/life.json") as Collection[]).map(group=>group.id!=="music"?group:{...group,rooms:group.rooms.map(row=>row.code==="M01"?{...row,provenance:"The Runaway Heartbeat piano from No. 30.",description:"The grand stands in the bay of the Music Room, an everyday instrument available to play. It is the restored 1930s Steinway from No. 30. About thirty chairs fit for a recital."}:row)});
 const daily = requireJson("../site/data/public/house-days.json") as Record<string, Record<string,string> & {cover:Record<string,string>}>;
 const lifeByCode = new Map([...life,library].flatMap(group => group.rooms.map(item => [String(item.code),item] as const)));
 export function getHouseDay(date:string) {
@@ -385,7 +385,7 @@ function buildCatalogue(sections: TourSection[], collections: Collection[]) {
   publicCollections.unshift(guestCollection, guestRegister);
   publicCollections.push(...life,library,vinylCollection);
   // LP01–14 are also displayed on the original music page. Index each copy only once.
-  const items = collectionItems(publicCollections).map(item=>item.collectionId==="art"?scheme.relocate(item):item).filter(r=>!(r.collectionId==="music" && vinylIndex.has(String(r.code))));
+  const items = collectionItems(publicCollections).map(item=>item.collectionId==="art"?ground.location(scheme.relocate(item)):item).filter(r=>!(r.collectionId==="music" && vinylIndex.has(String(r.code))));
   return { sections, rooms, collections: publicCollections, items, food, images: imageRecords(rooms, items, food) };
 }
 
@@ -951,8 +951,8 @@ export function publishedSummary() {
   const summary = getSummary();
   const rooms = publicRooms();
   const currentHouse=scheme.house(summary.house,rooms);
-  return { ...summary, house:{...currentHouse,raisedGround:ground.overview,landingArt:ground.landingList,gallery:ground.gallery,
-    pantryPackaging:ground.packaging,kitchenService:ground.service,levels:currentHouse.levels.map((v:Dict)=>v.id==="raised-ground"?{...v,description:ground.overview}:v)}, totals: { ...summary.totals, rooms: rooms.length,
+  return { ...summary, house:Object.assign(currentHouse,{raisedGround:ground.overview,landingArt:ground.landingList,gallery:ground.gallery,
+    pantryPackaging:ground.packaging,kitchenService:ground.service,levels:currentHouse.levels.map((v:Dict)=>v.id==="raised-ground"?{...v,description:ground.overview}:v)}), totals: { ...summary.totals, rooms: rooms.length,
     books:books.holding, indexedBooks:books.records.length, bookOrigins:books.origins, vinylRecords:vinyl.holding, indexedVinyl:vinyl.records.length, turntables:vinyl.rooms.length, roomViews: rooms.reduce((sum, room) => sum + Number(room.viewCount), 0),
     houseTourPhotographs: tourPhotos.length,
     alexPhotographs: supplemental.filter(p=>p.kind==="alex").length, workingScenes:supplemental.filter(p=>p.kind==="work").length,
