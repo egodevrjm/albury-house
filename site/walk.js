@@ -97,7 +97,7 @@
     $('photo-error').hidden=true;
     const img=$('walk-photo');
     img.src=photo.diagram?photo.path:window.ALBURY_ROOM_IMAGE_URL(photo);img.style.objectFit=photo.diagram?'contain':'';img.alt=photo.description || photo.title || room.name;
-    $('photo-count').textContent=photo.diagram?'West end plan':`${photoIndex+1} / ${room.views.length}`;
+    $('photo-count').textContent=photo.diagram?'West end plan':`${photoIndex+1} / ${room.views.filter(v=>!v.diagram).length}`;
     $('photo-description').textContent=[photo.description, photo.story_use].filter(Boolean).join(' ');
     $('photo-prev').disabled=room.views.length<2;$('photo-next').disabled=room.views.length<2;
   }

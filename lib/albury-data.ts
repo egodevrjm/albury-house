@@ -869,16 +869,6 @@ export function searchPublishedImages(input: { query?: string; kind?: string; to
              : matches(i, query))), input.offset, input.limit), reference_use:referenceUse };
 }
 
-// The walk carries a diagram for this room. Keep it out of photographic results.
-export function instrumentLibrary() {
-  const entry = currentCatalogue().rooms.find(r=>r.localId==="instrument-library" && r.sectionId==="music-nobile")!;
-  const plan = entry.views.find(v=>v.diagram);
-  return {...entry, access:"studio users", views:[], viewCount:0,
-    image_description:String(plan?.image_description ?? entry.description),
-    media_note:"Written setting and plan only. No room photograph is available.",
-    planUrl: imageUrl(plan?.path), tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library"};
-}
-
 function publicRooms() {
   const catalogue = currentCatalogue();
   const rooms: Dict[] = [];
@@ -899,7 +889,6 @@ function publicRooms() {
       tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/" + key, viewCount: views.length,
     });
   }
-  if (!byRoom.has("music-nobile/instrument-library")) rooms.push(instrumentLibrary());
   const current = scheme.rooms(([...rooms, ...catalogue.rooms.filter(r => r.sectionId === "cedars")] as Dict[]).map(room=>{
     const player=vinyl.rooms.find(p=>p.roomId===room.localId||p.roomId===room.id);
     const shelf=books.rooms.find(s=>s.roomId===room.localId||s.roomId===room.id||(room.localId==='private-gallery'&&s.roomId==='private-vestibule'));
@@ -912,6 +901,11 @@ function publicRooms() {
     room.roomControls=systems.roomControls;
     const piano=pianoByRoom.get(room.localId);
     if(piano)room.piano=piano;
+    if(room.localId==="instrument-library"){
+      const plan = catalogue.rooms.find(r=>r.localId===room.localId)?.views.find(v=>v.diagram);
+      room.planUrl=imageUrl(plan?.path);
+      room.image_description=plan?.image_description;
+    }
     if(room.localId==="technical-instrument-storage" || room.localId==="instrument-library"){
       room.registered_equipment=catalogue.items
         .filter(item=>item.collectionId==="music" && item.room_id===room.localId && item.floor_id===room.sectionId)

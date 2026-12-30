@@ -1,7 +1,7 @@
 import * as ground from "./raised-ground.js";
 import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
-import { instrumentLibrary, referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
+import { referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
 import { visualImages, type Visual } from "./visual-images.js";
 
 const read = createRequire(import.meta.url);
@@ -13,12 +13,6 @@ type Photo = {
 const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>ground.photo(scheme.photo(p)));
 // Descriptions without images can be endpoints of a route, never photographic results.
 const places = [...tour];
-if (!tour.some(p=>p.room_id==="instrument-library")) {
-  const r=instrumentLibrary();
-  places.push({room_id:r.localId,room_name:r.name,floor_id:r.sectionId,access:r.access,
-    room_note:r.description,room_aliases:["Studio Instrument Library","Studio Albury Instrument Library","The Instrument Library","ST08"],
-    written:true,image_description:r.image_description,image_id:"",view:"",view_slug:"",visible_details:"",tour_url:r.tour_url});
-}
 for (const [id,s] of Object.entries(scheme.specs)) {
   if (tour.some(p=>p.room_id===id&&p.floor_id===s.floor)) continue;
   places.push({room_id:id,room_name:s.name,floor_id:s.floor,access:s.access??"house guests",

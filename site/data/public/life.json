@@ -184,8 +184,12 @@
         "page": "ALBURY_MUSIC.html#M19",
         "floor_id": "music-nobile",
         "room_id": "instrument-library",
-        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library",
-        "status": "register"
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/live-room-doors",
+        "status": "register",
+        "path": "images/albury/studio-library/live-room-doors.webp",
+        "visible_details": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+        "image_id": "images.albury.music.nobile.instrument.library.live-room-doors",
+        "view": "From the harpsichord"
       },
       {
         "id": "life-m20",
@@ -226,8 +230,12 @@
         "page": "ALBURY_MUSIC.html#M22",
         "floor_id": "music-nobile",
         "room_id": "instrument-library",
-        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library",
-        "status": "register"
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/keyboard-tray",
+        "status": "register",
+        "path": "images/albury/studio-library/keyboard-tray.webp",
+        "visible_details": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+        "image_id": "images.albury.music.nobile.instrument.library.keyboard-tray",
+        "view": "At the patch panel"
       },
       {
         "id": "life-m23",
@@ -1302,11 +1310,11 @@
         "setting": "Across the landing",
         "description": "The oval table seats eight beside the bar and coffee machine. There are two sofas, striped chairs, a television and a turntable by the street windows. Tell the kitchen how many are eating and when the break starts.",
         "page": "ALBURY_STUDIO.html#ST05",
-        "path": "images/albury/tour-20261219/music-nobile/179.webp",
-        "visible_details": "Five musicians share roast chicken, salad and bread at the oval table. One still has a guitar over his shoulder. Across from him, a singer is following a line on a page of music while the others laugh.",
+        "path": "images/albury/studio-library/lunch.webp",
+        "visible_details": "Five musicians share roast chicken, salad and bread at the oval table. One still has a guitar over his shoulder. A woman with a pencil follows a page of music while the others laugh. The espresso machine and brass tap are behind them.",
         "image_id": "images.albury.music.nobile.rec.room.lunch",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-lunch",
-        "view": "The lunch break",
+        "view": "Five musicians at the table",
         "status": "register",
         "valid_at_story_opening": false,
         "story_use": "Not valid at story opening. Use only once the story has moved forward."
@@ -1382,8 +1390,12 @@
         "page": "ALBURY_STUDIO.html#ST08",
         "floor_id": "music-nobile",
         "room_id": "instrument-library",
-        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library",
-        "status": "register"
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/west-aisle",
+        "status": "register",
+        "path": "images/albury/studio-library/west-aisle.webp",
+        "visible_details": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+        "image_id": "images.albury.music.nobile.instrument.library.west-aisle",
+        "view": "Looking down the aisle"
       },
       {
         "id": "life-eq01",

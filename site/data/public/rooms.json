@@ -1986,6 +1986,78 @@
           "roomName": "Instrument Library",
           "studioName": "Studio Albury",
           "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "title": "Looking down the aisle",
+          "path": "images/albury/studio-library/west-aisle.webp",
+          "description": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+          "dimensions": {
+            "widthFt": 28.5,
+            "depthFt": 12.5,
+            "areaSqFt": 356.25,
+            "aisleWidthFt": 6,
+            "liveRoomOpeningFt": 6,
+            "soundLock": {
+              "widthFt": 7,
+              "depthFt": 9.5,
+              "areaSqFt": 66.5
+            },
+            "basis": "Clear room area excluding the adjoining sound lock and partitions"
+          },
+          "image_description": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+          "viewSlug": "west-aisle"
+        },
+        {
+          "roomId": "instrument-library",
+          "roomName": "Instrument Library",
+          "studioName": "Studio Albury",
+          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "title": "From the harpsichord",
+          "path": "images/albury/studio-library/live-room-doors.webp",
+          "description": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+          "dimensions": {
+            "widthFt": 28.5,
+            "depthFt": 12.5,
+            "areaSqFt": 356.25,
+            "aisleWidthFt": 6,
+            "liveRoomOpeningFt": 6,
+            "soundLock": {
+              "widthFt": 7,
+              "depthFt": 9.5,
+              "areaSqFt": 66.5
+            },
+            "basis": "Clear room area excluding the adjoining sound lock and partitions"
+          },
+          "image_description": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+          "viewSlug": "live-room-doors"
+        },
+        {
+          "roomId": "instrument-library",
+          "roomName": "Instrument Library",
+          "studioName": "Studio Albury",
+          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "title": "At the patch panel",
+          "path": "images/albury/studio-library/keyboard-tray.webp",
+          "description": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+          "dimensions": {
+            "widthFt": 28.5,
+            "depthFt": 12.5,
+            "areaSqFt": 356.25,
+            "aisleWidthFt": 6,
+            "liveRoomOpeningFt": 6,
+            "soundLock": {
+              "widthFt": 7,
+              "depthFt": 9.5,
+              "areaSqFt": 66.5
+            },
+            "basis": "Clear room area excluding the adjoining sound lock and partitions"
+          },
+          "image_description": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+          "viewSlug": "keyboard-tray"
+        },
+        {
+          "roomId": "instrument-library",
+          "roomName": "Instrument Library",
+          "studioName": "Studio Albury",
+          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
           "title": "Instrument Library · west end plan",
           "path": "images/albury/floor-plans/studio-albury-west-end.svg",
           "description": "Plan of the Instrument Library, its sound lock and the adjoining Rec Room. The live room is at the top.",
@@ -2006,9 +2078,9 @@
           "image_description": "Warm light falls across the double-manual harpsichord and the vibraphone along the live-room wall. A double bass stands in a cradle beside the percussion carts. Across the six-foot aisle, guitar cases sit above low amplifier trays. Two banks of keyboards and pull-out shelves of pedals and electronics run along the partition. The floor is clear at the double doors."
         },
         {
-          "path": "images/albury/music-nobile/09-rec-room.webp",
-          "title": "Rec Room",
-          "description": "The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
+          "path": "images/albury/studio-library/rec-room.webp",
+          "title": "The Rec Room in daylight",
+          "description": "Four Dale Rountree desert photographs flank the television and record shelves. The green marble bar is on the same wall. Sunlight falls across the oval table and rust-coloured chairs. Two striped armchairs and leather sofas surround a red lacquer table on the rug.",
           "roomName": "Rec Room",
           "roomId": "rec-room",
           "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
@@ -2018,12 +2090,14 @@
             "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
             "diningSeats": 8
           },
-          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs.",
+          "image_description": "Four Dale Rountree desert photographs flank the television and record shelves. The green marble bar is on the same wall. Sunlight falls across the oval table and rust-coloured chairs. Two striped armchairs and leather sofas surround a red lacquer table on the rug.",
+          "viewSlug": "rec-room-rec"
         },
         {
-          "path": "images/albury/music-nobile/new-views/09-rec-room.webp",
-          "title": "Rec Room — Additional View",
-          "description": "Alternative view. The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
+          "path": "images/albury/studio-library/breakfast.webp",
+          "title": "Breakfast at the bar",
+          "description": "Two mugs, buttered toast and an open jar of marmalade sit on green marble. Cups are stacked on the espresso machine beside the grinder. The brass tap curves over the sink on the right.",
           "roomName": "Rec Room",
           "roomId": "rec-room",
           "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
@@ -2033,7 +2107,64 @@
             "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
             "diningSeats": 8
           },
-          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs.",
+          "image_description": "Two mugs, buttered toast and an open jar of marmalade sit on green marble. Cups are stacked on the espresso machine beside the grinder. The brass tap curves over the sink on the right.",
+          "viewSlug": "rec-room-coffee"
+        },
+        {
+          "path": "images/albury/studio-library/lunch.webp",
+          "title": "Five musicians at the table",
+          "description": "Five musicians share roast chicken, salad and bread at the oval table. One still has a guitar over his shoulder. A woman with a pencil follows a page of music while the others laugh. The espresso machine and brass tap are behind them.",
+          "roomName": "Rec Room",
+          "roomId": "rec-room",
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs.",
+          "image_description": "Five musicians share roast chicken, salad and bread at the oval table. One still has a guitar over his shoulder. A woman with a pencil follows a page of music while the others laugh. The espresso machine and brass tap are behind them.",
+          "viewSlug": "rec-room-lunch",
+          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+          "valid_at_story_opening": false
+        },
+        {
+          "path": "images/albury/tour-20261219/music-nobile/180.webp",
+          "title": "The turntable by the window",
+          "description": "A record is on the walnut turntable beside an open geometric sleeve and a wood-cased loudspeaker. The amplifier and rows of LPs sit on the shelves below. White houses are visible through the trees across the street.",
+          "roomName": "Rec Room",
+          "roomId": "rec-room",
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs.",
+          "image_description": "A record is on the walnut turntable beside an open geometric sleeve and a wood-cased loudspeaker. The amplifier and rows of LPs sit on the shelves below. White houses are visible through the trees across the street.",
+          "viewSlug": "rec-room-vinyl"
+        },
+        {
+          "path": "images/albury/studio-library/one-more-side.webp",
+          "title": "One more side",
+          "description": "A man sits on the floor with a record sleeve. A woman has drawn a blue throw over her knees on the leather sofa, and another leans forward in a striped chair. A lamp lights the turntable by the street windows.",
+          "roomName": "Rec Room",
+          "roomId": "rec-room",
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs.",
+          "image_description": "A man sits on the floor with a record sleeve. A woman has drawn a blue throw over her knees on the leather sofa, and another leans forward in a striped chair. A lamp lights the turntable by the street windows.",
+          "viewSlug": "rec-room-play",
+          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+          "valid_at_story_opening": false
         },
         {
           "path": "images/albury/music-nobile/10-studio-wc.webp",
@@ -2082,21 +2213,6 @@
           "roomName": "Studio Cleaning Store",
           "roomId": "studio-cleaning-store",
           "roomDescription": "The housekeeping store is at the service end of the passage, beside the cloakroom."
-        },
-        {
-          "title": "Rec Room — Closer Perspective",
-          "description": "The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar. A closer perspective of the established arrangement.",
-          "path": "images/albury/guide-expansion/rec-room-closer-perspective.webp",
-          "roomName": "Rec Room",
-          "roomId": "rec-room",
-          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
-          "dimensions": {
-            "areaSqFt": 523.5,
-            "shape": "L-shaped",
-            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
-            "diningSeats": 8
-          },
-          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
         }
       ],
       "level": "First Floor",

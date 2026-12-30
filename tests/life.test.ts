@@ -67,12 +67,13 @@ test("the studio store and music register share one Hammond and Leslie pair",()=
   assert.equal(getCollectionItem("M12")?.title,"Nord Stage 4");
 });
 
-test("the first floor includes a separate, diagram-only instrument library",()=>{
+test("the first floor includes a separate instrument library with three photographs and a plan",()=>{
   const id="instrument-library", floor="music-nobile";
   const section=publishedSection(getFloor(floor))!;
   assert.equal(Reflect.get(section,"uniqueRooms"),13);
   const room=publishedRoom(id,floor)!;
-  assert.equal(room.viewCount,0);
+  assert.equal(room.viewCount,3);
+  assert.match(String(Reflect.get(room,"planUrl")),/west-end.svg$/);
   assert.equal(Reflect.get(room.dimensions as object,"areaSqFt"),356.25);
   const codes=(Reflect.get(room,"registered_equipment") as {code:string}[]).map(e=>e.code);
   assert.equal(codes.length,25);
@@ -81,7 +82,11 @@ test("the first floor includes a separate, diagram-only instrument library",()=>
   assert.equal(getCollectionItem("Wurlitzer 200A")?.code,"M20");
   assert.equal(getCollectionItem("M15")?.title,"The 1956 Wurlitzer");
   assert.equal(getCollectionItem("EQ10")?.room_id,"control-room");
-  assert.equal(roomVisual({room_id:id}).photo_count,0);
+  assert.equal(roomVisual({room_id:id}).photo_count,3);
+  for(const code of ["ST08","M19","M22"]){
+    const photo=getImage(code);
+    assert.equal(photo?.visible_details,getCollectionItem(code)?.visible_details);
+  }
   assert.equal(transition({from_room_id:id,to_room_id:"live-tracking-room"}).steps.length,1);
   assert.equal(transition({from_room_id:"rear-acoustic-service-lobby",to_room_id:id}).route_documented,true);
   assert.match(String(publishedRoom("rec-room")?.description),/524 sq ft/);

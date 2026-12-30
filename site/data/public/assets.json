@@ -926,7 +926,7 @@
     },
     {
       "id": "images.albury.guide.expansion.rec.room.closer.perspective",
-      "path": "images/albury/guide-expansion/rec-room-closer-perspective.webp",
+      "path": "images/albury/tour-20261219/music-nobile/180.webp",
       "format": "webp"
     },
     {
@@ -1146,7 +1146,7 @@
     },
     {
       "id": "images.albury.music.nobile.09.rec.room",
-      "path": "images/albury/music-nobile/09-rec-room.webp",
+      "path": "images/albury/studio-library/rec-room.webp",
       "format": "webp"
     },
     {
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "images.albury.music.nobile.new.views.09.rec.room",
-      "path": "images/albury/music-nobile/new-views/09-rec-room.webp",
+      "path": "images/albury/studio-library/breakfast.webp",
       "format": "webp"
     },
     {
@@ -2996,6 +2996,35 @@
       "id": "images.albury.upper.basement.bar.games.room.banquet",
       "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
       "format": "webp"
+    },
+    {
+      "id": "images.albury.music.nobile.instrument.library.west-aisle",
+      "path": "images/albury/studio-library/west-aisle.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.music.nobile.instrument.library.live-room-doors",
+      "path": "images/albury/studio-library/live-room-doors.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.music.nobile.instrument.library.keyboard-tray",
+      "path": "images/albury/studio-library/keyboard-tray.webp",
+      "format": "webp"
+    },
+    {
+      "id": "images.albury.music.nobile.rec.room.lunch",
+      "path": "images/albury/studio-library/lunch.webp",
+      "format": "webp",
+      "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+      "valid_at_story_opening": false
+    },
+    {
+      "id": "images.albury.music.nobile.rec.room.play",
+      "path": "images/albury/studio-library/one-more-side.webp",
+      "format": "webp",
+      "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+      "valid_at_story_opening": false
     }
   ]
 }
