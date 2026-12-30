@@ -140,8 +140,14 @@
     $('walk-room-select').value=rid;
     $('walk-room-name').textContent=room.name;
     $('room-location').textContent=section.name;
+    if(sid==='upper-basement'||sid==='lower-basement'){
+      const link=document.createElement('a');
+      link.href='ALBURY_HOUSE_TOUR.html#'+(sid==='upper-basement'?'club':'spa');
+      link.textContent='Current rooms and photographs ↗';
+      $('room-location').append(' · Earlier floor plan · ',link);
+    }
     const notes={
-      'upper-basement/cinema':'Twenty seats, with a rear projection booth offering 70mm, 35mm and full digital capability. Projection build-out and installation: Bell Theatre Services. Acoustics and sound: Albury Acoustics. Coordinated by Studio Ashby.',
+      'upper-basement/cinema':'The Victoria Bell Theatre seats thirty in six rows. Two Philips DP70s and a DCI 4K laser projector face the 24 ft screen.',
       'music-nobile/live-tracking-room':'Studio Albury’s double-height live room contains two enclosed, normal-height isolation booths. The control room completes the studio; the rec room is a separate space on Music Nobile.',
       'music-nobile/control-room':'Studio Albury’s control room looks into the live room through the wide acoustic window.',
       'music-nobile/vocal-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably accommodating 3–4 people for voice work.',

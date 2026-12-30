@@ -219,8 +219,8 @@ test("staff biographies, descriptions and portraits are complete in the intended
 
 test("the published figures distinguish the room, the club footprint and the whole house", () => {
   const bar = getRoom("bar-games-room");
-  assert.match(bar?.description ?? "", /full 100-foot width/);
-  assert.equal((bar?.dimensions as { depthFt?: number })?.depthFt, 45);
+  assert.match(bar?.description ?? "", /94 × 48 ft/);
+  assert.equal((bar?.dimensions as { depthFt?: number })?.depthFt, 48);
   assert.equal((bar?.eventCapacity as { standing?: number })?.standing, 250);
   const eventCapacity = getSummary().house.eventCapacity as { inStoryClubFloorSafetyLimit: number; plannedWholeHouseGuestLimit: number };
   assert.equal(eventCapacity.inStoryClubFloorSafetyLimit, 400);
