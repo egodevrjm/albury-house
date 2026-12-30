@@ -41,6 +41,6 @@ test('The seven Albury levels have one consistent room, washroom and piano regis
    assert.match(Reflect.get(room,'roomControls'),/Albury Acoustics/);
  }
  assert.equal(Reflect.get(publishedRoom('dance-studio')!,'piano').model,'U3');
- assert.equal(Reflect.get(publishedRoom('no-change-given')!,'eventCapacity').party,40);
- assert.equal(Reflect.get(publishedRoom('cinema')!,'eventCapacity').seated,30);
+ assert.equal((Reflect.get(publishedRoom('no-change-given')!,'eventCapacity') as Record<string,number>).party,40);
+ assert.equal((Reflect.get(publishedRoom('cinema')!,'eventCapacity') as Record<string,number>).seated,30);
 });
