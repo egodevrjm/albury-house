@@ -70,8 +70,8 @@ test("Basement photographs describe their frames, and room captions contain no r
       }
     }
   }
-  for(const slug of ["projector-screen","playback-controls"]){
-    const v=roomVisual({room_id:"bar-games-room",detail:"full"}).perspectives.find(p=>p.tour_url?.endsWith("/"+slug));
+  for(const [slug,configuration] of [["projector-screen","projection"],["playback-controls","speakeasy"]] as const){
+    const v=roomVisual({room_id:"bar-games-room",configuration,detail:"full"}).perspectives.find(p=>p.tour_url?.endsWith("/"+slug));
     assert.ok(v,slug);
     assert.equal(v.description,v.visible_details);
     assert.doesNotMatch(v.description,directions);
