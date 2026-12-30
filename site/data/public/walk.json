@@ -560,8 +560,8 @@
         {
           "number": "04",
           "label": [
-            "GUEST SALON",
-            "CONCEALED TELEVISION"
+            "THE SNUG",
+            "BOOKS & GAMES"
           ],
           "x": 890,
           "y": 310,
@@ -605,8 +605,8 @@
         {
           "number": "03",
           "label": [
-            "FORMAL",
-            "DRAWING ROOM"
+            "DRAWING ROOM",
+            "GALLERY"
           ],
           "x": 170,
           "y": 565,
@@ -621,7 +621,7 @@
           "number": "05",
           "label": [
             "MUSIC ROOM",
-            "HOUSE GRAND"
+            "RECORDS & INSTRUMENTS"
           ],
           "x": 510,
           "y": 565,
@@ -635,8 +635,8 @@
         {
           "number": "02",
           "label": [
-            "NEW MAIN STAIR",
-            "ARCHITECTURAL HALL"
+            "GREAT HALL",
+            "MAIN STAIR"
           ],
           "x": 830,
           "y": 565,
@@ -666,8 +666,8 @@
         {
           "number": "01",
           "label": [
-            "ENTRANCE &",
-            "RECEPTION HALL"
+            "GREAT HALL",
+            "ENTRANCE"
           ],
           "x": 830,
           "y": 765,

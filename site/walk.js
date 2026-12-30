@@ -96,7 +96,7 @@
     const photo=room.views[photoIndex];
     $('photo-error').hidden=true;
     const img=$('walk-photo');
-    img.src=window.ALBURY_ROOM_IMAGE_URL(photo);img.alt=photo.title || room.name;
+    img.src=window.ALBURY_ROOM_IMAGE_URL(photo);img.alt=photo.description || photo.title || room.name;
     $('photo-count').textContent=`${photoIndex+1} / ${room.views.length}`;
     $('photo-description').textContent=photo.description || '';
     $('photo-prev').disabled=room.views.length<2;$('photo-next').disabled=room.views.length<2;
@@ -154,7 +154,7 @@
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
       'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Each of its nine suites has a desk and private shower room. Hazel, Rowan and Willow have super kings that split into twins. Up to 12 guests can have separate beds, or 18 can share. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
     };
-    const description=(sid==='third-floor' && room.views[0].roomDescription) || (sid==='cedars' && room.views[0].roomDescription) || room.views[0].description || '';
+    const description=(sid==='raised-ground' && room.views[0].roomDescription) || (sid==='third-floor' && room.views[0].roomDescription) || (sid==='cedars' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);

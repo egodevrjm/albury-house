@@ -654,13 +654,33 @@
     "section": "The house from the lawn",
     "access": "private",
     "view": "The house from the lawn",
-    "visible_details": "Looking south, four tall studio windows rise above the left end of the canopy. To the right, four shorter windows have a row of guest windows above. On the terrace the bar and dining table are on the left and the sofas on the right.",
-    "room_note": "The terrace extends 30 feet from the house. Beneath the retractable bronze canopy, the lounge seats twelve to the west and the dining table seats fourteen to the east, beside the bar. A clear central route leads down three shallow steps to the grass.",
+    "visible_details": "Four tall studio windows rise over the dining end of the canopy on the left. In the middle, a cream pendant hangs above the breakfast table. The back of the straight olive banquette stops short of the door on the left. The Garden Room opens behind the terrace sofas on the right.",
+    "room_note": "A bronze canopy shelters the 100 × 30 ft limestone terrace. The Garden Room joins the twelve-seat western lounge. The breakfast bay opens separately onto the same terrace. At the east end the table seats fourteen beside the bar, with direct service from the butler’s pantry. Three shallow steps lead down to the lawn. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "rear-elevation-studio-windows",
     "architectural_master": true,
     "reference_view": "rear",
-    "path": "images/albury/tour-20261219/exterior/031.webp",
+    "path": "images/albury/reception-20261230/rear-elevation-studio-windows.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/rear-terrace/rear-elevation-studio-windows"
+  },
+  {
+    "image_id": "images.albury.exterior.rear-terrace.two-rooms-on-the-terrace",
+    "room_id": "rear-terrace",
+    "room_name": "The rear terrace",
+    "floor_id": "exterior",
+    "floor_name": "Exterior & Garden",
+    "section": "The house from the lawn",
+    "access": "private",
+    "room_note": "A bronze canopy shelters the 100 × 30 ft limestone terrace. The Garden Room joins the twelve-seat western lounge. The breakfast bay opens separately onto the same terrace. At the east end the table seats fourteen beside the bar, with direct service from the butler’s pantry. Three shallow steps lead down to the lawn. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
+    "view_slug": "two-rooms-on-the-terrace",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/rear-terrace/two-rooms-on-the-terrace",
+    "floor_aliases": [
+      "Exterior",
+      "Garden",
+      "Grounds"
+    ],
+    "path": "images/albury/reception-20261230/two-rooms-on-the-terrace.webp",
+    "view": "Two rooms on the terrace",
+    "visible_details": "Seen from beneath the bronze canopy, the entrance to the breakfast bay is on the left of the olive bench. A stone pier separates the bay from the wider Garden Room opening. Pale limestone runs level across both thresholds."
   },
   {
     "image_id": "images.albury.garden.2026.11.25.rear.terrace.lounge.blue.hour",
@@ -676,10 +696,10 @@
     "section": "The house from the lawn",
     "access": "private",
     "view": "Along the terrace at blue hour",
-    "visible_details": "Low timber seats face two candle lanterns and white hydrangeas on the coffee table. The lawn runs along the left of the picture. A line of heaters overhead leads the eye towards the illuminated bar at the far end.",
-    "room_note": "The terrace extends 30 feet from the house. Beneath the retractable bronze canopy, the lounge seats twelve to the west and the dining table seats fourteen to the east, beside the bar. A clear central route leads down three shallow steps to the grass.",
+    "visible_details": "The bronze canopy lights run from the low timber seating towards the dining table and bar. The Garden Room glass reflects the trees. Beyond the stone pier, a cream pendant lights the breakfast bay.",
+    "room_note": "A bronze canopy shelters the 100 × 30 ft limestone terrace. The Garden Room joins the twelve-seat western lounge. The breakfast bay opens separately onto the same terrace. At the east end the table seats fourteen beside the bar, with direct service from the butler’s pantry. Three shallow steps lead down to the lawn. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "rear-terrace-lounge-blue-hour",
-    "path": "images/albury/tour-20261219/exterior/032.webp",
+    "path": "images/albury/reception-20261230/rear-terrace-lounge-blue-hour.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/rear-terrace/rear-terrace-lounge-blue-hour"
   },
   {
@@ -697,7 +717,7 @@
     "access": "private",
     "view": "Dinner at the east end",
     "visible_details": "From the end of the table, the chairs lead towards the bar. Candlelight catches the rims of the wine glasses and the white hydrangeas between the place settings. Beyond the columns on the left the limes are still visible in the evening light.",
-    "room_note": "The terrace extends 30 feet from the house. Beneath the retractable bronze canopy, the lounge seats twelve to the west and the dining table seats fourteen to the east, beside the bar. A clear central route leads down three shallow steps to the grass.",
+    "room_note": "A bronze canopy shelters the 100 × 30 ft limestone terrace. The Garden Room joins the twelve-seat western lounge. The breakfast bay opens separately onto the same terrace. At the east end the table seats fourteen beside the bar, with direct service from the butler’s pantry. Three shallow steps lead down to the lawn. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "east-table-facing-the-bar",
     "path": "images/albury/tour-20261219/exterior/033.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/rear-terrace/east-table-facing-the-bar"
@@ -757,10 +777,10 @@
     "section": "A circuit of the garden",
     "access": "private",
     "view": "From the garden salon",
-    "visible_details": "Two low stone tables sit between a long cushioned sofa and timber armchairs under the trees. Across the grass, the bench is on the left and the bronze on the right. The four tall windows catch the evening sun above the bar.",
+    "visible_details": "Two low stone tables stand between cushioned chairs and the garden sofa. Across the lawn, the studio windows rise over the terrace dining table, with the breakfast bay and open Garden Room to the right.",
     "room_note": "A long sofa and five armchairs seat ten in the north-west corner. Looking back towards the house from here, the east border is on the left.",
     "view_slug": "salon-towards-the-studio",
-    "path": "images/albury/tour-20261219/exterior/036.webp",
+    "path": "images/albury/reception-20261230/salon-towards-the-studio.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/far-garden-salon/salon-towards-the-studio"
   },
   {
@@ -925,12 +945,12 @@
     "section": "The main staircase",
     "access": "house guests",
     "view": "At the foot of the stairs",
-    "visible_details": "The first flight rises beside Kiefer’s ochre and grey painting. A charcoal runner edged in oxblood follows the oak rail. The bronze bench sits to the right under amber and smoked glass. Beyond the stairs, sunlight falls across the parquet of the cross corridor. On its far side, the breakfast arch is straight ahead and the smaller dining room doorway is to the right.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa. The seven-foot-wide cross corridor runs behind the stair and passenger lift, separating the stair hall from the breakfast bay and dining room.",
+    "visible_details": "The oak rail turns up beside Kiefer’s canvas. Amber and smoked glass pendants fall through the galleries above the bronze bench. Two staff members lay out drinks on either side of the breakfast arch.",
+    "room_note": "The main stair hall is the inner part of the Great Hall. The central route stays clear during receptions. Concealed sound, dimmable pendants, picture lights and floor sockets allow for music and temporary service stations. The open stair starts here and rises to the acoustic lobby of Studio Albury. Behind the stair and passenger lift, the cross corridor runs past the breakfast and dining entrances. The enclosed stair beside the lift descends past Tracey Emin’s red neon to Club Alex, then to the spa. There is also a direct spa stair.",
     "view_slug": "02-main-stair-hall",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
-    "path": "images/albury/tour-20261219/raised-ground/116.webp",
+    "path": "images/albury/reception-20261230/02-main-stair-hall.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/new-main-stair-hall/02-main-stair-hall"
   },
   {
@@ -942,12 +962,12 @@
     "section": "The main staircase",
     "access": "house guests",
     "view": "From the first turn",
-    "visible_details": "From the half-landing the charcoal runner falls away to the right. Beyond the amber pendants are the bronze lift doors, the red glow of the Club Alex stair and the open doorway to The Snug. Across the hall, the Steinway is visible through the Music Room doorway. The black front door faces the stairs.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa. The seven-foot-wide cross corridor runs behind the stair and passenger lift, separating the stair hall from the breakfast bay and dining room.",
+    "visible_details": "Looking down towards the street, the olive bench and Nara portrait are to the right of the front door. The Verdier and scholar’s rock are on the left. Through the nearer doors are the navy sofa in The Snug and the leather seating in the Music Room.",
+    "room_note": "The main stair hall is the inner part of the Great Hall. The central route stays clear during receptions. Concealed sound, dimmable pendants, picture lights and floor sockets allow for music and temporary service stations. The open stair starts here and rises to the acoustic lobby of Studio Albury. Behind the stair and passenger lift, the cross corridor runs past the breakfast and dining entrances. The enclosed stair beside the lift descends past Tracey Emin’s red neon to Club Alex, then to the spa. There is also a direct spa stair.",
     "view_slug": "first-turn",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
-    "path": "images/albury/tour-20261219/raised-ground/117.webp",
+    "path": "images/albury/reception-20261230/first-turn.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/new-main-stair-hall/first-turn"
   },
   {
@@ -960,7 +980,7 @@
     "access": "house guests",
     "view": "Looking down through the lights",
     "visible_details": "Thin black uprights follow the curve of each upper landing. Between the hanging glass cylinders, the bronze bench is visible from end to end. Herringbone parquet runs right round it and meets pale stone in the arch beyond.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa. The seven-foot-wide cross corridor runs behind the stair and passenger lift, separating the stair hall from the breakfast bay and dining room.",
+    "room_note": "The main stair hall is the inner part of the Great Hall. The central route stays clear during receptions. Concealed sound, dimmable pendants, picture lights and floor sockets allow for music and temporary service stations. The open stair starts here and rises to the acoustic lobby of Studio Albury. Behind the stair and passenger lift, the cross corridor runs past the breakfast and dining entrances. The enclosed stair beside the lift descends past Tracey Emin’s red neon to Club Alex, then to the spa. There is also a direct spa stair.",
     "view_slug": "15-main-stair-top-down",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
@@ -977,7 +997,7 @@
     "access": "house guests",
     "view": "Down to Club Alex",
     "visible_details": "Inside the enclosed stair, Tracey Emin’s red neon reads ‘You Were Always Coming Home’ above the left handrail. The runner leads down between plaster and dark timber to a small landing. Through the half-open door at the bottom there’s a glimpse of the bar.",
-    "room_note": "The open stairwell ends at raised ground. One flight up leads to the acoustic lobby at Studio Albury. The enclosed stair beside the passenger lift takes you into Club Alex at the red Emin neon. The lobby is one flight down and Albury Spa is two. There is also a direct stair to the spa. The seven-foot-wide cross corridor runs behind the stair and passenger lift, separating the stair hall from the breakfast bay and dining room.",
+    "room_note": "The main stair hall is the inner part of the Great Hall. The central route stays clear during receptions. Concealed sound, dimmable pendants, picture lights and floor sockets allow for music and temporary service stations. The open stair starts here and rises to the acoustic lobby of Studio Albury. Behind the stair and passenger lift, the cross corridor runs past the breakfast and dining entrances. The enclosed stair beside the lift descends past Tracey Emin’s red neon to Club Alex, then to the spa. There is also a direct spa stair.",
     "view_slug": "club-alex-descent",
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
@@ -987,47 +1007,74 @@
   {
     "image_id": "images.albury.raised.ground.entrance.reception.hall.01.entrance.hall",
     "room_id": "entrance-reception-hall",
-    "room_name": "Entrance hall",
+    "room_name": "Great Hall · Entrance Hall",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "The main staircase",
     "access": "house guests",
     "view": "From the front door",
-    "visible_details": "On the left, a portrait by Yoshitomo Nara hangs above an olive bench. Opposite, a Qing scholar’s rock stands on a pale console beneath Fabienne Verdier’s black brushstroke. The Music Room and The Snug open off the hall before the stairs. Across the sunlit cross corridor, an arch frames the breakfast table.",
-    "room_note": "From Upper Phillimore Gardens the Music Room is on the left and The Snug on the right. A seven-foot-wide cross corridor runs behind the main staircase. Across it, the arch leads to the breakfast bay and the smaller opening to its right leads to the dining room. Turn left along the corridor for the Music Room, Garden Room and drawing room, or right for the guest cloakroom.",
+    "visible_details": "The first painting on the left is Yoshitomo Nara’s Sleepless Nights, above the olive velvet bench. Opposite, Fabienne Verdier’s Black Brush Gesture on Raw Canvas hangs over the pale console and Qing scholar’s rock. The Music Room opens on the left and The Snug on the right. Across the cross corridor, the arch frames the breakfast table.",
+    "room_note": "The first thing on the left as you enter is Yoshitomo Nara’s Sleepless Nights above the olive velvet bench. Directly opposite, Fabienne Verdier’s Black Brush Gesture on Raw Canvas hangs above the Qing scholar’s rock on a pale console. The Great Hall is the main reception space for parties. The entrance hall, stair hall and seven-foot cross corridor form one continuous space. From the front door the Music Room is on the left and The Snug on the right. Beyond the stair, the arch frames the breakfast bay, with the dining room opening just to its right. Turn west for the Drawing Room and Garden Room, east for the guest cloakroom. Two long consoles take welcome drinks and canapés. Loose chairs and small tables move to the sides for arrivals. Flowers come from the flower room. The two halls share one party allowance of about 45 people.",
     "view_slug": "01-entrance-hall",
-    "path": "images/albury/tour-20261219/raised-ground/120.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/01-entrance-hall"
+    "path": "images/albury/reception-20261230/01-entrance-hall.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/01-entrance-hall",
+    "room_aliases": [
+      "Entrance hall"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.entrance.reception.hall.reception.from.gallery",
     "room_id": "entrance-reception-hall",
-    "room_name": "Entrance hall",
+    "room_name": "Great Hall · Entrance Hall",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "The main staircase",
     "access": "house guests",
     "view": "Looking back to the street",
-    "visible_details": "Looking south from the breakfast bay, the cross corridor runs across the foreground. The bronze lift, red-lit stair and guest salon are on the left. The underside of the main staircase and the Music Room are on the right. Beyond the bronze bench, glazed sidelights frame the black front door.",
-    "room_note": "From Upper Phillimore Gardens the Music Room is on the left and The Snug on the right. A seven-foot-wide cross corridor runs behind the main staircase. Across it, the arch leads to the breakfast bay and the smaller opening to its right leads to the dining room. Turn left along the corridor for the Music Room, Garden Room and drawing room, or right for the guest cloakroom.",
+    "visible_details": "From between the two drinks consoles the bronze bench stands to the left of the stair. The black front door is framed by glass. Looking this way, Sleepless Nights hangs on the right and the Verdier on the left. The camera is in the cross corridor behind the stair.",
+    "room_note": "The first thing on the left as you enter is Yoshitomo Nara’s Sleepless Nights above the olive velvet bench. Directly opposite, Fabienne Verdier’s Black Brush Gesture on Raw Canvas hangs above the Qing scholar’s rock on a pale console. The Great Hall is the main reception space for parties. The entrance hall, stair hall and seven-foot cross corridor form one continuous space. From the front door the Music Room is on the left and The Snug on the right. Beyond the stair, the arch frames the breakfast bay, with the dining room opening just to its right. Turn west for the Drawing Room and Garden Room, east for the guest cloakroom. Two long consoles take welcome drinks and canapés. Loose chairs and small tables move to the sides for arrivals. Flowers come from the flower room. The two halls share one party allowance of about 45 people.",
     "view_slug": "reception-from-gallery",
-    "path": "images/albury/tour-20261219/raised-ground/121.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/reception-from-gallery"
+    "path": "images/albury/reception-20261230/reception-from-gallery.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/reception-from-gallery",
+    "room_aliases": [
+      "Entrance hall"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.entrance.reception.hall.cross.corridor",
     "room_id": "entrance-reception-hall",
-    "room_name": "Entrance hall",
+    "room_name": "Great Hall · Entrance Hall",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "The main staircase",
     "access": "house guests",
     "view": "Looking west along the cross corridor",
     "visible_details": "Looking west along the cross corridor, the stair hall opens on the left with the bronze bench and Kiefer painting in view. On the right the breakfast arch frames an olive chair. Further west the Music Room opens on the left and the Garden Room on the right. Two rows of ceiling lights follow the herringbone floor towards a rust and black abstract painting.",
-    "room_note": "From Upper Phillimore Gardens the Music Room is on the left and The Snug on the right. A seven-foot-wide cross corridor runs behind the main staircase. Across it, the arch leads to the breakfast bay and the smaller opening to its right leads to the dining room. Turn left along the corridor for the Music Room, Garden Room and drawing room, or right for the guest cloakroom.",
+    "room_note": "The first thing on the left as you enter is Yoshitomo Nara’s Sleepless Nights above the olive velvet bench. Directly opposite, Fabienne Verdier’s Black Brush Gesture on Raw Canvas hangs above the Qing scholar’s rock on a pale console. The Great Hall is the main reception space for parties. The entrance hall, stair hall and seven-foot cross corridor form one continuous space. From the front door the Music Room is on the left and The Snug on the right. Beyond the stair, the arch frames the breakfast bay, with the dining room opening just to its right. Turn west for the Drawing Room and Garden Room, east for the guest cloakroom. Two long consoles take welcome drinks and canapés. Loose chairs and small tables move to the sides for arrivals. Flowers come from the flower room. The two halls share one party allowance of about 45 people.",
     "view_slug": "cross-corridor",
     "path": "images/albury/tour-20261219/raised-ground/cross-corridor.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/cross-corridor"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/cross-corridor",
+    "room_aliases": [
+      "Entrance hall"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.entrance-reception-hall.a-party-in-the-great-hall",
+    "room_id": "entrance-reception-hall",
+    "room_name": "Great Hall · Entrance Hall",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "The main staircase",
+    "access": "house guests",
+    "room_note": "The first thing on the left as you enter is Yoshitomo Nara’s Sleepless Nights above the olive velvet bench. Directly opposite, Fabienne Verdier’s Black Brush Gesture on Raw Canvas hangs above the Qing scholar’s rock on a pale console. The Great Hall is the main reception space for parties. The entrance hall, stair hall and seven-foot cross corridor form one continuous space. From the front door the Music Room is on the left and The Snug on the right. Beyond the stair, the arch frames the breakfast bay, with the dining room opening just to its right. Turn west for the Drawing Room and Garden Room, east for the guest cloakroom. Two long consoles take welcome drinks and canapés. Loose chairs and small tables move to the sides for arrivals. Flowers come from the flower room. The two halls share one party allowance of about 45 people.",
+    "view_slug": "a-party-in-the-great-hall",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/entrance-reception-hall/a-party-in-the-great-hall",
+    "path": "images/albury/reception-20261230/a-party-in-the-great-hall.webp",
+    "view": "A party in the Great Hall",
+    "visible_details": "Guests cross the parquet between the Music Room and the red-lit stair to Club Alex. A tray passes the bronze bench. Behind the gathering, the two flower arrangements stand either side of the breakfast arch. The cross corridor remains open behind the stair.",
+    "room_aliases": [
+      "Entrance hall"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.passenger.lift.threshold.passenger.lift.cabin",
@@ -1045,6 +1092,21 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/passenger-lift-threshold/passenger-lift-cabin"
   },
   {
+    "image_id": "images.albury.raised-ground.music-room.record-wall",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
+    "view_slug": "record-wall",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/record-wall",
+    "path": "images/albury/reception-20261230/record-wall.webp",
+    "view": "The record wall",
+    "visible_details": "Two leather sofas, striped chairs and blue stools gather round the red lacquer table. A guitar stands within reach of a chair. Beyond them, the turntable and amplifier sit beneath rows of records beside the open instrument cupboard."
+  },
+  {
     "image_id": "images.albury.raised.ground.music.room.05.music.room.house.grand",
     "room_id": "music-room",
     "room_name": "Music Room",
@@ -1052,13 +1114,13 @@
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
-    "view": "The piano in the bay",
-    "visible_details": "The raised lid of the restored 1930s Steinway cuts across the tall street windows. Two guitars flank a cello by the fireplace. The blue sofa and rust armchairs face each other across a glass table.",
-    "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
+    "view": "Towards the street bay",
+    "visible_details": "Striped armchairs and worn leather sofas face a red lacquer table. In the bay, two guitars flank a cello beside the piano. Sean Scully’s red and black painting hangs beside the records and Joan Miró’s canvas above the fireplace.",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
     "view_slug": "05-music-room-house-grand",
     "piano": "Restored 1930s Steinway from No. 30",
     "recital_capacity_approx": 30,
-    "path": "images/albury/tour-20261219/raised-ground/123.webp",
+    "path": "images/albury/reception-20261230/05-music-room-house-grand.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/05-music-room-house-grand"
   },
   {
@@ -1070,13 +1132,43 @@
     "section": "Off the hall",
     "access": "house guests",
     "view": "From the keyboard",
-    "visible_details": "At the edge of the keyboard the view turns to the walnut shelves. A line of light picks out the record sleeves. A small globe lamp stands beside the turntable, just below Sean Scully’s red and black painting.",
-    "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
+    "visible_details": "Across the keys, two lamps light a turntable and silver amplifier beneath rows of records. The open instrument cupboard is at the far end of the walnut wall.",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
     "view_slug": "from-the-keyboard",
     "piano": "Restored 1930s Steinway from No. 30",
     "recital_capacity_approx": 30,
-    "path": "images/albury/tour-20261219/raised-ground/124.webp",
+    "path": "images/albury/reception-20261230/from-the-keyboard.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/from-the-keyboard"
+  },
+  {
+    "image_id": "images.albury.raised-ground.music-room.instrument-cupboard",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
+    "view_slug": "instrument-cupboard",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/instrument-cupboard",
+    "path": "images/albury/reception-20261230/instrument-cupboard.webp",
+    "view": "The instrument cupboard",
+    "visible_details": "An electric guitar, two acoustic guitars and a cello hang in fitted bays beside the record shelves. Cases lie above them. A shallow drawer stands open with accessories sorted into compartments."
+  },
+  {
+    "image_id": "images.albury.raised-ground.music-room.playing-together",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
+    "view_slug": "playing-together",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/playing-together",
+    "path": "images/albury/reception-20261230/playing-together.webp",
+    "view": "Playing together",
+    "visible_details": "Five friends sit round the lacquer table. One plays an acoustic guitar while another looks through records on the rug. The instrument cupboard is open at the far end of the shelves."
   },
   {
     "image_id": "images.albury.raised.ground.music.room.20.music.room.after.dinner",
@@ -1087,12 +1179,12 @@
     "section": "Off the hall",
     "access": "house guests",
     "view": "The open score at night",
-    "visible_details": "The windows have gone dark. An open score catches the light above the keys. The lamp on the record shelf is still on, and a tray of glasses sits between the sofa and the two chairs.",
-    "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
+    "visible_details": "A pencil rests on the open pages beside a mug and a record half out of its sleeve. The lamps over the turntable pick out the worn edges of the red lacquer table.",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
     "view_slug": "20-music-room-after-dinner",
     "piano": "Restored 1930s Steinway from No. 30",
     "recital_capacity_approx": 30,
-    "path": "images/albury/tour-20261219/raised-ground/125.webp",
+    "path": "images/albury/reception-20261230/20-music-room-after-dinner.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/20-music-room-after-dinner"
   },
   {
@@ -1104,73 +1196,157 @@
     "section": "Off the hall",
     "access": "house guests",
     "view": "Recital seating",
-    "visible_details": "Two blocks of bentwood chairs face the open Steinway. The aisle between them leads straight to the piano bench. The cello and guitars have stayed in the bay, with a score open on the piano.",
-    "room_note": "Steinway restored the 1930s grand from the old No. 30 for this room. About thirty people can sit here for a recital. The 1910 Bechstein is upstairs in Studio Albury.",
+    "visible_details": "Two blocks of bentwood chairs leave a central aisle to the piano in the bay. The lid is raised. Between the windows and the hearth stand a cello and two guitars.",
+    "room_note": "A sitting room for playing music together, with the easy arrangement of Studio Albury’s Rec Room. Deep sofas, striped chairs, stools and a patterned rug gather round a low lacquer table. There is a table for scores or supper, a drinks cupboard and a grand piano in the bay. The walnut shelves hold sheet music, songbooks and 1,100 records beside the turntable and dedicated Albury Acoustics system. Concealed lines run to Studio Albury. The climate-controlled instrument cupboard opens for anyone who wants to play. Loose seats pull up for a group or move aside for about thirty recital chairs. In ordinary conversation it is simply the piano.",
     "view_slug": "music-room-closer-perspective",
     "piano": "Restored 1930s Steinway from No. 30",
     "recital_capacity_approx": 30,
-    "path": "images/albury/tour-20261219/raised-ground/126.webp",
+    "path": "images/albury/reception-20261230/music-room-closer-perspective.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/music-room-closer-perspective"
   },
   {
     "image_id": "images.albury.raised.ground.formal.drawing.room.09.formal.drawing.room",
     "room_id": "formal-drawing-room",
-    "room_name": "Drawing room",
+    "room_name": "Drawing Room",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
-    "view": "Between the two sofas",
-    "visible_details": "An aubergine sofa curves round a low red table. Over the marble fireplace on the left are Robert Motherwell’s two dark forms. Wifredo Lam’s figures hang nearer the windows. Across the room, a white line twists through the greens of the Cecily Brown.",
-    "room_note": "The drawing room occupies the western end of the street frontage. Its doors open into the hall.",
+    "view": "The gallery wall",
+    "visible_details": "The open walnut cocktail bar stands beside the windows. Cecily Brown’s green and blue canvas hangs above the record player. A pair of smaller pictures hangs from the rail to its right. The two sofas curve round a glossy red table.",
+    "room_note": "The Drawing Room occupies the west end of the street front. The high doors open to the hall. The mood is Capri, 1969. A curved aubergine sofa and a green sofa face a low lacquer table, with smaller seats in the windows and a six-place card table. Bookmatched doors reveal a cocktail bar with antique mirror, stone counter, sink, ice, cold drawers and glassware. A turntable, a selection from the house records and concealed speakers serve the room. Loose furniture moves back for dancing. The room doubles as a gallery, with picture rails, adjustable lighting and space for a temporary hang selected by Lena Carr.",
     "view_slug": "09-formal-drawing-room",
-    "path": "images/albury/tour-20261219/raised-ground/127.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/09-formal-drawing-room"
+    "path": "images/albury/reception-20261230/09-formal-drawing-room.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/09-formal-drawing-room",
+    "room_aliases": [
+      "Drawing room"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.formal.drawing.room.formal.drawing.room.closer.perspective",
     "room_id": "formal-drawing-room",
-    "room_name": "Drawing room",
+    "room_name": "Drawing Room",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
     "view": "From the windows",
-    "visible_details": "The open panelled doors give a view across the hall. The green sofa is on the left from here, the fireplace on the right. A large wood-fired jar stands on a black plinth just inside the doors.",
-    "room_note": "The drawing room occupies the western end of the street frontage. Its doors open into the hall.",
+    "visible_details": "Looking towards the open hall doors, the Cecily Brown and turntable are on the left. Robert Motherwell’s two dark forms hang above the marble fireplace on the right, with Wifredo Lam’s figures nearer the windows. The olive sofa faces the aubergine one across the red table.",
+    "room_note": "The Drawing Room occupies the west end of the street front. The high doors open to the hall. The mood is Capri, 1969. A curved aubergine sofa and a green sofa face a low lacquer table, with smaller seats in the windows and a six-place card table. Bookmatched doors reveal a cocktail bar with antique mirror, stone counter, sink, ice, cold drawers and glassware. A turntable, a selection from the house records and concealed speakers serve the room. Loose furniture moves back for dancing. The room doubles as a gallery, with picture rails, adjustable lighting and space for a temporary hang selected by Lena Carr.",
     "view_slug": "formal-drawing-room-closer-perspective",
-    "path": "images/albury/tour-20261219/raised-ground/128.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/formal-drawing-room-closer-perspective"
+    "path": "images/albury/reception-20261230/formal-drawing-room-closer-perspective.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/formal-drawing-room-closer-perspective",
+    "room_aliases": [
+      "Drawing room"
+    ]
   },
   {
-    "image_id": "images.albury.raised.ground.guest.salon.media.room.09a.guest.salon.media.room",
-    "room_id": "guest-salon-media-room",
-    "room_name": "Guest salon",
+    "image_id": "images.albury.raised-ground.formal-drawing-room.cocktail-bar-open",
+    "room_id": "formal-drawing-room",
+    "room_name": "Drawing Room",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
-    "view": "Screen revealed",
-    "visible_details": "A mountain lake fills the screen above the dark recess in the timber wall. The navy corner sofa and square leather ottoman face it across a patterned rug.",
-    "room_note": "The salon is on the street side, east of the stair hall. The television disappears behind the timber panels.",
-    "view_slug": "09a-guest-salon-media-room",
-    "path": "images/albury/tour-20261219/raised-ground/129.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/09a-guest-salon-media-room"
+    "room_note": "The Drawing Room occupies the west end of the street front. The high doors open to the hall. The mood is Capri, 1969. A curved aubergine sofa and a green sofa face a low lacquer table, with smaller seats in the windows and a six-place card table. Bookmatched doors reveal a cocktail bar with antique mirror, stone counter, sink, ice, cold drawers and glassware. A turntable, a selection from the house records and concealed speakers serve the room. Loose furniture moves back for dancing. The room doubles as a gallery, with picture rails, adjustable lighting and space for a temporary hang selected by Lena Carr.",
+    "view_slug": "cocktail-bar-open",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/cocktail-bar-open",
+    "path": "images/albury/reception-20261230/cocktail-bar-open.webp",
+    "view": "The cocktail bar",
+    "visible_details": "The open walnut cabinet reveals an aged mirror and two glass shelves of stemware. A coupe, a lemon and an ice bucket sit beside the brass tap. A chilled compartment opens below the stone counter.",
+    "room_aliases": [
+      "Drawing room"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.formal-drawing-room.a-private-view",
+    "room_id": "formal-drawing-room",
+    "room_name": "Drawing Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "The Drawing Room occupies the west end of the street front. The high doors open to the hall. The mood is Capri, 1969. A curved aubergine sofa and a green sofa face a low lacquer table, with smaller seats in the windows and a six-place card table. Bookmatched doors reveal a cocktail bar with antique mirror, stone counter, sink, ice, cold drawers and glassware. A turntable, a selection from the house records and concealed speakers serve the room. Loose furniture moves back for dancing. The room doubles as a gallery, with picture rails, adjustable lighting and space for a temporary hang selected by Lena Carr.",
+    "view_slug": "a-private-view",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/formal-drawing-room/a-private-view",
+    "path": "images/albury/reception-20261230/a-private-view.webp",
+    "view": "A private view after dark",
+    "visible_details": "Two guests dance on the parquet while others gather at the open bar and examine the smaller pictures beside the Cecily Brown. The red table and sofas have been moved to the edges.",
+    "room_aliases": [
+      "Drawing room"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.guest.salon.media.room.screen.concealed",
     "room_id": "guest-salon-media-room",
-    "room_name": "Guest salon",
+    "room_name": "The Snug",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Off the hall",
     "access": "house guests",
     "view": "Screen concealed",
-    "visible_details": "The panels have closed over the screen. A strip of books remains visible below them. The lamp and the blue and ochre painting mark the corner beside the window.",
-    "room_note": "The salon is on the street side, east of the stair hall. The television disappears behind the timber panels.",
+    "visible_details": "Walnut panels close over the television above the fireplace. A tan leather ottoman sits inside the corner of the navy sofa, with the games table and open cupboard beyond. Ines Carvalho’s painting hangs beside the window.",
+    "room_note": "The Snug is on the right as you come in, east of the stair hall. The deep corner sofa seats eight to ten. Two reading chairs, a window seat, cushions, throws and an ottoman surround a low table. A round games table extends from six to eight. A full-height games cupboard and a wall of open bookshelves are within reach. There are trays, charging points, a snack cupboard and a small fridge. The television and consoles disappear behind timber panels. The Hangout upstairs is the usual shared television room.",
     "view_slug": "screen-concealed",
-    "path": "images/albury/tour-20261219/raised-ground/130.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/screen-concealed"
+    "path": "images/albury/reception-20261230/screen-concealed.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/screen-concealed",
+    "room_aliases": [
+      "Guest salon"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.guest-salon-media-room.games-cupboard",
+    "room_id": "guest-salon-media-room",
+    "room_name": "The Snug",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "The Snug is on the right as you come in, east of the stair hall. The deep corner sofa seats eight to ten. Two reading chairs, a window seat, cushions, throws and an ottoman surround a low table. A round games table extends from six to eight. A full-height games cupboard and a wall of open bookshelves are within reach. There are trays, charging points, a snack cupboard and a small fridge. The television and consoles disappear behind timber panels. The Hangout upstairs is the usual shared television room.",
+    "view_slug": "games-cupboard",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/games-cupboard",
+    "path": "images/albury/reception-20261230/games-cupboard.webp",
+    "view": "The games cupboard",
+    "visible_details": "An open drawer holds playing cards, dominoes and chess pieces. Backgammon is out on the round table and the television is hidden behind walnut doors.",
+    "room_aliases": [
+      "Guest salon"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.guest-salon-media-room.by-the-window",
+    "room_id": "guest-salon-media-room",
+    "room_name": "The Snug",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "The Snug is on the right as you come in, east of the stair hall. The deep corner sofa seats eight to ten. Two reading chairs, a window seat, cushions, throws and an ottoman surround a low table. A round games table extends from six to eight. A full-height games cupboard and a wall of open bookshelves are within reach. There are trays, charging points, a snack cupboard and a small fridge. The television and consoles disappear behind timber panels. The Hangout upstairs is the usual shared television room.",
+    "view_slug": "by-the-window",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/by-the-window",
+    "path": "images/albury/reception-20261230/by-the-window.webp",
+    "view": "By the window",
+    "visible_details": "A navy wing chair stands beside the window seat. A small open cupboard under the cushion holds snacks. The corner of the navy sofa faces the wall of books.",
+    "room_aliases": [
+      "Guest salon"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised.ground.guest.salon.media.room.09a.guest.salon.media.room",
+    "room_id": "guest-salon-media-room",
+    "room_name": "The Snug",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "view": "Screen revealed",
+    "visible_details": "A mountain lake fills the screen above the black fireplace. Books and boxed games line the walnut wall. Backgammon is set out on the round table beside the navy sofa.",
+    "room_note": "The Snug is on the right as you come in, east of the stair hall. The deep corner sofa seats eight to ten. Two reading chairs, a window seat, cushions, throws and an ottoman surround a low table. A round games table extends from six to eight. A full-height games cupboard and a wall of open bookshelves are within reach. There are trays, charging points, a snack cupboard and a small fridge. The television and consoles disappear behind timber panels. The Hangout upstairs is the usual shared television room.",
+    "view_slug": "09a-guest-salon-media-room",
+    "path": "images/albury/reception-20261230/09a-guest-salon-media-room.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-salon-media-room/09a-guest-salon-media-room",
+    "room_aliases": [
+      "Guest salon"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.guest.cloakroom.powder.rooms.09.guest.cloakroom.powder",
@@ -1182,7 +1358,7 @@
     "access": "house guests",
     "view": "The coat room",
     "visible_details": "A line of wooden hangers runs above a dark upholstered bench. Two doorways beyond the umbrellas open into separate red-walled WCs with lit mirrors and stone basins.",
-    "room_note": "The coat room and two guest WCs sit between the salon and dining room.",
+    "room_note": "The coat room and two guest WCs, one accessible, sit between The Snug and dining room, east along the cross corridor.",
     "view_slug": "09-guest-cloakroom-powder",
     "path": "images/albury/tour-20261219/raised-ground/131.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-cloakroom-powder-rooms/09-guest-cloakroom-powder"
@@ -1197,7 +1373,7 @@
     "access": "house guests",
     "view": "The accessible WC",
     "visible_details": "The wider doorway opens onto a clear stretch of pale floor. There’s space beneath the wall-mounted basin, with a folding support rail beside the WC and a red cord reaching almost to the floor.",
-    "room_note": "The coat room and two guest WCs sit between the salon and dining room.",
+    "room_note": "The coat room and two guest WCs, one accessible, sit between The Snug and dining room, east along the cross corridor.",
     "view_slug": "accessible-wc",
     "path": "images/albury/tour-20261219/raised-ground/132.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/guest-cloakroom-powder-rooms/accessible-wc"
@@ -1205,152 +1381,236 @@
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.05.breakfast.bay",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Breakfast by the garden",
-    "visible_details": "An oval table and eight olive chairs sit under a single shaded light by the black-framed garden doors. A broad strip of stone floor separates the chairs from the working end of the kitchen.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "visible_details": "A slim, straight olive banquette sits against the fixed glazing. Six loose chairs surround the oval oak table, four along the near side and one at each end. The route to the terrace is clear on the right.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "05-breakfast-bay",
-    "path": "images/albury/tour-20261219/raised-ground/133.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/05-breakfast-bay"
+    "path": "images/albury/reception-20261230/05-breakfast-bay.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/05-breakfast-bay",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.principal-kitchen-breakfast-room.summer-breakfast",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Main Kitchen and Breakfast Bay",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
+    "view_slug": "summer-breakfast",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/summer-breakfast",
+    "path": "images/albury/reception-20261230/summer-breakfast.webp",
+    "view": "A summer breakfast",
+    "visible_details": "Two jars of house preserves with dark printed labels and gold lettering stand beside torn bread and sliced peaches. The straight banquette stops before the open door to the terrace.",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.06.kitchen.breakfast.room",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "The length of the kitchen",
-    "visible_details": "The stone island runs towards the garden beneath three black pendants. To the left, a long run of green cupboards takes in the range and tall ovens. Both sides of the island are clear of stools.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "visible_details": "Three black pendants run the length of the stone island. The range, ovens and fridge are on the left, with the dresser on the right. A cream dome hangs above the oval breakfast table at the garden end.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "06-kitchen-breakfast-room",
-    "path": "images/albury/tour-20261219/raised-ground/134.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-kitchen-breakfast-room"
-  },
-  {
-    "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.18.kitchen.breakfast.in.use",
-    "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
-    "floor_id": "raised-ground",
-    "floor_name": "Raised Ground",
-    "section": "Kitchen, dining and garden",
-    "access": "house guests",
-    "view": "Two at work",
-    "visible_details": "Rafael Bellocq works at the range on the left while Tolly Venn preps vegetables on the other side of the island. The breakfast table is visible in the daylight beyond them.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
-    "view_slug": "18-kitchen-breakfast-in-use",
-    "path": "images/albury/tour-20261219/raised-ground/135.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/18-kitchen-breakfast-in-use"
-  },
-  {
-    "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.morning.prep",
-    "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
-    "floor_id": "raised-ground",
-    "floor_name": "Raised Ground",
-    "section": "Kitchen, dining and garden",
-    "access": "house guests",
-    "view": "Morning prep",
-    "visible_details": "Rafael trims beans at the near end of the island. Tolly has two pans on the range. Behind them, one person is at the tall cupboards and another works at the back counter.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
-    "view_slug": "morning-prep",
-    "path": "images/albury/tour-20261219/raised-ground/136.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep"
+    "path": "images/albury/reception-20261230/06-kitchen-breakfast-room.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-kitchen-breakfast-room",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.01.reverse.overview",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "From the breakfast end",
     "visible_details": "The island’s solid stone end fills the middle of the frame. A tap rises just above it. From this direction the ovens are on the right, opposite two lit shelves of crockery.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "01-reverse-overview",
     "path": "images/albury/tour-20261219/raised-ground/137.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/01-reverse-overview"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/01-reverse-overview",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.18.kitchen.breakfast.in.use",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Main Kitchen and Breakfast Bay",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "view": "Two at work",
+    "visible_details": "Rafael Bellocq works at the range on the left while Tolly Venn prepares vegetables at the island. The low olive banquette ends just before the garden door.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
+    "view_slug": "18-kitchen-breakfast-in-use",
+    "path": "images/albury/reception-20261230/18-kitchen-breakfast-in-use.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/18-kitchen-breakfast-in-use",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.morning.prep",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Main Kitchen and Breakfast Bay",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "view": "Morning prep",
+    "visible_details": "Rafael Bellocq trims beans at the island while Tolly Venn tends the pans. Dean Wilkes puts lemons away at the fridge and Bethan Pritchard halves fruit at the end of the worktop. The breakfast table sits under the cream pendant.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
+    "view_slug": "morning-prep",
+    "path": "images/albury/reception-20261230/morning-prep.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.principal-kitchen-breakfast-room.pastry-bench",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Main Kitchen and Breakfast Bay",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
+    "view_slug": "pastry-bench",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/pastry-bench",
+    "path": "images/albury/reception-20261230/pastry-bench.webp",
+    "view": "Bethan’s pastry bench",
+    "visible_details": "Dough, a scraper and two trays of rolls sit beside the mixer on the marble bench. More rolls are proving behind the glass below. The fridge and bank of ovens are to the left.",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
+  },
+  {
+    "image_id": "images.albury.raised-ground.principal-kitchen-breakfast-room.dinner-for-thirty",
+    "room_id": "principal-kitchen-breakfast-room",
+    "room_name": "Main Kitchen and Breakfast Bay",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
+    "view_slug": "dinner-for-thirty",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/dinner-for-thirty",
+    "path": "images/albury/reception-20261230/dinner-for-thirty.webp",
+    "view": "Dinner for thirty",
+    "visible_details": "Rafael spoons sauce onto a line of plates at the island. Tolly works at the range while two colleagues pass a tray near the ovens. The dishes are leaving the kitchen in batches.",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.principal.kitchen.stocked.pantry",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Inside the dry pantry",
     "visible_details": "Jars, tins and wicker baskets line both sides of a narrow aisle. Open boxes sit on the stone counter to the right. A glazed drinks fridge fits below the cupboard at the end.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "principal-kitchen-stocked-pantry",
     "path": "images/albury/tour-20261219/raised-ground/138.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/principal-kitchen-stocked-pantry"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/principal-kitchen-stocked-pantry",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.02.cooking.wall.close.up",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "The cooking wall",
     "visible_details": "A black range with brass controls sits under a broad dark hood. Light falls across the stone splashback, the pot filler and the boards propped on the left.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "02-cooking-wall-close-up",
     "path": "images/albury/tour-20261219/raised-ground/139.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/02-cooking-wall-close-up"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/02-cooking-wall-close-up",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.03.island.working.storage",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Inside the island",
     "visible_details": "A shallow tool drawer and a narrow pull-out filled with jars stand open below a chopping board. Further along the worktop, a brass tap marks the prep sink.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "03-island-working-storage",
     "path": "images/albury/tour-20261219/raised-ground/140.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/03-island-working-storage"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/03-island-working-storage",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.04.appliance.and.prep.zone",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "The bank of ovens",
     "visible_details": "Four black glass oven fronts form a square in the green joinery. Tall refrigeration doors stand beside them. A second lit counter is visible in the recess beyond.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "04-appliance-and-prep-zone",
     "path": "images/albury/tour-20261219/raised-ground/141.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/04-appliance-and-prep-zone"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/04-appliance-and-prep-zone",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.06.rear.prep.and.pass",
     "room_id": "principal-kitchen-breakfast-room",
-    "room_name": "Kitchen and breakfast bay",
+    "room_name": "Main Kitchen and Breakfast Bay",
     "floor_id": "raised-ground",
     "floor_name": "Raised Ground",
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "The prep counter and pass",
     "visible_details": "Under-cupboard lighting runs along a separate stone counter with a small sink, herbs and stacked plates. A dark opening at the left leads towards the service rooms.",
-    "room_note": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+    "room_note": "Through the arch behind the Great Hall stair, the breakfast bay has a slim, straight olive banquette against the fixed garden glazing, six loose chairs and an oval table for ten, twelve at a squeeze. A dresser holds bread, pastries and house preserves beside a guest fridge. At least six feet of clear floor separates the table from Rafael’s working kitchen. The 15 × 5 ft island has five feet clear on all sides and no stools. The main coffee machine is through the door in the butler’s pantry. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together. Rafael Bellocq joined in January 2025 and specified both kitchens. The nine kitchen posts include two porters and two stewards shared with house service. The team can take a late afternoon request for dinner for 20 or 30. The main kitchen handles daily cooking. The B1 event kitchen supports parties. The house team can cover about 50 guests on the day. Standing contracts with Rhubarb Events and Stave cover up to 120 with a day’s notice. Larger parties need at least a week.",
     "view_slug": "06-rear-prep-and-pass",
     "path": "images/albury/tour-20261219/raised-ground/142.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-rear-prep-and-pass"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/06-rear-prep-and-pass",
+    "room_aliases": [
+      "Kitchen and breakfast bay"
+    ]
   },
   {
     "image_id": "images.albury.raised.ground.dining.room.dining.room.summer.daylight",
@@ -1454,10 +1714,10 @@
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Under the Bowling",
-    "visible_details": "Frank Bowling’s poured colour fills the wall behind the olive sofa. Two pale chairs face it across a low table. Through the open black frames, the terrace and lawn are in full daylight.",
-    "room_note": "From the Music Room the route to the garden runs through this sitting room. There’s no television here. The limestone terrace stretches the full hundred feet across the back of the house. From the terrace, follow the right-hand path past the bench and the pleached limes. At the far end of the lawn the path turns east through a yew arch into The Cedars.",
+    "visible_details": "The pinks and greens of Frank Bowling’s canvas run the length of the olive sofa. At the terrace opening, bronze handles, overlapping glass leaves and a recessed track frame the level route to the outdoor chairs.",
+    "room_note": "Across the corridor from the Music Room, the Garden Room opens onto the western terrace lounge. It takes its character from Villa Serena, Alex’s family summer home at Porto Cervo on Sardinia’s Costa Smeralda. The daybed, sofas and shaded table for six to eight work as well for an indoor lunch as for a long summer afternoon. The dresser holds glasses, water, juices and house cordials. Coffee comes from the butler’s pantry. There is no television. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "08-garden-room",
-    "path": "images/albury/tour-20261219/raised-ground/147.webp",
+    "path": "images/albury/reception-20261230/08-garden-room.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/garden-room/08-garden-room"
   },
   {
@@ -1470,7 +1730,7 @@
     "access": "house guests",
     "view": "The garden from the house",
     "visible_details": "From beneath the bronze canopy, a clear strip of limestone runs between the low sofas on the left and the long dining table on the right. Broad steps meet an uninterrupted lawn. Pleached limes line the brick wall to the right. A second seating area sits among the trees at the far left.",
-    "room_note": "From the Music Room the route to the garden runs through this sitting room. There’s no television here. The limestone terrace stretches the full hundred feet across the back of the house. From the terrace, follow the right-hand path past the bench and the pleached limes. At the far end of the lawn the path turns east through a yew arch into The Cedars.",
+    "room_note": "Across the corridor from the Music Room, the Garden Room opens onto the western terrace lounge. It takes its character from Villa Serena, Alex’s family summer home at Porto Cervo on Sardinia’s Costa Smeralda. The daybed, sofas and shaded table for six to eight work as well for an indoor lunch as for a long summer afternoon. The dresser holds glasses, water, juices and house cordials. Coffee comes from the butler’s pantry. There is no television. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "garden-from-the-house",
     "legacySlugs": [
       "along-the-terrace"
@@ -1489,7 +1749,7 @@
     "access": "house guests",
     "view": "Through the yew arch to The Cedars",
     "visible_details": "Two black iron gates stand open inside a high arch of clipped yew. White hydrangeas and purple flowers edge the gravel path. Through the opening, a table and chairs stand on the guest lawn. The brick villa is visible above the hedge to the right.",
-    "room_note": "From the Music Room the route to the garden runs through this sitting room. There’s no television here. The limestone terrace stretches the full hundred feet across the back of the house. From the terrace, follow the right-hand path past the bench and the pleached limes. At the far end of the lawn the path turns east through a yew arch into The Cedars.",
+    "room_note": "Across the corridor from the Music Room, the Garden Room opens onto the western terrace lounge. It takes its character from Villa Serena, Alex’s family summer home at Porto Cervo on Sardinia’s Costa Smeralda. The daybed, sofas and shaded table for six to eight work as well for an indoor lunch as for a long summer afternoon. The dresser holds glasses, water, juices and house cordials. Coffee comes from the butler’s pantry. There is no television. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "yew-arch",
     "source_room_id": "cedars-garden",
     "camera_position": "East path at the far end of Albury’s central lawn, facing into The Cedars",
@@ -1509,11 +1769,26 @@
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Looking in from the terrace",
-    "visible_details": "The black door frames bracket the room. From outside, the Bowling and the olive sofa are on the right and the two pale chairs are on the left. A lit table lamp is just visible past the end of the sofa.",
-    "room_note": "From the Music Room the route to the garden runs through this sitting room. There’s no television here. The limestone terrace stretches the full hundred feet across the back of the house. From the terrace, follow the right-hand path past the bench and the pleached limes. At the far end of the lawn the path turns east through a yew arch into The Cedars.",
+    "visible_details": "Bronze pull handles stand at either end of the opening. From the terrace the olive sofa sits on the right under the Bowling, with the daybed at its far end. An ivory armchair and a woven chair face it across the rug.",
+    "room_note": "Across the corridor from the Music Room, the Garden Room opens onto the western terrace lounge. It takes its character from Villa Serena, Alex’s family summer home at Porto Cervo on Sardinia’s Costa Smeralda. The daybed, sofas and shaded table for six to eight work as well for an indoor lunch as for a long summer afternoon. The dresser holds glasses, water, juices and house cordials. Coffee comes from the butler’s pantry. There is no television. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
     "view_slug": "garden-room-closer-perspective",
-    "path": "images/albury/tour-20261219/raised-ground/150.webp",
+    "path": "images/albury/reception-20261230/garden-room-closer-perspective.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/garden-room/garden-room-closer-perspective"
+  },
+  {
+    "image_id": "images.albury.raised-ground.garden-room.under-the-plaster-arch",
+    "room_id": "garden-room",
+    "room_name": "Garden Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Kitchen, dining and garden",
+    "access": "house guests",
+    "room_note": "Across the corridor from the Music Room, the Garden Room opens onto the western terrace lounge. It takes its character from Villa Serena, Alex’s family summer home at Porto Cervo on Sardinia’s Costa Smeralda. The daybed, sofas and shaded table for six to eight work as well for an indoor lunch as for a long summer afternoon. The dresser holds glasses, water, juices and house cordials. Coffee comes from the butler’s pantry. There is no television. The Garden Room, breakfast bay and terrace were designed together. The Garden Room’s bronze-framed glass doors slide back to both sides. In the breakfast bay the door slides behind the fixed glazing beside the straight banquette. Pale limestone runs level across the flush thresholds, with a slip-resistant finish outside. Heating, lamps and seating make each room complete in winter. In summer the separate Albury Acoustics zones can play together.",
+    "view_slug": "under-the-plaster-arch",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/garden-room/under-the-plaster-arch",
+    "path": "images/albury/reception-20261230/under-the-plaster-arch.webp",
+    "view": "Under the plaster arch",
+    "visible_details": "Rain shines on the terrace beyond the closed bronze-framed glass. Inside, an olive daybed faces a woven chair. Glasses and carafes sit on the oak dresser behind the round lunch table."
   },
   {
     "image_id": "images.albury.raised.ground.butlers.pantry.dining.service.lobby.10.butlers.pantry.service.lobby",
@@ -1524,10 +1799,10 @@
     "section": "Service rooms",
     "access": "staff only",
     "view": "Between kitchen and dining room",
-    "visible_details": "Glasses catch the light on dark shelves over the left counter. White plates stand above the sink on the right. Beyond the open service door the floor changes from dark boards to the dining room rug.",
-    "room_note": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below.",
+    "visible_details": "Glassware stands above the espresso machine on the left. China and the sink are on the right. The clear central aisle leads to the dining room, with the terrace door to the left.",
+    "room_note": "The butler’s pantry connects the kitchen to the dining room through concealed doors. Its own service door opens onto the terrace near the eastern dining table and bar. A fourth connection reaches the service landing and goods lift to the B1 event kitchen. Crispin’s team makes coffee here for the raised ground floor and terrace. The plumbed two-group espresso machine has filtered water, two grinders for regular and decaf, chilled milk, a cup warmer and Pella’s Brera blend. Filter coffee and tea have their own counter. Trays stand on the fitted counters, leaving the full aisle clear for service and for opening the cupboards. There is a glasswasher, dishwasher, ice machine, wine and champagne refrigeration, plate warming and fitted storage for china, glassware, linen, silver and cutlery.",
     "view_slug": "10-butlers-pantry-service-lobby",
-    "path": "images/albury/tour-20261219/raised-ground/151.webp",
+    "path": "images/albury/reception-20261230/10-butlers-pantry-service-lobby.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/10-butlers-pantry-service-lobby"
   },
   {
@@ -1539,11 +1814,41 @@
     "section": "Service rooms",
     "access": "staff only",
     "view": "Glassware at the counter",
-    "visible_details": "A man in a white shirt polishes a glass at the right-hand counter. More glasses wait on a tray and another member of staff is visible through the open door.",
-    "room_note": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below.",
+    "visible_details": "A member of the house team polishes a glass at the right-hand counter. A tray of stemware rests beside him, opposite the coffee machine. The open door frames the dining table.",
+    "room_note": "The butler’s pantry connects the kitchen to the dining room through concealed doors. Its own service door opens onto the terrace near the eastern dining table and bar. A fourth connection reaches the service landing and goods lift to the B1 event kitchen. Crispin’s team makes coffee here for the raised ground floor and terrace. The plumbed two-group espresso machine has filtered water, two grinders for regular and decaf, chilled milk, a cup warmer and Pella’s Brera blend. Filter coffee and tea have their own counter. Trays stand on the fitted counters, leaving the full aisle clear for service and for opening the cupboards. There is a glasswasher, dishwasher, ice machine, wine and champagne refrigeration, plate warming and fitted storage for china, glassware, linen, silver and cutlery.",
     "view_slug": "pantry-service",
-    "path": "images/albury/tour-20261219/raised-ground/152.webp",
+    "path": "images/albury/reception-20261230/pantry-service.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service"
+  },
+  {
+    "image_id": "images.albury.raised-ground.butlers-pantry-dining-service-lobby.coffee-for-the-house",
+    "room_id": "butlers-pantry-dining-service-lobby",
+    "room_name": "Butler’s pantry",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Service rooms",
+    "access": "staff only",
+    "room_note": "The butler’s pantry connects the kitchen to the dining room through concealed doors. Its own service door opens onto the terrace near the eastern dining table and bar. A fourth connection reaches the service landing and goods lift to the B1 event kitchen. Crispin’s team makes coffee here for the raised ground floor and terrace. The plumbed two-group espresso machine has filtered water, two grinders for regular and decaf, chilled milk, a cup warmer and Pella’s Brera blend. Filter coffee and tea have their own counter. Trays stand on the fitted counters, leaving the full aisle clear for service and for opening the cupboards. There is a glasswasher, dishwasher, ice machine, wine and champagne refrigeration, plate warming and fitted storage for china, glassware, linen, silver and cutlery.",
+    "view_slug": "coffee-for-the-house",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/coffee-for-the-house",
+    "path": "images/albury/reception-20261230/coffee-for-the-house.webp",
+    "view": "Coffee for the house",
+    "visible_details": "White cups warm on the two-group espresso machine. Twin grinders and a packet of Pella Brera stand beside it. A demitasse and a glass of water wait on a silver tray."
+  },
+  {
+    "image_id": "images.albury.raised-ground.butlers-pantry-dining-service-lobby.terrace-service-door",
+    "room_id": "butlers-pantry-dining-service-lobby",
+    "room_name": "Butler’s pantry",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Service rooms",
+    "access": "staff only",
+    "room_note": "The butler’s pantry connects the kitchen to the dining room through concealed doors. Its own service door opens onto the terrace near the eastern dining table and bar. A fourth connection reaches the service landing and goods lift to the B1 event kitchen. Crispin’s team makes coffee here for the raised ground floor and terrace. The plumbed two-group espresso machine has filtered water, two grinders for regular and decaf, chilled milk, a cup warmer and Pella’s Brera blend. Filter coffee and tea have their own counter. Trays stand on the fitted counters, leaving the full aisle clear for service and for opening the cupboards. There is a glasswasher, dishwasher, ice machine, wine and champagne refrigeration, plate warming and fitted storage for china, glassware, linen, silver and cutlery.",
+    "view_slug": "terrace-service-door",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/terrace-service-door",
+    "path": "images/albury/reception-20261230/terrace-service-door.webp",
+    "view": "The terrace service door",
+    "visible_details": "From the pantry counter the open service door gives a clear view along the terrace dining table to the bar. The separate doorway on the right leads into the dining room."
   },
   {
     "image_id": "images.albury.raised.ground.boot.room.11.boot.room",

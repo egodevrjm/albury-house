@@ -18,11 +18,16 @@ test('Great Hall and breakfast bay keep the existing footprint and room identifi
  assert.match(room('second-floor-landing').description,/Qureshi/);
  assert.ok(searchPublishedAlbury({query:'Lena Carr'}).total);
 });
-test('Earlier pictures retain their captions and current rooms have separate descriptions',()=>{
+test('Reception photographs match the furniture and art at the front door',()=>{
  const current=roomVisual({room_id:'breakfast bay'});
  assert.match(current.room_note,/banquette/);
  const photo=getImage(current.perspectives[0]!.image_id)!;
- assert.match(String(photo.visible_details),/eight olive chairs/);
+ assert.match(String(photo.visible_details),/straight olive banquette/);
+ assert.match(String(photo.visible_details),/six loose chairs/i);
+ const entrance=room("Great Hall").views[0];
+ assert.match(entrance.description,/left.*Nara.*Sleepless Nights.*Opposite.*Verdier/);
+ assert.match(room("butlers-pantry-dining-service-lobby").description,/aisle clear/);
+ assert.match(room("guest salon").views[0].description,/Walnut panels/);
  assert.match(String(photo.room_note),/banquette/);
  assert.equal(roomVisual({room_id:'guest salon'}).name,'The Snug');
  for(const from of ['butlers pantry','breakfast bay','garden-room']){
