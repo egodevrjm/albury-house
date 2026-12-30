@@ -26,9 +26,10 @@ test("Club guide, tour and stable photograph routes agree",()=>{
  const guide=readFileSync("ALBURY_CLUB.html","utf8");
  const routes=readFileSync("site/house-tour.js","utf8");
  for(const html of [page,guide])for(const name of ["The Prince’s Head","Albury Spa","Iris","Rocco"])assert.ok(html.includes(name));
- for(let offset=0;offset<291;offset+=50){
+ const total=JSON.parse(readFileSync("site/data/public/tour-photographs.json","utf8")).length;
+ for(let offset=0;offset<total;offset+=50){
    const result=searchPublishedImages({tour_only:true,offset,limit:50});
-   assert.equal(result.total,291);
+   assert.equal(result.total,total);
    for(const photo of result.items){
      assert.ok(page.includes(String(photo.path)));
      assert.ok(routes.includes(JSON.stringify(new URL(String(photo.tour_url)).hash.slice(2))));
