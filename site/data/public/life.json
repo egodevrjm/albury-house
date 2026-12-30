@@ -144,6 +144,36 @@
         "status": "register"
       },
       {
+        "id": "life-m17",
+        "code": "M17",
+        "title": "Hammond B-3",
+        "alternateTitle": "Hammond B3",
+        "description": "Vintage tonewheel organ with two keyboards, drawbars, a pedalboard and a bench. It shares a bay in the studio store with the Leslie 122 (M18). The pair can go into the live room or down to The Prince’s Head for a set.",
+        "paired_with": "M18",
+        "section": "Instruments",
+        "setting": "Studio Albury · Technical & Instrument Storage",
+        "page": "ALBURY_MUSIC.html#M17",
+        "floor_id": "music-nobile",
+        "room_id": "technical-instrument-storage",
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/technical-instrument-storage/06-technical-equipment-storage",
+        "status": "register"
+      },
+      {
+        "id": "life-m18",
+        "code": "M18",
+        "title": "Leslie 122",
+        "alternateTitle": "Leslie 122 rotary speaker",
+        "description": "The rotary speaker cabinet for the Hammond B-3 (M17). The player can switch between slow and fast rotation. The cabinet returns to the studio store with the organ after a session.",
+        "paired_with": "M17",
+        "section": "Instruments",
+        "setting": "Studio Albury · Technical & Instrument Storage",
+        "page": "ALBURY_MUSIC.html#M18",
+        "floor_id": "music-nobile",
+        "room_id": "technical-instrument-storage",
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/technical-instrument-storage/06-technical-equipment-storage",
+        "status": "register"
+      },
+      {
         "id": "life-m09",
         "code": "M09",
         "title": "Stratocaster · Sunburst",
@@ -944,6 +974,24 @@
         "image_id": "images.albury.music.nobile.studio.live.show.setup",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/studio-live-show-setup",
         "view": "Setting out the chairs",
+        "status": "register"
+      },
+      {
+        "id": "life-st07",
+        "code": "ST07",
+        "title": "Technical & Instrument Storage",
+        "alternateTitle": "Studio store",
+        "description": "Studio Albury keeps its vintage Hammond B-3 organ and Leslie 122 rotary speaker together in this climate-controlled first-floor store. The bench and pedalboard stay with the organ. The studio team can set the pair up in the live room or take them down to The Prince’s Head by goods lift for a session. The store also holds recording equipment and the portable concert risers that fit along the garden windows.",
+        "inventory_codes": [
+          "M17",
+          "M18"
+        ],
+        "section": "Rooms",
+        "setting": "Studio Albury · First floor",
+        "page": "ALBURY_STUDIO.html#ST07",
+        "floor_id": "music-nobile",
+        "room_id": "technical-instrument-storage",
+        "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/technical-instrument-storage/06-technical-equipment-storage",
         "status": "register"
       },
       {

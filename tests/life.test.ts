@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
-import {getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listCollectionItems,eventsForDate} from "../lib/albury-data.js";
+import {publishedRoom,getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listCollectionItems,eventsForDate} from "../lib/albury-data.js";
 import {roomVisual} from "../lib/visuals.js";
 import {mcpWebHandler} from "../api/mcp.js";
 
@@ -50,4 +50,19 @@ test("read-only MCP exposes the new house day",async()=>{
  const raw=await res.text();
  assert.match(raw,/suggestions/);
  assert.match(raw,/Élodie/);
+});
+test("the studio store and music register share one Hammond and Leslie pair",()=>{
+  const id="technical-instrument-storage";
+  const store=publishedRoom(id,"music-nobile");
+  assert.ok(store);
+  const equipment=Reflect.get(store,"registered_equipment") as {code:string;title:string;paired_with:string}[];
+  assert.deepEqual(equipment.map(v=>v.code),getCollectionItem("ST07")?.inventory_codes);
+  assert.deepEqual(equipment.map(v=>v.title),["Hammond B-3","Leslie 122"]);
+  for(const v of equipment){
+    assert.equal(getCollectionItem(v.title)?.room_id,id);
+    assert.equal(getCollectionItem(v.paired_with)?.paired_with,v.code);
+    assert.ok(roomVisual({room_id:id}).room_note.includes(v.title));
+  }
+  assert.equal(getCollectionItem("Hammond B3")?.code,"M17");
+  assert.equal(getCollectionItem("M12")?.title,"Nord Stage 4");
 });

@@ -901,6 +901,11 @@ function publicRooms() {
     room.roomControls=systems.roomControls;
     const piano=pianoByRoom.get(room.localId);
     if(piano)room.piano=piano;
+    if(room.localId==="technical-instrument-storage"){
+      room.registered_equipment=catalogue.items
+        .filter(item=>item.collectionId==="music" && item.room_id===room.localId && item.floor_id===room.sectionId)
+        .map(({code,title,paired_with,page})=>({code,title,paired_with,page}));
+    }
   }
   return current as Dict[];
 }
