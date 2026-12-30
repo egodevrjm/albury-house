@@ -262,6 +262,8 @@ function menuPosition(dateText: string) {
   return { date: dateText, day: days[dayIndex], weekOffset: weekIndex };
 }
 
+const princesHeadProjection = "The 220-inch motorised, tensioned screen measures 16 × 9 ft (4.88 × 2.74 m), the same width as the limestone bar counter. It drops over the fixed stage for football and behind the DJ booth on club nights. A 12,000-lumen native 4K UHD laser projector (3840 × 2160, up to 120 Hz) lowers from a concealed ceiling lift. The pub has its own playback equipment and a custom Albury Acoustics sound system. It operates independently of the cinema. Both rooms can play different films at the same time from the same digital film library. Staff can control the screen, projector and source from behind the bar or via the house intranet. Other sources include live television, satellite sport, streaming and gaming.";
+
 function roomGroups(sections: TourSection[], collections: Collection[]) {
   const artworkCollection = collections.find(collection => collection.id === "art");
   const artworkByRoom = new Map<string, Dict[]>();
@@ -300,7 +302,10 @@ function roomGroups(sections: TourSection[], collections: Collection[]) {
       eventCapacity: roomViews[0]?.eventCapacity ?? null,
       seatingArrangement: roomViews[0]?.seatingArrangement ?? null,
       defaultConfigurationId: roomViews[0]?.defaultConfigurationId ?? null,
-      configurations: ((roomViews[0]?.configurations as Dict[]) ?? []).map(withImage),
+      configurations: ((roomViews[0]?.configurations as Dict[]) ?? []).map(config =>
+        withImage(id === "bar-games-room" && config.id === "projection"
+          ? { ...config, description: princesHeadProjection }
+          : config)),
       description: String(roomViews[0]?.roomDescription ?? roomViews[0]?.description ?? ""),
       artworks: artworkByRoom.get(`${floor.id}/${id}`),
       viewCount: roomViews.length,
@@ -852,7 +857,8 @@ function publicRooms() {
     rooms.push({
       id: p.room_id, localId: p.room_id, sectionId: p.floor_id, sectionName: section?.name,
       kind: section?.kind, floorId: outdoor ? null : p.floor_id, outdoorAreaId: outdoor ? p.floor_id : null,
-      ...original, name: p.room_name, description: p.room_note, access: p.access, views,
+      ...original, name: p.room_name, access: p.access, views,
+      description: p.room_id === "bar-games-room" ? p.room_note + " " + princesHeadProjection : p.room_note,
       tour_url: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/" + key, viewCount: views.length,
     });
   }
