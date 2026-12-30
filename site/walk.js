@@ -61,11 +61,11 @@
     const size=Math.max(11,Math.min(30,(r.height-24)/(lines.length*1.3),textWidth/(Math.max(...lines.map(l=>l.length))*.56)));
     const cx=r.id==='instrument-isolation-booth'?r.x+160+(r.width-160)/2:r.labelX || r.x+r.width/2;
     const cy=(r.textCenterY || r.y+r.height/2)-(lines.length-1)*size*.63;
-    return `<g class="map-room" data-room="${esc(r.id)}" data-kind="${esc(r.kind)}" role="button" tabindex="0" aria-label="${esc(canonical.name)}"><title>${esc(canonical.name)}</title><rect class="room-shape" x="${r.x}" y="${r.y}" width="${r.width}" height="${r.height}" rx="2"/>${features(r)}<text class="map-number" x="${r.x+12}" y="${r.y+21}">${r.height>=110 && r.width>=155?esc(r.number || ''):''}</text><text font-size="${size}" style="paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round">${lines.map((l,i)=>`<tspan x="${cx}" y="${cy+i*size*1.26}">${esc(l)}</tspan>`).join('')}</text><circle class="position-dot" cx="${r.x+r.width-16}" cy="${r.y+16}" r="7" hidden/>${(r.children||[]).map(renderShape).join('')}</g>`;
+    return `<g class="map-room" data-room="${esc(r.id)}" data-kind="${esc(r.kind)}" role="button" tabindex="0" aria-label="${esc(canonical.name)}"><title>${esc(canonical.name)}</title>${r.outline?`<path class="room-shape" d="${r.outline}"/>`:`<rect class="room-shape" x="${r.x}" y="${r.y}" width="${r.width}" height="${r.height}" rx="2"/>`}${features(r)}<text class="map-number" x="${r.x+12}" y="${r.y+21}">${r.height>=110 && r.width>=155?esc(r.number || ''):''}</text><text font-size="${size}" style="paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round">${lines.map((l,i)=>`<tspan x="${cx}" y="${cy+i*size*1.26}">${esc(l)}</tspan>`).join('')}</text><circle class="position-dot" cx="${r.outline?r.x+230:r.x+r.width-16}" cy="${r.y+16}" r="7" hidden/>${(r.children||[]).map(renderShape).join('')}</g>`;
   }
   function renderMap() {
     const f=map.footprint;
-    const barrier=map.headings ? map.headings.map((heading,index)=>`<text x="70" y="${90+214*index}" fill="currentColor" font-size="23" letter-spacing="2">${esc(heading)}</text>`).join('') : map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
+    const barrier=map.id==='music-nobile'?'<g pointer-events="none" fill="currentColor" text-anchor="middle" font-size="13"><rect x="358" y="673" width="84" height="114" stroke="currentColor" fill="none"/><text x="400" y="726">Sound</text><text x="400" y="742">lock</text><text x="895" y="740">Case route</text><text transform="translate(605 607) rotate(-90)">Live room passage</text></g>':map.headings ? map.headings.map((heading,index)=>`<text x="70" y="${90+214*index}" fill="currentColor" font-size="23" letter-spacing="2">${esc(heading)}</text>`).join('') : map.id==='third-floor'?'<g pointer-events="none"><path d="M170 500H548M1052 500H1430" stroke="currentColor" stroke-width="3"/><text x="800" y="508" text-anchor="middle" fill="currentColor" font-size="22">SECURE DOOR · STAFF KEY ONLY</text></g>':'';
     svg.innerHTML=`<defs><pattern id="void-lines" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#edece2"/><path d="M0 0V14" stroke="#c6c9b9" stroke-width="2"/></pattern></defs><rect class="map-footprint" x="${f.x}" y="${f.y}" width="${f.width}" height="${f.height}"/>${map.rooms.map(renderShape).join('')}${barrier}`;
     svg.setAttribute('aria-label',`${section.name} — interactive schematic. Select a room to explore.`);
     $('map-title').textContent=section.name;
@@ -96,8 +96,8 @@
     const photo=room.views[photoIndex];
     $('photo-error').hidden=true;
     const img=$('walk-photo');
-    img.src=window.ALBURY_ROOM_IMAGE_URL(photo);img.alt=photo.description || photo.title || room.name;
-    $('photo-count').textContent=`${photoIndex+1} / ${room.views.length}`;
+    img.src=photo.diagram?photo.path:window.ALBURY_ROOM_IMAGE_URL(photo);img.style.objectFit=photo.diagram?'contain':'';img.alt=photo.description || photo.title || room.name;
+    $('photo-count').textContent=photo.diagram?'West end plan':`${photoIndex+1} / ${room.views.length}`;
     $('photo-description').textContent=[photo.description, photo.story_use].filter(Boolean).join(' ');
     $('photo-prev').disabled=room.views.length<2;$('photo-next').disabled=room.views.length<2;
   }
@@ -110,6 +110,12 @@
     if(shape.parentId)links.push({id:shape.parentId,text:`Return to ${roomFor(section.id,shape.parentId).name}`});
     for(const child of shape.children||[])links.push({id:child.id,text:`Step inside: ${roomFor(section.id,child.id).name}`});
     if(section.id==='music-nobile' && room.id==='live-tracking-room')links.push({id:'control-room',text:'Explore the control room →'});
+    if(section.id==='music-nobile'){
+      if(['main-acoustic-lobby','live-tracking-room'].includes(room.id))links.push({id:'instrument-library',text:'Enter the Instrument Library →'});
+      if(room.id==='instrument-library')links.push({id:'live-tracking-room',text:'Through the double doors →'},{id:'main-acoustic-lobby',text:'Through the sound lock →'});
+      if(room.id==='rec-room')links.push({id:'main-acoustic-lobby',text:'Back to the main lobby →'});
+      if(room.id==='main-acoustic-lobby')links.push({id:'rec-room',text:'To the Rec Room →'});
+    }
     if(section.id==='music-nobile' && room.id==='control-room')links.push({id:'live-tracking-room',text:'Explore the live room →'});
     $('room-connections').innerHTML=links.map(l=>`<button data-room="${esc(l.id)}">${esc(l.text)}</button>`).join('');
     if(section.id==='raised-ground' && room.id==='garden-room')$('room-connections').innerHTML+='<button data-go="exterior/rear-terrace">Step out to the terrace →</button>';
@@ -148,19 +154,19 @@
     }
     const notes={
       'upper-basement/cinema':'The Victoria Bell Theatre seats thirty in six rows. Two Philips DP70s and a DCI 4K laser projector face the 24 ft screen.',
-      'music-nobile/live-tracking-room':'Studio Albury’s double-height live room contains two enclosed, normal-height isolation booths. The control room completes the studio; the rec room is a separate space on Music Nobile.',
+      'music-nobile/live-tracking-room':'Only the east half rises through two storeys. Both booths stand inside the live room at normal height. The Instrument Library opens beside the voice booth.',
       'music-nobile/control-room':'Studio Albury’s control room looks into the live room through the wide acoustic window.',
-      'music-nobile/vocal-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably accommodating 3–4 people for voice work.',
+      'music-nobile/vocal-booth':'A normal-height booth at the single-height west end of the live room, comfortably accommodating 3–4 people for voice work.',
       'music-nobile/instrument-isolation-booth':'An enclosed, normal-height booth inside the double-height live room, comfortably fitting a string quartet seated in the round.',
       'exterior/the-cedars':'The Cedars is Albury’s guest house at No. 34. Each of its nine suites has a desk and private shower room. Hazel, Rowan and Willow have super kings that split into twins. Up to 12 guests can have separate beds, or 18 can share. Ready since early July 2025, it is awaiting its first guests at story opening. Ottilie manages the house and Larchfield staffs it during stays.'
     };
-    const description=(sid==='raised-ground' && room.views[0].roomDescription) || (sid==='third-floor' && room.views[0].roomDescription) || (sid==='cedars' && room.views[0].roomDescription) || room.views[0].description || '';
+    const description=(sid==='music-nobile' && room.views[0].roomDescription) || (sid==='raised-ground' && room.views[0].roomDescription) || (sid==='third-floor' && room.views[0].roomDescription) || (sid==='cedars' && room.views[0].roomDescription) || room.views[0].description || '';
     const brief=description.length>340?description.slice(0,337).replace(/\s+\S*$/,'')+'…':description;
     $('room-note').textContent=notes[key(sid,rid)] || brief;
     $('room-gallery-link').href=roomLink(sid,rid);
     const gardenPlan=rid==='the-cedars' && section.additionalPlans?.find(p=>p.path.endsWith('/gardens-map.png'));
     $('full-plan-link').href=gardenPlan?.path||section.plan||'ALBURY_HOUSE_TOUR.html#/cedars';
-    $('full-plan-link').textContent=gardenPlan?'Garden plan ↗':'Original floor plan ↗';
+    $('full-plan-link').textContent=gardenPlan?'Garden plan ↗':sid==='music-nobile'?'First-floor plan ↗':'Original floor plan ↗';
     $('walk-back').disabled=trail.length===0;
     $('walk-progress').textContent=`${visited.size} of ${currentRooms.length} current spaces explored`;
     showPhoto();connections();

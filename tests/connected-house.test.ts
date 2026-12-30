@@ -26,8 +26,8 @@ test('The seven Albury levels have one consistent room, washroom and piano regis
  const house=publishedSummary().house as Record<string,any>;
  const rooms=(house.levels as {id:string}[]).flatMap(level=>Reflect.get(publishedSection(getFloor(level.id))!,'rooms') as Record<string,unknown>[]);
  const indoor=rooms.filter(r=>r.localId!=='roof-terrace');
- assert.equal(rooms.length,109);
- assert.equal(indoor.length,108);
+ assert.equal(rooms.length,110);
+ assert.equal(indoor.length,109);
  assert.equal(house.mainHouseSpaces.indoorSpaces,indoor.length);
  for(const room of indoor) assert.match(String(room.roomControls),/wall-mounted tablet/);
  assert.equal(indoor.filter(r=>r.piano).length,5);

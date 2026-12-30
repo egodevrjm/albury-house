@@ -21,7 +21,7 @@
   {
     "id": "studio-albury-floor-plan",
     "title": "Studio Albury floor plan",
-    "path": "/images/albury/floor-plans/studio-albury-music-nobile-2026-11-24.svg",
+    "path": "/images/albury/floor-plans/studio-albury-instrument-library.svg",
     "mimeType": "image/svg+xml",
     "status": "layout-study",
     "floorId": "music-nobile",
@@ -30,8 +30,16 @@
       "control-room",
       "vocal-booth",
       "instrument-isolation-booth",
-      "technical-instrument-storage"
+      "technical-instrument-storage",
+      "instrument-library",
+      "rec-room",
+      "main-acoustic-lobby",
+      "rear-acoustic-service-lobby",
+      "machine-room",
+      "studio-wc",
+      "studio-cloak-room",
+      "studio-cleaning-store"
     ],
-    "notes": "First-floor schematic showing the 100 × 30 ft live room, the voice and quartet booths, the separately isolated control room, independent acoustic glazing, and the garden-side position of the portable concert stage. The rec room is separate from Studio Albury."
+    "notes": "The west end shows the Instrument Library, sound lock and street-facing Rec Room. The technical store and the passage beside the machine room are separate. The 100 × 30 ft live room includes both booths. Only the east half is double height."
   }
 ]

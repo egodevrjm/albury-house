@@ -860,15 +860,29 @@
         {
           "number": "06",
           "label": [
-            "TECHNICAL &",
-            "INSTRUMENT STORE"
+            "TECHNICAL",
+            "STORE"
           ],
-          "x": 574,
+          "x": 634,
           "y": 511,
-          "width": 180,
+          "width": 120,
           "height": 192,
           "kind": "service",
           "id": "technical-instrument-storage",
+          "parentId": null,
+          "children": []
+        },
+        {
+          "number": "13",
+          "label": [
+            "INSTRUMENT LIBRARY"
+          ],
+          "x": 100,
+          "y": 511,
+          "width": 342,
+          "height": 150,
+          "kind": "principal",
+          "id": "instrument-library",
           "parentId": null,
           "children": []
         },
@@ -879,13 +893,16 @@
             "BAR · DINING · PLAYBACK · TELEVISION"
           ],
           "x": 100,
-          "y": 511,
+          "y": 673,
           "width": 342,
-          "height": 414,
+          "height": 252,
           "kind": "principal",
           "id": "rec-room",
           "parentId": null,
-          "children": []
+          "children": [],
+          "outline": "M100 673H352V793H442V925H100Z",
+          "labelX": 224,
+          "textCenterY": 800
         },
         {
           "number": "07",
@@ -905,12 +922,12 @@
         {
           "number": "10",
           "label": [
-            "STUDIO WC"
+            "WC"
           ],
           "x": 772,
-          "y": 709,
-          "width": 108,
-          "height": 96,
+          "y": 769,
+          "width": 72,
+          "height": 156,
           "kind": "wet",
           "small": true,
           "id": "studio-wc",
@@ -920,13 +937,12 @@
         {
           "number": "11",
           "label": [
-            "COAT",
-            "CUPBOARD"
+            "COATS"
           ],
-          "x": 886,
-          "y": 709,
-          "width": 132,
-          "height": 96,
+          "x": 850,
+          "y": 769,
+          "width": 84,
+          "height": 156,
           "kind": "service",
           "small": true,
           "id": "studio-cloak-room",
@@ -936,13 +952,13 @@
         {
           "number": "12",
           "label": [
-            "CLEANING",
+            "CLEAN",
             "STORE"
           ],
-          "x": 772,
-          "y": 811,
-          "width": 132,
-          "height": 114,
+          "x": 940,
+          "y": 769,
+          "width": 78,
+          "height": 156,
           "kind": "service",
           "small": true,
           "id": "studio-cleaning-store",

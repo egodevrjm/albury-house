@@ -1754,12 +1754,12 @@
       "id": "music-nobile",
       "name": "Music Nobile",
       "short": "First Floor",
-      "plan": "images/albury/floor-plans/studio-albury-music-nobile-2026-11-24.svg",
+      "plan": "images/albury/floor-plans/studio-albury-instrument-library.svg",
       "rooms": [
         {
           "path": "images/albury/music-nobile/studio-refresh/studio-albury-live-room.jpg",
           "title": "Studio Albury — Live Room",
-          "description": "The full-width, approximately 100-by-30-foot live room occupies the garden side of Music Nobile. Its east half occupies No. 32’s double-height former ballroom and its west half has a normal-height ceiling. Two enclosed normal-height isolation booths sit within the room, one for three to four voices and one for a seated string quartet. The live room and control room are built as acoustically isolated floating rooms. Independent inner glazing sits behind the heritage garden windows, and separate glazing assemblies divide the live and control rooms. For concerts, recording equipment goes to the technical store and portable risers from the same store form a temporary stage along the garden windows. The control room and the separate rec room are on the street side of the first floor.",
+          "description": "The full-width, approximately 100-by-30-foot live room occupies the garden side of Music Nobile. Its east half occupies No. 32’s double-height former ballroom and its west half has a normal-height ceiling. Two enclosed normal-height isolation booths sit within the room, one for three to four voices and one for a seated string quartet. The live room and control room are built as acoustically isolated floating rooms. Independent inner glazing sits behind the heritage garden windows, and separate glazing assemblies divide the live and control rooms. For concerts, recording equipment goes to the technical store and portable risers from the same store form a temporary stage along the garden windows. The Instrument Library opens directly into the west end of the live room. Its sound lock and the separate street-facing Rec Room both open off the main lobby. The Hammond B-3 and Leslie 122 share the technical store with the concert risers.",
           "roomName": "Studio Albury — Live Room",
           "roomId": "live-tracking-room",
           "studioName": "Studio Albury",
@@ -1788,7 +1788,8 @@
             "14-session-in-progress",
             "15-full-band-take"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The 100 × 30 ft live room has a normal ceiling under the guest floor at the west end. Only the eastern half rises through two storeys. Both booths stand inside the room at normal height. Independent glazing sits behind the garden windows. At the west end a six-foot opening beside the voice booth leads to the Instrument Library."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-grand-piano.jpg",
@@ -1814,7 +1815,8 @@
             "standing": 200,
             "standingLayout": "cleared live room"
           },
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The 100 × 30 ft live room has a normal ceiling under the guest floor at the west end. Only the eastern half rises through two storeys. Both booths stand inside the room at normal height. Independent glazing sits behind the garden windows. At the west end a six-foot opening beside the voice booth leads to the Instrument Library."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/live-show-setup.jpg",
@@ -1840,7 +1842,8 @@
             "standing": 200,
             "standingLayout": "cleared live room"
           },
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "The 100 × 30 ft live room has a normal ceiling under the guest floor at the west end. Only the eastern half rises through two storeys. Both booths stand inside the room at normal height. Independent glazing sits behind the garden windows. At the west end a six-foot opening beside the voice booth leads to the Instrument Library."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
@@ -1850,7 +1853,8 @@
           "roomId": "live-tracking-room",
           "viewSlug": "before-the-first-take",
           "valid_at_story_opening": false,
-          "story_use": "Not valid at story opening. Use only once the story has moved forward."
+          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+          "roomDescription": "The 100 × 30 ft live room has a normal ceiling under the guest floor at the west end. Only the eastern half rises through two storeys. Both booths stand inside the room at normal height. Independent glazing sits behind the garden windows. At the west end a six-foot opening beside the voice booth leads to the Instrument Library."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
@@ -1865,7 +1869,7 @@
             "control-room-closer-perspective"
           ],
           "imageVersion": "20261129-tour-media",
-          "roomDescription": "The full-width analogue console faces the live room through a wide, independently glazed acoustic observation window. The control room is acoustically isolated from the live room and house structure. The control-room patchbay has dedicated two-way audio tie-lines to both the Club Alex stage and floor-level piano area in the upper basement, and the raised-ground Music Room. Either space can feed separate microphone and instrument tracks to the recording system. The control room can return live mixes, playback and performer cue or monitor feeds to the selected room, with recording levels and local live sound levels independently controlled."
+          "roomDescription": "The control room and live room have separate floating structures and independent panes of glass between them. The analogue console faces the garden. A black leather sofa sits behind the console. The patchbay takes a feed from the Instrument Library. A quarter-inch tape machine sits beside it."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/from-the-voice-booth.jpg",
@@ -1923,7 +1927,13 @@
           "description": "Climate-controlled cases, microphones, stands and cables remain ready without cluttering the working rooms. The portable concert risers are stored here between shows.",
           "roomName": "Technical & Instrument Storage",
           "roomId": "technical-instrument-storage",
-          "roomDescription": "Studio Albury keeps its vintage Hammond B-3 organ and Leslie 122 rotary speaker together in this climate-controlled first-floor store. The bench and pedalboard stay with the organ. The studio team can set the pair up in the live room or take them down to The Prince’s Head by goods lift for a session. The store also holds recording equipment and the portable concert risers that fit along the garden windows."
+          "roomDescription": "Studio Albury keeps its vintage Hammond B-3 organ and Leslie 122 rotary speaker together in this climate-controlled first-floor store. The bench and pedalboard stay with the organ. The studio team can set the pair up in the live room or take them down to The Prince’s Head by goods lift for a session. The store also holds recording equipment and the portable concert risers that fit along the garden windows. The technical store has a 10 × 16 ft bay beside the passage to the live room. The Instrument Library has a separate entrance off the main lobby.",
+          "dimensions": {
+            "widthFt": 10,
+            "depthFt": 16,
+            "areaSqFt": 160,
+            "basis": "Excludes the live-room passage"
+          }
         },
         {
           "path": "images/albury/music-nobile/new-views/06-technical-equipment-storage.webp",
@@ -1931,7 +1941,13 @@
           "description": "Alternative view. Climate-controlled cases, microphones, stands and cables remain ready without cluttering the working rooms. The portable concert risers are stored here between shows.",
           "roomName": "Technical & Instrument Storage",
           "roomId": "technical-instrument-storage",
-          "roomDescription": "Studio Albury keeps its vintage Hammond B-3 organ and Leslie 122 rotary speaker together in this climate-controlled first-floor store. The bench and pedalboard stay with the organ. The studio team can set the pair up in the live room or take them down to The Prince’s Head by goods lift for a session. The store also holds recording equipment and the portable concert risers that fit along the garden windows."
+          "roomDescription": "Studio Albury keeps its vintage Hammond B-3 organ and Leslie 122 rotary speaker together in this climate-controlled first-floor store. The bench and pedalboard stay with the organ. The studio team can set the pair up in the live room or take them down to The Prince’s Head by goods lift for a session. The store also holds recording equipment and the portable concert risers that fit along the garden windows. The technical store has a 10 × 16 ft bay beside the passage to the live room. The Instrument Library has a separate entrance off the main lobby.",
+          "dimensions": {
+            "widthFt": 10,
+            "depthFt": 16,
+            "areaSqFt": 160,
+            "basis": "Excludes the live-room passage"
+          }
         },
         {
           "path": "images/albury/music-nobile/07-main-acoustic-lobby.webp",
@@ -1939,7 +1955,7 @@
           "description": "A double-door sound lock separates the floating studio shell from the new main stair and passenger lift.",
           "roomName": "Main Acoustic Lobby",
           "roomId": "main-acoustic-lobby",
-          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio."
+          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio. The main lobby has separate doors to the Rec Room and the library sound lock. A passage beside the machine room leads directly to the live room."
         },
         {
           "path": "images/albury/music-nobile/new-views/07-main-acoustic-lobby.webp",
@@ -1947,7 +1963,7 @@
           "description": "Alternative view. A double-door sound lock separates the floating studio shell from the new main stair and passenger lift.",
           "roomName": "Main Acoustic Lobby",
           "roomId": "main-acoustic-lobby",
-          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio."
+          "roomDescription": "The approach from the entrance hall passes through two acoustic doors between the house and the studio. The main lobby has separate doors to the Rec Room and the library sound lock. A passage beside the machine room leads directly to the live room."
         },
         {
           "path": "images/albury/music-nobile/08-rear-acoustic-service-lobby.webp",
@@ -1955,7 +1971,7 @@
           "description": "An extra-wide sound lock allows instruments and flight cases to arrive from the goods lift.",
           "roomName": "Rear Acoustic Service Lobby",
           "roomId": "rear-acoustic-service-lobby",
-          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments."
+          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments. A 4½ ft passage along the north side of the WC, cloakroom and cleaning store links the two lobbies. Cases reach the Instrument Library through its sound lock, clear of the lounge and control desk."
         },
         {
           "path": "images/albury/music-nobile/new-views/08-rear-acoustic-service-lobby.webp",
@@ -1963,7 +1979,31 @@
           "description": "Alternative view. An extra-wide sound lock allows instruments and flight cases to arrive from the goods lift.",
           "roomName": "Rear Acoustic Service Lobby",
           "roomId": "rear-acoustic-service-lobby",
-          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments."
+          "roomDescription": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments. A 4½ ft passage along the north side of the WC, cloakroom and cleaning store links the two lobbies. Cases reach the Instrument Library through its sound lock, clear of the lounge and control desk."
+        },
+        {
+          "roomId": "instrument-library",
+          "roomName": "Instrument Library",
+          "studioName": "Studio Albury",
+          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "title": "Instrument Library · west end plan",
+          "path": "images/albury/floor-plans/studio-albury-west-end.svg",
+          "description": "Plan of the Instrument Library, its sound lock and the adjoining Rec Room. The live room is at the top.",
+          "dimensions": {
+            "widthFt": 28.5,
+            "depthFt": 12.5,
+            "areaSqFt": 356.25,
+            "aisleWidthFt": 6,
+            "liveRoomOpeningFt": 6,
+            "soundLock": {
+              "widthFt": 7,
+              "depthFt": 9.5,
+              "areaSqFt": 66.5
+            },
+            "basis": "Clear room area excluding the adjoining sound lock and partitions"
+          },
+          "diagram": true,
+          "image_description": "Warm light falls across the double-manual harpsichord and the vibraphone along the live-room wall. A double bass stands in a cradle beside the percussion carts. Across the six-foot aisle, guitar cases sit above low amplifier trays. Two banks of keyboards and pull-out shelves of pedals and electronics run along the partition. The floor is clear at the double doors."
         },
         {
           "path": "images/albury/music-nobile/09-rec-room.webp",
@@ -1971,7 +2011,14 @@
           "description": "The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
           "roomName": "Rec Room",
           "roomId": "rec-room",
-          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
         },
         {
           "path": "images/albury/music-nobile/new-views/09-rec-room.webp",
@@ -1979,7 +2026,14 @@
           "description": "Alternative view. The floor’s sole non-studio destination: dark leather seating, records, television, dining table and fitted bar.",
           "roomName": "Rec Room",
           "roomId": "rec-room",
-          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
         },
         {
           "path": "images/albury/music-nobile/10-studio-wc.webp",
@@ -1987,7 +2041,7 @@
           "description": "A compact blackened-oak and dark-stone room inside the isolated suite.",
           "roomName": "Studio WC",
           "roomId": "studio-wc",
-          "roomDescription": "A separate WC is located inside the studio’s acoustic doors."
+          "roomDescription": "The studio WC opens off the passage between the two lobbies, immediately west of the cloakroom."
         },
         {
           "path": "images/albury/music-nobile/new-views/10-studio-wc.webp",
@@ -1995,7 +2049,7 @@
           "description": "Alternative view. A compact blackened-oak and dark-stone room inside the isolated suite.",
           "roomName": "Studio WC",
           "roomId": "studio-wc",
-          "roomDescription": "A separate WC is located inside the studio’s acoustic doors."
+          "roomDescription": "The studio WC opens off the passage between the two lobbies, immediately west of the cloakroom."
         },
         {
           "path": "images/albury/music-nobile/11-coat-cupboard.webp",
@@ -2003,7 +2057,7 @@
           "description": "A proper walk-in coat and luggage room immediately inside the acoustic threshold.",
           "roomName": "Studio Cloak Room",
           "roomId": "studio-cloak-room",
-          "roomDescription": "The walk-in cloakroom with storage for coats and bags lies just inside the acoustic entrance."
+          "roomDescription": "The walk-in cloakroom for coats and bags opens off the service passage between the studio WC and the cleaning store."
         },
         {
           "path": "images/albury/music-nobile/new-views/11-coat-cupboard.webp",
@@ -2011,7 +2065,7 @@
           "description": "Alternative view. A proper walk-in coat and luggage room immediately inside the acoustic threshold.",
           "roomName": "Studio Cloak Room",
           "roomId": "studio-cloak-room",
-          "roomDescription": "The walk-in cloakroom with storage for coats and bags lies just inside the acoustic entrance."
+          "roomDescription": "The walk-in cloakroom for coats and bags opens off the service passage between the studio WC and the cleaning store."
         },
         {
           "path": "images/albury/music-nobile/12-cleaning-store.webp",
@@ -2019,7 +2073,7 @@
           "description": "A small dedicated support room keeps the working floor immaculate and self-contained.",
           "roomName": "Studio Cleaning Store",
           "roomId": "studio-cleaning-store",
-          "roomDescription": "The studio floor has its own housekeeping cupboard and supplies."
+          "roomDescription": "The housekeeping store is at the service end of the passage, beside the cloakroom."
         },
         {
           "path": "images/albury/music-nobile/new-views/12-cleaning-store.webp",
@@ -2027,7 +2081,7 @@
           "description": "Alternative view. A small dedicated support room keeps the working floor immaculate and self-contained.",
           "roomName": "Studio Cleaning Store",
           "roomId": "studio-cleaning-store",
-          "roomDescription": "The studio floor has its own housekeeping cupboard and supplies."
+          "roomDescription": "The housekeeping store is at the service end of the passage, beside the cloakroom."
         },
         {
           "title": "Rec Room — Closer Perspective",
@@ -2035,7 +2089,14 @@
           "path": "images/albury/guide-expansion/rec-room-closer-perspective.webp",
           "roomName": "Rec Room",
           "roomId": "rec-room",
-          "roomDescription": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table."
+          "roomDescription": "The 524 sq ft Rec Room is an L-shaped lounge overlooking the street. Two sofas and striped chairs surround the red lacquer table. Four Dale Rountree photographs flank the television on the shared wall with the Instrument Library. The turntable and LPs are by the windows. Eight can eat at the oval table beside the green marble bar and espresso machine. The door opens to the main lobby.",
+          "dimensions": {
+            "areaSqFt": 523.5,
+            "shape": "L-shaped",
+            "basis": "21 × 10 ft plus 28½ × 11 ft, excluding the sound lock and partitions",
+            "diningSeats": 8
+          },
+          "seatingArrangement": "Oval table for eight, two sofas and two striped chairs."
         }
       ],
       "level": "First Floor",
@@ -2044,7 +2105,8 @@
         "Music Nobile",
         "First Floor",
         "First Floor / Music Nobile"
-      ]
+      ],
+      "description": "The Instrument Library opens directly into the west end of the live room. Its sound lock and the separate street-facing Rec Room both open off the main lobby. The Hammond B-3 and Leslie 122 share the technical store with the concert risers."
     },
     {
       "id": "second-floor",

@@ -252,7 +252,7 @@ test("guest floor names, individual suites and bathrooms tell the same story", (
 
 test("staff facilities sit behind the guest boundary without adding a floor or guest capacity", () => {
   const totalRooms = getSummary().totals.rooms;
-  assert.equal(totalRooms - listRooms({floorId:"cedars"}).total, 99);
+  assert.equal(totalRooms - listRooms({floorId:"cedars"}).total, 100);
   const kitchen = getRoom("staff-kitchen")!;
   assert.equal(kitchen.floorId, "upper-basement");
   assert.match(kitchen.description, /staff room/i);

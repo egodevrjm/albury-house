@@ -100,7 +100,7 @@
       "id": "music-nobile",
       "name": "Music Nobile",
       "short": "First Floor",
-      "plan": "images/albury/floor-plans/studio-albury-music-nobile-2026-11-24.svg",
+      "plan": "images/albury/floor-plans/studio-albury-instrument-library.svg",
       "level": "First Floor",
       "kind": "floor",
       "aliases": [
@@ -108,7 +108,8 @@
         "First Floor",
         "First Floor / Music Nobile"
       ],
-      "roomCount": 12
+      "roomCount": 13,
+      "description": "The Instrument Library opens directly into the west end of the live room. Its sound lock and the separate street-facing Rec Room both open off the main lobby. The Hammond B-3 and Leslie 122 share the technical store with the concert risers."
     },
     {
       "id": "second-floor",
@@ -189,14 +190,15 @@
     "floorName": "Music Nobile",
     "roomIds": [
       "live-tracking-room",
-      "control-room"
+      "control-room",
+      "instrument-library"
     ],
     "isolationBoothIds": [
       "vocal-booth",
       "instrument-isolation-booth"
     ],
     "boothParentRoomId": "live-tracking-room",
-    "description": "The full-width, approximately 100-by-30-foot live room occupies the garden side of Music Nobile. Its east half occupies No. 32’s double-height former ballroom and its west half has a normal-height ceiling. Two enclosed normal-height isolation booths sit within the room, one for three to four voices and one for a seated string quartet. The live room and control room are built as acoustically isolated floating rooms. Independent inner glazing sits behind the heritage garden windows, and separate glazing assemblies divide the live and control rooms. For concerts, recording equipment goes to the technical store and portable risers from the same store form a temporary stage along the garden windows. The control room and the separate rec room are on the street side of the first floor.",
+    "description": "The full-width, approximately 100-by-30-foot live room occupies the garden side of Music Nobile. Its east half occupies No. 32’s double-height former ballroom and its west half has a normal-height ceiling. Two enclosed normal-height isolation booths sit within the room, one for three to four voices and one for a seated string quartet. The live room and control room are built as acoustically isolated floating rooms. Independent inner glazing sits behind the heritage garden windows, and separate glazing assemblies divide the live and control rooms. For concerts, recording equipment goes to the technical store and portable risers from the same store form a temporary stage along the garden windows. The Instrument Library opens directly into the west end of the live room. Its sound lock and the separate street-facing Rec Room both open off the main lobby. The Hammond B-3 and Leslie 122 share the technical store with the concert risers.",
     "liveRoomDimensions": {
       "widthFt": 100,
       "depthFt": 30,
@@ -206,6 +208,24 @@
     "liveRoomCeiling": {
       "east": "double height",
       "west": "normal room height"
+    },
+    "instrumentLibrary": {
+      "roomId": "instrument-library",
+      "register": "ST08",
+      "dimensions": {
+        "widthFt": 28.5,
+        "depthFt": 12.5,
+        "areaSqFt": 356.25,
+        "aisleWidthFt": 6,
+        "liveRoomOpeningFt": 6,
+        "soundLock": {
+          "widthFt": 7,
+          "depthFt": 9.5,
+          "areaSqFt": 66.5
+        },
+        "basis": "Clear room area excluding the adjoining sound lock and partitions"
+      },
+      "description": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here."
     }
   },
   "designTeam": [

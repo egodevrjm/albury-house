@@ -1,7 +1,7 @@
 import * as ground from "./raised-ground.js";
 import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
-import { referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
+import { instrumentLibrary, referenceUse, guestRoomId, guestFloorId, PUBLIC_BASE_URL, getMenuForDate, getForecast, publishedRoom } from "./albury-data.js";
 import { visualImages, type Visual } from "./visual-images.js";
 
 const read = createRequire(import.meta.url);
@@ -13,6 +13,12 @@ type Photo = {
 const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>ground.photo(scheme.photo(p)));
 // Descriptions without images can be endpoints of a route, never photographic results.
 const places = [...tour];
+if (!tour.some(p=>p.room_id==="instrument-library")) {
+  const r=instrumentLibrary();
+  places.push({room_id:r.localId,room_name:r.name,floor_id:r.sectionId,access:r.access,
+    room_note:r.description,room_aliases:["Studio Instrument Library","Studio Albury Instrument Library","The Instrument Library","ST08"],
+    written:true,image_description:r.image_description,image_id:"",view:"",view_slug:"",visible_details:"",tour_url:r.tour_url});
+}
 for (const [id,s] of Object.entries(scheme.specs)) {
   if (tour.some(p=>p.room_id===id&&p.floor_id===s.floor)) continue;
   places.push({room_id:id,room_name:s.name,floor_id:s.floor,access:s.access??"house guests",
@@ -127,6 +133,12 @@ const edges: [string,string,string][] = [
  ["rear-terrace","garden-lawn","The terrace steps face the lawn."],
  ["garden-lawn","east-garden-border","The border path runs past the bench and pleached limes."],
  ["east-garden-border","the-cedars","The gravel path passes through the yew arch into the garden at No. 34."],
+ ["main-acoustic-lobby","instrument-library","The sound lock leads directly between the main lobby and the library."],
+ ["instrument-library","live-tracking-room","Six-foot double doors open into the live room beside the voice booth."],
+ ["main-acoustic-lobby","rec-room","The lounge door is on the street side of the library sound lock."],
+ ["main-acoustic-lobby","live-tracking-room","The passage beside the machine room bypasses the library."],
+ ["main-acoustic-lobby","rear-acoustic-service-lobby","A 4½ ft passage links the lobbies past the WC, coat and cleaning stores."],
+ ["main-acoustic-lobby","technical-instrument-storage","The technical store opens off the live-room passage beside the machine room."],
  ["new-main-stair-hall","main-acoustic-lobby","One flight up from raised ground leads to Studio Albury."],
  ["new-main-stair-hall","club-lobby","The open stair ends at raised ground. Take the separate enclosed stair beside the lift past the red Emin neon."],
  ["club-lobby","spa-arrival-gallery","The club stair continues down one flight from the B1 lobby to the dry side of Albury Spa on B2."],

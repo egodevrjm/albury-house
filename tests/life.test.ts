@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import test from "node:test";
-import {publishedRoom,getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listCollectionItems,eventsForDate} from "../lib/albury-data.js";
-import {roomVisual} from "../lib/visuals.js";
+import {publishedSection,publishedRoom,getCollectionItem,getDateContext,getFloor,getHouseDay,getImage,listCollectionItems,eventsForDate} from "../lib/albury-data.js";
+import {roomVisual,transition} from "../lib/visuals.js";
 import {mcpWebHandler} from "../api/mcp.js";
 
 test("B2 is the spa including legacy queries. Club Alex opens on B1 and includes B2",()=>{
@@ -65,4 +65,24 @@ test("the studio store and music register share one Hammond and Leslie pair",()=
   }
   assert.equal(getCollectionItem("Hammond B3")?.code,"M17");
   assert.equal(getCollectionItem("M12")?.title,"Nord Stage 4");
+});
+
+test("the first floor includes a separate, diagram-only instrument library",()=>{
+  const id="instrument-library", floor="music-nobile";
+  const section=publishedSection(getFloor(floor))!;
+  assert.equal(Reflect.get(section,"uniqueRooms"),13);
+  const room=publishedRoom(id,floor)!;
+  assert.equal(room.viewCount,0);
+  assert.equal(Reflect.get(room.dimensions as object,"areaSqFt"),356.25);
+  const codes=(Reflect.get(room,"registered_equipment") as {code:string}[]).map(e=>e.code);
+  assert.equal(codes.length,25);
+  assert.deepEqual(codes,getCollectionItem("ST08")?.inventory_codes);
+  for (const code of codes)assert.equal(getCollectionItem(code)?.room_id,id);
+  assert.equal(getCollectionItem("Wurlitzer 200A")?.code,"M20");
+  assert.equal(getCollectionItem("M15")?.title,"The 1956 Wurlitzer");
+  assert.equal(getCollectionItem("EQ10")?.room_id,"control-room");
+  assert.equal(roomVisual({room_id:id}).photo_count,0);
+  assert.equal(transition({from_room_id:id,to_room_id:"live-tracking-room"}).steps.length,1);
+  assert.equal(transition({from_room_id:"rear-acoustic-service-lobby",to_room_id:id}).route_documented,true);
+  assert.match(String(publishedRoom("rec-room")?.description),/524 sq ft/);
 });
