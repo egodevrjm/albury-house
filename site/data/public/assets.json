@@ -64,7 +64,9 @@
     {
       "id": "images.albury.culinary.dessert.service",
       "path": "images/albury-culinary/dessert-service.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.culinary.dry.martini",
@@ -89,7 +91,9 @@
     {
       "id": "images.albury.culinary.laundry.working",
       "path": "images/albury-culinary/laundry-working.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.culinary.old.fashioned",
@@ -99,7 +103,9 @@
     {
       "id": "images.albury.culinary.pantry.service",
       "path": "images/albury-culinary/pantry-service.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.culinary.producers.hatfield.original",
@@ -519,7 +525,9 @@
     {
       "id": "images.albury.exterior.the.cedars.rafael.bellocq",
       "path": "images/albury/exterior/the-cedars/rafael-bellocq.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.exterior.the.cedars.gardens.map",
@@ -685,12 +693,16 @@
     {
       "id": "images.albury.ground.floor.18.kitchen.breakfast.in.use",
       "path": "images/albury/ground-floor/18-kitchen-breakfast-in-use.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.ground.floor.19.dining.service.in.progress",
       "path": "images/albury/ground-floor/19-dining-service-in-progress.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.ground.floor.20.music.room.after.dinner",
@@ -700,7 +712,9 @@
     {
       "id": "images.albury.ground.floor.21.friday.flowers",
       "path": "images/albury/ground-floor/21-friday-flowers.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.ground.floor.kitchen.coherent.01.reverse.overview",
@@ -846,7 +860,9 @@
       "id": "images.albury.guide.expansion.goods.lift.in.use",
       "path": "images/albury/upper-basement/service-2026-11-30/goods-lift-loading.jpg",
       "format": "jpg",
-      "imageVersion": "upper-service-20261130"
+      "imageVersion": "upper-service-20261130",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.guide.expansion.guest.bedroom.three.closer.perspective",
@@ -916,7 +932,9 @@
     {
       "id": "images.albury.guide.expansion.service.stair.in.use",
       "path": "images/albury/guide-expansion/service-stair-in-use.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.guide.expansion.wine.spirits.listening.lounge.closer.perspective",
@@ -1006,12 +1024,16 @@
     {
       "id": "images.albury.lower.basement.13.morning.laps",
       "path": "images/albury/lower-basement/13-morning-laps.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.lower.basement.14.training.session",
       "path": "images/albury/lower-basement/14-training-session.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.lower.basement.new.views.00.spa.arrival.gallery",
@@ -1245,12 +1267,16 @@
     {
       "id": "images.albury.second.floor.13.principal.guest.room.turn",
       "path": "images/albury/second-floor/13-principal-guest-room-turn.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.second.floor.14.guest.arrival.turn.down",
       "path": "images/albury/second-floor/14-guest-arrival-turn-down.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.second.floor.new.views.02.principal.guest.bedroom.current",
@@ -1570,7 +1596,9 @@
     {
       "id": "images.albury.third.floor.15.friends.floor.at.midnight",
       "path": "images/albury/third-floor/15-friends-floor-at-midnight.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.third.floor.new.views.02.guest.room.4",
@@ -1701,7 +1729,9 @@
       "id": "images.albury.upper.basement.07.mews.garage.loading.court",
       "path": "images/albury/upper-basement/service-2026-11-30/mews-loading-from-ramp.jpg",
       "format": "jpg",
-      "imageVersion": "upper-service-20261130"
+      "imageVersion": "upper-service-20261130",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.upper.basement.08.security.mews.vestibule",
@@ -1712,7 +1742,9 @@
       "id": "images.albury.upper.basement.09.delivery.staging",
       "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
       "format": "jpg",
-      "imageVersion": "upper-service-20261130"
+      "imageVersion": "upper-service-20261130",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.upper.basement.10.laundry.garment.care",
@@ -1762,12 +1794,16 @@
     {
       "id": "images.albury.upper.basement.17.screening.in.progress",
       "path": "images/albury/upper-basement/17-screening-in-progress.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.upper.basement.18.dinner.service.below.stairs",
       "path": "images/albury/upper-basement/18-dinner-service-below-stairs.webp",
-      "format": "webp"
+      "format": "webp",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.upper.basement.cinema",
@@ -2577,82 +2613,114 @@
     {
       "id": "images.albury.house-at-work.morning-prep",
       "path": "images/albury/house-at-work/2026-12-04/morning-prep.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.along-the-garden-border",
       "path": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.fresh-linen-upstairs",
       "path": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.before-the-first-take",
       "path": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.checking-the-delivery",
       "path": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.stems-for-the-house",
       "path": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.tomorrows-rota",
       "path": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.the-next-fitting",
       "path": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.pressing-a-jacket",
       "path": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.before-the-first-swim",
       "path": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.the-engineers-round",
       "path": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.setting-the-dining-table",
       "path": "images/albury/house-at-work/2026-12-04/setting-the-dining-table.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.getting-the-stage-ready",
       "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.the-projection-check",
       "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.after-the-rain",
       "path": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.house-at-work.night-desk",
       "path": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
-      "format": "jpg"
+      "format": "jpg",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "images.albury.the.cedars.linked.rooms",

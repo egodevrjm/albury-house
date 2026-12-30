@@ -123,6 +123,13 @@
     const index = rooms?.findIndex(candidate => candidate.path === anchor) ?? -1;
     if (index < 0) continue;
     const updated = { ...rooms[index], ...view };
+    if (updated.path !== rooms[index].path) {
+      delete updated.story_use;
+      delete updated.valid_at_story_opening;
+    }
+    if (updated.path.endsWith('/principal-kitchen-at-work.webp')) {
+      Object.assign(updated,{"valid_at_story_opening":false,"story_use":"Not valid at story opening. Use only once the story has moved forward."});
+    }
     if (!replace) {
       delete updated.legacySlugs;
       delete updated.configurationId;

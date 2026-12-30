@@ -19,7 +19,9 @@
         "name": "Rafael Bellocq",
         "role": "Private Chef"
       }
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.after-morning-laps",
@@ -34,7 +36,9 @@
       "Gym and pool"
     ],
     "description": "Alex lifts his goggles after a swim in Albury’s lap pool.",
-    "visible_details": "His hair is wet and pushed up under the goggles. He sits forward in navy trunks on a white towel with one elbow on his knee. The lane line runs away behind his shoulder."
+    "visible_details": "His hair is wet and pushed up under the goggles. He sits forward in navy trunks on a white towel with one elbow on his knee. The lane line runs away behind his shoulder.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.records-on-the-stairs",
@@ -49,7 +53,9 @@
       "Dressing room and staircase"
     ],
     "description": "Alex carries two well-worn records up the main staircase.",
-    "visible_details": "Seen from above the bend in the stair, Alex smiles up in a cream cable knit and dark trousers. The sleeves are pressed against his ribs under one arm, the other hand on the polished rail. Amber pendants hang in the well."
+    "visible_details": "Seen from above the bend in the stair, Alex smiles up in a cream cable knit and dark trousers. The sleeves are pressed against his ribs under one arm, the other hand on the polished rail. Amber pendants hang in the well.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.a-line-through-the-verse",
@@ -64,12 +70,14 @@
       "Music rooms"
     ],
     "description": "Alex works on a lyric in a notebook in his top-floor writing room.",
-    "visible_details": "A pen rests on the open notebook. Alex turns to his left in a rumpled white shirt. A mug and closed laptop occupy opposite ends of the desk, with the keyboard and two guitars under the sloping roof behind him."
+    "visible_details": "A pen rests on the open notebook. Alex turns to his left in a rumpled white shirt. A mug and closed laptop occupy opposite ends of the desk, with the keyboard and two guitars under the sloping roof behind him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.garden-after-rain",
     "title": "Across the lawn after rain",
-    "path": "alex-around-albury/images/garden-after-rain.jpg",
+    "path": "alex-around-albury/images/reception-20261230/garden-after-rain.webp",
     "kind": "alex",
     "floor_id": "exterior",
     "room_id": "garden-lawn",
@@ -79,7 +87,9 @@
       "Around the house"
     ],
     "description": "Alex walks back towards the house and its bronze terrace canopy after a shower.",
-    "visible_details": "A wide frame from the far end of the lawn makes Alex a small figure against the rear elevation. He glances over his shoulder in a white shirt and dark trousers. Light catches the wet grass beneath the trees."
+    "visible_details": "Alex looks back over his shoulder in a white shirt and dark trousers. Across the wet lawn the four tall studio windows rise above the dining end of the bronze canopy. The white pendant over the breakfast table is lit.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.studio-control-room-playback",
@@ -94,7 +104,9 @@
       "Music rooms"
     ],
     "description": "Alex and the engineer listen to a take at the mixing desk, with the Bechstein visible through the control-room glass.",
-    "visible_details": "Seen from behind the console, Alex sits sideways in a dark T-shirt, chin against his hand. The engineer faces the faders. Two monitors frame the daylight and the open piano beyond the glass."
+    "visible_details": "Seen from behind the console, Alex sits sideways in a dark T-shirt, chin against his hand. The engineer faces the faders. Two monitors frame the daylight and the open piano beyond the glass.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-after-the-gig",
@@ -109,7 +121,9 @@
       "Club Alex"
     ],
     "description": "Alex tells Jess and a friend a story on the oxblood banquette. His black-and-gold stage jacket hangs over a chair.",
-    "visible_details": "Alex has one arm along the seat back and the other hand out mid-story. He wears a dark sleeveless top. The three faces turn towards one another across a small shaded lamp, with the embroidered jacket in the foreground."
+    "visible_details": "Alex has one arm along the seat back and the other hand out mid-story. He wears a dark sleeveless top. The three faces turn towards one another across a small shaded lamp, with the embroidered jacket in the foreground.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.alex-face-on",
@@ -123,12 +137,14 @@
       "Portraits"
     ],
     "description": "A straight-on close-up in soft dressing-room light.",
-    "visible_details": "Head and shoulders square to the lens, eyes level, lips closed. Loose dark waves fall over his forehead. A plain slate crew neck and a dark timber background leave the face evenly lit."
+    "visible_details": "Head and shoulders square to the lens, eyes level, lips closed. Loose dark waves fall over his forehead. A plain slate crew neck and a dark timber background leave the face evenly lit.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.garden-room-cream-knit",
     "title": "Garden room",
-    "path": "alex-around-albury/images/garden-room-cream-knit.jpg",
+    "path": "alex-around-albury/images/reception-20261230/garden-room-cream-knit.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "garden-room",
@@ -137,7 +153,9 @@
       "Portraits"
     ],
     "description": "Alex in a cream cable-knit jumper by the garden doors.",
-    "visible_details": "Reclining against an olive cushion, Alex turns towards the open glazed doors. Side light catches the raised cable pattern across the chest and sleeves of his cream jumper."
+    "visible_details": "Alex turns towards the garden in a cream cable-knit jumper. Behind him are the olive sofa, the pink and yellow of the Bowling and the open doors to the terrace.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.tea-in-the-armchair",
@@ -148,12 +166,14 @@
       "Portraits"
     ],
     "description": "Alex with a cup of tea in a pale linen jacket.",
-    "visible_details": "Alex sits back with his legs crossed, cup raised in one hand and saucer in the other. The shirt is open under pale tailoring with a dark pocket square. A standing figure is out of focus in the doorway."
+    "visible_details": "Alex sits back with his legs crossed, cup raised in one hand and saucer in the other. The shirt is open under pale tailoring with a dark pocket square. A standing figure is out of focus in the doorway.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.selfie-on-the-terrace",
     "title": "Terrace selfie",
-    "path": "alex-around-albury/images/selfie-on-the-terrace.png",
+    "path": "alex-around-albury/images/reception-20261230/selfie-on-the-terrace.webp",
     "kind": "alex",
     "floor_id": "exterior",
     "room_id": "rear-terrace",
@@ -162,12 +182,14 @@
       "Selfies"
     ],
     "description": "Alex takes a phone selfie beneath the bronze terrace canopy at blue hour.",
-    "visible_details": "His extended arm cuts across the lower left corner. An open navy collar frames his face against the warm ceiling lights, with a strip of blue evening sky beyond the canopy."
+    "visible_details": "Alex holds the phone out at arm’s length. Under the bronze canopy the lawn is on his left in the picture, with a lamp and the olive sofa visible through the glass on the right.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.selfie-with-the-cousins-v2",
     "title": "Selfie with Lucas and Jonty",
-    "path": "alex-around-albury/images/selfie-with-the-cousins-v2.jpg",
+    "path": "alex-around-albury/images/reception-20261230/selfie-with-the-cousins-v2.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "new-main-stair-hall",
@@ -176,7 +198,9 @@
       "Selfies"
     ],
     "description": "Alex, Lucas Ashby and Jonty Dawson squeeze into a phone selfie by the staircase.",
-    "visible_details": "Alex holds the phone out in front in an open cream shirt. Two smiling faces lean in from either side, with the carpeted flight rising directly behind them."
+    "visible_details": "Alex holds the phone out in front in an open cream shirt. Lucas and Jonty lean in from either side. The dark stair runner, oak rail and amber pendants rise behind them.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.selfie-with-freddie-and-hugo-v2",
@@ -190,7 +214,9 @@
       "Selfies"
     ],
     "description": "Alex snaps a selfie with Freddie Ashworth and Hugo Manners in front of the Club Alex jukebox.",
-    "visible_details": "The three heads touch at the centre of the vertical frame. Alex is in cream between pale blue and black shirts. Pinball displays and the lit arch of the jukebox fill the narrow gap above them."
+    "visible_details": "The three heads touch at the centre of the vertical frame. Alex is in cream between pale blue and black shirts. Pinball displays and the lit arch of the jukebox fill the narrow gap above them.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.late-night-toast",
@@ -204,12 +230,14 @@
       "Around the house"
     ],
     "description": "Alex, Sami Haddad and Kieran Dudley are still talking in the kitchen over toast and tea.",
-    "visible_details": "The brass tap fills the foreground. Alex leans against the counter in a pale button-neck top with toast on a plate. The other two face him from beneath the black pendants, one holding a slice up as he talks."
+    "visible_details": "The brass tap fills the foreground. Alex leans against the counter in a pale button-neck top with toast on a plate. The other two face him from beneath the black pendants, one holding a slice up as he talks.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.iris-in-the-garden-room",
     "title": "Iris in the garden room",
-    "path": "alex-around-albury/images/iris-in-the-garden-room.jpg",
+    "path": "alex-around-albury/images/reception-20261230/iris-in-the-garden-room.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "garden-room",
@@ -218,12 +246,14 @@
       "Around the house"
     ],
     "description": "Iris Law makes the case for keeping a crooked stem. Alex is about to laugh.",
-    "visible_details": "Iris holds up the stem in front of the garden doors. Alex leans towards her with his knuckles against his mouth, an open white shirt and dark trousers. Scissors, cut stems and flowers cover the low table."
+    "visible_details": "Iris holds a stem up against the light from the open terrace. Alex leans towards her with his knuckles against his mouth. Scissors, cut stems and flowers cover the low table.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.lila-on-the-terrace",
     "title": "Lila on the terrace",
-    "path": "alex-around-albury/images/lila-on-the-terrace.jpg",
+    "path": "alex-around-albury/images/reception-20261230/lila-on-the-terrace.webp",
     "kind": "alex",
     "floor_id": "exterior",
     "room_id": "rear-terrace",
@@ -232,7 +262,9 @@
       "Around the house"
     ],
     "description": "Lila Moss shows Alex a picture on her digital camera under the terrace canopy.",
-    "visible_details": "The two sit shoulder to shoulder at the outdoor table. Lila holds the small silver camera in both hands and looks sideways at Alex. He smiles back, forearms folded beside a candle and pale hydrangeas."
+    "visible_details": "Lila holds a small silver camera in both hands and looks sideways at Alex. He smiles back across the candlelit table. Behind them, two lamps pick out the olive sofa beneath the Bowling.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.clearing-up-with-rafael",
@@ -253,12 +285,14 @@
         "name": "Rafael Bellocq",
         "role": "Private Chef"
       }
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.terrace-at-blue-hour",
     "title": "Terrace at blue hour",
-    "path": "alex-around-albury/images/terrace-at-blue-hour.jpg",
+    "path": "alex-around-albury/images/reception-20261230/terrace-at-blue-hour.webp",
     "kind": "alex",
     "floor_id": "exterior",
     "room_id": "rear-terrace",
@@ -267,7 +301,9 @@
       "Around the house"
     ],
     "description": "Alex with a cup of tea under the bronze canopy, looking towards the garden.",
-    "visible_details": "In white shirtsleeves, Alex leans forward on the pale outdoor sofa with a cup held low. The line of bronze posts recedes along the left of the frame. Small lights reflect on the terrace."
+    "visible_details": "In white shirtsleeves, Alex leans forward with his cup of tea. The line of bronze posts recedes on the left. Through the glass behind him the white pendant hangs over the breakfast table.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.bedroom-on-the-bed",
@@ -281,7 +317,9 @@
       "Around the house"
     ],
     "description": "Alex sits on the edge of his bed with a paperback.",
-    "visible_details": "Barefoot in a grey T-shirt and loose dark trousers, he sits forward with the book hanging between his knees. The red bedcover is rumpled behind him, with the fireplace and dormer window across the room."
+    "visible_details": "Barefoot in a grey T-shirt and loose dark trousers, he sits forward with the book hanging between his knees. The red bedcover is rumpled behind him, with the fireplace and dormer window across the room.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.kitchen-toast",
@@ -295,7 +333,9 @@
       "Around the house"
     ],
     "description": "Buttering toast at the principal kitchen island.",
-    "visible_details": "A waist-height view across the island shows Alex in a charcoal T-shirt and drawstring trousers, knife poised over the plate. A white mug and folded cloth sit beside him, the range on the right."
+    "visible_details": "A waist-height view across the island shows Alex in a charcoal T-shirt and drawstring trousers, knife poised over the plate. A white mug and folded cloth sit beside him, the range on the right.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.kitchen-toast-first-take",
@@ -309,7 +349,9 @@
       "Around the house"
     ],
     "description": "Alex stands at the kitchen counter with his hands over the breakfast things.",
-    "visible_details": "The camera looks straight down the length of the kitchen. Alex stands slightly left of centre with both hands over breakfast, the brass tap behind his elbow. The long green cabinets are visible at left."
+    "visible_details": "The camera looks straight down the length of the kitchen. Alex stands slightly left of centre with both hands over breakfast, the brass tap behind his elbow. The long green cabinets are visible at left.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.writing-room-dusk",
@@ -323,7 +365,9 @@
       "Around the house"
     ],
     "description": "Alex working through a line in his notebook.",
-    "visible_details": "Alex props his head on his hand, pen over the page, with the neck of his dark green shirt open. The desk lamp lights the papers, mug and headphones while the windows are turning blue."
+    "visible_details": "Alex props his head on his hand, pen over the page, with the neck of his dark green shirt open. The desk lamp lights the papers, mug and headphones while the windows are turning blue.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.writing-room-dusk-first-take",
@@ -337,7 +381,9 @@
       "Around the house"
     ],
     "description": "Alex rests his cheek on his hand as he reads back a line at the upstairs desk.",
-    "visible_details": "His gaze has dropped towards the notebook and his cheek rests deeper into his palm. The open laptop is on his left, guitars on his right and a strip of dusk shows between the two windows."
+    "visible_details": "His gaze has dropped towards the notebook and his cheek rests deeper into his palm. The open laptop is on his left, guitars on his right and a strip of dusk shows between the two windows.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.private-cinema",
@@ -351,7 +397,9 @@
       "Around the house"
     ],
     "description": "Alex in the navy seats with a bowl of popcorn.",
-    "visible_details": "A pale long-sleeved shirt picks him out against the rows of dark upholstered seats. He sits with one leg crossed, fingers at his temple and popcorn beside him. Low lights mark the aisle."
+    "visible_details": "A pale long-sleeved shirt picks him out against the rows of dark upholstered seats. He sits with one leg crossed, fingers at his temple and popcorn beside him. Low lights mark the aisle.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.loft-gaming",
@@ -365,12 +413,14 @@
       "Around the house"
     ],
     "description": "Alex with a controller in the upstairs lounge.",
-    "visible_details": "A close arm’s-length view from the blue sofa, with Alex in a dark tee and pale joggers. A white controller rests in his hand. The football pitch on screen and a sloping roof window are behind him."
+    "visible_details": "A close arm’s-length view from the blue sofa, with Alex in a dark tee and pale joggers. A white controller rests in his hand. The football pitch on screen and a sloping roof window are behind him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.terrace-after-a-run",
     "title": "Terrace after a run",
-    "path": "alex-around-albury/images/terrace-after-a-run.jpg",
+    "path": "alex-around-albury/images/reception-20261230/terrace-after-a-run.webp",
     "kind": "alex",
     "floor_id": "exterior",
     "room_id": "rear-terrace",
@@ -379,7 +429,9 @@
       "Around the house"
     ],
     "description": "A glass of water and a breather on the limestone steps.",
-    "visible_details": "One foot is up on the step. In a navy sports shirt and black shorts he rests a hand on his thigh and holds the water near his chest. Dining chairs and the canopy recede behind him."
+    "visible_details": "Alex rests one hand on his thigh and holds his water in the other. The dining chairs are on the left, with the breakfast bay and Garden Room behind him along the terrace.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.studio-between-takes-with-jess",
@@ -393,12 +445,14 @@
       "Music rooms"
     ],
     "description": "Alex and Jess Okonkwo share a laugh beside the open Bechstein, her viola and bow still in hand.",
-    "visible_details": "Seated at the keyboard in a dark T-shirt, Alex twists round laughing at Jess. She stands in the window light with her viola hanging by its neck and the bow lowered at her side."
+    "visible_details": "Seated at the keyboard in a dark T-shirt, Alex twists round laughing at Jess. She stands in the window light with her viola hanging by its neck and the bow lowered at her side.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.music-room-steinway",
     "title": "At the Steinway",
-    "path": "alex-around-albury/images/music-room-steinway.jpg",
+    "path": "alex-around-albury/images/reception-20261230/music-room-steinway.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "music-room",
@@ -407,12 +461,14 @@
       "Music rooms"
     ],
     "description": "Alex at the house grand in the Music Room.",
-    "visible_details": "A wide side view from the seating area. Alex sits in a dark knit at the left of the open grand. Tall windows silhouette the lid, with stringed instruments against the right-hand wall."
+    "visible_details": "Alex sits in a dark knit at the open grand. The corner of a brown leather sofa and the red lacquer table frame the view towards the bay. The cello stands between two guitars.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.music-room-steinway-first-take",
     "title": "The Steinway by the bay windows",
-    "path": "alex-around-albury/images/music-room-steinway-first-take.jpg",
+    "path": "alex-around-albury/images/reception-20261230/music-room-steinway-first-take.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "music-room",
@@ -420,13 +476,15 @@
     "groups": [
       "Music rooms"
     ],
-    "description": "Alex plays the grand piano by the bay windows, seen from behind the blue sofa.",
-    "visible_details": "The near edge of the blue sofa and the coffee table frame the lower left. Alex looks down at the keys, his feet visible beneath the piano. A rust chair cuts into the opposite corner."
+    "description": "Alex plays the grand piano by the bay windows, seen from behind the leather sofa.",
+    "visible_details": "A bowl sits on a stack of books on the red lacquer table. Beyond it Alex looks down at the keys, with the striped chair on the right and the leather sofa on the left.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.music-room-piano-and-voice",
     "title": "Piano and voice",
-    "path": "alex-around-albury/images/music-room-piano-and-voice.jpg",
+    "path": "alex-around-albury/images/reception-20261230/music-room-piano-and-voice.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "music-room",
@@ -435,12 +493,14 @@
       "Music rooms"
     ],
     "description": "Alex at the grand with a vocalist in the Music Room.",
-    "visible_details": "The singer stands beyond the curved end of the piano in a pale top and long dark skirt, facing Alex across the raised lid. Bookshelves, sofas and the glass table give the distance from the camera."
+    "visible_details": "The singer stands at the microphone beyond the curve of the piano, facing Alex across the raised lid. A leather sofa, low red table and two striped chairs fill the foreground.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.music-room-band-rehearsal",
     "title": "Music Room rehearsal",
-    "path": "alex-around-albury/images/music-room-band-rehearsal.jpg",
+    "path": "alex-around-albury/images/reception-20261230/music-room-band-rehearsal.webp",
     "kind": "alex",
     "floor_id": "raised-ground",
     "room_id": "music-room",
@@ -449,7 +509,9 @@
       "Music rooms"
     ],
     "description": "Alex on acoustic guitar with the band around him.",
-    "visible_details": "Alex stands in the centre in a blue shirt and white trainers with the acoustic guitar on a strap. Bass and drums are to the left, electric guitar and keys to the right. The view is through the seating area."
+    "visible_details": "Seen through the doorway, Alex sings and plays acoustic guitar in a blue shirt and white trainers. Bass and drums are to the left, electric guitar and keys to the right. The leather sofa and striped chairs flank the red table.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.studio-albury-bechstein",
@@ -463,7 +525,9 @@
       "Music rooms"
     ],
     "description": "Alex playing the grand in Studio Albury’s live room.",
-    "visible_details": "In a black vest at the open grand, he turns towards the camera with his hands still at the keys. The rim and strings fill the right foreground. Afternoon light falls across the timber floor behind him."
+    "visible_details": "In a black vest at the open grand, he turns towards the camera with his hands still at the keys. The rim and strings fill the right foreground. Afternoon light falls across the timber floor behind him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.studio-albury-bechstein-bench-view",
@@ -477,7 +541,9 @@
       "Music rooms"
     ],
     "description": "The open lid and keys with Alex’s forearm in the foreground.",
-    "visible_details": "A player’s view along the keys into the open grand. A watch and one forearm enter from the right, with the soundboard and strings in sharp focus and the tall windows beyond. His face is outside the frame."
+    "visible_details": "A player’s view along the keys into the open grand. A watch and one forearm enter from the right, with the soundboard and strings in sharp focus and the tall windows beyond. His face is outside the frame.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.studio-albury-cello",
@@ -491,7 +557,9 @@
       "Music rooms"
     ],
     "description": "Alex playing cello with the Bechstein behind him.",
-    "visible_details": "The cello stands between his knees with the endpin on the timber floor. Alex wears a light blue shirt and dark trousers, looking down the fingerboard as he draws the bow. The grand is well behind him on the right."
+    "visible_details": "The cello stands between his knees with the endpin on the timber floor. Alex wears a light blue shirt and dark trousers, looking down the fingerboard as he draws the bow. The grand is well behind him on the right.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.gym-deadlift",
@@ -505,7 +573,9 @@
       "Gym and pool"
     ],
     "description": "Alex lifting on the platform in the lower-basement gym.",
-    "visible_details": "Full-length view at the top of a deadlift. Alex stands in a fitted grey T-shirt, shorts, white socks and dark trainers. The loaded bar lies across his thighs, with rectangular ceiling lights receding behind."
+    "visible_details": "Full-length view at the top of a deadlift. Alex stands in a fitted grey T-shirt, shorts, white socks and dark trainers. The loaded bar lies across his thighs, with rectangular ceiling lights receding behind.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.gym-dumbbell-row",
@@ -519,7 +589,9 @@
       "Gym and pool"
     ],
     "description": "A single-arm row on the flat bench.",
-    "visible_details": "Braced with one hand on the end of the bench, Alex draws the dumbbell up close to his waist. His stance is wide and his back nearly level, with racks and plates along the left wall."
+    "visible_details": "Braced with one hand on the end of the bench, Alex draws the dumbbell up close to his waist. His stance is wide and his back nearly level, with racks and plates along the left wall.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.lap-pool-after-a-swim",
@@ -533,7 +605,9 @@
       "Gym and pool"
     ],
     "description": "Alex pushing up onto the deck after his laps.",
-    "visible_details": "A low, head-on view at water level. Both palms are flat on the coping and water streams off his shoulders and chest as he lifts himself up. The lane and ceiling panels recede in a straight line behind him."
+    "visible_details": "A low, head-on view at water level. Both palms are flat on the coping and water streams off his shoulders and chest as he lifts himself up. The lane and ceiling panels recede in a straight line behind him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.matchday-with-the-boys",
@@ -548,7 +622,9 @@
     ],
     "description": "Alex and Josh Adeyemi argue over Arsenal–United while Sami Haddad looks on and Kit Farrell films the reaction.",
     "visible_details": "Four men lean in across a round table with tumblers and a small glowing lamp. Alex wears a red and white football shirt. A phone is held upright at the right and the match fills the screen beyond.",
-    "configuration": "projection"
+    "configuration": "projection",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.billiards-with-the-boys",
@@ -563,7 +639,9 @@
     ],
     "description": "Freddie tells a school story while Hugo gives him a look, Alex and Lucas trade a grin, and Jonty lines up a shot at Club Alex.",
     "visible_details": "A view along the green baize under a wide brass shade. Alex stands at the far cushion in an open cream shirt. At right the player bends low over his cue. The other three are looking across the table.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-welmar-beside-stage",
@@ -578,7 +656,9 @@
     ],
     "description": "Alex at the floor-level upright beside the raised Club Alex stage.",
     "visible_details": "The empty raised platform stretches to the left of the upright. Alex, in a dark top, turns from the keys towards the room. A lamp and the back of a red chair mark the near edge of the frame.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-seven-piece-gig",
@@ -593,7 +673,9 @@
     ],
     "description": "Alex sings handheld with Megan and Aisha sharing one mic at the stage edge.",
     "visible_details": "Alex stands centre stage with the mic up, his black jacket open over his chest. Two singers share a stand to the right. Amber spots pick out the band against the green wall.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-alex-close-up",
@@ -608,7 +690,9 @@
     ],
     "description": "Alex sings into the stand mic with an acoustic guitar. The gold embroidery on his open Versace jacket catches the light.",
     "visible_details": "Close view from the audience. A fine chain shows between the scrolling gold lapels, his mouth close to the stand mic. His fretting hand and the upper curve of the guitar fill the lower edge.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-handheld-portrait-revision",
@@ -623,7 +707,9 @@
     ],
     "description": "Alex sings into a handheld microphone in front of the five-piece band. The drummer is just behind him.",
     "visible_details": "Seen across the front monitors, he sings with the mic raised and one knee bent. The drummer is just behind him, with two standing players to the left and the red keyboard to the right.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-handheld-five-piece",
@@ -638,7 +724,9 @@
     ],
     "description": "Alex steps forward with the mic while the band plays.",
     "visible_details": "His boots are planted near the stage lip and his free hand is out to the side. The red keyboard and floor-level upright are both visible on the right of the wide frame.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-five-piece-j45",
@@ -653,7 +741,9 @@
     ],
     "description": "Alex plays acoustic guitar and sings between the bassist and the keyboard player at the red Nord.",
     "visible_details": "A wide frontal view puts the sunburst guitar at the centre, with the bass player in white to one side and the seated keyboard player to the other. Table lamps mark the two near corners.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-six-piece-tambourine",
@@ -668,7 +758,9 @@
     ],
     "description": "Alex sings at the stand mic, with Maya on tambourine beside the keyboard.",
     "visible_details": "The kit is visible between Alex and the bassist. Alex plays at the stand mic, with a separate standing performer to the right of the red keyboard. The full width of the low platform is visible.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-six-piece-rehearsal",
@@ -683,7 +775,9 @@
     ],
     "description": "Alex plays guitar at the front of the stage. Maya reads the charts and Jess plays the Hammond.",
     "visible_details": "Alex and his guitar are front and centre. The keyboard has a substantial timber case, with a standing musician reading from a black music stand on the far right. Floor lights mark the stage edge.",
-    "configuration": "live music"
+    "configuration": "live music",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-at-the-bar",
@@ -698,7 +792,9 @@
     ],
     "description": "Alex leaning on the counter in the amber-lit bar.",
     "visible_details": "One elbow on the limestone and the opposite hand in his pocket, he looks into the lens in a white shirt and dark trousers. The copper shades and green stools diminish in a line behind him.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-wide-bar-portrait",
@@ -713,7 +809,9 @@
     ],
     "description": "A fuller view across the venue to the stage.",
     "visible_details": "Alex is a full-length figure on the right with his ankles crossed against the bar. A wide expanse of parquet separates him from the empty platform, with small lamps marking out the tables.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-original-bar-portrait",
@@ -728,7 +826,9 @@
     ],
     "description": "Alex rests one forearm on the limestone counter. Light catches his rolled white sleeves.",
     "visible_details": "A waist-up view with Alex’s forearm over the counter edge. Light catches his rolled white sleeves, the bottles and the brass footrests. The banquette is visible across the room.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-billiards",
@@ -743,7 +843,9 @@
     ],
     "description": "Alex chalks a cue by the full-size table.",
     "visible_details": "In a burgundy shirt with sleeves pushed up, Alex holds the cue upright and works the tip with his other hand. The shaded baize is on the left, the illuminated jukebox behind him.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-welmar-candid",
@@ -758,7 +860,9 @@
     ],
     "description": "Alex at the old upright in cream trousers and a dark knit.",
     "visible_details": "He looks round from the keyboard, his wide cream trousers bright against the dark stool. A shaded lamp cuts into the foreground. The framed pianist is visible above the polished upright.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.club-alex-welmar-profile",
@@ -773,7 +877,9 @@
     ],
     "description": "Alex at the upright in a pale knit, seen from the side.",
     "visible_details": "Side-on at the same keyboard, he looks down with both hands on the keys. A pale long-sleeved knit and dark trousers reverse the tones of the seated portrait.",
-    "configuration": "speakeasy"
+    "configuration": "speakeasy",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.lucas-on-the-landing",
@@ -787,7 +893,9 @@
       "Dressing room and staircase"
     ],
     "description": "Coats in hand, Alex and his cousin Lucas Ashby stop to talk about the painting on the main staircase.",
-    "visible_details": "The two stand side by side with their coats folded over their arms. Alex, in white and denim, follows Lucas’s pointing finger towards the pale surface of the large work beside the flight."
+    "visible_details": "The two stand side by side with their coats folded over their arms. Alex, in white and denim, follows Lucas’s pointing finger towards the pale surface of the large work beside the flight.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.halfway-down-the-stairs",
@@ -801,7 +909,9 @@
       "Dressing room and staircase"
     ],
     "description": "Alex stops for a chat on the main staircase, coffee in hand beneath the amber pendants.",
-    "visible_details": "A white collar shows above Alex’s navy jumper. He looks up with the cup against his chest and his other hand on the dark rail. The camera looks down across the open well."
+    "visible_details": "A white collar shows above Alex’s navy jumper. He looks up with the cup against his chest and his other hand on the dark rail. The camera looks down across the open well.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.current-season-versace-fitting",
@@ -815,7 +925,9 @@
       "Dressing room and staircase"
     ],
     "description": "The full black-and-gold Versace stage outfit before the gig.",
-    "visible_details": "A full-length view on bare timber beneath the roof light. He adjusts his cuff in an open black jacket densely embroidered in gold, narrow dark trousers and pointed boots. Lit hanging rails frame the mirror behind him."
+    "visible_details": "A full-length view on bare timber beneath the roof light. He adjusts his cuff in an open black jacket densely embroidered in gold, narrow dark trousers and pointed boots. Lit hanging rails frame the mirror behind him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-barocco-close-up",
@@ -829,7 +941,9 @@
       "Dressing room and staircase"
     ],
     "description": "A close staircase portrait in the black-and-gold look.",
-    "visible_details": "Close to the camera in a plain black jacket, he wears the gold scrollwork on an open shirt beneath it. The curved handrail crosses the lower right corner and the landing window lights his hair."
+    "visible_details": "Close to the camera in a plain black jacket, he wears the gold scrollwork on an open shirt beneath it. The curved handrail crosses the lower right corner and the landing window lights his hair.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-versace-full-length",
@@ -843,7 +957,9 @@
       "Dressing room and staircase"
     ],
     "description": "A full-length frame beneath the stairwell lights.",
-    "visible_details": "A wide view includes the full drop of the amber pendants. In black tailoring over a patterned shirt he leans on the newel with one foot up. A low sculptural bench sits across the landing."
+    "visible_details": "A wide view includes the full drop of the amber pendants. In black tailoring over a patterned shirt he leans on the newel with one foot up. A low sculptural bench sits across the landing.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-black-and-ivory",
@@ -857,7 +973,9 @@
       "Dressing room and staircase"
     ],
     "description": "Black jacket and ivory trousers on the main stair.",
-    "visible_details": "A dark sheer shirt is open low over belted ivory trousers. He descends with one hand on the rail, brown shoes visible against the dark runner. The frame takes in his full height."
+    "visible_details": "A dark sheer shirt is open low over belted ivory trousers. He descends with one hand on the rail, brown shoes visible against the dark runner. The frame takes in his full height.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-capri-ivory",
@@ -871,7 +989,9 @@
       "Dressing room and staircase"
     ],
     "description": "Ivory tailoring on the main staircase.",
-    "visible_details": "A long ivory jacket and matching trousers frame an open black shirt. One hand is in a pocket and the other rests on the rail as he looks off to the side."
+    "visible_details": "A long ivory jacket and matching trousers frame an open black shirt. One hand is in a pocket and the other rests on the rail as he looks off to the side.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-midnight-pink-sash",
@@ -885,7 +1005,9 @@
       "Dressing room and staircase"
     ],
     "description": "A dark evening look with a pink sash.",
-    "visible_details": "He stands squarely on a lower step in a sleeveless black evening outfit with a deep V. The long bright pink sash falls from one hip against the dark trousers."
+    "visible_details": "He stands squarely on a lower step in a sleeveless black evening outfit with a deep V. The long bright pink sash falls from one hip against the dark trousers.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-plum-jacquard",
@@ -899,7 +1021,9 @@
       "Dressing room and staircase"
     ],
     "description": "An eveningwear fitting on the main stair.",
-    "visible_details": "The dark, open-fronted tailoring carries a large wine and gold pattern down the legs and long loose panels. A fringed end trails sideways as he comes down the stairs."
+    "visible_details": "The dark, open-fronted tailoring carries a large wine and gold pattern down the legs and long loose panels. A fringed end trails sideways as he comes down the stairs.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-cobalt-knit",
@@ -913,7 +1037,9 @@
       "Dressing room and staircase"
     ],
     "description": "A cobalt sleeveless knit and dark trousers.",
-    "visible_details": "Broad curved cutouts cross the cobalt top, leaving his shoulders and arms bare. His dark trousers have a high waist. One hand follows the rail and his head is turned slightly."
+    "visible_details": "Broad curved cutouts cross the cobalt top, leaving his shoulders and arms bare. His dark trousers have a high waist. One hand follows the rail and his head is turned slightly.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-aubergine",
@@ -927,7 +1053,9 @@
       "Dressing room and staircase"
     ],
     "description": "A dark embroidered look on the stair.",
-    "visible_details": "A rust and black patterned, fitted top opens low at the chest above plain dark high-waisted trousers. The light from the landing window catches his shoulders as he descends."
+    "visible_details": "A rust and black patterned, fitted top opens low at the chest above plain dark high-waisted trousers. The light from the landing window catches his shoulders as he descends.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-silver-silk",
@@ -941,7 +1069,9 @@
       "Dressing room and staircase"
     ],
     "description": "A pale silk suit beneath the stairwell lights.",
-    "visible_details": "The loose, silver-grey suit catches the window light in long folds. The jacket hangs open and the trousers fall over the shoes. His hand rests lightly on the rail."
+    "visible_details": "The loose, silver-grey suit catches the window light in long folds. The jacket hangs open and the trousers fall over the shoes. His hand rests lightly on the rail.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-bronze-satin",
@@ -955,7 +1085,9 @@
       "Dressing room and staircase"
     ],
     "description": "A bronze evening look on the main stair.",
-    "visible_details": "Soft bronze fabric falls in folds from the neck, leaving both arms bare. The wide trousers gather at his shoes. The full-length portrait includes the dark runner and amber glass beside him."
+    "visible_details": "Soft bronze fabric falls in folds from the neck, leaving both arms bare. The wide trousers gather at his shoes. The full-length portrait includes the dark runner and amber glass beside him.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-ornate-jacquard",
@@ -969,7 +1101,9 @@
       "Dressing room and staircase"
     ],
     "description": "A patterned evening suit on the main stair.",
-    "visible_details": "Saturated red and gold patterning covers the open jacket and trousers. A length of matching fabric sweeps out beside the leg. He approaches the bottom of the stairs facing the camera."
+    "visible_details": "Saturated red and gold patterning covers the open jacket and trousers. A length of matching fabric sweeps out beside the leg. He approaches the bottom of the stairs facing the camera.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-ivory-cutout",
@@ -983,7 +1117,9 @@
       "Dressing room and staircase"
     ],
     "description": "An ivory cutout suit on the main stair.",
-    "visible_details": "The sharply cut ivory outfit has a plunging front and open sides at the waist. His legs cross in mid-step and the taper of the rail emphasises his height."
+    "visible_details": "The sharply cut ivory outfit has a plunging front and open sides at the waist. His legs cross in mid-step and the taper of the rail emphasises his height.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-group-fashion-portrait",
@@ -997,7 +1133,9 @@
       "Dressing room and staircase"
     ],
     "description": "Alex and friends in eveningwear on the stairs.",
-    "visible_details": "Six people fill several steps. Alex sits forward in black with his arms resting on his knees. A woman in a pale satin dress leans towards him. Four others are arranged above them against the painting and rail."
+    "visible_details": "Six people fill several steps. Alex sits forward in black with his arms resting on his knees. A woman in a pale satin dress leans towards him. Four others are arranged above them against the painting and rail.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "alex.staircase-friends-alternate",
@@ -1011,7 +1149,9 @@
       "Dressing room and staircase"
     ],
     "description": "Alex and the woman in ivory sit side by side on the stairs, with their friends standing behind them.",
-    "visible_details": "The group occupies the left half of the wider landing view. Alex and the woman in ivory sit close together below the standing figures. The hanging glass lights and low bronze bench remain visible at right."
+    "visible_details": "The group occupies the left half of the wider landing view. Alex and the woman in ivory sit close together below the standing figures. The hanging glass lights and low bronze bench remain visible at right.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.checking-the-delivery",
@@ -1031,7 +1171,9 @@
         "role": "Kitchen Porter / Steward"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#checking-the-delivery"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#checking-the-delivery",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.stems-for-the-house",
@@ -1051,7 +1193,9 @@
         "role": "Deputy Head Housekeeper"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#stems-for-the-house"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#stems-for-the-house",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.tomorrows-rota",
@@ -1076,7 +1220,9 @@
         "role": "Household Operations & Events Coordinator"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#tomorrows-rota"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#tomorrows-rota",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.the-next-fitting",
@@ -1101,7 +1247,9 @@
         "role": "Senior Wardrobe Attendant / Personal Dresser"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-next-fitting"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-next-fitting",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.pressing-a-jacket",
@@ -1121,7 +1269,9 @@
         "role": "Laundry & Garment-Care Specialist"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#pressing-a-jacket"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#pressing-a-jacket",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.before-the-first-swim",
@@ -1141,7 +1291,9 @@
         "role": "Pool & Wellness Technician"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-swim"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-swim",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.the-engineers-round",
@@ -1161,7 +1313,9 @@
         "role": "Chief House Engineer"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-engineers-round"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-engineers-round",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.setting-the-dining-table",
@@ -1186,7 +1340,9 @@
         "role": "Deputy Butler"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#setting-the-dining-table"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#setting-the-dining-table",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.getting-the-stage-ready",
@@ -1206,7 +1362,9 @@
         "role": "Studio Manager / House Engineer"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#getting-the-stage-ready"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#getting-the-stage-ready",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.the-projection-check",
@@ -1227,7 +1385,9 @@
       }
     ],
     "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-projection-check",
-    "photo_edition": "scheme-b"
+    "photo_edition": "scheme-b",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.after-the-rain",
@@ -1247,7 +1407,9 @@
         "role": "House Attendant"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#after-the-rain"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#after-the-rain",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.night-desk",
@@ -1267,7 +1429,9 @@
         "role": "Night Security / Concierge"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#night-desk"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#night-desk",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.morning-prep",
@@ -1302,7 +1466,9 @@
         "role": "Pastry & Pantry Chef"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#morning-prep"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#morning-prep",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.along-the-garden-border",
@@ -1327,7 +1493,9 @@
         "role": "Assistant Gardener"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#along-the-garden-border"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#along-the-garden-border",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.fresh-linen-upstairs",
@@ -1352,7 +1520,9 @@
         "role": "Housekeeper"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#fresh-linen-upstairs"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#fresh-linen-upstairs",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.before-the-first-take",
@@ -1372,7 +1542,9 @@
         "role": "Studio Manager / House Engineer"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-take"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-the-first-take",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.before-dessert",
@@ -1386,7 +1558,9 @@
     "description": "Lemon tart and raspberries are plated at the upper-basement service-kitchen island, ready for service.",
     "visible_details": "A cook in a white jacket leans across a row of plates. Dark pendant shades concentrate the light over the counter and a high tap rises at the right.",
     "staff": [],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dessert"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dessert",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.before-dinner",
@@ -1400,7 +1574,9 @@
     "description": "A member of the house team polishes a glass at the right-hand counter. A tray of stemware rests beside him, opposite the coffee machine. The open door frames the dining table.",
     "visible_details": "A member of the house team polishes a glass at the right-hand counter. A tray of stemware rests beside him, opposite the coffee machine. The open door frames the dining table.",
     "staff": [],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dinner"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#before-dinner",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "work.between-stays",
@@ -1414,7 +1590,9 @@
     "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
     "visible_details": "A folded stack occupies one end of the pale timber island. Black front-loading machines face the hanging whites and upright steamers across the room.",
     "staff": [],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#between-stays"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#between-stays",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "id": "images.albury.culinary.bethan.afternoon.baking",

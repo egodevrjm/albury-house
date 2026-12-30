@@ -7,133 +7,171 @@
       "title": "Checking the delivery",
       "image": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
       "description": "Kitchen porter Peter Collins checks the delivery in the mews staging room. The produce crates sit on a trolley, clear of the route to the service corridor.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "stems-for-the-house",
       "title": "Stems for the house",
       "image": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
       "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement stand on the table.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/stems-for-the-house"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/stems-for-the-house",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "tomorrows-rota",
       "title": "The office desk",
       "image": "images/albury/house-at-work/2026-12-04/tomorrows-rota.jpg",
       "description": "Ottilie Marchant and Louise Baines go over a rota at the staff office desk.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/staff-office/tomorrows-rota"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/staff-office/tomorrows-rota",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "the-next-fitting",
       "title": "Jacket and clothes rail",
       "image": "images/albury/house-at-work/2026-12-04/the-next-fitting.jpg",
       "description": "Frankie Doran checks a jacket against the rest of an outfit while Malik Thompson rolls another look onto the fitting floor.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/the-next-fitting"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/the-next-fitting",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "pressing-a-jacket",
       "title": "Pressing a jacket",
       "image": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
       "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care/pressing-a-jacket"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care/pressing-a-jacket",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "before-the-first-swim",
       "title": "At the pool edge",
       "image": "images/albury/house-at-work/2026-12-04/before-the-first-swim.jpg",
       "description": "Leander Shaw takes a water sample beside the lap pool.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/25-metre-lap-pool/before-the-first-swim"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/25-metre-lap-pool/before-the-first-swim",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "the-engineers-round",
       "title": "Pool filtration equipment",
       "image": "images/albury/house-at-work/2026-12-04/the-engineers-round.jpg",
       "description": "Martin Keane makes a note beside the pool plant.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/plant-water-systems/the-engineers-round"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/plant-water-systems/the-engineers-round",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "setting-the-dining-table",
       "title": "Setting the dining table",
       "image": "images/albury/house-at-work/2026-12-04/setting-the-dining-table.jpg",
       "description": "Crispin Vale lines up the place settings while Harjit Sethi places the folded napkins. The table is still being laid for dinner.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/setting-the-dining-table"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/setting-the-dining-table",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "getting-the-stage-ready",
       "title": "Getting the stage ready",
       "image": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
       "description": "Owen Llewellyn checks a microphone case in the backstage store.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "the-projection-check",
       "title": "The projection check",
       "image": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
       "description": "Imogen Straker checks the picture in The Victoria Bell Theatre. A projectionist works at the console beside the viewing window. The two film machines stand either side of the digital projector, with the auditorium visible through the glass.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/projection-booth/the-projection-check"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/projection-booth/the-projection-check",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "after-the-rain",
       "title": "After the rain",
       "image": "images/albury/house-at-work/2026-12-04/after-the-rain.jpg",
       "description": "Callum Reed sets wet boots on the drip tray and hangs an umbrella in the garden-side boot room.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "night-desk",
       "title": "At the night desk",
       "image": "images/albury/house-at-work/2026-12-04/night-desk.jpg",
       "description": "Niall Bracken writes up the overnight log at the mews desk.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "morning-prep",
       "title": "Morning prep",
       "image": "images/albury/reception-20261230/morning-prep.webp",
       "description": "Rafael Bellocq trims beans at the island while Tolly Venn tends the pans. Dean Wilkes puts lemons away at the fridge and Bethan Pritchard halves fruit at the end of the worktop. The breakfast table sits under the cream pendant.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "along-the-garden-border",
       "title": "Along the garden border",
       "image": "images/albury/house-at-work/2026-12-04/along-the-garden-border.jpg",
       "description": "Clem Frobisher cuts back spent flower heads along the lawn. Alice Hargreaves gathers the cuttings into a wheelbarrow on the stone path.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "fresh-linen-upstairs",
       "title": "Fresh linen upstairs",
       "image": "images/albury/house-at-work/2026-12-04/fresh-linen-upstairs.jpg",
       "description": "Amina Yusuf tucks in a fresh sheet in Woolf while Mairi Elphinstone sets the pillows. The linen trolley waits by the door.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/fresh-linen-upstairs"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/second-floor/guest-bedroom-two/fresh-linen-upstairs",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "before-the-first-take",
       "title": "Microphones at the Bechstein",
       "image": "images/albury/house-at-work/2026-12-04/before-the-first-take.jpg",
       "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/before-the-first-take"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/before-the-first-take",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "before-dessert",
       "title": "The pastry station",
       "image": "images/albury-culinary/dessert-service.webp",
       "description": "Lemon tart and raspberries are plated at the upper-basement service-kitchen island, ready for service.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/05-service-kitchen-pantry"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/05-service-kitchen-pantry",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "before-dinner",
       "title": "Glassware at the counter",
       "image": "images/albury/reception-20261230/pantry-service.webp",
       "description": "A member of the house team polishes a glass at the right-hand counter. A tray of stemware rests beside him, opposite the coffee machine. The open door frames the dining table.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     {
       "id": "between-stays",
       "title": "The linen worktable",
       "image": "images/albury-culinary/laundry-working.webp",
       "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     }
   ]
 }

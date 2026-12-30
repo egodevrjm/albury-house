@@ -342,6 +342,9 @@ function imageRecords(rooms: ReturnType<typeof roomGroups>, items: ReturnType<ty
     const existing = records.get(path) ?? {};
     records.set(path, {
       ...existing,
+      ...((item.story_use || asset?.story_use) ? {
+        valid_at_story_opening:false,story_use:item.story_use ?? asset?.story_use
+      } : {}),
       id,
       path,
       url: imageUrl(path, item.imageVersion),
@@ -444,7 +447,7 @@ export function getSummary() {
   };
 }
 
-export const referenceUse = "A room record describes space and equipment. Its name and furnishings imply no exclusive activity or guest. Use current written room descriptions for the setting. A piano is an everyday instrument. Mention provenance only when it matters. Photo details, including people, props and actions, apply only to that frame. Never infer routines, past events, attendance or memories from a reference. Follow the active story and explicit canon for those.";
+export const referenceUse = "A room record describes space and equipment. Its name and furnishings imply no exclusive activity or guest. Use current written room descriptions for the setting. A piano is an everyday instrument. Mention provenance only when it matters. Photo details, including people, props and actions, apply only to that frame. Never infer routines, past events, attendance or memories from a reference. Follow the active story and explicit canon for those. Photographs showing people in the house or grounds are not valid at story opening. Use them only once the story has moved forward and the scene fits. The room itself remains available.";
 
 // Resolve old links without advertising obsolete names to clients.
 export function guestFloorId(id: string) {
@@ -562,7 +565,7 @@ export function getRoom(id: string, floorId?: string) {
     interiorSection: "cedars",
     arrival: { roomId: "cedars-arrival", tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/cedars-arrival", frontUrl:imageUrl(room.views.find(v=>v.viewSlug==="street-front")?.path) },
     garden: { roomId: "cedars-garden", tourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars/cedars-garden",
-      views: room.views.filter(v=>v.path!==room.views[0].path && v.viewSlug!=="street-front").map(v=>({title:v.title,url:imageUrl(v.path,v.imageVersion)})) },
+      views: room.views.filter(v=>v.path!==room.views[0].path && v.viewSlug!=="street-front").map(v=>({title:v.title,url:imageUrl(v.path,v.imageVersion),valid_at_story_opening:v.valid_at_story_opening,story_use:v.story_use})) },
     suiteGuideUrl: PUBLIC_BASE_URL + "/THE_CEDARS.html",
     suites: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.views[0]?.suiteName).map(r => ({
       name: r.views[0].suiteName, roomId: r.id, bed: r.views[0].bed, convertible: r.views[0].convertible, artworks:r.artworks,
@@ -573,7 +576,7 @@ export function getRoom(id: string, floorId?: string) {
     interiorTourUrl: PUBLIC_BASE_URL + "/ALBURY_HOUSE_TOUR.html#/cedars",
     interiors: currentCatalogue().rooms.filter(r => r.sectionId === "cedars" && r.id !== "cedars-garden" && r.id !== "cedars-arrival").map(r => ({
       id: r.id, name: r.name, level: r.level, description: r.description,
-      views: r.views.map(view => ({ title: view.title, url: imageUrl(view.path, view.imageVersion) })),
+      views: r.views.map(view => ({ title: view.title, url: imageUrl(view.path, view.imageVersion), valid_at_story_opening:view.valid_at_story_opening,story_use:view.story_use })),
     })),
   } : {}), floorPlanDocuments: documents.length ? documents : undefined };
 }
@@ -829,6 +832,7 @@ export const testOnly = { menuPosition, allRooms: builtInCatalogue.rooms, allCol
 // Keep the editor's source catalogue intact. The public MCP follows the curated
 // room tour and retains the separate guest house catalogue and its suite data.
 type TourPhoto = Dict & {
+  valid_at_story_opening?:boolean; story_use?:string;
   access: string; configuration?: unknown;
   image_id: string; path: string; view: string; view_slug: string; visible_details: string;
   room_aliases?: string[];
@@ -874,7 +878,7 @@ function publicRooms() {
     const section = catalogue.sections.find(f => f.id === p.floor_id);
     const outdoor = p.floor_id === "exterior";
     const views = photos.map(v => ({
-      image_id: v.id, title: v.view, description: v.image_description ?? v.description, visible_details:v.visible_details, image_description:v.image_description, media_note:v.media_note, path: v.path, imageUrl: v.url,
+      image_id: v.id, valid_at_story_opening:v.valid_at_story_opening,story_use:v.story_use, title: v.view, description: v.image_description ?? v.description, visible_details:v.visible_details, image_description:v.image_description, media_note:v.media_note, path: v.path, imageUrl: v.url,
       viewSlug: v.view_slug, tour_url: v.tour_url, access: v.access, configuration: v.configuration,
     }));
     rooms.push({

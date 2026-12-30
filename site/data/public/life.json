@@ -863,7 +863,9 @@
         "image_id": "images.albury.music.nobile.live.tracking.room.length",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/live-tracking-room-length",
         "view": "Looking east from No. 30",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-st02",
@@ -893,7 +895,9 @@
         "image_id": "images.albury.music.nobile.vocal.booth.voices",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/vocal-booth/vocal-booth-voices",
         "view": "Three-part harmony",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-st04",
@@ -923,7 +927,9 @@
         "image_id": "images.albury.music.nobile.rec.room.lunch",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-lunch",
         "view": "The lunch break",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-st06",
@@ -953,7 +959,9 @@
         "image_id": "images.albury.house-at-work.before-the-first-take",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/view-165",
         "view": "Before the first take",
-        "status": "house setup"
+        "status": "house setup",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-eq02",
@@ -1043,7 +1051,9 @@
         "image_id": "images.albury.music.nobile.control.room.staff",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-staff",
         "view": "Owen and Hannah",
-        "status": "house setup"
+        "status": "house setup",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-eq09",
@@ -1058,7 +1068,9 @@
         "image_id": "images.albury.upper.basement.backstage.store.preparation.room.getting.the.stage.ready",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready",
         "view": "Packing the microphones",
-        "status": "house setup"
+        "status": "house setup",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       }
     ]
   },
@@ -3026,7 +3038,9 @@
         "image_id": "images.albury.lower.basement.professional.gym.14.training.session",
         "tour": "ALBURY_HOUSE_TOUR.html#/lower-basement/professional-gym/14-training-session",
         "view": "A coached session",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-gy05",
@@ -3216,7 +3230,9 @@
         "image_id": "images.albury.upper.basement.bar.games.room.quartet.rehearsal",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/quartet-rehearsal",
         "view": "String quartet",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-ev03",
@@ -3359,10 +3375,10 @@
         "title": "The Banquet",
         "section": "Dinner at The Prince’s Head",
         "setting": "64 guests",
-        "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+        "description": "Four tables run towards the stage, with eight places on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
         "page": "ALBURY_CLUB.html#CL14",
         "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
-        "visible_details": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+        "visible_details": "Four tables run towards the stage, with eight places on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
         "image_id": "images.albury.upper.basement.bar.games.room.banquet",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/bar-games-room/banquet",
         "view": "The Banquet · 64 guests",
@@ -3415,7 +3431,9 @@
         "image_id": "images.albury.upper.basement.cinema.the.projection.check",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/projection-booth/the-projection-check",
         "view": "The projection check · Tour and House at Work",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-pr03",
@@ -9135,7 +9153,9 @@
         "image_id": "images.albury.house.at.work.2026.12.04.along.the.garden.border",
         "tour": "ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border",
         "view": "Cutting back the border",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-ga04",
@@ -9225,7 +9245,9 @@
         "image_id": "images.albury.exterior.the.cedars.rafael.bellocq",
         "tour": "ALBURY_HOUSE_TOUR.html#/exterior/the-cedars/rafael-bellocq",
         "view": "Rafael in the kitchen garden",
-        "status": "register"
+        "status": "register",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-ga11",
@@ -9751,7 +9773,9 @@
       "visible_details": "Two cooks work along the line of finished plates under the copper lamps. A server waits across the pass with a plate in hand. A tray of greens and small steel pans sit on the island behind them.",
       "image_id": "images.albury.upper.basement.event.kitchen.pantry.dinner.service.below.stairs",
       "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/event-kitchen-pantry/dinner-service-below-stairs",
-      "view": "Dinner service"
+      "view": "Dinner service",
+      "valid_at_story_opening": false,
+      "story_use": "Not valid at story opening. Use only once the story has moved forward."
     },
     "plan": "images/albury/tour-20261219/upper-basement/097.webp",
     "file": "ALBURY_HOUSEHOLD.html",
@@ -9786,7 +9810,9 @@
         "image_id": "images.albury.raised.ground.rear.service.landing.service.stair.in.use",
         "tour": "ALBURY_HOUSE_TOUR.html#/raised-ground/rear-service-landing/service-stair-in-use",
         "view": "Moving linen",
-        "status": "working pattern"
+        "status": "working pattern",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-hh03",
@@ -9836,7 +9862,9 @@
         "image_id": "images.albury.music.nobile.control.room.staff",
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-staff",
         "view": "Owen and Hannah",
-        "status": "working pattern"
+        "status": "working pattern",
+        "valid_at_story_opening": false,
+        "story_use": "Not valid at story opening. Use only once the story has moved forward."
       },
       {
         "id": "life-hh07",

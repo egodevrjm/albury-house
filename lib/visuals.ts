@@ -6,6 +6,7 @@ import { visualImages, type Visual } from "./visual-images.js";
 
 const read = createRequire(import.meta.url);
 type Photo = {
+  valid_at_story_opening?:boolean; story_use?:string;
   image_id:string; room_id:string; room_name:string; floor_id:string; access:string; room_note:string;
   image_description?:string; media_note?:string; written?:boolean; view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
 };
@@ -64,7 +65,7 @@ function configuration(p:Photo, raw?:string) {
 function views(p:Photo, config?:string) {
   return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
 }
-const ref=(p:Photo)=>({image_id:p.image_id,view:p.view,description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
+const ref=(p:Photo)=>({valid_at_story_opening:p.valid_at_story_opening,story_use:p.story_use,image_id:p.image_id,view:p.view,description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
 const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:ground.settings[p.room_id]?.image??p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
 const club = {
   orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
@@ -93,7 +94,7 @@ export function perspective(input: Request & {perspective?:string;image_id?:stri
   const q=({"entrance":"from-the-double-doors","from the entrance":"from-the-double-doors","stage":"from-the-stage","bar":"evening-speakeasy","games":"games-end"} as Record<string,string>)[key(term)];
   const exact=list.filter(v=>input.image_id?v.image_id===input.image_id:[v.view,v.view_slug,v.image_id].some(s=>key(s)===key(term))||(p.room_id==="bar-games-room" && q===v.view_slug));
   const found=exact.length||input.image_id||!term?exact:list.filter(v=>matches(term,v.view+" "+v.view_slug));
-  if(found.length!==1) return {...roomKey(p),matched:false,available:(found.length?found:list).map(v=>({view:v.view,image_id:v.image_id,configuration:v.configuration}))};
+  if(found.length!==1) return {...roomKey(p),matched:false,available:(found.length?found:list).map(v=>({valid_at_story_opening:v.valid_at_story_opening,story_use:v.story_use,view:v.view,image_id:v.image_id,configuration:v.configuration}))};
   const v=found[0];return {...roomKey(p),matched:true,configuration:v.configuration,...ref(v),room_note:p.room_note};
 }
 
@@ -208,7 +209,7 @@ export function transition(input:{from_room_id:string;to_room_id:string;from_flo
 
 function present(v:Visual,detail:Detail){
  const {image_id,title,description,visible_details,room_id,floor_id,configuration,staff,activity,kind,dish_id,pantry_id,photo_season}=v;
- const base={image_id,title,kind,room_id,floor_id,activity,configuration,dish_id,pantry_id,photo_season};
+ const base={valid_at_story_opening:v.valid_at_story_opening,story_use:v.story_use,image_id,title,kind,room_id,floor_id,activity,configuration,dish_id,pantry_id,photo_season};
  if(detail==="brief")return {...base,caption:description,visible_details};
  if(detail==="full")return {...v,room_context:room_id?resolve(room_id,floor_id).room_note:undefined};
  return {...base,caption:description,visible_details,staff,groups:v.groups};

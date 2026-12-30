@@ -51,3 +51,27 @@ test("Alex gallery labels describe photographs without production tags or unsupp
     assert.doesNotMatch([v.title,v.description,v.visible_details].join(" "),/\b(?:Tolu|J-45|likeness revision|first take|alternate|earlier five-piece take)\b/i,v.id);
   }
 });
+
+test("story timing follows each photograph through room and gallery lookups",()=>{
+  const photos = JSON.parse(readFileSync("site/data/public/tour-photographs.json","utf8"));
+  const tour = readFileSync("ALBURY_HOUSE_TOUR.html","utf8");
+  const message = "Not valid at story opening. Use only once the story has moved forward.";
+  const occupied = photos.filter((p:any)=>p.valid_at_story_opening===false);
+  assert.equal(occupied.length,46);
+  for(const p of occupied){
+    assert.equal(getImage(p.image_id)?.story_use,message,p.image_id);
+    const views=roomVisual({room_id:p.room_id,floor_id:p.floor_id,configuration:p.configuration,detail:"full"}).perspectives;
+    assert.equal(views.find(v=>v.image_id===p.image_id)?.valid_at_story_opening,false,p.image_id);
+    const frame=tour.split("<figure").find(part=>part.split("</figure>")[0].includes('src="'+p.path));
+    assert.ok(frame?.split("</figure>")[0].includes(message),p.image_id);
+  }
+  for(const row of visualImages.filter(x=>x.kind==="alex"||x.kind==="work")){
+    const lookup=row.kind==="alex" ? alexVisual : workingScene;
+    const result=lookup({image_id:row.id,detail:"brief"});
+    assert.equal(result.items[0]?.story_use,message,row.id);
+    assert.equal(getImage(row.id)?.valid_at_story_opening,false,row.id);
+  }
+  for(const id of ["images.albury.raised.ground.entrance.reception.hall.01.entrance.hall","images.albury.raised-ground.music-room.record-wall","images.albury.raised.ground.dining.room.summer.dinner.for.sixteen","images.albury.upper.basement.club.lobby.the.princes.head.sign","images.albury.upper.basement.bar.games.room.on.the.house","images.albury.upper.basement.bar.games.room.banquet"]){
+    assert.notEqual(getImage(id)?.valid_at_story_opening,false,id);
+  }
+});

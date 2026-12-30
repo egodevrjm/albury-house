@@ -266,7 +266,9 @@
     "view_slug": "fitting-by-island",
     "subject": "Frankie Doran and Malik Thompson",
     "path": "images/albury/tour-20261219/top-floor/012.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/fitting-by-island"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/top-floor/current-season-dressing/fitting-by-island",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.top.floor.05.fashion.archive",
@@ -741,7 +743,9 @@
     "view_slug": "along-the-garden-border",
     "subject": "Clem Frobisher and Alice Hargreaves",
     "path": "images/albury/tour-20261219/exterior/034.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/garden-lawn/along-the-garden-border",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.garden.2026.11.30.marquee.dinner.from.terrace",
@@ -934,7 +938,9 @@
     "view_slug": "rafael-bellocq",
     "subject": "Rafael Bellocq",
     "path": "images/albury/tour-20261219/exterior/043.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/the-cedars/rafael-bellocq"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/exterior/the-cedars/rafael-bellocq",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.new.main.stair.hall.02.main.stair.hall",
@@ -951,7 +957,9 @@
     "open_stairwell_base": "raised-ground",
     "club_alex_access": "Separate enclosed stair beside the passenger lift",
     "path": "images/albury/reception-20261230/02-main-stair-hall.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/new-main-stair-hall/02-main-stair-hall"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/new-main-stair-hall/02-main-stair-hall",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.new.main.stair.hall.first.turn",
@@ -1074,7 +1082,9 @@
     "visible_details": "Guests cross the parquet between the Music Room and the red-lit stair to Club Alex. A tray passes the bronze bench. Behind the gathering, the two flower arrangements stand either side of the breakfast arch. The cross corridor remains open behind the stair.",
     "room_aliases": [
       "Entrance hall"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.passenger.lift.threshold.passenger.lift.cabin",
@@ -1168,7 +1178,9 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/playing-together",
     "path": "images/albury/reception-20261230/playing-together.webp",
     "view": "Playing together",
-    "visible_details": "Five friends sit round the lacquer table. One plays an acoustic guitar while another looks through records on the rug. The instrument cupboard is open at the far end of the shelves."
+    "visible_details": "Five friends sit round the lacquer table. One plays an acoustic guitar while another looks through records on the rug. The instrument cupboard is open at the far end of the shelves.",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.music.room.20.music.room.after.dinner",
@@ -1274,7 +1286,9 @@
     "visible_details": "Two guests dance on the parquet while others gather at the open bar and examine the smaller pictures beside the Cecily Brown. The red table and sofas have been moved to the edges.",
     "room_aliases": [
       "Drawing room"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.guest.salon.media.room.screen.concealed",
@@ -1466,7 +1480,9 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/18-kitchen-breakfast-in-use",
     "room_aliases": [
       "Kitchen and breakfast bay"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.morning.prep",
@@ -1484,7 +1500,9 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/principal-kitchen-breakfast-room/morning-prep",
     "room_aliases": [
       "Kitchen and breakfast bay"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised-ground.principal-kitchen-breakfast-room.pastry-bench",
@@ -1520,7 +1538,9 @@
     "visible_details": "Rafael spoons sauce onto a line of plates at the island. Tolly works at the range while two colleagues pass a tray near the ovens. The dishes are leaving the kitchen in batches.",
     "room_aliases": [
       "Kitchen and breakfast bay"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.principal.kitchen.breakfast.room.principal.kitchen.stocked.pantry",
@@ -1656,7 +1676,9 @@
     "room_note": "The oak table seats twelve every day. With the leaves in, it takes sixteen for dinner or eighteen for a close family gathering. The two pale armchairs stay at the ends. Staff come through the butler’s pantry from the kitchen. Alex bought the small painting between the garden doors for £400 in a Lewes junk shop when he was sixteen.",
     "view_slug": "setting-the-dining-table",
     "path": "images/albury/tour-20261219/raised-ground/145.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/setting-the-dining-table"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/setting-the-dining-table",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.dining.room.19.dining.service.in.progress",
@@ -1671,7 +1693,9 @@
     "room_note": "The oak table seats twelve every day. With the leaves in, it takes sixteen for dinner or eighteen for a close family gathering. The two pale armchairs stay at the ends. Staff come through the butler’s pantry from the kitchen. Alex bought the small painting between the garden doors for £400 in a Lewes junk shop when he was sixteen.",
     "view_slug": "19-dining-service-in-progress",
     "path": "images/albury/tour-20261219/raised-ground/146.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/19-dining-service-in-progress"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/dining-room/19-dining-service-in-progress",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.dining.room.summer.dinner.for.sixteen",
@@ -1682,7 +1706,7 @@
     "section": "Kitchen, dining and garden",
     "access": "house guests",
     "view": "Summer dinner for sixteen",
-    "visible_details": "With the leaves in, seven guests sit along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit.",
+    "visible_details": "The table is laid for sixteen, with seven places along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit.",
     "room_note": "The oak table seats twelve every day. With the leaves in, it takes sixteen for dinner or eighteen for a close family gathering. The two pale armchairs stay at the ends. Staff come through the butler’s pantry from the kitchen. Alex bought the small painting between the garden doors for £400 in a Lewes junk shop when he was sixteen.",
     "view_slug": "summer-dinner-for-sixteen",
     "path": "images/albury/dining-20261221/sixteen.webp",
@@ -1818,7 +1842,9 @@
     "room_note": "The butler’s pantry connects the kitchen to the dining room through concealed doors. Its own service door opens onto the terrace near the eastern dining table and bar. A fourth connection reaches the service landing and goods lift to the B1 event kitchen. Crispin’s team makes coffee here for the raised ground floor and terrace. The plumbed two-group espresso machine has filtered water, two grinders for regular and decaf, chilled milk, a cup warmer and Pella’s Brera blend. Filter coffee and tea have their own counter. Trays stand on the fitted counters, leaving the full aisle clear for service and for opening the cupboards. There is a glasswasher, dishwasher, ice machine, wine and champagne refrigeration, plate warming and fitted storage for china, glassware, linen, silver and cutlery.",
     "view_slug": "pantry-service",
     "path": "images/albury/reception-20261230/pantry-service.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/butlers-pantry-dining-service-lobby/pantry-service",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised-ground.butlers-pantry-dining-service-lobby.coffee-for-the-house",
@@ -1878,7 +1904,9 @@
     "room_note": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots.",
     "view_slug": "after-the-rain",
     "path": "images/albury/tour-20261219/raised-ground/154.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/boot-room/after-the-rain",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.flower.room.12.flower.room",
@@ -1908,7 +1936,9 @@
     "room_note": "The garden-side workroom has a deep sink, open shelves of vases and room to work on both sides of the table.",
     "view_slug": "21-friday-flowers",
     "path": "images/albury/tour-20261219/raised-ground/156.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/21-friday-flowers"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/21-friday-flowers",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.flower.room.stems.for.the.house",
@@ -1923,7 +1953,9 @@
     "room_note": "The garden-side workroom has a deep sink, open shelves of vases and room to work on both sides of the table.",
     "view_slug": "stems-for-the-house",
     "path": "images/albury/tour-20261219/raised-ground/157.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/stems-for-the-house"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/flower-room/stems-for-the-house",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.raised.ground.housekeeping.workroom.13.housekeeping.workroom",
@@ -1970,7 +2002,9 @@
     "view_slug": "service-stair-in-use",
     "qualified_room_id": "raised-ground/rear-service-landing",
     "path": "images/albury/tour-20261219/raised-ground/160.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/rear-service-landing/service-stair-in-use"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/rear-service-landing/service-stair-in-use",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.live.tracking.room.step",
@@ -2051,7 +2085,9 @@
     "west": "No. 30, normal height",
     "view_slug": "live-tracking-room-length",
     "path": "images/albury/tour-20261219/music-nobile/163.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/live-tracking-room-length"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/live-tracking-room-length",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.studio.from.the.grand.piano",
@@ -2105,7 +2141,9 @@
     "west": "No. 30, normal height",
     "view_slug": "view-165",
     "path": "images/albury/tour-20261219/music-nobile/165.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/view-165"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/view-165",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.studio.live.show.setup",
@@ -2159,7 +2197,9 @@
     "west": "No. 30, normal height",
     "view_slug": "live-tracking-room-show",
     "path": "images/albury/tour-20261219/music-nobile/167.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/live-tracking-room-show"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/live-tracking-room/live-tracking-room-show",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.03.vocal.booth",
@@ -2199,7 +2239,9 @@
     "parent_room_id": "live-tracking-room",
     "view_slug": "vocal-booth-voices",
     "path": "images/albury/tour-20261219/music-nobile/169.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/vocal-booth/vocal-booth-voices"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/vocal-booth/vocal-booth-voices",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.04.instrument.isolation.booth",
@@ -2239,7 +2281,9 @@
     "parent_room_id": "live-tracking-room",
     "view_slug": "instrument-isolation-booth-strings",
     "path": "images/albury/tour-20261219/music-nobile/171.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-isolation-booth/instrument-isolation-booth-strings"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-isolation-booth/instrument-isolation-booth-strings",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.02.control.room",
@@ -2319,7 +2363,9 @@
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-staff",
     "path": "images/albury/tour-20261219/music-nobile/175.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-staff"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-staff",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.control.room.alex",
@@ -2339,7 +2385,9 @@
     "session_policy": "Owen Llewellyn, the house engineer, runs the diary with assistant engineer Hannah Webb. Alex has first call on the room and keeps his projects on separate drives. Visiting artists book privately through Owen or Hannah. Commercial sessions cover their costs and make an agreed charity donation in place of room hire. Friends, the Royal Academy of Music, schools and charities use the room free of charge.",
     "view_slug": "control-room-alex",
     "path": "images/albury/tour-20261219/music-nobile/176.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-alex"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/control-room/control-room-alex",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.rec.room.rec",
@@ -2396,7 +2444,9 @@
     "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-lunch",
     "path": "images/albury/tour-20261219/music-nobile/179.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-lunch"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-lunch",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.rec.room.vinyl",
@@ -2434,7 +2484,9 @@
     "room_note": "The Rec Room is a separate lounge on the street side of the first floor. It has a turntable by the windows, a fitted bar opposite and a dining table.",
     "view_slug": "rec-room-play",
     "path": "images/albury/tour-20261219/music-nobile/181.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-play"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rec-room/rec-room-play",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.07.main.acoustic.lobby",
@@ -2510,7 +2562,9 @@
     "room_note": "The back stair and goods lift connect the mews entrance to this lobby. The extra-wide sound lock accommodates flight cases. The goods lift is the designated route for cased instruments.",
     "view_slug": "rear-acoustic-service-lobby-loadin",
     "path": "images/albury/tour-20261219/music-nobile/185.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rear-acoustic-service-lobby/rear-acoustic-service-lobby-loadin"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/music-nobile/rear-acoustic-service-lobby/rear-acoustic-service-lobby-loadin",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.music.nobile.06.technical.equipment.storage",
@@ -3462,7 +3516,9 @@
     "floor_aliases": [
       "Third Floor",
       "Vinyl Suites"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "room_id": "friends-floor-landing",
@@ -4511,7 +4567,9 @@
       "bar and games room",
       "pub",
       "games room"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.bar.games.room.nightclub",
@@ -4730,7 +4788,7 @@
     "section": "Into the club",
     "access": "house guests",
     "view": "The Banquet · 64 guests",
-    "visible_details": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+    "visible_details": "Four tables run towards the stage, with eight places on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
     "room_note": "Rocco named the pub The Prince’s Head. Iris commissioned the hand-painted sign on the left-hand green door as a housewarming present. It shows Alex in profile beneath a coronet, flanked by a lion and a unicorn. The room measures 94 × 48 ft with a 20 ft ceiling. The permanent raised stage on the north wall measures 36 × 16 ft. The Welmar from the Freemasons Arms stands at floor level beside the east wing. Two-way audio lines connect the stage and piano to the Studio Albury control room. The stage door leads to a 14 × 18 ft backstage room. The pub has its own air supply and is acoustically isolated from the dance studio below. The Tasting Room opens off the east bar. The limestone counter has six green stools beneath copper pendants. At the west end there’s a 9 ft billiards table, a 16 ft shuffleboard, two Bally pinballs, a 1956 Wurlitzer, darts and table football. The door between the banquette and the shuffleboard leads to No Change Given. Seven café tables, eighteen chairs, the banquette and bar stools seat about 29. For dinner the team bring in modular oak tables and oxblood dining chairs from a separate furniture bay. The Long Table seats 24–32, Twin Tables 48 and The Banquet 64. The bar stays open and the event kitchen serves dinner. At the story opening, Alex’s eight Leica prints, including On the House (AW-661) and A Commission (AW-436), are still private. He hangs them later, without announcing it. The date and the first guest to notice them depend on the story. The pub photographs showing the prints record that later arrangement. The original concert posters and the photograph above the Welmar stay in place. Each signed print has a slim black frame, a white mount and its AW number in pencil. Display in the house does not make the archive public.",
     "view_slug": "banquet",
     "configuration": "banquet",
@@ -4948,7 +5006,9 @@
       "70mm",
       "35mm"
     ],
-    "photo_edition": "scheme-b"
+    "photo_edition": "scheme-b",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.powder.room.powder.suite.from.corridor",
@@ -5035,7 +5095,9 @@
       "film booth",
       "The Victoria Bell Theatre"
     ],
-    "photo_edition": "scheme-b"
+    "photo_edition": "scheme-b",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.backstage.store.preparation.room.backstage.prep",
@@ -5071,7 +5133,9 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready",
     "room_aliases": [
       "backstage"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.event.kitchen.pantry.from.the.bar",
@@ -5140,7 +5204,9 @@
       "service kitchen"
     ],
     "path": "images/albury/tour-20261219/upper-basement/097.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/event-kitchen-pantry/dinner-service-below-stairs"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/event-kitchen-pantry/dinner-service-below-stairs",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.event.kitchen.pantry.before.dessert",
@@ -5163,7 +5229,9 @@
       "service kitchen"
     ],
     "path": "images/albury/tour-20261219/upper-basement/098.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/event-kitchen-pantry/before-dessert"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/event-kitchen-pantry/before-dessert",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.event.kitchen.pantry.event.kitchen.dry.pantry",
@@ -5231,7 +5299,9 @@
       "service yard",
       "loading court",
       "six bays"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "room_id": "mews-garage-loading-court",
@@ -5284,7 +5354,9 @@
     "room_note": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift.",
     "view_slug": "night-desk",
     "path": "images/albury/tour-20261219/upper-basement/103.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/security-mews-vestibule/night-desk",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.delivery.staging.09.delivery.staging",
@@ -5299,7 +5371,9 @@
     "room_note": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
     "view_slug": "09-delivery-staging",
     "path": "images/albury/tour-20261219/upper-basement/104.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/09-delivery-staging"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/09-delivery-staging",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.delivery.staging.checking.the.delivery",
@@ -5314,7 +5388,9 @@
     "room_note": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
     "view_slug": "checking-the-delivery",
     "path": "images/albury/tour-20261219/upper-basement/105.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/delivery-staging/checking-the-delivery",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.service.core.backstage.corridor",
@@ -5333,7 +5409,9 @@
     "room_aliases": [
       "goods lift",
       "service passage"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.service.core.goods.lift.loading",
@@ -5352,7 +5430,9 @@
     "room_aliases": [
       "goods lift",
       "service passage"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.staff.office.tomorrows.rota",
@@ -5367,7 +5447,9 @@
     "room_note": "The office sits among the working rooms under the garden. Overnight staff bedrooms are on the third floor.",
     "view_slug": "tomorrows-rota",
     "path": "images/albury/tour-20261219/upper-basement/108.webp",
-    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/staff-office/tomorrows-rota"
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/staff-office/tomorrows-rota",
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.upper.basement.staff.room.changing.11.staff.room.changing",
@@ -5658,7 +5740,9 @@
       "pool",
       "swimming pool",
       "lap pool"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.lower.basement.25.metre.lap.pool.13.morning.laps",
@@ -5683,7 +5767,9 @@
       "pool",
       "swimming pool",
       "lap pool"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.lower.basement.pool.changing.suite.two.entrances",
@@ -5880,7 +5966,9 @@
     "room_aliases": [
       "gym",
       "weights"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "room_id": "dance-studio",
@@ -6351,7 +6439,9 @@
       "laundry",
       "garment care",
       "house laundry"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.lower.basement.plant.water.systems.11.plant.water.systems",
@@ -6424,7 +6514,9 @@
     "room_aliases": [
       "plant",
       "pool services"
-    ]
+    ],
+    "valid_at_story_opening": false,
+    "story_use": "Not valid at story opening. Use only once the story has moved forward."
   },
   {
     "image_id": "images.albury.lower.basement.reserve.wine.spirits.cellar.10.reserve.wine.bourbon.cellar",

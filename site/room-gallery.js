@@ -55,7 +55,7 @@
  const isGarden=g=>g.floor.id==='cedars'&&g.id==='cedars-garden';
  function outsideGallery(g){
    if(!g)return '';
-   const views=g.views.map(v=>`<a class="room-card" href="${url(g,v)}"><div class="room-card-image"><img src="${esc(imageUrl(v))}" alt="" width="1536" height="1024" loading="lazy"></div><h2>${esc(v.viewLabel||v.title)}</h2></a>`).join('');
+   const views=g.views.map(v=>`<a class="room-card" href="${url(g,v)}"><div class="room-card-image"><img src="${esc(imageUrl(v))}" alt="" width="1536" height="1024" loading="lazy"></div><h2>${esc(v.viewLabel||v.title)}</h2>${v.story_use?`<small>${esc(v.story_use)}</small>`:""}</a>`).join('');
    const heading=isArrival(g)?'Arrival at No. 34':'The garden';
    return `<section class="cedars-group" aria-label="${heading}"><h2>${heading}</h2><div class="room-grid${isArrival(g)?' arrival-views':''}">${views}</div></section>`;
  }
@@ -79,7 +79,7 @@
  if(!selected){if(browseFloor!==p[0] && (p[0]==='cedars'||browseFloor==='cedars')){search.value='';const u=new URL(location.href);u.searchParams.delete('q');history.replaceState(null,'',u)}browseFloor=f?f.id:'all';if(dialog.open)dialog.close();document.title='Room tour — Albury';renderGrid();return}
  renderGrid();const g=selected,v=g.views[viewIndex];lastGroup=g;
  document.querySelector('#room-position').textContent=g.floor.name+(g.floor.level&&g.floor.name!==g.floor.level?' · '+g.floor.level:'')+' · '+g.views.length+(g.views.length===1?' view':' views');document.querySelector('#room-title').textContent=g.name;
- document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=v.description;
+ document.querySelector('#view-title').textContent=v.title;document.querySelector('#room-description').textContent=[v.description,v.story_use].filter(Boolean).join(' ');
  const suiteLink=document.querySelector('#cedars-link');
  suiteLink.hidden=g.id!=='the-cedars'&&g.floor.id!=='cedars';
  suiteLink.href=['cedars-garden','cedars-arrival'].includes(g.id)?'#/cedars':g.id==='the-cedars'?'#/cedars':'THE_CEDARS.html'+(v.suiteName?'#'+v.suiteName.toLowerCase():'');

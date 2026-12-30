@@ -1,7 +1,7 @@
 import * as scheme from "./scheme-b.js";
 import { createRequire } from "node:module";
 export type Visual = {
-  id:string; image_id:string; kind:string; title:string; path:string; url:string; description:string; visible_details:string;
+  valid_at_story_opening?:boolean; story_use?:string; id:string; image_id:string; kind:string; title:string; path:string; url:string; description:string; visible_details:string;
   groups?:string[]; staff?:{id:string;name:string;role:string}[]; activity?:string; page?:string;
   floor_id?:string; room_id?:string; room_name?:string; configuration?:string;
   pantry_id?:string; dish_id?:string; photo_season?:string;
@@ -13,5 +13,5 @@ export const supplemental = visualImages.filter(v=>v.kind==="alex"||v.kind==="wo
 const at = new Map(visualImages.map(v=>[v.path,v]));
 export function enrichImage(i:Record<string,unknown>){
  const v=at.get(String(i.path));
- return v ? {...i, image_id:i.id, visible_details:v.visible_details, dish_id:v.dish_id, photo_season:v.photo_season, pantry_id:v.pantry_id}:i;
+ return v ? {...i, valid_at_story_opening:v.valid_at_story_opening,story_use:v.story_use, image_id:i.id, visible_details:v.visible_details, dish_id:v.dish_id, photo_season:v.photo_season, pantry_id:v.pantry_id}:i;
 }

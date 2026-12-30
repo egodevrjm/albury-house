@@ -98,7 +98,7 @@
     const img=$('walk-photo');
     img.src=window.ALBURY_ROOM_IMAGE_URL(photo);img.alt=photo.description || photo.title || room.name;
     $('photo-count').textContent=`${photoIndex+1} / ${room.views.length}`;
-    $('photo-description').textContent=photo.description || '';
+    $('photo-description').textContent=[photo.description, photo.story_use].filter(Boolean).join(' ');
     $('photo-prev').disabled=room.views.length<2;$('photo-next').disabled=room.views.length<2;
   }
   function connections() {

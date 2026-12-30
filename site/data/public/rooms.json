@@ -50,7 +50,9 @@
           "title": "Morning Laps",
           "description": "A swimmer halfway through the house's twenty-five-metre pool, with wake, wet footprints and a waiting robe turning the wellness floor into a credible daily training environment. The 25-metre water length runs across the width of the house.",
           "roomName": "25-Metre Lap Pool",
-          "roomId": "25-metre-lap-pool"
+          "roomId": "25-metre-lap-pool",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/lower-basement/02-wellness-hydration-lounge.webp",
@@ -88,7 +90,9 @@
           "description": "A resident and strength coach occupy only one rack within the deliberately oversized performance gym, keeping its true lower-basement scale visible.",
           "roomName": "Professional Gym",
           "roomId": "professional-gym",
-          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s."
+          "roomDescription": "The gym occupies the west side of the training floor. Three framed black-and-white press photographs of boxers date from the 1940s to the 1960s.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/lower-basement/04-sauna.webp",
@@ -222,7 +226,9 @@
           "description": "Martin Keane makes a note beside the pool plant.",
           "roomName": "Plant & Water Systems",
           "roomId": "plant-water-systems",
-          "viewSlug": "the-engineers-round"
+          "viewSlug": "the-engineers-round",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/lower-basement/12-lower-escape-service-passage.webp",
@@ -251,7 +257,9 @@
           "description": "Leander Shaw takes a water sample beside the lap pool with a test kit.",
           "roomName": "25-Metre Lap Pool",
           "roomId": "25-metre-lap-pool",
-          "viewSlug": "before-the-first-swim"
+          "viewSlug": "before-the-first-swim",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "Professional Gym — Closer Perspective",
@@ -351,7 +359,7 @@
               "seated": 64,
               "tables": 4,
               "path": "images/albury/upper-basement/club-alex-2026-12-21/banquet.webp",
-              "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+              "description": "Four tables run towards the stage, with eight places on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
               "group": "Banquet",
               "seatsPerTable": 16
             }
@@ -548,7 +556,7 @@
           "title": "The Prince’s Head — The Banquet",
           "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
-          "description": "Four tables run towards the stage, with eight guests on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
+          "description": "Four tables run towards the stage, with eight places on either side of each table. A broad central aisle divides the two pairs. Pears, red flowers and candlelight pick out the ivory linen. The Welmar stands to the right of the stage.",
           "configurationId": "banquet",
           "viewSlug": "banquet",
           "dimensions": {
@@ -583,7 +591,9 @@
           "description": "Owen Llewellyn checks a microphone case in the backstage store.",
           "roomName": "Backstage Store / Preparation Room",
           "roomId": "backstage-store-preparation-room",
-          "viewSlug": "getting-the-stage-ready"
+          "viewSlug": "getting-the-stage-ready",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
@@ -635,7 +645,9 @@
           "roomId": "cinema",
           "eventCapacity": {
             "seated": 30
-          }
+          },
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/02-wine-bourbon-tasting-room.webp",
@@ -714,7 +726,9 @@
           "title": "Dinner Service Below Stairs",
           "description": "Chef, assistant and footman plate and dispatch one course from the event kitchen, showing how dinner reaches the principal rooms without visible catering infrastructure.",
           "roomName": "Event Kitchen & Pantry",
-          "roomId": "event-kitchen-pantry"
+          "roomId": "event-kitchen-pantry",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/06-staff-office.webp",
@@ -732,7 +746,9 @@
           "description": "Ottilie Marchant and Louise Baines go over a rota at the staff office desk.",
           "roomName": "Staff Office",
           "roomId": "staff-office",
-          "viewSlug": "tomorrows-rota"
+          "viewSlug": "tomorrows-rota",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/service-2026-11-30/mews-loading-from-ramp.jpg",
@@ -746,7 +762,9 @@
             "15-mews-service-movement"
           ],
           "imageVersion": "upper-service-20261130",
-          "roomDescription": "The screened ramp leads under the garden from the mews to the loading area beside receiving, clear of the parking bays."
+          "roomDescription": "The screened ramp leads under the garden from the mews to the loading area beside receiving, clear of the parking bays.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/08-security-mews-vestibule.webp",
@@ -766,7 +784,9 @@
           "roomName": "Security & Mews Vestibule",
           "roomId": "security-mews-vestibule",
           "viewSlug": "night-desk",
-          "roomDescription": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift."
+          "roomDescription": "The security desk is at the mews entrance. A separate service route connects the back stair and goods lift.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/service-2026-11-30/delivery-staging-to-corridor.jpg",
@@ -779,7 +799,9 @@
             "09-delivery-staging-additional-view"
           ],
           "imageVersion": "upper-service-20261130",
-          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors."
+          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/checking-the-delivery.jpg",
@@ -788,7 +810,9 @@
           "roomName": "Delivery & Staging",
           "roomId": "delivery-staging",
           "viewSlug": "checking-the-delivery",
-          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors."
+          "roomDescription": "Workstations line the perimeter. The centre has turning space for trolleys beside double doors.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/10-laundry-garment-care.webp",
@@ -871,14 +895,18 @@
           "description": "Lemon tart and raspberries are plated at the upper-basement service-kitchen island, ready for service.",
           "path": "images/albury-culinary/dessert-service.webp",
           "roomName": "Event Kitchen & Pantry",
-          "roomId": "event-kitchen-pantry"
+          "roomId": "event-kitchen-pantry",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "The linen worktable — House at Work",
           "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
           "path": "images/albury-culinary/laundry-working.webp",
           "roomName": "Laundry & Garment Care",
-          "roomId": "laundry-garment-care"
+          "roomId": "laundry-garment-care",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
@@ -886,7 +914,9 @@
           "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
           "roomName": "Laundry & Garment Care",
           "roomId": "laundry-garment-care",
-          "viewSlug": "pressing-a-jacket"
+          "viewSlug": "pressing-a-jacket",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "Cinema — Closer Perspective",
@@ -955,7 +985,9 @@
           "imageVersion": "upper-service-20261130",
           "legacySlugs": [
             "goods-lift-in-use"
-          ]
+          ],
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/cinema-projection-booth.webp",
@@ -983,7 +1015,9 @@
           "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
           "roomName": "The Cinema",
           "roomId": "cinema",
-          "viewSlug": "the-projection-check"
+          "viewSlug": "the-projection-check",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         }
       ],
       "level": "Upper Basement",
@@ -1237,7 +1271,9 @@
           "description": "The generous circulation is operational rather than decorative: Rafael stands wholly within the range-side aisle, Tolly works from the island’s open right-hand aisle with both feet on the floor, and Élodie occupies the separate rear prep counter beyond it. No member of the brigade shares or intersects the island footprint. Dean Wilkes handles wash-up, reset and deliveries through the service route; the butler’s pantry receives the pass, and the event kitchen below adds capacity for larger catered service.",
           "roomName": "Principal Kitchen & Breakfast Room",
           "roomId": "principal-kitchen-breakfast-room",
-          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/ground-floor/kitchen-coherent/01-reverse-overview.webp",
@@ -1321,7 +1357,7 @@
               "seated": 16,
               "tables": 1,
               "path": "images/albury/dining-20261221/sixteen.webp",
-              "description": "With the leaves in, seven guests sit along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit."
+              "description": "The table is laid for sixteen, with seven places along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit."
             },
             {
               "id": "eighteen",
@@ -1374,7 +1410,9 @@
             "includedInWholeHouseGuestLimit": false,
             "extended": 16,
             "familyMaximum": 18
-          }
+          },
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/ground-floor/08-garden-room.webp",
@@ -1459,7 +1497,9 @@
           "roomName": "Boot Room",
           "roomId": "boot-room",
           "viewSlug": "after-the-rain",
-          "roomDescription": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots."
+          "roomDescription": "The boot room is at the east end of the terrace, with brass coat hooks, a long bench and storage for boots.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/ground-floor/12-flower-room.webp",
@@ -1480,7 +1520,9 @@
           "title": "Friday Flowers",
           "description": "The housekeeper and florist cut, build and sort the weekly arrangements at the long worktable before they move through the service spine.",
           "roomName": "Flower Room",
-          "roomId": "flower-room"
+          "roomId": "flower-room",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/stems-for-the-house.jpg",
@@ -1488,7 +1530,9 @@
           "description": "Joanne Hall strips the lower leaves from fresh stems at the flower-room worktable. Clean buckets and a half-finished arrangement stand on the table.",
           "roomName": "Flower Room",
           "roomId": "flower-room",
-          "viewSlug": "stems-for-the-house"
+          "viewSlug": "stems-for-the-house",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/ground-floor/13-housekeeping-workroom.webp",
@@ -1524,7 +1568,9 @@
           "path": "images/albury-culinary/pantry-service.webp",
           "roomName": "Butler’s Pantry & Dining Service Lobby",
           "roomId": "butlers-pantry-dining-service-lobby",
-          "roomDescription": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below."
+          "roomDescription": "Concealed doors link the kitchen and dining room through the pantry. The goods lift connects to the event kitchen below.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "Entrance / Reception Hall — Approaching the Stair",
@@ -1602,7 +1648,9 @@
           "roomName": "Principal Kitchen & Breakfast Room",
           "roomId": "principal-kitchen-breakfast-room",
           "viewSlug": "morning-prep",
-          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room."
+          "roomDescription": "The eight-seat breakfast table stands at least six feet beyond the island. The island measures fifteen feet by five, with five feet of clearance on all four sides. The butler’s pantry links the kitchen to the dining room.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "Dining Room — Closer Perspective",
@@ -1628,14 +1676,16 @@
           "description": "Crispin Vale lines up the place settings while Harjit Sethi places the folded napkins. The table is still being laid for dinner.",
           "roomName": "Dining Room",
           "roomId": "dining-room",
-          "viewSlug": "setting-the-dining-table"
+          "viewSlug": "setting-the-dining-table",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/dining-20261221/sixteen.webp",
           "title": "Dining Room — Summer dinner for sixteen",
           "roomName": "Dining Room",
           "roomId": "dining-room",
-          "description": "With the leaves in, seven guests sit along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit.",
+          "description": "The table is laid for sixteen, with seven places along each side and one at each end. The last blue light comes through the garden doors behind the sweet peas. The candles are already lit.",
           "configurationId": "sixteen",
           "viewSlug": "summer-dinner-for-sixteen",
           "dimensions": {
@@ -1689,7 +1739,9 @@
           "description": "On Raised Ground: The broad back-stair and goods-lift junction that lets flowers, food and trolleys move without crossing principal rooms. An illustrative scene of the route in everyday use; the people shown are unnamed.",
           "path": "images/albury/guide-expansion/service-stair-in-use.webp",
           "roomName": "Raised Ground Rear Service Landing",
-          "roomId": "rear-service-landing"
+          "roomId": "rear-service-landing",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         }
       ],
       "level": "Raised Ground",
@@ -1796,7 +1848,9 @@
           "description": "Owen Llewellyn adjusts a microphone over the open grand piano in Studio Albury’s live room.",
           "roomName": "Studio Albury — Live Room",
           "roomId": "live-tracking-room",
-          "viewSlug": "before-the-first-take"
+          "viewSlug": "before-the-first-take",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/music-nobile/studio-refresh/through-the-control-room-glass.jpg",
@@ -2040,7 +2094,9 @@
           "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
           "roomName": "Wilde",
           "roomId": "principal-guest-bedroom",
-          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/second-floor/13-principal-guest-room-turn.webp",
@@ -2048,7 +2104,9 @@
           "description": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
           "roomName": "Wilde",
           "roomId": "principal-guest-bedroom",
-          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower."
+          "roomDescription": "Wilde, named for Oscar Wilde, is a private luxury guest suite. Pocket doors separate the bedroom from a drawing room with a fireplace. A writing desk stands by the windows and a television is concealed in the joinery. The fitted dressing room leads to a bathroom with a bath and separate walk-in shower.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/second-floor/03-principal-guest-dressing-current.webp",
@@ -2225,7 +2283,9 @@
           "roomName": "Woolf",
           "roomId": "guest-bedroom-two",
           "viewSlug": "fresh-linen-upstairs",
-          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower."
+          "roomDescription": "Woolf, named for Virginia Woolf, is a private luxury guest suite. Glazed doors link the blue-grey bedroom to a library with two deep armchairs and a footstool by the fireplace. The desk stands between the windows. A fitted dressing room adjoins the limestone bathroom with a freestanding bath and separate walk-in shower.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "title": "Guest Bedroom Three — Closer Perspective",
@@ -2412,7 +2472,9 @@
           "description": "In this photograph, eight people are visible across the sofa, table, drinks shelves and arcade cabinets. Pizza boxes and controllers rest on the low table.",
           "roomName": "The Hangout",
           "roomId": "friends-salon",
-          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge."
+          "roomDescription": "The Hangout is the shared lounge, dining area and pantry on the guest side of the third floor. A deep modular sofa faces the television, with a games console and two full-size arcade cabinets alongside. There is a record player and a dining table by the windows. The pantry opens off the lounge.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/third-floor/08-guest-pantry.webp",
@@ -2662,7 +2724,9 @@
           "roomName": "Current-Season Dressing",
           "roomId": "current-season-dressing",
           "viewSlug": "the-next-fitting",
-          "roomDescription": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store."
+          "roomDescription": "A long mirror stands beside the fitting area. The marble island has glazed compartments for watches and jewellery. The rarest pieces are in the library’s inner store.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/top-floor/fashion-archive/career-collection-main.webp",
@@ -2930,7 +2994,9 @@
           "description": "Rafael Bellocq, Albury’s private chef, stands among the beds at The Cedars with a sprig of basil and a basket of tomatoes and herbs. The lawn and villa are visible behind him.",
           "roomName": "The Cedars",
           "roomId": "the-cedars",
-          "viewSlug": "rafael-bellocq"
+          "viewSlug": "rafael-bellocq",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/exterior/the-cedars/guest-terrace.jpg",
@@ -3087,7 +3153,9 @@
           "roomName": "Garden & Lawn",
           "roomId": "garden-lawn",
           "viewSlug": "along-the-garden-border",
-          "roomDescription": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace."
+          "roomDescription": "The central lawn measures 68 by 65 feet. There is space for a temporary 48 by 52 foot marquee with about a hundred seats and independent access to the terrace.",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         }
       ],
       "kind": "outdoor",
@@ -3889,7 +3957,9 @@
           "level": "Garden",
           "parentRoomId": "the-cedars",
           "roomDescription": "The Cedars has a 0.7-acre garden at No. 34. Low iron railings enclose the terrace for guests staying in the house. Tables stand in the shade on the lawn beyond. The open yew arch on the west side leads to Albury. Along the eastern wall, Clem Frobisher’s team planted a kitchen garden in its first season.",
-          "viewLabel": "Rafael among the beds"
+          "viewLabel": "Rafael among the beds",
+          "valid_at_story_opening": false,
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/exterior/the-cedars/gardens-map.png",

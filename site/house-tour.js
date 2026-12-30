@@ -106,7 +106,7 @@ function show(n){
  const btn=slides[current],thumb=btn.querySelector('img'),large=viewer.querySelector('img')
  large.src=thumb.src
  large.alt=thumb.alt
- byId('caption').textContent=btn.closest('details').querySelector('.name').textContent+' · '+btn.closest('figure').querySelector('h4').textContent+' · '+(current+1)+' / '+slides.length
+ byId('caption').textContent=btn.closest('details').querySelector('.name').textContent+' · '+btn.closest('figure').querySelector('h4').textContent+' · '+(current+1)+' / '+slides.length+(btn.closest('figure').querySelector('.story-use')?' · '+btn.closest('figure').querySelector('.story-use').textContent:'')
  byId('prev').hidden=byId('next').hidden=slides.length<2
 }
 for(const btn of all('.plan-toggle'))btn.addEventListener('click',()=>{

@@ -72,7 +72,7 @@ if($('viewer')){
     document.querySelectorAll('.enlarge').forEach(button=>button.onclick=()=>{
       const img=button.querySelector('img');
       photo.src=img.src;photo.alt=img.alt;
-      dlg.querySelector('p').textContent=img.alt;
+      dlg.querySelector('p').textContent=[img.alt,button.closest('article')?.querySelector('.story-use')?.textContent].filter(Boolean).join(' ');
       dlg.showModal();
     });
     dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
