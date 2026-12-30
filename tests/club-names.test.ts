@@ -14,9 +14,9 @@ test("Iris named both levels and Rocco named the pub",()=>{
    assert.equal(r.tourPhotographCount, 16);
    assert.equal((r.views as unknown[]).length,10);
  }
- for(const name of ["The Cinema","The Tasting Room","The Listening Room","The Prince’s Head"]){
-   assert.equal(publishedRoom(name)?.name,name);
-   assert.equal((roomVisual({room_id:name}) as Record<string,unknown>).name,name);
+ for(const [name,current] of [["The Cinema","The Victoria Bell Theatre"],["The Victoria Bell Theatre","The Victoria Bell Theatre"],["The Tasting Room","The Tasting Room"],["The Listening Room","The Tasting Room"],["The Prince’s Head","The Prince’s Head"],["No Change Given","No Change Given"]]){
+   assert.equal(publishedRoom(name)?.name,current);
+   assert.equal((roomVisual({room_id:name}) as Record<string,unknown>).name,current);
  }
  assert.match(JSON.stringify(publishedRoom("club-lobby")),/Emin/);
  assert.match(JSON.stringify(publishedRoom("spa-arrival-gallery")),/B1 lobby/);

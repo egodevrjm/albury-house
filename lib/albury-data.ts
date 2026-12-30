@@ -820,7 +820,7 @@ type TourPhoto = Dict & {
   floor_id: string; room_id: string; room_name: string; room_note: string; tour_url: string;
 };
 const tourPhotos = (requireJson("../site/data/public/tour-photographs.json") as TourPhoto[]).map(p=>scheme.photo(p)).map(p => ({
-  ...p, id: p.image_id, kind: "room", title: p.view, description: p.image_description ?? p.visible_details, image_description:p.image_description, media_note:p.media_note, url: imageUrl(p.path),
+  ...p, id: p.image_id, kind: "room", title: p.view, description: p.visible_details, image_description:p.image_description, media_note:p.media_note, url: imageUrl(p.path),
 }));
 const tourIds = new Set(tourPhotos.map(p => p.id));
 const byRoom = new Map<string, typeof tourPhotos>();
@@ -859,7 +859,7 @@ function publicRooms() {
     const section = catalogue.sections.find(f => f.id === p.floor_id);
     const outdoor = p.floor_id === "exterior";
     const views = photos.map(v => ({
-      image_id: v.id, title: v.view, description: v.description, visible_details:v.visible_details, image_description:v.image_description, media_note:v.media_note, path: v.path, imageUrl: v.url,
+      image_id: v.id, title: v.view, description: v.image_description ?? v.description, visible_details:v.visible_details, image_description:v.image_description, media_note:v.media_note, path: v.path, imageUrl: v.url,
       viewSlug: v.view_slug, tour_url: v.tour_url, access: v.access, configuration: v.configuration,
     }));
     rooms.push({
