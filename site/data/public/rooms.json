@@ -357,10 +357,10 @@
             }
           ],
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -383,15 +383,15 @@
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/from-the-stage.jpg",
           "title": "The Prince’s Head — From the Stage",
-          "description": "Looking into the room from the stage towards the guest doors and oxblood banquette. The limestone bar and lamp-lit tables carry the light. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
+          "description": "From the lip of the stage, the bar runs down the left towards the green doors. Framed prints hang above the rear banquette, with the billiards table on the right. Dedicated two-way audio tie-lines connect the Club Alex stage and floor-level piano area to the Studio Albury control-room patchbay. Individual microphone and instrument feeds can be recorded as separate tracks, and the control room can send live mixes, playback and performer-monitor returns back to the bar. Recording levels and the room’s live sound levels are independently controlled.",
           "roomName": "The Prince’s Head",
           "roomId": "bar-games-room",
           "configurationId": "normal",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -401,7 +401,7 @@
             "seatedBasis": "Approximate everyday seating, including about five on the banquette",
             "seatedBanquet": 64
           },
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261230"
         },
         {
           "path": "images/albury/upper-basement/club-alex-2026-11-24/live-music.jpg",
@@ -411,10 +411,10 @@
           "roomId": "bar-games-room",
           "configurationId": "live-music",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -434,10 +434,10 @@
           "roomId": "bar-games-room",
           "configurationId": "nightclub",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -460,10 +460,10 @@
           "roomId": "bar-games-room",
           "configurationId": "projection",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -482,10 +482,10 @@
           "roomId": "bar-games-room",
           "configurationId": "normal",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -505,10 +505,10 @@
           "configurationId": "long-table",
           "viewSlug": "long-table",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -528,10 +528,10 @@
           "configurationId": "twin-tables",
           "viewSlug": "twin-tables",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,
@@ -551,10 +551,10 @@
           "configurationId": "banquet",
           "viewSlug": "banquet",
           "dimensions": {
-            "widthFt": 100,
-            "depthFt": 45,
-            "areaSqFt": 4500,
-            "basis": "Approximate working dimensions"
+            "widthFt": 94,
+            "depthFt": 48,
+            "areaSqFt": 4512,
+            "basis": "Scheme B"
           },
           "eventCapacity": {
             "seated": 29,

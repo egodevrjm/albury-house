@@ -35,7 +35,7 @@
       "title": "Pressing a jacket",
       "image": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
       "description": "Blythe Carrow presses a tailored jacket through a cloth at the garment-care station, with the finished pieces hanging nearby.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/laundry-garment-care/pressing-a-jacket"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care/pressing-a-jacket"
     },
     {
       "id": "before-the-first-swim",
@@ -69,8 +69,8 @@
       "id": "the-projection-check",
       "title": "The projection check",
       "image": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
-      "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/cinema/the-projection-check"
+      "description": "Imogen Straker checks the picture in The Victoria Bell Theatre. A projectionist works at the console beside the viewing window. The two film machines stand either side of the digital projector, with the auditorium visible through the glass.",
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/projection-booth/the-projection-check"
     },
     {
       "id": "after-the-rain",
@@ -133,7 +133,7 @@
       "title": "The linen worktable",
       "image": "images/albury-culinary/laundry-working.webp",
       "description": "Towels and table linen are folded at the laundry worktable, with garment care kept in its own service space.",
-      "roomHref": "ALBURY_HOUSE_TOUR.html#/upper-basement/10-laundry-garment-care"
+      "roomHref": "ALBURY_HOUSE_TOUR.html#/lower-basement/laundry-garment-care"
     }
   ]
 }

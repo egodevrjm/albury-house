@@ -7,11 +7,11 @@
         "view": {
           "path": "images/albury/upper-basement/club-alex-2026-11-25/games-end.jpg",
           "title": "Bar & Games Room — Games End",
-          "description": "The west games end brings together a full-size 9 ft billiards table, a 16 ft shuffleboard table, Bally’s Creature from the Black Lagoon and Theatre of Magic pinball machines, and the restored 1956 Wurlitzer 2000 Centennial. The KAWS sculpture stands on its plinth beside the machines. Albury Acoustics adapted the jukebox to play through the room sound system.",
+          "description": "The billiards table and table football face the dartboards, pinballs and Wurlitzer. The arcade door sits beside the machines, with shuffleboard along the right wall.",
           "legacySlugs": [
             "games-end"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261230"
         },
         "asset": {
           "id": "images.albury.upper.basement.club.alex.games.end",

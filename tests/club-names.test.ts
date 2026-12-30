@@ -26,9 +26,9 @@ test("Club guide, tour and stable photograph routes agree",()=>{
  const guide=readFileSync("ALBURY_CLUB.html","utf8");
  const routes=readFileSync("site/house-tour.js","utf8");
  for(const html of [page,guide])for(const name of ["The Prince’s Head","Albury Spa","Iris","Rocco"])assert.ok(html.includes(name));
- for(let offset=0;offset<261;offset+=50){
+ for(let offset=0;offset<276;offset+=50){
    const result=searchPublishedImages({tour_only:true,offset,limit:50});
-   assert.equal(result.total,261);
+   assert.equal(result.total,276);
    for(const photo of result.items){
      assert.ok(page.includes(String(photo.path)));
      assert.ok(routes.includes(JSON.stringify(new URL(String(photo.tour_url)).hash.slice(2))));
@@ -55,7 +55,7 @@ test("the lobby sign and eight prints have working links in the guide, tour and 
 
 test("the lobby arrival shows the sign on the left-hand door in the tour and MCP",()=>{
  const image = searchPublishedImages({query:"images.albury.upper.basement.club.lobby.arrival",tour_only:true}).items[0];
- assert.equal(image.path,"images/albury/tour-20261219/upper-basement/072.webp");
+ assert.equal(image.path,"images/albury/tour-20276219/upper-basement/072.webp");
  assert.match(String(image.description),/upper panel of the left-hand door, above the brass handle/);
  assert.match(String(image.room_note),/left-hand green door/);
  const page=readFileSync("ALBURY_HOUSE_TOUR.html","utf8");

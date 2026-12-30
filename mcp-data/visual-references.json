@@ -1108,7 +1108,7 @@
     "activity": "pressing-a-jacket",
     "title": "Pressing a jacket",
     "path": "images/albury/house-at-work/2026-12-04/pressing-a-jacket.jpg",
-    "floor_id": "upper-basement",
+    "floor_id": "lower-basement",
     "room_id": "laundry-garment-care",
     "room_name": "Laundry and garment care",
     "kind": "work",
@@ -1214,11 +1214,11 @@
     "title": "The projection check",
     "path": "images/albury/house-at-work/2026-12-04/the-projection-check.jpg",
     "floor_id": "upper-basement",
-    "room_id": "cinema",
-    "room_name": "Cinema and projection booth",
+    "room_id": "projection-booth",
+    "room_name": "Projection booth",
     "kind": "work",
-    "description": "Imogen Straker checks the cinema picture from the rear projection booth.",
-    "visible_details": "The operator is seated at the desk on the right, looking through the booth glass. Two tall dark projectors with exposed reels stand behind her.",
+    "description": "Imogen Straker checks the picture in The Victoria Bell Theatre. A projectionist works at the console beside the viewing window. The two film machines stand either side of the digital projector, with the auditorium visible through the glass.",
+    "visible_details": "A projectionist works at the console beside the viewing window. The two film machines stand either side of the digital projector, with the auditorium visible through the glass.",
     "staff": [
       {
         "id": "imogen-straker",
@@ -1226,7 +1226,8 @@
         "role": "AV / Music Systems Consultant"
       }
     ],
-    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-projection-check"
+    "page": "https://albury-house.vercel.app/ALBURY_HOUSE_AT_WORK.html#the-projection-check",
+    "photo_edition": "scheme-b"
   },
   {
     "id": "work.after-the-rain",
@@ -1406,7 +1407,7 @@
     "activity": "between-stays",
     "title": "The linen worktable",
     "path": "images/albury-culinary/laundry-working.webp",
-    "floor_id": "upper-basement",
+    "floor_id": "lower-basement",
     "room_id": "laundry-garment-care",
     "room_name": "Laundry and garment care",
     "kind": "work",

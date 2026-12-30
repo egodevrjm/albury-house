@@ -128,7 +128,7 @@ const specific:Record<string,string> = {
   "thermal-circuit":specs["thermal-walk"].image,
   "10a-secure-trophy-reserve-detail":"Tight detail of the separately alarmed inner vault at the east end of the cooled cellar. Keep the laundry fully separated."
 };
-export const mediaNote="Existing photograph retained. Use visible_details for the original frame and image_description for the current setting. The public tour may show the earlier layout.";
+export const mediaNote="For each photograph, visible_details describes the frame. The room description covers the current layout.";
 export function photo<T extends Row>(p:T):T & Row {
   if(![B1,B2].includes(p.floor_id))return p;
   const id=p.room_id===listen?taste:p.room_id;
@@ -137,10 +137,10 @@ export function photo<T extends Row>(p:T):T & Row {
   const pub=id==="bar-games-room";
   const note=pub?(p.room_note??"").replace(/100 × 45 ft/g,"94 × 48 ft")+" "+s.description:s.description;
   const keepFrame=pub || ["work","alex"].includes(p.kind) || ["before-the-first-swim","13-morning-laps","09-pool-changing-shower-suite","second-changing-room","professional-gym-closer-perspective","14-training-session","twin-sumps","the-engineers-round","getting-the-stage-ready","04-sauna"].includes(p.view_slug) || (id==="event-kitchen-pantry"&&p.view_slug!=="from-the-bar");
-  const detail=specific[p.view_slug]??(keepFrame?p.visible_details:s.image);
+  const detail=p.photo_edition==="scheme-b"?p.visible_details:specific[p.view_slug]??(keepFrame?p.visible_details:s.image);
   return {...p,room_id:id,room_name:s.name,floor_id:s.floor,room_note:note,
     room_aliases:[...new Set([...(p.room_aliases??[]),...s.aliases])],
-    image_description:detail,media_note:mediaNote};
+    image_description:detail,media_note:p.photo_edition==="scheme-b"?"Scheme B photograph.":mediaNote};
 }
 // Images remain real, including their IDs and original file paths. Unphotographed spaces have zero views.
 export function rooms(source:Row[]):Row[]{
@@ -163,7 +163,7 @@ export function rooms(source:Row[]):Row[]{
     if(id==="mews-garage-loading-court")r.parkingSpaces=6;
     if(id==="25-metre-lap-pool")r.water={lengthM:25,widthM:6,lanes:3};
     if(id==="pool-changing-suite")r.lockers=36;
-    if(id===laundry)delete r.tour_url;
+    if(id===laundry&&!r.viewCount)delete r.tour_url;
     if(id===taste&&r.vinyl)r.vinyl={...r.vinyl,where:"Club Alex · Tasting Room listening corner",description:"Two leather chairs and the 200-record cabinet beside the tasting table."};
   }
   return out;

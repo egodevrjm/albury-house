@@ -3,13 +3,13 @@ import { readFileSync, statSync } from "node:fs";
 import test from "node:test";
 import { getImage, publishedRoom, searchPublishedImages } from "../lib/albury-data.js";
 
-test("the eight tour destinations and MCP share 261 individually described images", () => {
+test("the eight tour destinations and MCP share 276 individually described images", () => {
   const page = readFileSync("ALBURY_HOUSE_TOUR.html", "utf8");
   const routes = readFileSync("site/house-tour.js", "utf8");
   const ids = new Set<string>(), links = new Set<string>(), floors = new Set<string>();
-  for (let offset = 0; offset < 261; offset += 50) {
+  for (let offset = 0; offset < 276; offset += 50) {
     const result = searchPublishedImages({tour_only:true, offset, limit:50});
-    assert.equal(result.total,261);
+    assert.equal(result.total,276);
     for (const photo of result.items) {
       const id = String(photo.id), link = String(photo.tour_url);
       assert.equal(getImage(id)?.description, photo.visible_details);
@@ -22,7 +22,7 @@ test("the eight tour destinations and MCP share 261 individually described image
       ids.add(id); links.add(link); floors.add(String(photo.floor_id));
     }
   }
-  assert.deepEqual([ids.size, links.size, floors.size], [261,261,8]);
+  assert.deepEqual([ids.size, links.size, floors.size], [276,276,8]);
 });
 
 test("the six house tour chapters group the two basements and both suite floors", () => {

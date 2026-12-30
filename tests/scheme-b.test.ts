@@ -35,8 +35,8 @@ test("The listening corner retains the records and every image keeps its identit
   assert.ok(shot.visible_details);
   assert.match(String(shot.image_description),/six rows/);
   const view=roomVisual({room_id:"No Change Given"});
-  assert.equal(view.photo_count,0);
+  assert.equal(view.photo_count,2);
   assert.ok(view.image_description);
   assert.ok(searchPublishedAlbury({query:"No Change Given",domains:["rooms"]}).total);
-  assert.equal(roomVisual({room_id:"dance-studio"}).photo_count,0);
+  assert.equal(roomVisual({room_id:"dance-studio"}).photo_count,2);
 });
