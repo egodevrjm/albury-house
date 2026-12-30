@@ -47,7 +47,7 @@ test("B1 shares one ceiling, the theatre seats thirty, and the pub has one speci
     assert.equal(Reflect.get(r,"ceilingHeight"),"20 ft above the main finished floor");
   }
   const theatre=publishedRoom("cinema")!;
-  assert.equal(Reflect.get(theatre,"eventCapacity").seated,30);
+  assert.equal((Reflect.get(theatre,"eventCapacity") as {seated:number}).seated,30);
   assert.equal(Reflect.get(publishedSummary().house.cinema,"clearHeightAtScreenFt"),20);
   assert.equal(Reflect.get(publishedRoom("dance-studio")!,"ceilingHeight"),"15 ft clear");
   const pub=publishedRoom("bar-games-room")!;
