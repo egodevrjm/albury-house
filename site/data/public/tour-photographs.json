@@ -1182,10 +1182,10 @@
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/playing-together",
     "path": "images/albury/reception-20261230/playing-together.webp",
     "view": "Playing together",
-    "visible_details": "Five people have gathered around the low table. Three sit along the leather sofa, the man at the end looking down at a natural-wood acoustic guitar as he plays. The woman in the striped chair leans forward laughing. On the rug a woman sits cross-legged, looking at an illustrated record sleeve with other sleeves spread beside her. An open score, pencil, flowers, glasses and a half-uncovered record occupy the tabletop. The fireplace is on the left, the open hall doors behind the guitarist and the lit records on the right. A blue stool is cropped at the bottom.",
+    "visible_details": "Five people sit around the worn red lacquer table. On the sofa a man plays a natural-wood acoustic guitar while the other two turn towards one another. A woman in a rust cardigan leans forward laughing in the striped chair. Another sits cross-legged on the rug examining a record sleeve. The piano is behind the camera. Beyond the guitarist, flowering branches and candles stand against the closed walnut panels of the inner cupboard. On the right the display beside the records is open, with guitars and cello illuminated above the drawers. The pale fireplace and a corner of the Miró show on the left.",
     "valid_at_story_opening": false,
     "story_use": "Not valid at story opening. Use only once the story has moved forward.",
-    "image_description": "Five people have gathered around the low table. Three sit along the leather sofa, the man at the end looking down at a natural-wood acoustic guitar as he plays. The woman in the striped chair leans forward laughing. On the rug a woman sits cross-legged, looking at an illustrated record sleeve with other sleeves spread beside her. An open score, pencil, flowers, glasses and a half-uncovered record occupy the tabletop. The fireplace is on the left, the open hall doors behind the guitarist and the lit records on the right. A blue stool is cropped at the bottom."
+    "image_description": "Five people sit around the worn red lacquer table. On the sofa a man plays a natural-wood acoustic guitar while the other two turn towards one another. A woman in a rust cardigan leans forward laughing in the striped chair. Another sits cross-legged on the rug examining a record sleeve. The piano is behind the camera. Beyond the guitarist, flowering branches and candles stand against the closed walnut panels of the inner cupboard. On the right the display beside the records is open, with guitars and cello illuminated above the drawers. The pale fireplace and a corner of the Miró show on the left."
   },
   {
     "image_id": "images.albury.raised.ground.music.room.20.music.room.after.dinner",
@@ -1222,6 +1222,38 @@
     "path": "images/albury/reception-20261230/music-room-closer-perspective.webp",
     "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/music-room-closer-perspective",
     "image_description": "Seen over curved black chair backs, a clear strip of parquet leads to the piano. The lid is on its long prop and an open score faces the empty bench. Bare branches and pale stone façades are visible through the bay. A light guitar, cello and dark red guitar stand between the piano and the fireplace. The lit shelves and Scully frame the left edge, the white mantel and Miró the right. The room has been set for listening. Only part of the seating is in shot. The usual rug and low table are out of the central playing space."
+  },
+  {
+    "image_id": "images.albury.raised-ground.music-room.inner-cupboard-closed",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room.",
+    "view_slug": "inner-cupboard-closed",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/inner-cupboard-closed",
+    "path": "images/albury/instrument-rooms/inner-cupboard-closed.webp",
+    "view": "The walnut panels closed",
+    "visible_details": "Looking back across the leather sofa towards the inner wall, six tall, flush walnut panels fill the frame. The grain runs vertically. Only fine shadow lines separate the panels, with no handles on the wide central run. The pair of long brass pulls at the far right belongs to the separate drinks cupboard. To the left, two lit tapers and flowering branches in a blue-and-white vase stand on the little round supper table. A rust-coloured chair is tucked under its edge. Light from the bay behind the camera falls in short slanting patches across the clear herringbone floor, just beyond the patterned rug.",
+    "image_description": "Looking back across the leather sofa towards the inner wall, six tall, flush walnut panels fill the frame. The grain runs vertically. Only fine shadow lines separate the panels, with no handles on the wide central run. The pair of long brass pulls at the far right belongs to the separate drinks cupboard. To the left, two lit tapers and flowering branches in a blue-and-white vase stand on the little round supper table. A rust-coloured chair is tucked under its edge. Light from the bay behind the camera falls in short slanting patches across the clear herringbone floor, just beyond the patterned rug."
+  },
+  {
+    "image_id": "images.albury.raised-ground.music-room.inner-cupboard-open",
+    "room_id": "music-room",
+    "room_name": "Music Room",
+    "floor_id": "raised-ground",
+    "floor_name": "Raised Ground",
+    "section": "Off the hall",
+    "access": "house guests",
+    "room_note": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room.",
+    "view_slug": "inner-cupboard-open",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/inner-cupboard-open",
+    "path": "images/albury/instrument-rooms/inner-cupboard-open.webp",
+    "view": "Inside the inner cupboard",
+    "visible_details": "The same wall with the six panels retracted. A double bass stands in the tall left bay beside folded stands. Next are six upright cases in black, brown and honey-coloured finishes, with soft bags overhead and two small amplifiers and folding stools underneath. A mandolin and three ukuleles sit above two violins and a viola. The accordion below has its keys on the left. At the right, an autoharp and wooden xylophone stand above shallow brass-handled drawers. One is pulled out, showing coloured shakers, tambourines and brushes. A pale cajón and bongos occupy the lowest shelf. The adjacent drinks cupboard stays shut.",
+    "image_description": "The same wall with the six panels retracted. A double bass stands in the tall left bay beside folded stands. Next are six upright cases in black, brown and honey-coloured finishes, with soft bags overhead and two small amplifiers and folding stools underneath. A mandolin and three ukuleles sit above two violins and a viola. The accordion below has its keys on the left. At the right, an autoharp and wooden xylophone stand above shallow brass-handled drawers. One is pulled out, showing coloured shakers, tambourines and brushes. A pale cajón and bongos occupy the lowest shelf. The adjacent drinks cupboard stays shut."
   },
   {
     "image_id": "images.albury.raised.ground.formal.drawing.room.09.formal.drawing.room",
@@ -2415,8 +2447,8 @@
     "section": "Instrument Library",
     "access": "studio users",
     "view": "Looking down the aisle",
-    "visible_details": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
-    "image_description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
+    "visible_details": "Looking west towards the ochre and charcoal print on the slatted end wall, the left side of the aisle is open from top to bottom. Headphones hang beneath the patch sockets. Seven keyboards sit on angled walnut trays in two columns. At floor level are a small bass drum, stacked snares, cymbals on edge and pads and controls on sloping trays. A cello occupies a narrow lit bay beneath three smaller bowed instruments. Beyond it, dark upright cases stand above three amplifiers. On the right a percussion trolley, double bass, vibraphone and green harpsichord follow the olive panels. Two tracks of spots light the bare oak aisle.",
+    "image_description": "Looking west towards the ochre and charcoal print on the slatted end wall, the left side of the aisle is open from top to bottom. Headphones hang beneath the patch sockets. Seven keyboards sit on angled walnut trays in two columns. At floor level are a small bass drum, stacked snares, cymbals on edge and pads and controls on sloping trays. A cello occupies a narrow lit bay beneath three smaller bowed instruments. Beyond it, dark upright cases stand above three amplifiers. On the right a percussion trolley, double bass, vibraphone and green harpsichord follow the olive panels. Two tracks of spots light the bare oak aisle.",
     "room_note": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
     "view_slug": "west-aisle",
     "path": "images/albury/studio-library/west-aisle.webp",
@@ -2441,8 +2473,8 @@
     "section": "Instrument Library",
     "access": "studio users",
     "view": "From the harpsichord",
-    "visible_details": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
-    "image_description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
+    "visible_details": "From the west end, the green harpsichord’s two manuals and fine gold decoration enter at lower left. The vibraphone stands on castors behind it. Its gold resonators almost hide the cradle of the double bass. A trolley of percussion is parked just short of the open live-room doors, where daylight crosses the floor. On the right, two flat black cases lie above a row of upright cases with brass catches and three low amplifiers. Further along, a cello stands beneath smaller strings. The lit keyboard racks end at the headphones. The floor widens beyond the last cabinet, in front of the bare slatted end wall.",
+    "image_description": "From the west end, the green harpsichord’s two manuals and fine gold decoration enter at lower left. The vibraphone stands on castors behind it. Its gold resonators almost hide the cradle of the double bass. A trolley of percussion is parked just short of the open live-room doors, where daylight crosses the floor. On the right, two flat black cases lie above a row of upright cases with brass catches and three low amplifiers. Further along, a cello stands beneath smaller strings. The lit keyboard racks end at the headphones. The floor widens beyond the last cabinet, in front of the bare slatted end wall.",
     "room_note": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
     "view_slug": "live-room-doors",
     "path": "images/albury/studio-library/live-room-doors.webp",
@@ -5198,7 +5230,7 @@
     "section": "Behind the scenes",
     "access": "performers and staff",
     "view": "Behind the stage",
-    "visible_details": "From the stage side, the herringbone floor runs between dark walnut fittings on the left and a ribbed oxblood leather bench on the right. One illuminated bay shows upright guitar cases with brass catches, loops of cable, a small grille-fronted amplifier and folded stands. A thin brass frame edges the mirror above the bench. Two vertical lights flank it. In the green panelling at the far end, a dark jacket and patterned scarf hang from brass hooks beneath a shelf with a trailing plant. The open timber door gives a glimpse of the paler service corridor. The bench and passage are empty.",
+    "visible_details": "Looking in from the stage, a white opal globe hangs high over a clear strip of herringbone timber. At the left edge a black sampling pad sits above a red keyboard, with a cajón and bongos below. Cymbals on edge, two columns of drums and two different-sized bass drums fill the next bay. Further back are the upright bass, guitar cases and amps. On the right, decks and two black monitors occupy the near bay. The ribbed oxblood bench and lit mirror separate it from the PA, flight case and cable shelf. A jacket and scarf hang beside the open corridor door under a trailing plant.",
     "room_note": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room.",
     "view_slug": "backstage-prep",
     "path": "images/albury/tour-20261219/upper-basement/093.webp",
@@ -5206,7 +5238,7 @@
     "room_aliases": [
       "backstage"
     ],
-    "image_description": "From the stage side, the herringbone floor runs between dark walnut fittings on the left and a ribbed oxblood leather bench on the right. One illuminated bay shows upright guitar cases with brass catches, loops of cable, a small grille-fronted amplifier and folded stands. A thin brass frame edges the mirror above the bench. Two vertical lights flank it. In the green panelling at the far end, a dark jacket and patterned scarf hang from brass hooks beneath a shelf with a trailing plant. The open timber door gives a glimpse of the paler service corridor. The bench and passage are empty."
+    "image_description": "Looking in from the stage, a white opal globe hangs high over a clear strip of herringbone timber. At the left edge a black sampling pad sits above a red keyboard, with a cajón and bongos below. Cymbals on edge, two columns of drums and two different-sized bass drums fill the next bay. Further back are the upright bass, guitar cases and amps. On the right, decks and two black monitors occupy the near bay. The ribbed oxblood bench and lit mirror separate it from the PA, flight case and cable shelf. A jacket and scarf hang beside the open corridor door under a trailing plant."
   },
   {
     "image_id": "images.albury.upper.basement.backstage.store.preparation.room.getting.the.stage.ready",
@@ -5217,7 +5249,7 @@
     "section": "Behind the scenes",
     "access": "performers and staff",
     "view": "Packing the microphones",
-    "visible_details": "A technician dressed in black stands beside the oxblood bench, head down, both hands over an open silver-edged flight case. The foam-lined lid leans back towards the mirror. Two silver microphone grilles show clearly at the near end, with coiled black leads laid beside them. The man’s head is reflected between the vertical wall lights. Across the passage, guitar cases, cable coils, an amplifier and folded stands occupy individual lit bays. The jacket and scarf are still on their hooks and the corridor door is open behind him. The case rests on the seat, leaving the floor route clear.",
+    "visible_details": "Owen Llewellyn stands on the right in black work clothes, leaning over the flight case on the oxblood leather seat. Two silver microphone grilles catch the light beside the cable he is coiling. The raised lid exposes dark, dimpled foam. His face is reflected in the lower corner of the brass-framed mirror. Beyond him the corridor door stands open. The DJ players, mixer and two cue speakers are at the near right. Opposite, the warm shelf lights pick out the red keyboard, drums, cymbals, double bass and guitar cases. The open case occupies the bench and leaves the centre of the room clear.",
     "room_note": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room.",
     "view_slug": "getting-the-stage-ready",
     "path": "images/albury/tour-20261219/upper-basement/094.webp",
@@ -5227,7 +5259,26 @@
     ],
     "valid_at_story_opening": false,
     "story_use": "Not valid at story opening. Use only once the story has moved forward.",
-    "image_description": "A technician dressed in black stands beside the oxblood bench, head down, both hands over an open silver-edged flight case. The foam-lined lid leans back towards the mirror. Two silver microphone grilles show clearly at the near end, with coiled black leads laid beside them. The man’s head is reflected between the vertical wall lights. Across the passage, guitar cases, cable coils, an amplifier and folded stands occupy individual lit bays. The jacket and scarf are still on their hooks and the corridor door is open behind him. The case rests on the seat, leaving the floor route clear."
+    "image_description": "Owen Llewellyn stands on the right in black work clothes, leaning over the flight case on the oxblood leather seat. Two silver microphone grilles catch the light beside the cable he is coiling. The raised lid exposes dark, dimpled foam. His face is reflected in the lower corner of the brass-framed mirror. Beyond him the corridor door stands open. The DJ players, mixer and two cue speakers are at the near right. Opposite, the warm shelf lights pick out the red keyboard, drums, cymbals, double bass and guitar cases. The open case occupies the bench and leaves the centre of the room clear."
+  },
+  {
+    "image_id": "images.albury.upper-basement.backstage-store-preparation-room.dj-cupboard",
+    "room_id": "backstage-store-preparation-room",
+    "room_name": "Backstage",
+    "floor_id": "upper-basement",
+    "floor_name": "Club Alex",
+    "section": "Behind the scenes",
+    "access": "performers and staff",
+    "view": "The DJ cupboard open",
+    "visible_details": "Facing the walnut bay at the stage end of the east wall, two black cue monitors stand apart on the top shelf. Below, the broad tray is extended on metal runners. The two decks have illuminated rings around their jog wheels, with a mixer between them. Headphones and a coiled lead lie on the narrow shelf underneath. Both lower doors are open. Two aluminium-edged flight cases are stacked on the left, with the flat oak sections of the DJ booth stored on edge to their right. At the left margin the mirror above the leather bench reflects drum shells and part of the double bass across the aisle.",
+    "room_note": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room.",
+    "view_slug": "dj-cupboard",
+    "path": "images/albury/instrument-rooms/dj-cupboard.webp",
+    "tour_url": "https://albury-house.vercel.app/ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/dj-cupboard",
+    "room_aliases": [
+      "backstage"
+    ],
+    "image_description": "Facing the walnut bay at the stage end of the east wall, two black cue monitors stand apart on the top shelf. Below, the broad tray is extended on metal runners. The two decks have illuminated rings around their jog wheels, with a mixer between them. Headphones and a coiled lead lie on the narrow shelf underneath. Both lower doors are open. Two aluminium-edged flight cases are stacked on the left, with the flat oak sections of the DJ booth stored on edge to their right. At the left margin the mirror above the leather bench reflects drum shells and part of the double bass across the aisle."
   },
   {
     "image_id": "images.albury.upper.basement.event.kitchen.pantry.from.the.bar",

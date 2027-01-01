@@ -583,7 +583,8 @@
           "legacySlugs": [
             "01-backstage-room"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "image_description": "Looking in from the stage, a white opal globe hangs high over a clear strip of herringbone timber. At the left edge a black sampling pad sits above a red keyboard, with a cajón and bongos below. Cymbals on edge, two columns of drums and two different-sized bass drums fill the next bay. Further back are the upright bass, guitar cases and amps. On the right, decks and two black monitors occupy the near bay. The ribbed oxblood bench and lit mirror separate it from the PA, flight case and cable shelf. A jacket and scarf hang beside the open corridor door under a trailing plant."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
@@ -593,7 +594,8 @@
           "roomId": "backstage-store-preparation-room",
           "viewSlug": "getting-the-stage-ready",
           "valid_at_story_opening": false,
-          "story_use": "Not valid at story opening. Use only once the story has moved forward."
+          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+          "image_description": "Owen Llewellyn stands on the right in black work clothes, leaning over the flight case on the oxblood leather seat. Two silver microphone grilles catch the light beside the cable he is coiling. The raised lid exposes dark, dimpled foam. His face is reflected in the lower corner of the brass-framed mirror. Beyond him the corridor door stands open. The DJ players, mixer and two cue speakers are at the near right. Opposite, the warm shelf lights pick out the red keyboard, drums, cymbals, double bass and guitar cases. The open case occupies the bench and leaves the centre of the room clear."
         },
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
@@ -1991,7 +1993,7 @@
           "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "Looking down the aisle",
           "path": "images/albury/studio-library/west-aisle.webp",
-          "description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
+          "description": "Looking west towards the ochre and charcoal print on the slatted end wall, the left side of the aisle is open from top to bottom. Headphones hang beneath the patch sockets. Seven keyboards sit on angled walnut trays in two columns. At floor level are a small bass drum, stacked snares, cymbals on edge and pads and controls on sloping trays. A cello occupies a narrow lit bay beneath three smaller bowed instruments. Beyond it, dark upright cases stand above three amplifiers. On the right a percussion trolley, double bass, vibraphone and green harpsichord follow the olive panels. Two tracks of spots light the bare oak aisle.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2005,7 +2007,7 @@
             },
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
-          "image_description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
+          "image_description": "Looking west towards the ochre and charcoal print on the slatted end wall, the left side of the aisle is open from top to bottom. Headphones hang beneath the patch sockets. Seven keyboards sit on angled walnut trays in two columns. At floor level are a small bass drum, stacked snares, cymbals on edge and pads and controls on sloping trays. A cello occupies a narrow lit bay beneath three smaller bowed instruments. Beyond it, dark upright cases stand above three amplifiers. On the right a percussion trolley, double bass, vibraphone and green harpsichord follow the olive panels. Two tracks of spots light the bare oak aisle.",
           "viewSlug": "west-aisle"
         },
         {
@@ -2015,7 +2017,7 @@
           "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "From the harpsichord",
           "path": "images/albury/studio-library/live-room-doors.webp",
-          "description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
+          "description": "From the west end, the green harpsichord’s two manuals and fine gold decoration enter at lower left. The vibraphone stands on castors behind it. Its gold resonators almost hide the cradle of the double bass. A trolley of percussion is parked just short of the open live-room doors, where daylight crosses the floor. On the right, two flat black cases lie above a row of upright cases with brass catches and three low amplifiers. Further along, a cello stands beneath smaller strings. The lit keyboard racks end at the headphones. The floor widens beyond the last cabinet, in front of the bare slatted end wall.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2029,7 +2031,7 @@
             },
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
-          "image_description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
+          "image_description": "From the west end, the green harpsichord’s two manuals and fine gold decoration enter at lower left. The vibraphone stands on castors behind it. Its gold resonators almost hide the cradle of the double bass. A trolley of percussion is parked just short of the open live-room doors, where daylight crosses the floor. On the right, two flat black cases lie above a row of upright cases with brass catches and three low amplifiers. Further along, a cello stands beneath smaller strings. The lit keyboard racks end at the headphones. The floor widens beyond the last cabinet, in front of the bare slatted end wall.",
           "viewSlug": "live-room-doors"
         },
         {
