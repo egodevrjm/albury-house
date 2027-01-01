@@ -583,7 +583,8 @@
           "legacySlugs": [
             "01-backstage-room"
           ],
-          "imageVersion": "20261129-tour-media"
+          "imageVersion": "20261129-tour-media",
+          "roomDescription": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room."
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
@@ -593,7 +594,8 @@
           "roomId": "backstage-store-preparation-room",
           "viewSlug": "getting-the-stage-ready",
           "valid_at_story_opening": false,
-          "story_use": "Not valid at story opening. Use only once the story has moved forward."
+          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+          "roomDescription": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room."
         },
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
@@ -1215,7 +1217,7 @@
             "seatedLayout": "recital",
             "standing": 40
           },
-          "roomDescription": "The restored 1930s Steinway grand from the old No. 30 stands in the Music Room with a cello, guitars, modular seating and a vinyl collection. Dedicated two-way audio tie-lines connect the raised-ground Music Room to the Studio Albury control-room patchbay. Microphones at the house grand and other performers can be recorded on separate tracks from upstairs, with playback, cue and monitor returns available in the Music Room for sessions or live mixing."
+          "roomDescription": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room."
         },
         {
           "path": "images/albury/ground-floor/new-views/05-music-room-house-grand.webp",
@@ -1231,7 +1233,8 @@
             "seated": 30,
             "seatedLayout": "recital",
             "standing": 40
-          }
+          },
+          "roomDescription": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room."
         },
         {
           "path": "images/albury/ground-floor/20-music-room-after-dinner.webp",
@@ -1247,7 +1250,8 @@
             "seated": 30,
             "seatedLayout": "recital",
             "standing": 40
-          }
+          },
+          "roomDescription": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room."
         },
         {
           "path": "images/albury/ground-floor/06-kitchen-breakfast-room.webp",
@@ -1631,7 +1635,8 @@
             "seated": 30,
             "seatedLayout": "recital",
             "standing": 40
-          }
+          },
+          "roomDescription": "A sitting room for making music together, on the left as you come into the Great Hall from the street. Anyone can open the climate-controlled cupboard beside the records. There is more behind the matching panels opposite the bay. The restored 1930s Steinway Model B from No. 30 sits by the windows. Usually people just call it the piano. The supper table doubles as a place to spread scores. The drinks cupboard is separate. Albury Acoustics plays the records. Concealed two-way lines let the studio record separate parts and send sound back into the room."
         },
         {
           "title": "Principal Kitchen & Breakfast Room — Closer Perspective",
@@ -1985,10 +1990,10 @@
           "roomId": "instrument-library",
           "roomName": "Instrument Library",
           "studioName": "Studio Albury",
-          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "Looking down the aisle",
           "path": "images/albury/studio-library/west-aisle.webp",
-          "description": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+          "description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2002,17 +2007,17 @@
             },
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
-          "image_description": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+          "image_description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
           "viewSlug": "west-aisle"
         },
         {
           "roomId": "instrument-library",
           "roomName": "Instrument Library",
           "studioName": "Studio Albury",
-          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "From the harpsichord",
           "path": "images/albury/studio-library/live-room-doors.webp",
-          "description": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+          "description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2026,17 +2031,17 @@
             },
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
-          "image_description": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+          "image_description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
           "viewSlug": "live-room-doors"
         },
         {
           "roomId": "instrument-library",
           "roomName": "Instrument Library",
           "studioName": "Studio Albury",
-          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "At the patch panel",
           "path": "images/albury/studio-library/keyboard-tray.webp",
-          "description": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+          "description": "A wood-sided analogue keyboard has been drawn out from the walnut rack. The metal runner is exposed on the left under a thick lipped tray. The tilted black panel carries rows of knobs with pale scales and a few red switches. A pair of padded headphones hangs against the olive backing above the left cheek. Two pale patch leads form short loops beside it. The edge of a black padded stool just enters at bottom right. Warm strips under the shelves pick out more keyboards behind, progressively softer in focus. Only the nearest playing position is open.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2050,17 +2055,17 @@
             },
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
-          "image_description": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+          "image_description": "A wood-sided analogue keyboard has been drawn out from the walnut rack. The metal runner is exposed on the left under a thick lipped tray. The tilted black panel carries rows of knobs with pale scales and a few red switches. A pair of padded headphones hangs against the olive backing above the left cheek. Two pale patch leads form short loops beside it. The edge of a black padded stool just enters at bottom right. Warm strips under the shelves pick out more keyboards behind, progressively softer in focus. Only the nearest playing position is open.",
           "viewSlug": "keyboard-tray"
         },
         {
           "roomId": "instrument-library",
           "roomName": "Instrument Library",
           "studioName": "Studio Albury",
-          "roomDescription": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+          "roomDescription": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
           "title": "Instrument Library · west end plan",
           "path": "images/albury/floor-plans/studio-albury-west-end.svg",
-          "description": "Plan of the Instrument Library, its sound lock and the adjoining Rec Room. The live room is at the top.",
+          "description": "The library has a six-foot aisle between the north instrument bays and the south run of cases, strings and keyboards. The clear east end links the sound lock and live room. The Rec Room retains its seating, table and bar.",
           "dimensions": {
             "widthFt": 28.5,
             "depthFt": 12.5,
@@ -2075,7 +2080,7 @@
             "basis": "Clear room area excluding the adjoining sound lock and partitions"
           },
           "diagram": true,
-          "image_description": "Warm light falls across the double-manual harpsichord and the vibraphone along the live-room wall. A double bass stands in a cradle beside the percussion carts. Across the six-foot aisle, guitar cases sit above low amplifier trays. Two banks of keyboards and pull-out shelves of pedals and electronics run along the partition. The floor is clear at the double doors."
+          "image_description": "The library has a six-foot aisle between the north instrument bays and the south run of cases, strings and keyboards. The clear east end links the sound lock and live room. The Rec Room retains its seating, table and bar."
         },
         {
           "path": "images/albury/studio-library/rec-room.webp",

@@ -22,14 +22,24 @@
         "title": "The Albury grand",
         "section": "Instruments",
         "setting": "Music Room · Raised Ground",
-        "description": "The restored 1930s Steinway from the old No. 30. The Runaway Heartbeat piano sits in the bay, with space for about thirty if you bring chairs in for a recital.",
+        "description": "The restored 1930s Steinway Model B from the old No. 30 is the Runaway Heartbeat piano. It stands in the bay of the Music Room, ready for everyday use. About thirty chairs fit for a recital.",
         "page": "ALBURY_MUSIC.html#M01",
         "path": "images/albury/reception-20261230/05-music-room-house-grand.webp",
-        "visible_details": "Striped armchairs and worn leather sofas face a red lacquer table. In the bay, two guitars flank a cello beside the piano. Sean Scully’s red and black painting hangs beside the records and Joan Miró’s canvas above the fireplace.",
+        "visible_details": "Looking towards the street, the black grand sits across the left half of the white-painted bay, lid down, with its bench tucked towards the record wall. Green branches and the upper storeys opposite show between the sash bars. A pale electric guitar, a cello and a red electric stand together under the windows to the right. The red-and-black Scully hangs beyond the records on the left. The cream Miró is above the pale fireplace on the right. A brass light branches below the timber ceiling. In front, two blue stools and striped armchairs face the sofas across flowers, a record and open music.",
         "image_id": "images.albury.raised.ground.music.room.05.music.room.house.grand",
         "tour": "ALBURY_HOUSE_TOUR.html#/raised-ground/music-room/05-music-room-house-grand",
         "view": "Towards the street bay",
-        "status": "register"
+        "status": "register",
+        "storageInventory": {
+          "Street bay": "One restored 1930s Steinway Model B and bench (M01). The guitars or cello beside it come from the cupboard.",
+          "Lit east cupboard": "One solid-body electric, one full-size right-handed steel-string, one small-bodied right-handed steel-string and one cello (M11). Cases above, bows, tuners, strings, picks, capos and leads in the drawers. The adjacent run holds 1,100 LPs, scores, songbooks, turntable, amplifier and speakers.",
+          "Inner wall · bass": "One double bass in a padded floor cradle. The folding stands slide into a side slot.",
+          "Inner wall · six cases": "One left-handed steel-string, one full-size classical, one three-quarter classical, one acoustic twelve-string, one semi-hollow electric and one short-scale electric bass. Two small practice amps and folding stools below.",
+          "Inner wall · small strings": "Two violins, one viola, one mandolin, two concert ukuleles, one tenor ukulele and a piano accordion. The two violins, viola and display cello make up the quartet.",
+          "Inner wall · rhythm": "One cajón, one pair of bongos, two tambourines, six egg shakers, one pair of brushes, two small hand drums, one autoharp, two kalimbas and a small wooden xylophone. The shakers and brushes are in the low drawer.",
+          "Room in use": "At a recital the rug rolls up and the sofas move to either side of the hearth along the west wall. The armchairs and stools go towards the windows. Five rows of six chairs face the open piano across a central aisle. The cabinet fronts retract. Leave the hall entrance clear."
+        },
+        "image_description": "Looking towards the street, the black grand sits across the left half of the white-painted bay, lid down, with its bench tucked towards the record wall. Green branches and the upper storeys opposite show between the sash bars. A pale electric guitar, a cello and a red electric stand together under the windows to the right. The red-and-black Scully hangs beyond the records on the left. The cream Miró is above the pale fireplace on the right. A brass light branches below the timber ceiling. In front, two blue stools and striped armchairs face the sofas across flowers, a record and open music."
       },
       {
         "id": "life-m02",
@@ -110,7 +120,7 @@
         "title": "Martin D-28 · Modern",
         "section": "Instruments",
         "setting": "Studio Albury",
-        "description": "The working dreadnought for rhythm takes. The pale top makes it easy to tell apart from the pre-war guitar upstairs.",
+        "description": "The working dreadnought for rhythm takes. The pale top makes it easy to tell apart from the pre-war guitar upstairs. Its usual place is in the Instrument Library at Studio Albury.",
         "page": "ALBURY_MUSIC.html#M06",
         "path": "images/life/music2.webp",
         "image_id": "albury.life.music2",
@@ -187,9 +197,10 @@
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/live-room-doors",
         "status": "register",
         "path": "images/albury/studio-library/live-room-doors.webp",
-        "visible_details": "The two manuals of the green and gilt harpsichord fill the near left corner. Beyond the vibraphone and double bass, sunlight comes through the open doors from the live room. The closed sound-lock door is opposite, just past the headphones.",
+        "visible_details": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area.",
         "image_id": "images.albury.music.nobile.instrument.library.live-room-doors",
-        "view": "From the harpsichord"
+        "view": "From the harpsichord",
+        "image_description": "From the west end looking back, the green case of the harpsichord fills the lower left. A thin gold border and painted leaf decoration run above its two stepped manuals. Behind it, the vibraphone’s graduated gold resonators hang above black castors. The double bass and a narrow trolley are just short of the open doors, with a much brighter room visible through them. On the right, dark cases and two electric guitars stand over cloth-fronted amplifiers. The tiered keyboards continue towards the patch point. The oak floor broadens at the far end where the cabinetry stops short of the turning area."
       },
       {
         "id": "life-m20",
@@ -233,9 +244,10 @@
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/keyboard-tray",
         "status": "register",
         "path": "images/albury/studio-library/keyboard-tray.webp",
-        "visible_details": "A wood-sided synthesiser slides out on a walnut tray. Two short leads loop from the patch panel beside the headphones. A black padded stool is drawn up to the keys.",
+        "visible_details": "A wood-sided analogue keyboard has been drawn out from the walnut rack. The metal runner is exposed on the left under a thick lipped tray. The tilted black panel carries rows of knobs with pale scales and a few red switches. A pair of padded headphones hangs against the olive backing above the left cheek. Two pale patch leads form short loops beside it. The edge of a black padded stool just enters at bottom right. Warm strips under the shelves pick out more keyboards behind, progressively softer in focus. Only the nearest playing position is open.",
         "image_id": "images.albury.music.nobile.instrument.library.keyboard-tray",
-        "view": "At the patch panel"
+        "view": "At the patch panel",
+        "image_description": "A wood-sided analogue keyboard has been drawn out from the walnut rack. The metal runner is exposed on the left under a thick lipped tray. The tilted black panel carries rows of knobs with pale scales and a few red switches. A pair of padded headphones hangs against the olive backing above the left cheek. Two pale patch leads form short loops beside it. The edge of a black padded stool just enters at bottom right. Warm strips under the shelves pick out more keyboards behind, progressively softer in focus. Only the nearest playing position is open."
       },
       {
         "id": "life-m23",
@@ -537,7 +549,7 @@
         "title": "Stratocaster · Sunburst",
         "section": "Instruments",
         "setting": "Studio Albury",
-        "description": "The three single coils give the player a choice of sharp attacks and softer, hollow rhythm sounds. Start between the neck and middle pickups.",
+        "description": "The three single coils give the player a choice of sharp attacks and softer, hollow rhythm sounds. Start between the neck and middle pickups. Its usual place is in the Instrument Library at Studio Albury.",
         "page": "ALBURY_MUSIC.html#M09",
         "path": "images/life/music5.webp",
         "image_id": "albury.life.music5",
@@ -550,7 +562,7 @@
         "title": "Jazz Bass · Natural",
         "section": "Instruments",
         "setting": "Studio Albury",
-        "description": "Four strings, two pickups and a dark guard. A direct feed keeps the bass clear in a full band take.",
+        "description": "Four strings, two pickups and a dark guard. A direct feed keeps the bass clear in a full band take. Its usual place is in the Instrument Library at Studio Albury.",
         "page": "ALBURY_MUSIC.html#M10",
         "path": "images/life/music6.webp",
         "image_id": "albury.life.music6",
@@ -563,7 +575,7 @@
         "title": "Cello",
         "section": "Instruments",
         "setting": "Music Room",
-        "description": "The cello stands between the two guitars beside the fireplace. Leave room for the bow when moving chairs towards the piano.",
+        "description": "The house cello lives in the lit cupboard beside the records. When people play it often stands between two guitars beside the fireplace. Leave room for the bow.",
         "page": "ALBURY_MUSIC.html#M11",
         "path": "images/life/music7.webp",
         "image_id": "albury.life.music7",
@@ -576,7 +588,7 @@
         "title": "Nord Stage 4",
         "section": "Instruments",
         "setting": "Studio Albury & Club Alex",
-        "description": "The red keyboard travels down for live sets. On the club stage it stands to the right of the drums, ready for organ, brass and string parts.",
+        "description": "The red keyboard travels down for live sets. On the club stage it stands to the right of the drums, ready for organ, brass and string parts. The Stage 4 lives in the live room between bookings. The pub also has a resident Nord Electro 6D 73.",
         "page": "ALBURY_MUSIC.html#M12",
         "path": "images/life/music8.webp",
         "image_id": "albury.life.music8",
@@ -602,14 +614,22 @@
         "title": "Club backline",
         "section": "Instruments",
         "setting": "Club Alex · Backstage",
-        "description": "A second kit, guitars, amps, microphones, stage wedges and stands live behind the permanent stage. The door at the rear opens onto the service corridor.",
+        "description": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room.",
         "page": "ALBURY_MUSIC.html#M14",
         "path": "images/albury/tour-20261219/upper-basement/093.webp",
-        "visible_details": "Walnut cupboards on the left hold guitar cases, cables and an amplifier. An oxblood bench runs under a tall mirror with a light on each side. The rear door opens onto a pale service passage beyond the coat hooks.",
+        "visible_details": "From the stage side, the herringbone floor runs between dark walnut fittings on the left and a ribbed oxblood leather bench on the right. One illuminated bay shows upright guitar cases with brass catches, loops of cable, a small grille-fronted amplifier and folded stands. A thin brass frame edges the mirror above the bench. Two vertical lights flank it. In the green panelling at the far end, a dark jacket and patterned scarf hang from brass hooks beneath a shelf with a trailing plant. The open timber door gives a glimpse of the paler service corridor. The bench and passage are empty.",
         "image_id": "images.albury.upper.basement.backstage.store.preparation.room.backstage.prep",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/backstage-prep",
         "view": "Behind the stage",
-        "status": "register"
+        "status": "register",
+        "storageInventory": {
+          "West · guitars and amps": "One Fender Telecaster, Gibson ES-335, steel-string electro-acoustic, nylon-string electro-acoustic and Fender Precision Bass. Two compact guitar amps and a bass combo suitable for either bass with a pickup preamp.",
+          "West · bass and drums": "One three-quarter jazz double bass with pickup. One modular house kit, with 18- and 22-inch bass drums, 10-, 12-, 14- and 16-inch toms, two snares, jazz and rock cymbal sets, brushes, rods, sticks, hardware and throne.",
+          "West · keys and percussion": "One resident Nord Electro 6D 73, one Roland SPD-SX, a cajón, a pair of bongos, two tambourines and two shakers. The Nord Stage 4 comes down by lift from the studio when needed. There is only one Stage 4.",
+          "East · sound and DJ": "Compact PA, stage wedges, microphones, stands, patch leads and cables. Two decks, one DJ mixer, two Albury A-Series cue monitors and the oak booth in flat sections. The bench, illuminated mirror and hooks remain available for preparation.",
+          "On stage": "The Welmar (M03) stays beside the 36 × 16 ft stage. The Wurlitzer 2000 at the games end is the jukebox. Four armless chairs, four lit stands and a cello stop come from the furniture bay. Visiting quartets bring their own strings or the house borrows the Music Room quartet. Jazz players bring their own horns. Use the small kick for jazz and the larger one for a full band."
+        },
+        "image_description": "From the stage side, the herringbone floor runs between dark walnut fittings on the left and a ribbed oxblood leather bench on the right. One illuminated bay shows upright guitar cases with brass catches, loops of cable, a small grille-fronted amplifier and folded stands. A thin brass frame edges the mirror above the bench. Two vertical lights flank it. In the green panelling at the far end, a dark jacket and patterned scarf hang from brass hooks beneath a shelf with a trailing plant. The open timber door gives a glimpse of the paler service corridor. The bench and passage are empty."
       },
       {
         "id": "life-m15",
@@ -1357,7 +1377,7 @@
         "code": "ST08",
         "title": "Instrument Library",
         "alternateTitle": "Studio Albury Instrument Library",
-        "description": "The Instrument Library occupies the west end of Studio Albury, between the live room and the Rec Room. It measures 28½ × 12½ ft and has its own climate control and acoustic isolation. Six-foot double doors open straight into the live room. A second entrance through a sound lock connects to the main lobby. A patch panel, headphones and a folding stool let Alex try a part and send it to the control room from here.",
+        "description": "The main recording instrument store at the west end of Studio Albury, between the live room and the Rec Room. This acoustically isolated, climate-controlled room measures 28½ × 12½ ft. A pair of doors giving a six-foot opening leads straight to the live room. A sound lock connects to the main lobby. At the patch panel a player can pull out a keyboard, put on headphones and record a part directly into the control room. The folding stool goes away when the aisle is needed.",
         "inventory_codes": [
           "M19",
           "M20",
@@ -1393,9 +1413,19 @@
         "tour": "ALBURY_HOUSE_TOUR.html#/music-nobile/instrument-library/west-aisle",
         "status": "register",
         "path": "images/albury/studio-library/west-aisle.webp",
-        "visible_details": "Two banks of keyboards face the oak aisle. Beyond them, guitars and upright cases sit above the amplifiers. On the right, a percussion trolley and double bass stand in front of the vibraphone and the green harpsichord. An ochre and blue print hangs on the slatted end wall.",
+        "visible_details": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear.",
         "image_id": "images.albury.music.nobile.instrument.library.west-aisle",
-        "view": "Looking down the aisle"
+        "view": "Looking down the aisle",
+        "storageInventory": {
+          "North wall · west to east": "One double-manual harpsichord (M19), one three-octave vibraphone (M35), one three-quarter double bass (M34), one concert glockenspiel (M36) and the percussion drawers and trolley. The harpsichord keyboards face west.",
+          "Percussion": "Bells, tambourines, shakers and found sounds (M37), a pair of bongos, a frame drum, a pair of claves, a cabasa, a güiro, two woodblocks, two cowbells and two triangles. Mallets and beaters stay with them.",
+          "South wall · twelve slots": "Four electrics, a Fender Telecaster, Gibson ES-335, sunburst Fender Stratocaster (M09) and Gibson Les Paul Standard. Six more guitars, a classical, an acoustic twelve-string, the modern Martin D-28 (M06), Gibson J-45, Martin 000-18 and a resonator. Two basses, the natural Jazz Bass (M10) and a Fender Precision Bass with flatwounds.",
+          "South wall · strings and amps": "One lap steel, mandolin and banjo above the guitar run. A cello, two violins and a viola have their own bay with bows. A Fender Twin Reverb, Vox AC30 and Marshall Plexi cabinet roll out below the guitars.",
+          "Keyboard racks": "One each of the Wurlitzer 200A, Hohner Clavinet D6, Minimoog, Sequential Prophet-5, Yamaha DX7, Mellotron M4000D and Roland Juno-106. The Plexi head has its own shelf. The Akai MPC X, Roland TR-808, Roland TR-909, pedals and effects occupy shallow trays.",
+          "Drum options": "Three spare snares in brass, aluminium and maple, an alternative set of cymbals and an 18-inch bass drum for the live-room kit.",
+          "Elsewhere in Studio Albury": "The live room normally holds the 1910 C. Bechstein Model E, Rhodes, acoustic kit and shared Nord Stage 4 (M12). The Hammond B-3, bench, pedals and Leslie 122 stay together in Technical & Instrument Storage with the concert risers and recording gear. The sound lock and Rec Room remain clear."
+        },
+        "image_description": "Looking west along the oak floor, two black tracks of small spotlights converge on a framed ochre, charcoal and cream print on the slatted end wall. To the left, headphones hang below a patch field. Wood-sided keyboards sit at different angles on lit walnut trays. Farther along are guitar bodies, upright cases and amplifiers close to the floor. On the right, a small wheeled rack of beaters and percussion stands nearest the camera. A double bass rests in a timber cradle against olive acoustic panels. The gold tubes of the vibraphone and the long green harpsichord line up beyond it. The centre is clear."
       },
       {
         "id": "life-eq01",
@@ -1512,16 +1542,24 @@
         "title": "Show kit",
         "section": "Equipment",
         "setting": "Club Alex",
-        "description": "Two decks, a DJ mixer, the PA and spare cables are kept with the club equipment. Ask for the stage patch separately.",
+        "description": "Compact PA, stage wedges, microphones, stands, patch leads and cables. Two decks, one DJ mixer, two Albury A-Series cue monitors and the oak booth in flat sections. The bench, illuminated mirror and hooks remain available for preparation.",
         "page": "ALBURY_STUDIO.html#EQ09",
         "path": "images/albury/tour-20261219/upper-basement/094.webp",
-        "visible_details": "A technician bends over a foam-lined case on the leather bench. A length of coiled cable is in his hands, with the microphones fitted into recesses below. The open aisle runs back to the service door.",
+        "visible_details": "A technician dressed in black stands beside the oxblood bench, head down, both hands over an open silver-edged flight case. The foam-lined lid leans back towards the mirror. Two silver microphone grilles show clearly at the near end, with coiled black leads laid beside them. The man’s head is reflected between the vertical wall lights. Across the passage, guitar cases, cable coils, an amplifier and folded stands occupy individual lit bays. The jacket and scarf are still on their hooks and the corridor door is open behind him. The case rests on the seat, leaving the floor route clear.",
         "image_id": "images.albury.upper.basement.backstage.store.preparation.room.getting.the.stage.ready",
         "tour": "ALBURY_HOUSE_TOUR.html#/upper-basement/backstage-store-preparation-room/getting-the-stage-ready",
         "view": "Packing the microphones",
         "status": "house setup",
         "valid_at_story_opening": false,
-        "story_use": "Not valid at story opening. Use only once the story has moved forward."
+        "story_use": "Not valid at story opening. Use only once the story has moved forward.",
+        "storageInventory": {
+          "West · guitars and amps": "One Fender Telecaster, Gibson ES-335, steel-string electro-acoustic, nylon-string electro-acoustic and Fender Precision Bass. Two compact guitar amps and a bass combo suitable for either bass with a pickup preamp.",
+          "West · bass and drums": "One three-quarter jazz double bass with pickup. One modular house kit, with 18- and 22-inch bass drums, 10-, 12-, 14- and 16-inch toms, two snares, jazz and rock cymbal sets, brushes, rods, sticks, hardware and throne.",
+          "West · keys and percussion": "One resident Nord Electro 6D 73, one Roland SPD-SX, a cajón, a pair of bongos, two tambourines and two shakers. The Nord Stage 4 comes down by lift from the studio when needed. There is only one Stage 4.",
+          "East · sound and DJ": "Compact PA, stage wedges, microphones, stands, patch leads and cables. Two decks, one DJ mixer, two Albury A-Series cue monitors and the oak booth in flat sections. The bench, illuminated mirror and hooks remain available for preparation.",
+          "On stage": "The Welmar (M03) stays beside the 36 × 16 ft stage. The Wurlitzer 2000 at the games end is the jukebox. Four armless chairs, four lit stands and a cello stop come from the furniture bay. Visiting quartets bring their own strings or the house borrows the Music Room quartet. Jazz players bring their own horns. Use the small kick for jazz and the larger one for a full band."
+        },
+        "image_description": "A technician dressed in black stands beside the oxblood bench, head down, both hands over an open silver-edged flight case. The foam-lined lid leans back towards the mirror. Two silver microphone grilles show clearly at the near end, with coiled black leads laid beside them. The man’s head is reflected between the vertical wall lights. Across the passage, guitar cases, cable coils, an amplifier and folded stands occupy individual lit bays. The jacket and scarf are still on their hooks and the corridor door is open behind him. The case rests on the seat, leaving the floor route clear."
       },
       {
         "id": "life-eq10",

@@ -10,6 +10,7 @@ type Photo = {
   image_id:string; room_id:string; room_name:string; floor_id:string; access:string; room_note:string;
   image_description?:string; media_note?:string; written?:boolean; view:string; view_slug:string; visible_details:string; tour_url:string; configuration?:string; room_aliases?:string[];
 };
+const instrumentRooms=read("../site/data/public/instrument-rooms.json") as Record<string,{image_description:string;inventory:Record<string,string>}>;
 const tour:Photo[] = (read("../site/data/public/tour-photographs.json") as Photo[]).map(p=>ground.photo(scheme.photo(p)));
 // Descriptions without images can be endpoints of a route, never photographic results.
 const places = [...tour];
@@ -65,8 +66,8 @@ function configuration(p:Photo, raw?:string) {
 function views(p:Photo, config?:string) {
   return tour.filter(v=>v.room_id===p.room_id && v.floor_id===p.floor_id && (!config||v.configuration===config));
 }
-const ref=(p:Photo)=>({valid_at_story_opening:p.valid_at_story_opening,story_use:p.story_use,image_id:p.image_id,view:p.view,description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
-const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:ground.settings[p.room_id]?.image??p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
+const ref=(p:Photo)=>({valid_at_story_opening:p.valid_at_story_opening,story_use:p.story_use,image_id:p.image_id,view:p.view,...(instrumentRooms[p.room_id]?{image_description:p.visible_details}:{}),description:p.image_description??p.visible_details,visible_details:p.visible_details,media_note:p.media_note,tour_url:p.tour_url});
+const roomKey=(p:Photo)=>({reference_use:guidance,room_id:p.room_id,floor_id:p.floor_id,name:p.room_name,access:p.access,image_description:instrumentRooms[p.room_id]?.image_description??ground.settings[p.room_id]?.image??p.image_description,media_note:p.written?"Written setting only. No photograph available.":p.media_note});
 const club = {
   orientation:"From the south lobby doors the fixed stage is straight ahead on the north wall. The east bar is on the right and the games end on the left. Looking back from the stage reverses those sides.",
   fixed_features:"A 36 × 16 ft stage, the floor-level mahogany Welmar at its east wing, the east-wall limestone counter with six bottle-green stools, the 13 ft oxblood banquette opposite the stage and the games area remain in place.",
@@ -81,6 +82,7 @@ export function roomVisual(input:Request){
   const setup=(r?.configurations as RecordData[]|undefined)?.find(c=>c.id===mode);
   const chosen=detail==="brief"?list.slice(0,1):detail==="standard"?list.slice(0,3):list;
   return {...roomKey(p),configuration:config,room_note:p.room_note,photo_count:list.length,
+    ...(detail==="full"&&instrumentRooms[p.room_id]?{storageInventory:instrumentRooms[p.room_id].inventory,instrumentGuide:r?.instrumentGuide}:{}),
     ...(config && detail!=="brief"?{layout:p.room_id==="dining-room"?r?.seatingArrangement:club,setup:config==="quartet"?list[0].visible_details:setup?.description}:{}),
     ...(detail==="full"?{dimensions:r?.dimensions??undefined,ceiling:r?.ceilingHeight??undefined,artworks:r?.artworks,connections:neighbours(p)}:{}),
     perspectives:chosen.map(ref),other_image_ids:list.slice(chosen.length).map(v=>v.image_id)};

@@ -162,7 +162,8 @@ function reading(date:string){
     return {slot:books.slots[i],code,title:r.title,author:r.author,language:r.language,room:r.setting,shelf:r.shelf,handling:r.handling,alexNote:r.alexNote,page:PUBLIC_BASE_URL+"/"+r.page};
   });
 }
-const life = (requireJson("../site/data/public/life.json") as Collection[]).map(group=>group.id!=="music"?group:{...group,rooms:group.rooms.map(row=>row.code==="M01"?{...row,provenance:"The Runaway Heartbeat piano from No. 30.",description:"The grand stands in the bay of the Music Room, an everyday instrument available to play. It is the restored 1930s Steinway from No. 30. About thirty chairs fit for a recital."}:row)});
+const musicRooms = requireJson("../site/data/public/instrument-rooms.json") as Record<string,{description:string;image_description:string;inventory:Record<string,string>}>;
+const life = (requireJson("../site/data/public/life.json") as Collection[]).map(group=>group.id!=="music"?group:{...group,rooms:group.rooms.map(row=>row.code==="M01"?{...row,provenance:"The Runaway Heartbeat piano from No. 30.",description:"The restored 1930s Steinway Model B from the old No. 30 is the Runaway Heartbeat piano. It stands in the bay of the Music Room, ready for everyday use. About thirty chairs fit for a recital."}:row)});
 const daily = requireJson("../site/data/public/house-days.json") as Record<string, Record<string,string> & {cover:Record<string,string>}>;
 const lifeByCode = new Map([...life,library].flatMap(group => group.rooms.map(item => [String(item.code),item] as const)));
 export function getHouseDay(date:string) {
@@ -814,11 +815,11 @@ export function searchAlbury(input: { query: string; domains?: string[]; limit?:
     {domain:"rooms",id:"albury-size",title:"Albury House size, room count and bathrooms",text:[houseSource.dimensions.basis,"The main house directory lists 109 spaces including the roof terrace, 108 indoors. Suites and service areas are grouped.",houseSource.washrooms.description].join(" ")},
     {domain:"rooms",id:"albury-pianos",title:"Five pianos at Albury House",text:houseSource.pianos.description,instruments:houseSource.pianos.instruments},
     {domain:"rooms",id:"albury-house-history",title:"Albury House · villa and basements",text:scheme.history+" Each basement is 100 × 196 ft, or 19,600 sq ft gross."});
-  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, aliases:item.aliases, landingArt:item.landingArt, instrumentCupboard:item.instrumentCupboard,gamesCupboard:item.gamesCupboard,kitchen:item.kitchen, image_description:item.image_description, vinyl:item.vinyl, books:item.books, artworks: item.artworks })));
+  if (domains.has("rooms")) records.push(...roomSource.map((item) => ({ domain: "rooms", id: item.id, title: item.name, floor: item.floorName, section: item.sectionName, kind: item.kind, level: item.level, text: item.description, aliases:item.aliases, landingArt:item.landingArt, instrumentCupboard:item.instrumentCupboard,storageInventory:item.storageInventory,instrumentGuide:item.instrumentGuide,gamesCupboard:item.gamesCupboard,kitchen:item.kitchen, image_description:item.image_description, vinyl:item.vinyl, books:item.books, artworks: item.artworks })));
   if (domains.has("staff")) records.push(...staff.people.map((item) => ({ domain: "staff", id: item.id, title: item.name, text: `${item.role ?? ""}. ${item.remit ?? ""} ${item.description ?? ""} ${item.career ?? ""}` })));
   if (domains.has("partners")) records.push(...staff.servicePartners.map((item) => ({ domain: "partners", id: item.id, title: item.name, text: `${item.type ?? ""}. ${item.remit ?? ""}` })));
   if (domains.has("pantry")) records.push(...currentCatalogue().food.pantry.map((item) => ({ domain: "pantry", id: item.id, title: item.name, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.uses ?? ""} ${item.openingAvailability ?? ""} ${item.productionNotes ?? ""}` })));
-  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, text: item.description, ...(item.collectionId==="library"?{author:item.author,language:item.language,section:item.section,edition:item.edition,genre:item.genre,alternateTitle:item.alternateTitle,origin:item.origin,handling:item.handling,shelf:item.shelf,page:item.page,alexNote:item.alexNote}:{}), ...(item.collectionId==="vinyl"?{page:item.page,genre:item.genre,alexNote:item.alexNote,shelving:item.shelving,shelf:item.shelf,access:item.access,handling:item.handling,origin:item.origin}:{}), ...(item.collectionId==="cinema" && item.year ? {alternateTitle:item.alternateTitle,collections:item.collections,languages:item.languages,page:item.page,alexNote:item.alexNote} : {}), artist: item.artist, location: item.location })));
+  if (domains.has("collections")) records.push(...currentCatalogue().items.map((item) => ({ domain: "collections", id: item.id, title: item.title, collection: item.collectionName, code:item.code, setting:item.setting, storageInventory:item.storageInventory, text: item.description, ...(item.collectionId==="library"?{author:item.author,language:item.language,section:item.section,edition:item.edition,genre:item.genre,alternateTitle:item.alternateTitle,origin:item.origin,handling:item.handling,shelf:item.shelf,page:item.page,alexNote:item.alexNote}:{}), ...(item.collectionId==="vinyl"?{page:item.page,genre:item.genre,alexNote:item.alexNote,shelving:item.shelving,shelf:item.shelf,access:item.access,handling:item.handling,origin:item.origin}:{}), ...(item.collectionId==="cinema" && item.year ? {alternateTitle:item.alternateTitle,collections:item.collections,languages:item.languages,page:item.page,alexNote:item.alexNote} : {}), artist: item.artist, location: item.location })));
   if (domains.has("food")) records.push(...Object.values(culinary.media).map((item) => ({ domain: "food", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.description ?? ""} ${item.productionNotes ?? ""}` })));
   if (domains.has("hospitality")) records.push(...hospitality.collections.map((item) => ({ domain: "hospitality", id: item.id, title: item.title, text: text(item) })));
   if (domains.has("events")) records.push(...events.map((item) => ({ domain: "events", id: item.id, title: item.title, text: `${item.category ?? ""}. ${item.location ?? ""}. ${item.description ?? ""}`, startDate: item.start_date, endDate: item.end_date })));
@@ -904,7 +905,14 @@ function publicRooms() {
     if(room.localId==="instrument-library"){
       const plan = catalogue.rooms.find(r=>r.localId===room.localId)?.views.find(v=>v.diagram);
       room.planUrl=imageUrl(plan?.path);
-      room.image_description=plan?.image_description;
+    }
+    const musicRoom=musicRooms[room.localId];
+    if(musicRoom){
+      room.description=musicRoom.description;
+      room.image_description=musicRoom.image_description;
+      room.storageInventory=musicRoom.inventory;
+      room.instrumentGuide=PUBLIC_BASE_URL+"/ALBURY_INSTRUMENT_ROOMS.html#"+room.localId;
+      if(room.instrumentCupboard)room.instrumentCupboard={...room.instrumentCupboard,contents:Object.values(musicRoom.inventory).slice(1,-1)};
     }
     if(room.localId==="technical-instrument-storage" || room.localId==="instrument-library"){
       room.registered_equipment=catalogue.items
@@ -917,6 +925,7 @@ function publicRooms() {
 
 export function publishedRoom(id: string, floorId?: string) {
   if (floorId) floorId = guestFloorId(floorId);
+  if (/^(?:music room )?instrument (?:closet|cupboard)$/i.test(id.trim())) id="music-room";
   if (/^(?:the )?(?:studio albury |studio )?instrument library$/i.test(id.trim()) || id.toUpperCase()==="ST08") id="instrument-library";
   const requested = scheme.lookup(id);
   if (requested) {
