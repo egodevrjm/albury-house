@@ -583,8 +583,7 @@
           "legacySlugs": [
             "01-backstage-room"
           ],
-          "imageVersion": "20261129-tour-media",
-          "roomDescription": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room."
+          "imageVersion": "20261129-tour-media"
         },
         {
           "path": "images/albury/house-at-work/2026-12-04/getting-the-stage-ready.jpg",
@@ -594,8 +593,7 @@
           "roomId": "backstage-store-preparation-room",
           "viewSlug": "getting-the-stage-ready",
           "valid_at_story_opening": false,
-          "story_use": "Not valid at story opening. Use only once the story has moved forward.",
-          "roomDescription": "A 14 × 18 ft store and preparation room immediately behind the north stage. Performers come through from the stage or the mews service corridor. The pub has its own band instruments, microphones, PA and DJ equipment. Players can change the drum setup, plug in a bass or take just a microphone to the stage. The Welmar upright stays at floor level east of the stage. The service kitchen behind the bar is a separate room."
+          "story_use": "Not valid at story opening. Use only once the story has moved forward."
         },
         {
           "path": "images/albury/upper-basement/01b-cinema-approach-lobby.webp",
